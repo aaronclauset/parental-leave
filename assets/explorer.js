@@ -32,7 +32,10 @@ function Explorer(sel, rows, opts = {}) {
     region: { label: "region", key: d => d.region, order: PL.regionOrder },
     control: { label: "public or private (U.S.)", key: d => (d.country !== "US" ? null : d.control === "private" ? "U.S. private" : "U.S. public"),
       order: ["U.S. public", "U.S. private"] },
-    aau: { label: "AAU membership", key: d => (d.aau_member_2018 ? "AAU member" : "not a member"), order: ["AAU member", "not a member"] },
+    aau: { label: "AAU membership", key: d => (PL.aau(d) ? "AAU member" : "not a member"), order: ["AAU member", "not a member"] },
+    // a collective agreement covering the in-scope faculty is among the institution's governing documents
+    union: { label: "union contract", key: d => (d.collective_agreement === "yes" ? "Union contract" : d.collective_agreement === "no" ? "No union contract" : null),
+      order: ["Union contract", "No union contract"], when: rows => rows.some(d => d.collective_agreement) },
     limits: { label: "limits on use", key: d => (limits.get(d.institution_id) || {}).kind,
       order: ["lifetime limit", "per-period limit", "both limits", "no stated limit"], needs: loadLimits },
   };
@@ -50,7 +53,7 @@ function Explorer(sel, rows, opts = {}) {
     draw();
     PL.announce(summaryText);
   });
-  Object.entries(groups).forEach(([k, g]) => select.append("option").attr("value", k).text(g.label));
+  Object.entries(groups).filter(([, g]) => !g.when || g.when(rows)).forEach(([k, g]) => select.append("option").attr("value", k).text(g.label));
   controls.append("label").text("find ").append("input").attr("type", "search").attr("placeholder", "an institution")
     .on("input", e => { state.find = e.target.value.trim().toLowerCase(); highlight(); });
   const chart = d3.select(root).append("div").attr("class", "chart");
@@ -77,8 +80,8 @@ function Explorer(sel, rows, opts = {}) {
     return placed;
   }
   function highlight() {
-    gDots.selectAll("circle.dot").attr("r", d => (state.find && d.d.institution.toLowerCase().includes(state.find) ? R + 2.5 : R))
-      .attr("fill", d => (state.find && d.d.institution.toLowerCase().includes(state.find) ? "var(--ink)" : "var(--accent)"));
+    gDots.selectAll("circle.dot").attr("r", d => (state.find && PL.nameMatches(d.d, state.find) ? R + 2.5 : R))
+      .attr("fill", d => (state.find && PL.nameMatches(d.d, state.find) ? "var(--ink)" : "var(--accent)"));
   }
   const gAxis = svg.append("g"), gRows = svg.append("g"), gDots = svg.append("g"), xLabel = svg.append("text");
   let H0 = null, W0 = null;
@@ -128,7 +131,7 @@ function Explorer(sel, rows, opts = {}) {
       .join(enter => enter.append("circle").attr("class", "dot").attr("r", R).attr("cx", p => p.px).attr("cy", p => p.py).style("opacity", 0),
             update => update, exit => exit.transition(t).style("opacity", 0).remove())
       .attr("stroke", "#fff").attr("stroke-width", 0.7).style("cursor", opts.onPick ? "pointer" : "default")
-      .on("mouseenter mousemove", (e, p) => tip.show(e, `<b>${p.d.institution}</b><br>${PL.fmt(p.v)} weeks${p.d[rc] ? ` (${p.d[rc]})` : ""}` +
+      .on("mouseenter mousemove", (e, p) => tip.show(e, `${PL.nameTip(p.d)}<br>${PL.fmt(p.v)} weeks${p.d[rc] ? ` (${p.d[rc]})` : ""}` +
         (state.group === "limits" && limits.get(p.d.institution_id).text ? `<br>limits on use: ${limits.get(p.d.institution_id).text}` : "") +
         (p.v > 53 ? "<br>(drawn at the right edge)" : "") + (opts.onPick ? "<br><i>click to see the policy</i>" : "")))
       .on("mouseleave", () => tip.hide())

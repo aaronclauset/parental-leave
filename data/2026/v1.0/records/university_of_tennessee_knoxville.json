@@ -1,0 +1,2415 @@
+{
+ "institution": "University of Tennessee, Knoxville",
+ "slug": "university_of_tennessee_knoxville",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The effective date of retirement for academic-year faculty is normally at the end of either the fall or spring semesters."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_faculty_handbook_2026_08_17",
+   "url": "https://facultyhandbook.utk.edu/wp-content/uploads/sites/82/2026/08/2026-Faculty-Handbook-effective-August-17-2026-A.pdf",
+   "title": "UTK Faculty Handbook",
+   "version_or_effective_date": "Effective August 17, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_hr0339_parental_leave_policy",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/HR0339-2.pdf",
+   "title": "HR0339 - Parental Leave Policy (UT System)",
+   "version_or_effective_date": "Version 1, Effective Date 07/01/2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_utk_faculty_family_care_policy_2021",
+   "url": "https://senate.utk.edu/wp-content/uploads/sites/16/2021/10/Faculty-and-Family-Care-Policy_8122021-2.pdf",
+   "title": "UTK Faculty Family Care Policies",
+   "version_or_effective_date": "DATE: October 12, 2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr0338_family_medical_leave",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/HR0338.pdf",
+   "title": "HR0338 - Family and Medical Leave (UT System)",
+   "version_or_effective_date": "Version 4, Effective Date 05/18/2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_hr0380_sick_leave",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/HR0380.pdf",
+   "title": "HR0380 - Sick Leave (UT System)",
+   "version_or_effective_date": "Version 19, Effective Date 03/11/2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_hr0355_leave_of_absence",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/HR0355-Leave-of-Absence-127_10.pdf",
+   "title": "HR0355 - Leave of Absence (UT System)",
+   "version_or_effective_date": "Version 17, Effective Date 10/01/2017",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_bt0006_board_policy_tenure",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/BT0006-1.pdf",
+   "title": "BT0006 - Board of Trustees Policies Governing Academic Freedom, Responsibility, and Tenure",
+   "version_or_effective_date": "Version 13, Effective Date 06/30/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_hr0398_transitional_duty_pregnancy",
+   "url": "https://policy.tennessee.edu/wp-content/uploads/HR0398.pdf",
+   "title": "HR0398 - Transitional Duty/Return to Work Program (UT System)",
+   "version_or_effective_date": "Version 1, Effective Date 10/01/2017",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_tennessee_knoxville_c1",
+   "institution_label": "Parental Leave",
+   "description": "Six weeks (30 days or 240 hours) of paid parental leave at regular salary for each eligible employee parent after a birth or adoption, to be used within 12 months; available to faculty, including nine-month faculty.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "rule_applied": [
+    "V2",
+    "R9",
+    "R13",
+    "U9",
+    "S1",
+    "R3b",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Eligible faculty and staff; regular, active employees (including 9-month faculty) assigned to work at least 75%",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "each parent; childbirth or adoption",
+   "caregiver_condition": "none",
+   "service_requirement": "on payroll for at least 12 consecutive months before the leave; assigned to work at least 75%",
+   "dual_employee_rule": "each parent is entitled to receive six weeks (30 days or 240 hours) of paid leave",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "duration_note": "Six weeks, stated also as 30 days or 240 hours. It may be taken in blocks or intermittently in one-day increments; paid holidays and administrative closures during the leave may extend it by the days covered by holiday pay.",
+   "pay_fraction": "the employee’s hourly or monthly salary",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A formal leave; the policy states no partial relief. The provost's guidance notes that a faculty member who must certify effort on external projects may work a few hours a week and use the remaining parental leave hours.",
+   "time_window": "within the first twelve months following childbirth or adoption",
+   "use_limit": [
+    {
+     "times": 3,
+     "per": "career"
+    }
+   ],
+   "use_limit_note": "Employees are limited to use this benefit three times during their careers at the university.",
+   "notice": "Request form required; intermittent use coordinated with the supervisor",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_tennessee_knoxville_c2",
+     "note": "The Parental Modified Duties Assignment covers the remainder of the semester in which the six consecutive weeks of parental leave fall (R3b)."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA",
+    "Tennessee Maternity Leave Act",
+    "Tenn. Code Ann. § 8-50-806"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This benefit is available to regular, active employees (including 9-month faculty) as defined in HR0105, assigned to work at least 75% and on payroll for at least 12 consecutive months prior to the start of the requested leave.",
+     "This covers both tenure-track and non-tenure track faculty."
+    ],
+    "eligible_parent": [
+     "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption.",
+     "If both parents are employees of the University, each parent is entitled to receive six weeks (30 days or 240 hours) of paid leave."
+    ],
+    "entitlement": [
+     "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    ],
+    "duration": [
+     "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    ],
+    "pay_fraction": [
+     "During paid parental leave under this policy, the employee’s pay will be the employee’s hourly or monthly salary"
+    ],
+    "service_requirement": [
+     "This benefit is available to regular, active employees (including 9-month faculty) as defined in HR0105, assigned to work at least 75% and on payroll for at least 12 consecutive months prior to the start of the requested leave."
+    ],
+    "use_limit": [
+     "Employees are limited to use this benefit three times during their careers at the university."
+    ],
+    "sequence": [
+     "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester.",
+     "PMDA is designed to be used in situations where the faculty member chooses six consecutive weeks of Parental Leave."
+    ],
+    "time_window": [
+     "Employees must use their paid parental leave within 12 months after the birth or adoption."
+    ],
+    "dual_employee_rule": [
+     "If both parents are employees of the University, each parent is entitled to receive six weeks (30 days or 240 hours) of paid leave."
+    ],
+    "relief": [
+     "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_hr0339_parental_leave_policy",
+    "2026_03_utk_faculty_family_care_policy_2021",
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "cross_reference_not_saved: HR0339 - Paid Parental Leave Request Form",
+    "cross_reference_not_saved: HR0339 - Paid Parental Leave FAQs",
+    "cross_reference_not_saved: HR0105 (definition of regular, active employees)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The six weeks of paid parental leave under this policy is available without regard to the amount of sick or annual leave accrued by the employee, and the employee will not use any accrued leave during this six-week period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This benefit is available to regular, active employees (including 9-month faculty) as defined in HR0105, assigned to work at least 75% and on payroll for at least 12 consecutive months prior to the start of the requested leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive: each employee parent after a birth or adoption",
+     "quote": "If both parents are employees of the University, each parent is entitled to receive six weeks (30 days or 240 hours) of paid leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, exact",
+     "quote": "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular salary, 100%",
+     "quote": "During paid parental leave under this policy, the employee’s pay will be the employee’s hourly or monthly salary"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave with no relief stated: every duty relieved",
+     "quote": "Eligible faculty and staff are entitled to six weeks (30 days or 240 hours) of paid parental leave within the first twelve months following childbirth or adoption."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 consecutive months on payroll, within the two-year member's service",
+     "quote": "This benefit is available to regular, active employees (including 9-month faculty) as defined in HR0105, assigned to work at least 75% and on payroll for at least 12 consecutive months prior to the start of the requested leave."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "three uses per career",
+     "quote": "Employees are limited to use this benefit three times during their careers at the university."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the Parental Modified Duties Assignment, which covers the rest of the semester",
+     "quote": "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c2",
+   "institution_label": "Parental Modified Duties Assignment (PMDA)",
+   "description": "For nine-month faculty welcoming a child by birth or adoption, a modified duties assignment for the remainder of the semester in which the six consecutive weeks of paid parental leave fall; also available on its own after a foster placement. The duties are set in a written agreement approved by the vice provost for faculty affairs.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "rule_applied": [
+    "V2",
+    "R3",
+    "R3b",
+    "R4",
+    "R4b",
+    "R8",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members who are on nine-month appointments, including both tenure-track and non-tenure track faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "new family members through childbirth or adoption; foster care placement of a child",
+   "caregiver_condition": "none",
+   "entitlement": "negotiated",
+   "entitlement_note": "'Eligibility for' the PMDA, against 'a minimum assured period' of paid leave; its examples include non-relief options (assignment substitution, a service project) and end with 'Other desirable and negotiated accommodations'; the details are formulated in a written agreement approved by the vice provost. No minimum of teaching relief is guaranteed, so the assignment is negotiated (R12). The 2008 predecessor (2018) gave 'Complete teaching release for one semester' as a 'right'.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "Stated as 'the remaining period of time in the semester' after six consecutive weeks of parental leave; coded as the semester that contains the leave (R3b). Designed for use with six consecutive weeks of parental leave, not independently of it; after a foster placement it may be used on its own.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "partially_relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Examples, not a fixed menu: course releases for one semester; substitution of other work for teaching (designing a course, curriculum development or assessment); an independent service project; release from on-campus meetings and service obligations; diminished research obligations; other negotiated accommodations. Teaching is coded relieved (course release or substitution of other work for teaching), service partially relieved, and research as continuing, since a reduction of research expectations is one listed option among several.",
+   "service_requirement": "none stated beyond eligibility for the paid parental leave it accompanies",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who are on nine-month appointments",
+     "This covers both tenure-track and non-tenure track faculty."
+    ],
+    "eligible_parent": [
+     "Faculty who are welcoming new family members through childbirth or adoption receive support through:",
+     "It is not designed to be used independently of Parental Leave, except when faculty are welcoming new family members through foster care placement of a child, which is not covered by the HR0339 Parental Leave policy."
+    ],
+    "entitlement": [
+     "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester.",
+     "Faculty who want to use their family support benefits should schedule an appointment with their supervisor to discuss their needs and formulate the details of their parental leave and PMDA, which is put into a written agreement.",
+     "who will then forward their recommendation to the vice provost for faculty affairs for approval."
+    ],
+    "duration": [
+     "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    ],
+    "relief": [
+     "Course(s) releases for one semester",
+     "Assignment substitution for teaching such as designing a new course or curriculum development and/or assessment",
+     "Complete release from on-campus scheduled meetings and obligations related to service",
+     "Diminished research obligations and expectations",
+     "Other desirable and negotiated accommodations."
+    ],
+    "service_requirement": [
+     "PMDA is designed to be used in situations where the faculty member chooses six consecutive weeks of Parental Leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_utk_faculty_family_care_policy_2021",
+    "2026_02_hr0339_parental_leave_policy",
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: the duties relieved are set case by case in a negotiated written agreement; the relief fields code the policy's main examples",
+    "cross_reference_not_saved: Faculty and Family Care information on the provost's intranet site"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty who are welcoming new family members through childbirth or adoption receive support through:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This covers both tenure-track and non-tenure track faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "It is not designed to be used independently of Parental Leave, except when faculty are welcoming new family members through foster care placement of a child, which is not covered by the HR0339 Parental Leave policy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "negotiated",
+     "quote": "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "1 semester: the remainder of the semester containing the parental leave",
+     "quote": "Eligibility for Parental Modified Duties Assignment (PMDA) for the remaining period of time in the semester."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved, service partially relieved, research continues (unnamed as guaranteed)",
+     "quote": "Course(s) releases for one semester"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated of its own",
+     "quote": "PMDA is designed to be used in situations where the faculty member chooses six consecutive weeks of Parental Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c3",
+   "institution_label": "Family and Medical Leave",
+   "description": "Federal Family and Medical Leave Act leave: 12 workweeks of job-protected unpaid leave in a 12-month period, including to bond with a child after birth, adoption or foster placement and for the employee's own serious health condition including pregnancy and childbirth.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "eligible University employees; full-time faculty with 12 months of service presumed to meet the hours test",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "To care for and bond with a child after birth, adoption, or foster care placement",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "The statute grants 'a total of 12 workweeks'; the university policy describes it as up to twelve weeks of job-protected leave per year. The six weeks of paid parental leave run concurrently with it.",
+   "must_exhaust_first": [
+    "compensatory",
+    "sick",
+    "vacation",
+    "personal"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "notice": "at least 30 days' notice when foreseeable",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_tennessee_knoxville_c1",
+     "note": "HR0339: the six weeks of paid parental leave run concurrent with the 12 weeks of FMLA leave; the remaining six weeks are unpaid unless accrued leave is used (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_tennessee_knoxville_c9",
+     "note": "Leave without pay for family care is requested 'pursuant to HR0338' on the Family and Medical Leave form, so its first 12 weeks are FMLA leave (S1)."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time faculty with 12 months of service are presumed to satisfy the 1,250-hour requirement."
+    ],
+    "eligible_parent": [
+     "To care for and bond with a child after birth, adoption, or foster care placement;",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "The employee has been employed for at least 12 months (based on the date the leave is scheduled to begin).",
+     "Full-time faculty with 12 months of service are presumed to satisfy the 1,250-hour requirement."
+    ],
+    "sequence": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806.",
+     "This leave runs concurrently with the 12 weeks provided by FML.",
+     "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    ],
+    "must_exhaust_first": [
+     "Except as provided in HR0339 – Parental Leave Policy, an employee who takes leave that is designated as medical leave must first exhaust, in order, all unused compensatory time, sick leave, annual leave, and personal leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_hr0338_family_medical_leave",
+    "2026_02_hr0339_parental_leave_policy",
+    "2026_01_faculty_handbook_2026_08_17",
+    "2026_03_utk_faculty_family_care_policy_2021",
+    "2026_00_us_fmla_29usc2612"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U2",
+     "answer": "unpaid_leave",
+     "quote": "The FMLA provides eligible employees up to twelve (12) weeks of job protected leave for qualifying events."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Once the employee has exhausted his or her paid leave, he or she will go on unpaid leave for the remainder of the medical leave period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To care for and bond with a child after birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty with 12 months of service are presumed to satisfy the 1,250-hour requirement."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "To care for and bond with a child after birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, exact ('a total of')",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "The employee has been employed for at least 12 months (based on the date the leave is scheduled to begin)."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "The FMLA provides eligible employees up to twelve (12) weeks of job protected leave for qualifying events."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the family-care leave without pay requested under HR0338",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c4",
+   "institution_label": "Tennessee Parental Leave Act",
+   "description": "State leave of up to four months for adoption, pregnancy, childbirth and nursing an infant for full-time employees with 12 consecutive months of service, with restoration to the same or a similar position; run concurrently with FMLA leave. Pay is at the employer's discretion; the university pays only the six weeks of parental leave and accrued leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R13",
+    "U3"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees ... employed by the same employer for at least twelve (12) consecutive months as full-time employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "Employees; adoption, pregnancy, childbirth, and nursing an infant",
+   "caregiver_condition": "none",
+   "service_requirement": "at least twelve (12) consecutive months as full-time employees",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 4,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The statute sets 'a period not to exceed four (4) months'; HR0338 restates it as up to four months and also as up to sixteen weeks. The statute's length is coded (U2). Restoration requires three months' advance notice of the leave, its length and the intention to return, with exceptions for medical emergencies and late notice of adoption.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "notice": "at least three (3) months' advance notice of departure date, length of leave and intention to return",
+   "statute_source": "Tenn. Code Ann. § 4-21-408(a)-(c)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_tennessee_knoxville_c3",
+     "note": "HR0338: the four months are to be run concurrently with any FMLA leave."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_tennessee_knoxville_c1",
+     "note": "HR0339: the paid parental leave runs concurrent with the four months under the state act (S1); the remainder is unpaid unless accrued leave is used."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees who have been employed by the same employer for at least twelve (12) consecutive months as full-time employees"
+    ],
+    "eligible_parent": [
+     "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable",
+     "The TPLA provides eligible employees up to four (4) months (to be run concurrently with any FMLA leave) of job-protected leave for qualifying events."
+    ],
+    "entitlement": [
+     "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable",
+     "must be restored to their previous or similar positions with the same status, pay, length of service credit, and seniority"
+    ],
+    "duration": [
+     "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable",
+     "The TPLA provides eligible employees up to four (4) months (to be run concurrently with any FMLA leave) of job-protected leave for qualifying events."
+    ],
+    "service_requirement": [
+     "Employees who have been employed by the same employer for at least twelve (12) consecutive months as full-time employees",
+     "The employee must have been employed for at least twelve (12) consecutive months prior to taking leave."
+    ],
+    "sequence": [
+     "The TPLA provides eligible employees up to four (4) months (to be run concurrently with any FMLA leave) of job-protected leave for qualifying events.",
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ],
+    "pay_fraction": [
+     "Leave may be with or without pay at the discretion of the employer."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_hr0338_family_medical_leave",
+    "2026_02_hr0339_parental_leave_policy",
+    "2026_04_tn_tmla_4-21-408"
+   ],
+   "flags": [
+    "ambiguous: the act names events (adoption, pregnancy, childbirth, nursing an infant), not roles; read as open to any employee parent, including the non-birth parent after a birth"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U2",
+     "answer": "unpaid_leave",
+     "quote": "Leave may be with or without pay at the discretion of the employer."
+    },
+    {
+     "field": "payer",
+     "rule": "U2",
+     "answer": "none",
+     "quote": "Leave may be with or without pay at the discretion of the employer."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees who have been employed by the same employer for at least twelve (12) consecutive months as full-time employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive: the act names events, not roles",
+     "quote": "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "must be restored to their previous or similar positions with the same status, pay, length of service credit, and seniority"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "4 months, up_to ('not to exceed')",
+     "quote": "may be absent from such employment for a period not to exceed four (4) months for adoption, pregnancy, childbirth, and nursing an infant, where applicable"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 consecutive months full-time",
+     "quote": "Employees who have been employed by the same employer for at least twelve (12) consecutive months as full-time employees"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "The TPLA provides eligible employees up to four (4) months (to be run concurrently with any FMLA leave) of job-protected leave for qualifying events."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with FMLA and the paid parental leave",
+     "quote": "The TPLA provides eligible employees up to four (4) months (to be run concurrently with any FMLA leave) of job-protected leave for qualifying events."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c5",
+   "institution_label": "",
+   "description": "Twelve weeks of unpaid leave for adoptive parents under a state statute, named in the parental leave policy as running concurrently with the paid parental leave. The statute is not saved; its terms come from the policy.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "employees (named in the system-wide parental leave policy for faculty and staff)",
+   "eligible_parent": [
+    "adoptive"
+   ],
+   "eligible_parent_wording": "adoptive parents",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "Tenn. Code Ann. § 8-50-806",
+   "statute_verified": false,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_tennessee_knoxville_c1"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ],
+    "eligible_parent": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ],
+    "entitlement": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ],
+    "duration": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ],
+    "sequence": [
+     "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_hr0339_parental_leave_policy"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Tenn. Code Ann. § 8-50-806"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "adoptive only; counted in neither role",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks as stated by the policy; statute not saved",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "The six weeks of paid parental leave under this policy run concurrent with the 12 weeks (480 hours) of unpaid leave provided by the Family and Medical Leave Act (FMLA), the four months of unpaid leave provided by the Tennessee Maternity Leave Act (TMLA), and the 12 weeks of unpaid leave provided for adoptive parents under Tennessee Code Annotated § 8-50-806."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c6",
+   "institution_label": "Sick Leave",
+   "description": "Twelve-month faculty accrue sick leave (one working day a month) and annual leave (two working days a month) and may use these balances, including for childbirth or adoption, to extend paid leave after the six weeks of parental leave up to the statutory leave periods. Nine-month faculty do not accrue either.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U1",
+    "R15"
+   ],
+   "faculty_group": "12-month faculty",
+   "faculty_group_note": "regular staff and 12-month faculty; nine-month faculty do not earn and accrue sick leave or annual leave",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "childbirth or adoption",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration_note": "Balances: sick leave accrues at one working day (eight hours) a month and cannot be advanced; annual leave at two working days a month, with up to 42 days carried forward and the excess credited to sick leave.",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_tennessee_knoxville_c1",
+     "note": "HR0339: after the paid parental leave expires, accrued leave may be used for the rest of the statutory leave periods."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "To protect eligible regular staff and 12-month faculty against loss of earnings due to personal or family (spouse, child, or parent) illness, injury, and/or due to childbirth or adoption.",
+     "Nine-month faculty members do not earn and accrue sick leave.",
+     "Those on 12-month appointments accrue sick leave and vacation time in accordance with university HR policies."
+    ],
+    "eligible_parent": [
+     "To protect eligible regular staff and 12-month faculty against loss of earnings due to personal or family (spouse, child, or parent) illness, injury, and/or due to childbirth or adoption."
+    ],
+    "entitlement": [
+     "Eligible regular full-time employees accrue sick leave at the rate of eight hours per month.",
+     "Sick leave is earned at the rate of one (1) working day per month by regular full-time 12-month faculty members.",
+     "Faculty members employed on regular full-time twelve-month appointments earn annual leave at the rate of two (2) working days per month"
+    ],
+    "sequence": [
+     "If employees wish to remain on leave after the expiration of their paid parental leave period, they may use accrued leave for the remainder of their leave entitlement periods.",
+     "Employees may use Sick Leave or Annual Leave to extend the total period of paid leave related to birth or adoption up to the maximum amount of leave provided by the relevant statute"
+    ]
+   },
+   "doc_ids": [
+    "2026_05_hr0380_sick_leave",
+    "2026_01_faculty_handbook_2026_08_17",
+    "2026_02_hr0339_parental_leave_policy"
+   ],
+   "flags": [
+    "cross_reference_not_saved: HR0305 - Annual Leave (Vacation)",
+    "cross_reference_not_saved: HR0382 - Sick Leave Bank",
+    "cross_reference_not_saved: HR0383 - Sick Leave Transfer Between University Employees"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Employees are not permitted to take sick leave until accruing it, and the university is not permitted to advance sick leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Employees are not permitted to take sick leave until accruing it, and the university is not permitted to advance sick leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To protect eligible regular staff and 12-month faculty against loss of earnings due to personal or family (spouse, child, or parent) illness, injury, and/or due to childbirth or adoption."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "12-month faculty",
+     "quote": "To protect eligible regular staff and 12-month faculty against loss of earnings due to personal or family (spouse, child, or parent) illness, injury, and/or due to childbirth or adoption."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "To protect eligible regular staff and 12-month faculty against loss of earnings due to personal or family (spouse, child, or parent) illness, injury, and/or due to childbirth or adoption."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible regular full-time employees accrue sick leave at the rate of eight hours per month."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the paid parental leave",
+     "quote": "If employees wish to remain on leave after the expiration of their paid parental leave period, they may use accrued leave for the remainder of their leave entitlement periods."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c7",
+   "institution_label": "Sick Leave",
+   "description": "Nine-month faculty, who accrue no sick leave, may be granted leave with or without pay as required by illness, injury or medical treatment; the amount varies case by case. Applies to the birth parent's own medical recovery.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "V2",
+    "V2d",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time faculty members on regular academic-year appointments",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "illness, injury, or medical treatment",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The handbook says the university grants such leave, but its amount 'varies with the circumstances of the individual case' and is determined by factors including service, the need for replacement and past service; the benefits chapter also states that it is 'not a promise that any particular benefit or leave request will be granted'.",
+   "duration_note": "No length stated; determined case by case.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "eligible_parent": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "entitlement": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment.",
+     "The amount of such leave varies with the circumstances of the individual case.",
+     "Factors considered in making the determination are (a) length of service, (b) necessity of replacement, (c) quality of past service, and (d) potential future with the university.",
+     "The following sections are intended as a general summary of the most important benefits and leaves of absence and are provided for information purposes and are not a promise that any particular benefit or leave request will be granted."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "ambiguous: the handbook describes its benefits chapter as a summary of HR policies, but no HR policy on leave for academic-year faculty's own illness is named or saved"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: own illness",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "discretionary",
+     "quote": "The following sections are intended as a general summary of the most important benefits and leaves of absence and are provided for information purposes and are not a promise that any particular benefit or leave request will be granted."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c8",
+   "institution_label": "",
+   "description": "Pay during the illness leave of nine-month faculty: the leave may be with or without pay, decided case by case; no level or length is stated.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "rule_applied": [
+    "U6",
+    "V1",
+    "R2",
+    "V2",
+    "U1"
+   ],
+   "mechanism_note": "Childbirth is handled like any illness; no childbirth period, length or pay level is stated, so the V1 test is not met.",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time faculty members on regular academic-year appointments",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "illness, injury, or medical treatment",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "pay_fraction": "with or without pay",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_tennessee_knoxville_c7"
+    }
+   ],
+   "evidence": {
+    "mechanism": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "faculty_group": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "eligible_parent": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "entitlement": [
+     "The amount of such leave varies with the circumstances of the individual case.",
+     "Factors considered in making the determination are (a) length of service, (b) necessity of replacement, (c) quality of past service, and (d) potential future with the university.",
+     "The following sections are intended as a general summary of the most important benefits and leaves of absence and are provided for information purposes and are not a promise that any particular benefit or leave request will be granted."
+    ],
+    "pay_fraction": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ],
+    "sequence": [
+     "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: own illness",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Factors considered in making the determination are (a) length of service, (b) necessity of replacement, (c) quality of past service, and (d) potential future with the university."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "with or without pay; no level stated",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within the illness leave it pays",
+     "quote": "However, the university grants leave with or without pay to full-time faculty members on regular academic-year appointments as required by illness, injury, or medical treatment."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c9",
+   "institution_label": "Leave of Absence Without Pay",
+   "description": "Faculty with a serious illness, or with primary responsibility for the care of a child or an ill or disabled parent or spouse, may request leave without pay under the family and medical leave policy, normally approved for no more than one year; the vice provost makes the final decision.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "V2",
+    "Q1",
+    "R6",
+    "U1",
+    "U5",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members (nine-month appointments, tenure-track and non-tenure track)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "serious illness; primary responsibility for the care of a child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "primary responsibility for the care of a child or an ill or disabled parent or spouse",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request', with the final decision by the vice provost; no grant language.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'normally will be approved for no more than one year' (Q1: up_to, 'normally' noted). Purposes: the employee's own serious illness, care of a child, or care of an ill or disabled parent or spouse; the care of a newborn or newly adopted child falls under 'care of a child', so the leave is not flagged as an illness leave.",
+   "medical_certification": true,
+   "medical_certification_note": "Medical documentation will need to be provided as part of the request (for medical conditions).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who are on nine-month appointments",
+     "This covers both tenure-track and non-tenure track faculty."
+    ],
+    "eligible_parent": [
+     "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    ],
+    "caregiver_condition": [
+     "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    ],
+    "entitlement": [
+     "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338.",
+     "The dean will forward the request and a recommendation to the vice provost for faculty affairs who will make the final decision on the request."
+    ],
+    "duration": [
+     "This leave normally will be approved for no more than one year."
+    ],
+    "medical_certification": [
+     "Medical documentation will need to be provided as part of the request."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_utk_faculty_family_care_policy_2021"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This covers both tenure-track and non-tenure track faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness or care of the child), non_birth_parent and adoptive (care of a child)",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The dean will forward the request and a recommendation to the vice provost for faculty affairs who will make the final decision on the request."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year, up_to ('normally ... no more than')",
+     "quote": "This leave normally will be approved for no more than one year."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "Faculty members who have a serious illness, or who have primary responsibility for the care of a child or an ill or disabled parent or spouse may request leave without pay pursuant to HR0338."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c10",
+   "institution_label": "Faculty Modified Duties Assignment (FMDA) Due to Illness",
+   "description": "Modified duties, with or without a change in pay, that a faculty member may request for a serious illness of their own or of a family member for whom they are the primary caregiver; terms are negotiated with the supervisor and typically cover one semester.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "rule_applied": [
+    "R12",
+    "R4b",
+    "U5",
+    "R6",
+    "U1",
+    "R3"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members who are on nine-month appointments, including both tenure-track and non-tenure track faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "serious faculty illness; illness of a family member for whom a faculty member has primary care-giving responsibility",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "illness of a family member for whom a faculty member has primary care-giving responsibility",
+   "entitlement": "negotiated",
+   "entitlement_note": "May be requested; the terms are negotiated with the supervisor in a written agreement and approved by the vice provost, with no guaranteed minimum.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "normally"
+   },
+   "duration_note": "'typically covers one semester'",
+   "pay_fraction": "with or without modification in pay",
+   "medical_certification": true,
+   "medical_certification_note": "For an FMDA related to the faculty member's health, documentation is provided to OED.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "The policy names 'temporary time away from the classroom/service'; other duties are not named.",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who are on nine-month appointments",
+     "This covers both tenure-track and non-tenure track faculty."
+    ],
+    "eligible_parent": [
+     "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    ],
+    "caregiver_condition": [
+     "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    ],
+    "entitlement": [
+     "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member.",
+     "The faculty member will work directly with their supervisor to negotiate mutually agreeable terms for service/workload modifications, which are put into a written agreement."
+    ],
+    "duration": [
+     "Modified duties assignment typically covers one semester."
+    ],
+    "pay_fraction": [
+     "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    ],
+    "relief": [
+     "Administrative cooperation in addressing the faculty member’s need for temporary time away from the classroom/service is strongly encouraged."
+    ],
+    "medical_certification": [
+     "For any FMDA related to a faculty member’s health, documentation must be provided to OED by the faculty member."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_utk_faculty_family_care_policy_2021"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This covers both tenure-track and non-tenure track faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness) and non_birth_parent (care of an ill family member)",
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "negotiated",
+     "quote": "The faculty member will work directly with their supervisor to negotiate mutually agreeable terms for service/workload modifications, which are put into a written agreement."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, normally ('typically')",
+     "quote": "Modified duties assignment typically covers one semester."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "with or without modification in pay; no level stated",
+     "quote": "If warranted by serious faculty illness or by illness of a family member for whom a faculty member has primary care-giving responsibility, modifications in the faculty member’s duties, with or without modification in pay, may be requested by the faculty member."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching and service relieved; unnamed duties continue",
+     "quote": "Administrative cooperation in addressing the faculty member’s need for temporary time away from the classroom/service is strongly encouraged."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c11",
+   "institution_label": "For Parental Leave and PMDA",
+   "description": "Tenure-track faculty granted leave for childbirth, adoption or foster placement may request a one-year suspension of the probationary period; the provost decides.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "rule_applied": [
+    "V2",
+    "V3d",
+    "U1",
+    "U9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty members",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "granted leave due to childbirth, adoption, or foster care placement of a child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The provost's family care policy says such faculty 'are eligible for a one-year suspension'; the 2026 handbook and the board's tenure policy say the provost (chief academic officer) 'will decide whether' the probationary period will be suspended. By V3d the board policy and the later handbook govern, so the suspension is coded discretionary.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year. The family care policy reports a board limit of a maximum of two years (or two one-year suspensions); no such limit appears in the saved board policy.",
+   "use_limit_note": "Note the UT Board of Trustees limits probationary period suspensions to a maximum of two years (or two one-year suspensions).",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    ],
+    "eligible_parent": [
+     "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    ],
+    "entitlement": [
+     "The provost will decide whether the probationary period will be suspended when the following circumstances occur:",
+     "the faculty member is granted a leave of absence or modified duties assignment under the UT Knoxville Faculty and Family Care Policy.",
+     "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:",
+     "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    ],
+    "duration": [
+     "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_utk_faculty_family_care_policy_2021",
+    "2026_01_faculty_handbook_2026_08_17",
+    "2026_07_bt0006_board_policy_tenure"
+   ],
+   "flags": [
+    "conflicting_sources: 2026_03_utk_faculty_family_care_policy_2021 ('are eligible for a one-year suspension') against 2026_07_bt0006_board_policy_tenure and 2026_01_faculty_handbook_2026_08_17 ('shall decide whether')",
+    "ambiguous: restriction: use limit stated only in 2026_03_utk_faculty_family_care_policy_2021"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V3d",
+     "answer": "discretionary",
+     "quote": "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year",
+     "quote": "Tenure-track faculty members who are granted leave due to childbirth, adoption, or foster care placement of a child are eligible for a one-year suspension of the probationary period."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c12",
+   "institution_label": "Suspension of Probationary Period",
+   "description": "Under the board's tenure policy, the chief academic officer decides whether to suspend the probationary period of a faculty member granted any leave of absence or modified duties assignment (or who takes a part-time or administrative position); suspensions may be for one or more years.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty (probationary period) at every University campus",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "granted a leave of absence or modified duties assignment",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "at_least"
+   },
+   "duration_note": "'one or more year(s)'; no maximum stated in the board policy.",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    ],
+    "eligible_parent": [
+     "c. the faculty member is granted a leave of absence or modified duties assignment."
+    ],
+    "entitlement": [
+     "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    ],
+    "duration": [
+     "whose probationary period has been suspended for one or more year(s) in connection with a leave of absence or modified duties assignment under Section III.E.3. below",
+     "may petition for a suspension of one or more years of the probationary period"
+    ]
+   },
+   "doc_ids": [
+    "2026_07_bt0006_board_policy_tenure",
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "c. the faculty member is granted a leave of absence or modified duties assignment."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "c. the faculty member is granted a leave of absence or modified duties assignment."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The chief academic officer shall decide whether the probationary period will be suspended when the following circumstances occur:"
+    },
+    {
+     "field": "duration",
+     "rule": "R10",
+     "answer": "1 year, at_least ('one or more')",
+     "quote": "whose probationary period has been suspended for one or more year(s) in connection with a leave of absence or modified duties assignment under Section III.E.3. below"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c13",
+   "institution_label": "For Unpaid Leave of Absence or FMDA",
+   "description": "Tenure-track faculty granted an unpaid leave or modified duties for their own serious illness or as primary caregiver of an ill or disabled parent or spouse may have the probationary period suspended for up to one academic year, upon agreement of the department head, dean and vice provost.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "rule_applied": [
+    "V2",
+    "U5",
+    "U1",
+    "U9",
+    "R6"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty members",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "a serious illness; primary responsibility for the care of an ill or disabled parent or spouse",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "primary responsibility for the care of an ill or disabled parent or spouse",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one academic year. The policy reports that the board limits suspensions to a maximum of two years (or two one-year suspensions); the saved board policy states no such limit.",
+   "time_window": "primary caregiving assumed within one year before the request; request before the tenure review process begins (waivable for good cause)",
+   "use_limit_note": "Note the UT Board of Trustees limits probationary period suspensions to a maximum of two years (or two one-year suspensions).",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    ],
+    "eligible_parent": [
+     "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    ],
+    "caregiver_condition": [
+     "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    ],
+    "entitlement": [
+     "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    ],
+    "duration": [
+     "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    ],
+    "time_window": [
+     "The faculty member’s assumption of the primary care-giving responsibility should have occurred within one year prior to the date of the request, and the request must be made before the tenure review process begins."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_utk_faculty_family_care_policy_2021",
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "ambiguous: restriction: use limit stated only in 2026_03_utk_faculty_family_care_policy_2021"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness), non_birth_parent (care of an ill spouse)",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, up_to",
+     "quote": "Tenure-track faculty members who are granted an unpaid leave of absence or modified duties because of a serious illness or because they have primary responsibility for the care of an ill or disabled parent or spouse are eligible for a suspension of the probationary period for up to one academic year upon agreement by the department head, dean, and vice provost for faculty affairs."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c14",
+   "institution_label": "Personal Leave",
+   "description": "Leave without pay for personal reasons, approved or disapproved case by case on departmental needs; leaves of absence normally do not exceed two years.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "regular employees; full-time faculty members on regular appointments",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "for personal reasons",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 2,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'normally shall not exceed two years' (Q1); the handbook: leaves of absence 'normally granted for not more than 24 months'.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head.",
+     "A regular employee may request leave without pay for personal reasons by making a request in writing to the supervisor and department head."
+    ],
+    "eligible_parent": [
+     "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    ],
+    "entitlement": [
+     "Personal leave is approved or disapproved on an individual basis and predicated on departmental needs and requirements."
+    ],
+    "duration": [
+     "Each request for leave must be in writing and specify the length of the leave period, which normally shall not exceed two years.",
+     "Leaves of absence are normally granted for not more than 24 months and are normally without university compensation."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_hr0355_leave_of_absence",
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to the supervisor and department head."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Personal leave is approved or disapproved on an individual basis and predicated on departmental needs and requirements."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "2 years, up_to ('normally shall not exceed')",
+     "quote": "Each request for leave must be in writing and specify the length of the leave period, which normally shall not exceed two years."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "A regular employee may request leave without pay for personal reasons by making a request in writing to his or her supervisor and department head."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c15",
+   "institution_label": "Semester Banking",
+   "description": "Academic-year faculty may, with permission, teach extra courses (in summer or in heavier semesters) and bank them toward a later period of release from regular duties; a rearrangement of duties, not a reduction.",
+   "mechanism": "other",
+   "payer": "none",
+   "rule_applied": [
+    "R16",
+    "U1",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members who hold regular full-time academic-year appointments",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "faculty members who hold regular full-time academic-year appointments",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Semester banking is available to faculty members who hold regular full-time academic-year appointments."
+    ],
+    "eligible_parent": [
+     "Semester banking is available to faculty members who hold regular full-time academic-year appointments."
+    ],
+    "entitlement": [
+     "Permission may be granted to substitute summer terms of teaching, or to bank such terms, toward extended periods of release from regular duties during other terms."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_2026_08_17"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "courses must be banked before leave is taken;"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Permission may be granted to substitute summer terms of teaching, or to bank such terms, toward extended periods of release from regular duties during other terms."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Permission may be granted to substitute summer terms of teaching, or to bank such terms, toward extended periods of release from regular duties during other terms."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Semester banking is available to faculty members who hold regular full-time academic-year appointments."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Semester banking is available to faculty members who hold regular full-time academic-year appointments."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Permission may be granted to substitute summer terms of teaching, or to bank such terms, toward extended periods of release from regular duties during other terms."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_tennessee_knoxville_c16",
+   "institution_label": "Modification of Assignments for Pregnant Employees",
+   "description": "A pregnant employee whose restrictions prevent full duty may request a temporary modification of her work assignment, on the same terms as employees with similar temporary limitations under the transitional duty program.",
+   "mechanism": "other",
+   "payer": "none",
+   "rule_applied": [
+    "R16",
+    "U4",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "employees (all university employees; framed around staff job duties)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "women who have temporary work limitations due to pregnancy; A pregnant employee",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The employee 'should contact' HR; the policy does not require the university to provide transitional duty.",
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "A pregnant employee who has restrictions that prevent her from working Full Duty and who is interested in temporary modification of her work assignment should contact the appropriate campus or unit Human Resources Officer."
+    ],
+    "eligible_parent": [
+     "The university treats women who have temporary work limitations due to pregnancy in the same manner as employees covered by this policy who have similar temporary limitations.",
+     "A pregnant employee who has restrictions that prevent her from working Full Duty and who is interested in temporary modification of her work assignment should contact the appropriate campus or unit Human Resources Officer."
+    ],
+    "entitlement": [
+     "A pregnant employee who has restrictions that prevent her from working Full Duty and who is interested in temporary modification of her work assignment should contact the appropriate campus or unit Human Resources Officer.",
+     "Nothing contained in this policy shall be construed as requiring the university to create a new position for an employee with restrictions or to continue to provide Transitional Duty."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_hr0398_transitional_duty_pregnancy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "The university treats women who have temporary work limitations due to pregnancy in the same manner as employees covered by this policy who have similar temporary limitations."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The university treats women who have temporary work limitations due to pregnancy in the same manner as employees covered by this policy who have similar temporary limitations."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The university treats women who have temporary work limitations due to pregnancy in the same manner as employees covered by this policy who have similar temporary limitations."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A pregnant employee who has restrictions that prevent her from working Full Duty and who is interested in temporary modification of her work assignment should contact the appropriate campus or unit Human Resources Officer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "A pregnant employee who has restrictions that prevent her from working Full Duty and who is interested in temporary modification of her work assignment should contact the appropriate campus or unit Human Resources Officer."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Nothing contained in this policy shall be construed as requiring the university to create a new position for an employee with restrictions or to continue to provide Transitional Duty."
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_tennessee_knoxville_c1",
+    "university_of_tennessee_knoxville_c5"
+   ]
+  },
+  "C2": {
+   "components": [
+    "university_of_tennessee_knoxville_c2",
+    "university_of_tennessee_knoxville_c10"
+   ]
+  },
+  "C3": {
+   "components": [
+    "university_of_tennessee_knoxville_c6",
+    "university_of_tennessee_knoxville_c7",
+    "university_of_tennessee_knoxville_c8"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_tennessee_knoxville_c3",
+    "university_of_tennessee_knoxville_c4",
+    "university_of_tennessee_knoxville_c5"
+   ],
+   "not_components": [
+    {
+     "statute": "FMLA servicemember family leave and qualifying exigency leave (29 U.S.C. 2612(a)(1)(E), (a)(3))",
+     "reason": "named in HR0338 for military-family events; not leave for becoming a parent (U4)"
+    },
+    {
+     "statute": "Americans with Disabilities Act (ADA Coordinator, HR0398)",
+     "reason": "disability accommodation statute (U4)"
+    },
+    {
+     "statute": "Tennessee workers' compensation law (temporary total disability benefits, HR0397/HR0398)",
+     "reason": "work-related injury only; not a parental provision"
+    },
+    {
+     "statute": "Tennessee Uniform Administrative Procedures Act",
+     "reason": "hearing procedure for faculty appeals and terminations"
+    },
+    {
+     "statute": "Federal Title IX regulations, 34 C.F.R. 106",
+     "reason": "sexual-harassment procedure; no leave or pay"
+    },
+    {
+     "statute": "Internal Revenue Code restrictions on after-tax retirement contributions (HR0355)",
+     "reason": "tax rule on benefits during unpaid leave; no leave or pay"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_tennessee_knoxville_c9",
+    "university_of_tennessee_knoxville_c10",
+    "university_of_tennessee_knoxville_c13"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_tennessee_knoxville_c14",
+    "university_of_tennessee_knoxville_c15"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_tennessee_knoxville_c11",
+    "university_of_tennessee_knoxville_c12",
+    "university_of_tennessee_knoxville_c13"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_2026_08_17",
+     "2026_02_hr0339_parental_leave_policy",
+     "2026_03_utk_faculty_family_care_policy_2021",
+     "2026_04_hr0338_family_medical_leave",
+     "2026_05_hr0380_sick_leave",
+     "2026_06_hr0355_leave_of_absence",
+     "2026_07_bt0006_board_policy_tenure",
+     "2026_08_hr0398_transitional_duty_pregnancy"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced FTE",
+     "phased return",
+     "intermittent"
+    ]
+   }
+  },
+  "C9": {
+   "components": [
+    "university_of_tennessee_knoxville_c16"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_2026_08_17",
+     "2026_02_hr0339_parental_leave_policy",
+     "2026_03_utk_faculty_family_care_policy_2021",
+     "2026_04_hr0338_family_medical_leave",
+     "2026_05_hr0380_sick_leave",
+     "2026_06_hr0355_leave_of_absence",
+     "2026_07_bt0006_board_policy_tenure",
+     "2026_08_hr0398_transitional_duty_pregnancy"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "paid as regular work time",
+     "medical leave pay",
+     "employer's share"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_tennessee_knoxville_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "absent: no childbirth-specific employer benefit; searched all usable documents for maternity, childbirth period, recovery, disability, short-term disability"
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "university_of_tennessee_knoxville_c8"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "university_of_tennessee_knoxville_c6"
+   ]
+  },
+  "donated_leave": {
+   "absent": "absent: HR0380 names HR0382 Sick Leave Bank and HR0383 Sick Leave Transfer, neither saved; no saved document states their terms; searched for sick leave bank, transfer, donated"
+  },
+  "government_benefit": {
+   "absent": "absent: no saved document names a state or federal paid leave benefit; searched for paid family leave, disability insurance, state program"
+  },
+  "employer_topup": {
+   "absent": "absent: no top-up of a government benefit; searched for top-up, supplement, difference"
+  },
+  "modified_duties": {
+   "components": [
+    "university_of_tennessee_knoxville_c2",
+    "university_of_tennessee_knoxville_c10"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_tennessee_knoxville_c3",
+    "university_of_tennessee_knoxville_c4",
+    "university_of_tennessee_knoxville_c5",
+    "university_of_tennessee_knoxville_c7",
+    "university_of_tennessee_knoxville_c9",
+    "university_of_tennessee_knoxville_c14"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_tennessee_knoxville_c11",
+    "university_of_tennessee_knoxville_c12",
+    "university_of_tennessee_knoxville_c13"
+   ]
+  },
+  "part_time_option": {
+   "absent": "absent: no reduced or part-time appointment for parents; searched for part-time, reduced appointment, reduced FTE, phased return"
+  },
+  "other": {
+   "components": [
+    "university_of_tennessee_knoxville_c15",
+    "university_of_tennessee_knoxville_c16"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "university_of_tennessee_knoxville_c3"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only; the university's faculty are state employees"
+  },
+  "Tennessee Maternity Leave Act (TMLA)": {
+   "components": [
+    "university_of_tennessee_knoxville_c4"
+   ]
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_faculty_handbook_2026_08_17#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_faculty_handbook_2026_08_17#002": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_faculty_handbook_2026_08_17#003": {
+   "not_relevant": "general nondiscrimination statement; no leave, pay, relief or protection for a birth"
+  },
+  "2026_01_faculty_handbook_2026_08_17#004": {
+   "not_relevant": "governance: deans"
+  },
+  "2026_01_faculty_handbook_2026_08_17#005": {
+   "not_relevant": "governance: deans"
+  },
+  "2026_01_faculty_handbook_2026_08_17#006": {
+   "not_relevant": "governance: department heads"
+  },
+  "2026_01_faculty_handbook_2026_08_17#007": {
+   "not_relevant": "academic freedom"
+  },
+  "2026_01_faculty_handbook_2026_08_17#008": {
+   "not_relevant": "board policy governs faculty rights; no leave provision"
+  },
+  "2026_01_faculty_handbook_2026_08_17#009": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c6"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#010": {
+   "not_relevant": "post-tenure review coordination"
+  },
+  "2026_01_faculty_handbook_2026_08_17#011": {
+   "not_relevant": "definition of tenure"
+  },
+  "2026_01_faculty_handbook_2026_08_17#012": {
+   "not_relevant": "length of the probationary period; context only for the clock suspensions"
+  },
+  "2026_01_faculty_handbook_2026_08_17#013": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c11",
+    "university_of_tennessee_knoxville_c12",
+    "university_of_tennessee_knoxville_c13"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#014": {
+   "not_relevant": "enhanced tenure-track review"
+  },
+  "2026_01_faculty_handbook_2026_08_17#015": {
+   "not_relevant": "tenure criteria and procedures"
+  },
+  "2026_01_faculty_handbook_2026_08_17#016": {
+   "not_relevant": "tenure dossier"
+  },
+  "2026_01_faculty_handbook_2026_08_17#017": {
+   "not_relevant": "tenure dossier"
+  },
+  "2026_01_faculty_handbook_2026_08_17#018": {
+   "not_relevant": "location of tenure and forfeiture; no leave entitlement"
+  },
+  "2026_01_faculty_handbook_2026_08_17#019": {
+   "not_relevant": "termination procedures"
+  },
+  "2026_01_faculty_handbook_2026_08_17#020": {
+   "not_relevant": "non-tenure-track instructor title"
+  },
+  "2026_01_faculty_handbook_2026_08_17#021": {
+   "not_relevant": "adjunct faculty"
+  },
+  "2026_01_faculty_handbook_2026_08_17#022": {
+   "not_relevant": "non-tenure-track appointments"
+  },
+  "2026_01_faculty_handbook_2026_08_17#023": {
+   "not_relevant": "non-tenure-track reappointment"
+  },
+  "2026_01_faculty_handbook_2026_08_17#024": {
+   "not_relevant": "non-tenure-track promotion"
+  },
+  "2026_01_faculty_handbook_2026_08_17#025": {
+   "not_relevant": "non-tenure-track promotion"
+  },
+  "2026_01_faculty_handbook_2026_08_17#026": {
+   "not_relevant": "appeals"
+  },
+  "2026_01_faculty_handbook_2026_08_17#027": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c7",
+    "university_of_tennessee_knoxville_c8",
+    "university_of_tennessee_knoxville_c14"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#028": {
+   "not_relevant": "educational assistance and retirement benefits"
+  },
+  "2026_01_faculty_handbook_2026_08_17#029": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c1",
+    "university_of_tennessee_knoxville_c3"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#030": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c2",
+    "university_of_tennessee_knoxville_c7",
+    "university_of_tennessee_knoxville_c8",
+    "university_of_tennessee_knoxville_c14",
+    "university_of_tennessee_knoxville_c15"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#031": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c6"
+   ]
+  },
+  "2026_01_faculty_handbook_2026_08_17#032": {
+   "not_relevant": "outside services and handbook revision"
+  },
+  "2026_01_faculty_handbook_2026_08_17#033": {
+   "not_relevant": "suspension of the post-tenure review period; not a leave, pay, relief or probationary-clock provision"
+  },
+  "2026_01_faculty_handbook_2026_08_17#034": {
+   "not_relevant": "suspension of the post-tenure review period (Institute of Agriculture); not a leave, pay, relief or probationary-clock provision"
+  },
+  "2026_01_faculty_handbook_2026_08_17#035": {
+   "not_relevant": "post-tenure review committee"
+  },
+  "2026_01_faculty_handbook_2026_08_17#036": {
+   "not_relevant": "tenure dossier: service"
+  },
+  "2026_01_faculty_handbook_2026_08_17#037": {
+   "not_relevant": "non-tenure-track review"
+  },
+  "2026_02_hr0339_parental_leave_policy#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c1",
+    "university_of_tennessee_knoxville_c3",
+    "university_of_tennessee_knoxville_c4",
+    "university_of_tennessee_knoxville_c5",
+    "university_of_tennessee_knoxville_c6"
+   ]
+  },
+  "2026_03_utk_faculty_family_care_policy_2021#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c1",
+    "university_of_tennessee_knoxville_c2",
+    "university_of_tennessee_knoxville_c9",
+    "university_of_tennessee_knoxville_c10"
+   ]
+  },
+  "2026_03_utk_faculty_family_care_policy_2021#002": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c9",
+    "university_of_tennessee_knoxville_c10",
+    "university_of_tennessee_knoxville_c11",
+    "university_of_tennessee_knoxville_c13"
+   ]
+  },
+  "2026_04_hr0338_family_medical_leave#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c3",
+    "university_of_tennessee_knoxville_c4"
+   ]
+  },
+  "2026_05_hr0380_sick_leave#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c6"
+   ]
+  },
+  "2026_06_hr0355_leave_of_absence#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c14"
+   ]
+  },
+  "2026_06_hr0355_leave_of_absence#002": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c14"
+   ]
+  },
+  "2026_07_bt0006_board_policy_tenure#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c12"
+   ]
+  },
+  "2026_07_bt0006_board_policy_tenure#002": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c11",
+    "university_of_tennessee_knoxville_c12"
+   ]
+  },
+  "2026_07_bt0006_board_policy_tenure#003": {
+   "not_relevant": "locus and transfer of tenure"
+  },
+  "2026_07_bt0006_board_policy_tenure#004": {
+   "not_relevant": "termination of tenure; forfeiture for failing to return from an approved leave states no leave entitlement"
+  },
+  "2026_07_bt0006_board_policy_tenure#005": {
+   "not_relevant": "tenure procedures"
+  },
+  "2026_07_bt0006_board_policy_tenure#006": {
+   "not_relevant": "misconduct termination procedures"
+  },
+  "2026_08_hr0398_transitional_duty_pregnancy#001": {
+   "used_in": [
+    "university_of_tennessee_knoxville_c16"
+   ]
+  },
+  "2026_08_hr0398_transitional_duty_pregnancy#002": {
+   "not_relevant": "transitional duty definitions for work-related injury"
+  }
+ },
+ "notes": [
+  "Governing documents: the UT System parental leave policy HR0339 (Version 1, effective 1 July 2021) sets six weeks of paid parental leave for faculty, including nine-month faculty; the provost's UTK Faculty Family Care Policies (dated 12 October 2021) set the Parental Modified Duties Assignment, the illness modified duties, the family-care leave without pay and the clock suspensions for nine-month faculty; HR0338 (family and medical leave), HR0380 (sick leave), HR0355 (leave of absence), HR0398 (transitional duty) and the board's tenure policy BT0006 (Version 13, effective 30 June 2026) apply system-wide; the 2026 Faculty Handbook (effective 17 August 2026) summarises the HR leave policies and states that HR policies control in a conflict.",
+  "The Faculty Family Care Policies carry the date 12 October 2021 and are the live version; the 2026 handbook still cites the UT Knoxville Faculty and Family Care Policy and says detailed information is on the provost's intranet site, which is not saved. Their text gives no sign of a later version, so they are read as in force on the reference date.",
+  "Birth parent's chain: paid parental leave 6 weeks within the Parental Modified Duties Assignment for the rest of that semester; FMLA 12 workweeks and the state parental leave act's 4 months run alongside from the start of the paid leave; twelve-month faculty may then use accrued sick and annual leave; with discretionary provisions, the family-care leave without pay of up to one year runs alongside FMLA, and leave for her own illness of unstated length may be granted.",
+  "Non-birth parent's chain: paid parental leave 6 weeks within the Parental Modified Duties Assignment for the rest of that semester; FMLA 12 workweeks and the state parental leave act's 4 months alongside from the start; with discretionary provisions, leave without pay of up to one year as primary caregiver of the child, alongside FMLA.",
+  "Tenure-clock suspension: the family care policy says faculty granted parental leave 'are eligible for a one-year suspension', while the board policy and the 2026 handbook say the provost decides whether to suspend; coded discretionary by V3d, with the other reading kept as conflicting_sources. The family care policy reports a board limit of two years (or two one-year suspensions) that the saved board policy does not contain.",
+  "The handbook's benefits chapter calls itself a general summary of HR policies and 'not a promise that any particular benefit or leave request will be granted'; its leave for nine-month faculty's illness (with or without pay, amount case by case) has no saved HR policy behind it and is coded discretionary.",
+  "Cited but not saved: HR0105, HR0305 (Annual Leave), HR0382 (Sick Leave Bank), HR0383 (Sick Leave Transfer), HR0339 Paid Parental Leave Request Form and FAQs, the provost's intranet pages on faculty and family care, Tenn. Code Ann. § 8-50-806, and other HR policies named only in passing (HR0220, HR0280, HR0307, HR0315, HR0330, HR0331, HR0335, HR0340, HR0370, HR0373, HR0375, HR0397, HR0432, HR0525, BT0007).",
+  "HR0338 calls the state act the Tennessee Parental Leave Act and gives its length both as four months and as sixteen weeks; HR0339 calls it the Tennessee Maternity Leave Act. The saved statute (Tenn. Code Ann. § 4-21-408) sets 'a period not to exceed four (4) months', which is coded.",
+  "Administrative leave (HR0355: disaster relief, athletic events, suspension pending investigation), educational leave, faculty development leave, court, military and funeral leave are not components: they cannot be used for a birth or adoption."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

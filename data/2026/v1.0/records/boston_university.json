@@ -1,0 +1,2926 @@
+{
+ "institution": "Boston University",
+ "slug": "boston_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "term_weeks": 14,
+  "note": "The faculty member is entitled to take either up to 14 weeks (one semester) of full relief"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_handbook_faculty_personal_family_leave_policy",
+   "url": "https://www.bu.edu/handbook/leaves-absences/faculty-personal-and-family-leave-policies/",
+   "title": "Faculty Handbook: Faculty Personal and Family Leave Policies",
+   "version_or_effective_date": "approved by the University Council November 17, 2020; effective January 1, 2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_handbook_home_definition_applicability",
+   "url": "https://www.bu.edu/handbook/",
+   "title": "Faculty Handbook: home page (Definition of the Faculty; Overview of Handbook)",
+   "version_or_effective_date": "Revised January 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_handbook_tenure_promotion_charles_river",
+   "url": "https://www.bu.edu/handbook/appointments-and-promotions/tenure-and-promotion-on-the-charles-river-campus/",
+   "title": "Faculty Handbook: Tenure and Promotion on the Charles River Campus",
+   "version_or_effective_date": "last revised April 16, 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_handbook_sabbatical_junior_scholar_leave",
+   "url": "https://www.bu.edu/handbook/leaves-absences/sabbaticals-and-leaves-of-absence/",
+   "title": "Faculty Handbook: Sabbaticals and Leaves of Absence including Junior Scholar Leave",
+   "version_or_effective_date": "approved March 29, 2013; update voted October 18, 2022",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_bu_pfml_law_policy",
+   "url": "https://www.bu.edu/policies/bu-paid-family-and-medical-leave-law-policy/pdf/",
+   "title": "Boston University Paid Family and Medical Leave Law Policy",
+   "version_or_effective_date": "effective January 1, 2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_hr_fulltime_faculty_parental_medical_leaves",
+   "url": "https://www.bu.edu/hr/health-wellness/paid-family-and-medical-leave/for-full-time-faculty/parental-and-medical-related-leaves/",
+   "title": "Human Resources: Parental and Medical-related Leaves (Benefits for Full-Time Faculty)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_hr_fulltime_faculty_pfml_eligibility",
+   "url": "https://www.bu.edu/hr/health-wellness/paid-family-and-medical-leave/for-full-time-faculty/",
+   "title": "Human Resources: Benefits for Full-Time Faculty (Paid Family and Medical Leave)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_provost_non_academic_leaves_tenure_extension",
+   "url": "https://www.bu.edu/provost/academic-process-policies/faculty-actions/leaves-of-absences-sabbaticals/non-academic-leaves-of-absence/",
+   "title": "Office of the Provost: Non-Academic Leaves of Absence",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_facdev_faculty_leave_summary",
+   "url": "https://www.bu.edu/faculty/faculty-personal-and-family-leave/",
+   "title": "Faculty Development: Faculty Personal and Family Leave",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_seiu509_salaried_lecturers_cba_2021_2025",
+   "url": "https://www.bu.edu/hr/documents/L509_Salaried_Lecturers_CBA.pdf",
+   "title": "Agreement between the Trustees of Boston University and Salaried Lecturers and Instructors, SEIU Local 509, 2021-2025",
+   "version_or_effective_date": "in force from ratification to June 30, 2025, continuing year to year; signed March 15, 2022",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "boston_university_c1",
+    "boston_university_c2"
+   ]
+  },
+  "C2": {
+   "components": [
+    "boston_university_c3"
+   ]
+  },
+  "C3": {
+   "components": [
+    "boston_university_c4",
+    "boston_university_c5",
+    "boston_university_c6"
+   ]
+  },
+  "C4": {
+   "components": [
+    "boston_university_c12",
+    "boston_university_c13",
+    "boston_university_c14",
+    "boston_university_c15",
+    "boston_university_c16",
+    "boston_university_c17"
+   ],
+   "not_components": [
+    {
+     "statute": "Uniformed Services Employment and Reemployment Act (USERRA)",
+     "reason": "military leave; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts Earned Sick Time Law (MESTL), M.G.L. c. 149, s. 148C",
+     "reason": "named only as running concurrently and as possible pay for domestic violence leave; the documents state no terms and rely on it for no birth or parental provision; faculty leaves for a birth are paid at full salary under the University's own policy"
+    },
+    {
+     "statute": "Massachusetts Domestic Violence Leave Law (MDVLL)",
+     "reason": "domestic violence leave; a parent cannot use it for a birth or adoption (U4)"
+    },
+    {
+     "statute": "Massachusetts Juror Service Law",
+     "reason": "jury duty; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts Small Necessities Leave Act (MSNLA)",
+     "reason": "named only in the list of laws running concurrently; no terms stated; leave for a child's school activities and appointments, not for a birth or adoption (U4)"
+    },
+    {
+     "statute": "Massachusetts Workers' Compensation Law",
+     "reason": "work-injury benefits that reduce Personal Medical Leave salary; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Social Security Act (disability benefits)",
+     "reason": "named only as an offset to Personal Medical Leave salary (U4)"
+    },
+    {
+     "statute": "Americans with Disabilities Act",
+     "reason": "disability accommodation statute named in the lecturers' agreement (Art. 24); not a component (U4, C9)"
+    },
+    {
+     "statute": "National Labor Relations Act",
+     "reason": "named in the lecturers' agreement for bargaining matters; unrelated to leave (U4)"
+    },
+    {
+     "statute": "Massachusetts Personnel Records law",
+     "reason": "named in the lecturers' agreement (Art. 22); unrelated to leave (U4)"
+    },
+    {
+     "statute": "M.G.L. c. 175M provisions on military exigency and covered-servicemember family leave, and family leave to care for an ill family member",
+     "reason": "military leaves cannot be used for a birth; care of an ill family member under PFML runs concurrently with the University's 12-week Family Leave – Illness/Medical Condition (c7) and adds no time (U4, U5)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "boston_university_c7"
+   ]
+  },
+  "C6": {
+   "components": [
+    "boston_university_c8"
+   ]
+  },
+  "C7": {
+   "components": [
+    "boston_university_c9",
+    "boston_university_c10",
+    "boston_university_c11"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_01_handbook_faculty_personal_family_leave_policy",
+     "2026_02_handbook_home_definition_applicability",
+     "2026_03_handbook_tenure_promotion_charles_river",
+     "2026_04_handbook_sabbatical_junior_scholar_leave",
+     "2026_05_bu_pfml_law_policy",
+     "2026_06_hr_fulltime_faculty_parental_medical_leaves",
+     "2026_07_hr_fulltime_faculty_pfml_eligibility",
+     "2026_08_provost_non_academic_leaves_tenure_extension",
+     "2026_09_facdev_faculty_leave_summary",
+     "2026_10_seiu509_salaried_lecturers_cba_2021_2025"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced schedule",
+     "phased return",
+     "reduced load",
+     "intermittent"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_handbook_faculty_personal_family_leave_policy",
+     "2026_02_handbook_home_definition_applicability",
+     "2026_03_handbook_tenure_promotion_charles_river",
+     "2026_04_handbook_sabbatical_junior_scholar_leave",
+     "2026_05_bu_pfml_law_policy",
+     "2026_06_hr_fulltime_faculty_parental_medical_leaves",
+     "2026_07_hr_fulltime_faculty_pfml_eligibility",
+     "2026_08_provost_non_academic_leaves_tenure_extension",
+     "2026_09_facdev_faculty_leave_summary",
+     "2026_10_seiu509_salaried_lecturers_cba_2021_2025"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnancy",
+     "lactation",
+     "hazard",
+     "transfer",
+     "light duty",
+     "discrimination"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_handbook_faculty_personal_family_leave_policy",
+     "2026_02_handbook_home_definition_applicability",
+     "2026_03_handbook_tenure_promotion_charles_river",
+     "2026_04_handbook_sabbatical_junior_scholar_leave",
+     "2026_05_bu_pfml_law_policy",
+     "2026_06_hr_fulltime_faculty_parental_medical_leaves",
+     "2026_07_hr_fulltime_faculty_pfml_eligibility",
+     "2026_08_provost_non_academic_leaves_tenure_extension",
+     "2026_09_facdev_faculty_leave_summary",
+     "2026_10_seiu509_salaried_lecturers_cba_2021_2025"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid as"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_handbook_faculty_personal_family_leave_policy#001": {
+   "used_in": [
+    "boston_university_c1",
+    "boston_university_c2",
+    "boston_university_c3",
+    "boston_university_c4",
+    "boston_university_c7",
+    "boston_university_c8"
+   ]
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#002": {
+   "used_in": [
+    "boston_university_c12",
+    "boston_university_c13",
+    "boston_university_c15",
+    "boston_university_c17"
+   ]
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#003": {
+   "used_in": [
+    "boston_university_c1",
+    "boston_university_c4",
+    "boston_university_c5",
+    "boston_university_c6",
+    "boston_university_c8"
+   ]
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#004": {
+   "not_relevant": "jury duty and sympathy leave; not usable for a birth or adoption"
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#005": {
+   "not_relevant": "sympathy (bereavement) leave; not usable for a birth or adoption"
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#006": {
+   "not_relevant": "domestic violence leave; not usable for a birth or adoption"
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#007": {
+   "used_in": [
+    "boston_university_c2",
+    "boston_university_c3",
+    "boston_university_c7",
+    "boston_university_c9",
+    "boston_university_c10",
+    "boston_university_c12",
+    "boston_university_c15",
+    "boston_university_c17"
+   ]
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#008": {
+   "used_in": [
+    "boston_university_c12",
+    "boston_university_c13",
+    "boston_university_c15"
+   ]
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#009": {
+   "not_relevant": "domestic violence law definitions"
+  },
+  "2026_01_handbook_faculty_personal_family_leave_policy#010": {
+   "used_in": [
+    "boston_university_c1"
+   ]
+  },
+  "2026_03_handbook_tenure_promotion_charles_river#001": {
+   "used_in": [
+    "boston_university_c9",
+    "boston_university_c11"
+   ]
+  },
+  "2026_03_handbook_tenure_promotion_charles_river#002": {
+   "not_relevant": "promotion of clinical-title faculty (not tenure-eligible)"
+  },
+  "2026_03_handbook_tenure_promotion_charles_river#003": {
+   "not_relevant": "promotion of research-title faculty"
+  },
+  "2026_03_handbook_tenure_promotion_charles_river#004": {
+   "not_relevant": "promotion of professors of the practice"
+  },
+  "2026_03_handbook_tenure_promotion_charles_river#005": {
+   "not_relevant": "appeal confidentiality; revision date only"
+  },
+  "2026_04_handbook_sabbatical_junior_scholar_leave#001": {
+   "not_relevant": "sabbatical eligibility; semesters with childbirth or bonding leave do not count as service (no parental benefit)"
+  },
+  "2026_04_handbook_sabbatical_junior_scholar_leave#002": {
+   "not_relevant": "junior scholar leave eligibility; childbirth and bonding semesters do not accrue service (no parental benefit)"
+  },
+  "2026_05_bu_pfml_law_policy#001": {
+   "used_in": [
+    "boston_university_c13",
+    "boston_university_c14"
+   ]
+  },
+  "2026_05_bu_pfml_law_policy#002": {
+   "used_in": [
+    "boston_university_c13",
+    "boston_university_c15",
+    "boston_university_c17"
+   ]
+  },
+  "2026_05_bu_pfml_law_policy#003": {
+   "used_in": [
+    "boston_university_c13",
+    "boston_university_c14",
+    "boston_university_c15",
+    "boston_university_c16"
+   ]
+  },
+  "2026_05_bu_pfml_law_policy#004": {
+   "used_in": [
+    "boston_university_c14",
+    "boston_university_c16",
+    "boston_university_c13",
+    "boston_university_c15"
+   ]
+  },
+  "2026_05_bu_pfml_law_policy#005": {
+   "not_relevant": "anti-retaliation clause and list of related policies"
+  },
+  "2026_06_hr_fulltime_faculty_parental_medical_leaves#001": {
+   "used_in": [
+    "boston_university_c1",
+    "boston_university_c2",
+    "boston_university_c5"
+   ]
+  },
+  "2026_07_hr_fulltime_faculty_pfml_eligibility#001": {
+   "used_in": [
+    "boston_university_c13",
+    "boston_university_c15"
+   ]
+  },
+  "2026_08_provost_non_academic_leaves_tenure_extension#001": {
+   "used_in": [
+    "boston_university_c9",
+    "boston_university_c10",
+    "boston_university_c6"
+   ]
+  },
+  "2026_09_facdev_faculty_leave_summary#001": {
+   "used_in": [
+    "boston_university_c1",
+    "boston_university_c2"
+   ]
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#001": {
+   "not_relevant": "lecturers' agreement table of contents; the unit excludes professors"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#002": {
+   "not_relevant": "lecturers' agreement: appointments and reappointments; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#003": {
+   "not_relevant": "lecturers' agreement: rehire list; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#004": {
+   "not_relevant": "lecturers' agreement: evaluations and promotions; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#005": {
+   "not_relevant": "lecturers' agreement: workload; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#006": {
+   "not_relevant": "lecturers' agreement: benefits and professional development leave; refers to the Faculty Handbook"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#007": {
+   "not_relevant": "lecturers' agreement: corrective action; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#008": {
+   "not_relevant": "lecturers' agreement: personnel records; no parental provision"
+  },
+  "2026_10_seiu509_salaried_lecturers_cba_2021_2025#009": {
+   "not_relevant": "lecturers' agreement: non-discrimination (including parental status) and duration; no leave provision"
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "boston_university_c2",
+    "boston_university_c7"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "boston_university_c1"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "boston_university_c5",
+    "boston_university_c6",
+    "boston_university_c14"
+   ]
+  },
+  "own_accrual": {
+   "absent": "No sick or vacation balance for faculty is described; searched all ten documents for 'sick leave', 'accrued', 'vacation', 'balance'."
+  },
+  "donated_leave": {
+   "absent": "No leave bank or donated leave; searched all ten documents for 'donat', 'bank', 'pool', 'shared leave'."
+  },
+  "government_benefit": {
+   "components": [
+    "boston_university_c16"
+   ]
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit; the University pays full salary under its own leaves and runs PFML concurrently; searched for 'top-up', 'supplement', 'difference'."
+  },
+  "modified_duties": {
+   "components": [
+    "boston_university_c3"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "boston_university_c4",
+    "boston_university_c8",
+    "boston_university_c12",
+    "boston_university_c13",
+    "boston_university_c15",
+    "boston_university_c17"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "boston_university_c9",
+    "boston_university_c10",
+    "boston_university_c11"
+   ]
+  },
+  "part_time_option": {
+   "absent": "No reduced or part-time appointment for parents; searched all ten documents for 'part-time', 'reduced', 'phased'."
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, rearrangement or hazard program; searched all ten documents for 'accommodation', 'pregnan', 'hazard', 'transfer'."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "boston_university_c12"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only; not named in the documents"
+  },
+  "Paid Family and Medical Leave (PFML)": {
+   "components": [
+    "boston_university_c13",
+    "boston_university_c14",
+    "boston_university_c15",
+    "boston_university_c16"
+   ]
+  },
+  "Massachusetts Parental Leave Act": {
+   "components": [
+    "boston_university_c17"
+   ]
+  }
+ },
+ "leave_limits": [
+  {
+   "weeks": 26,
+   "components": [
+    "boston_university_c13",
+    "boston_university_c14",
+    "boston_university_c15",
+    "boston_university_c16"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "In each Benefit Year, the maximum amount of Family and Medical Leave that may be taken under this Policy is 26 weeks in the aggregate (M.G.L. c. 175M s. 2(c)(1)).",
+   "evidence": [
+    "In each Benefit Year, the maximum amount of Family and Medical Leave that may be taken under this Policy is 26 weeks in the aggregate.",
+    "A covered individual shall not take more than 26 weeks, in the aggregate, of family and medical leave under this chapter in the same benefit year."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "26 weeks (stated in weeks) over the PFML medical and family leaves and their benefits, both roles",
+     "quote": "In each Benefit Year, the maximum amount of Family and Medical Leave that may be taken under this Policy is 26 weeks in the aggregate."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "boston_university_c1",
+   "institution_label": "Childbirth Leave",
+   "description": "Paid absence of up to 6 weeks at full salary for the faculty member who gives birth, immediately before and after the birth, for medical reasons related to childbirth.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "A dedicated childbirth leave in the Faculty Leave Policy, with its own length (up to 6 weeks) and pay (regular monthly salary); not a referral to a general sick or disability plan (R2, V1).",
+   "rule_applied": [
+    "R2",
+    "V1",
+    "V2",
+    "R9",
+    "R13",
+    "R15",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Full-time professorial faculty, lecturers, and instructors (Faculty Handbook; School of Medicine faculty with practice-plan contracts follow Boston University Medical Group policies instead)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "birth parent; the faculty member who gives birth",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The policy gives the leave ('may take a paid absence'; 'is entitled to take a total of 6 weeks'); the Leave Administrator's approval checks consistency with the policy and law, i.e. the arrangements (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "time_window": "immediately prior to and following birth of child",
+   "medical_certification": true,
+   "medical_certification_note": "Available to those 'unable to work for a period of time for medical reasons related to childbirth'; the HR summary adds that appropriate medical documentation is required.",
+   "notice": "30 days' notice when foreseeable; otherwise as much notice as practicable",
+   "pay_fraction": "regular monthly salary (twelve months rather than academic-year basis); 100% of base pay",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A paid absence from work; no partial relief stated (R9).",
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA",
+    "MA PFML"
+   ],
+   "sequence": [],
+   "evidence": {
+    "faculty_group": [
+     "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth.",
+     "Unless otherwise stated, these policies apply to all full-time faculty employed by Boston University regardless of Tenure-Track, Tenured, or Non-Tenure-Track status.",
+     "[1]School of Medicine professorial faculty, lecturers, and instructors who have employment contracts with practice plans do not receive the benefits described by the BU Faculty Handbook, but instead receive benefits in accordance with the policies adopted by the Boston University Medical Group."
+    ],
+    "eligible_parent": [
+     "Upon employment, birth parent, immediately prior to and following birth of child.",
+     "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth."
+    ],
+    "service_requirement": [
+     "Upon employment, birth parent, immediately prior to and following birth of child."
+    ],
+    "entitlement": [
+     "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth.",
+     "The faculty member is entitled to take a total of 6 weeks of paid Childbirth Leave beginning on February 1.",
+     "Childbirth Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    ],
+    "duration": [
+     "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth."
+    ],
+    "pay_fraction": [
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Childbirth Leave begins will be the basis for computing the rate of salary entitlement.",
+     "100% of base pay"
+    ],
+    "mechanism": [
+     "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth.",
+     "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth.",
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Childbirth Leave begins will be the basis for computing the rate of salary entitlement."
+    ],
+    "medical_certification": [
+     "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth.",
+     "Appropriate medical documentation is required to support Childbirth Leave, family and personal medical leaves."
+    ],
+    "notice": [
+     "When the need for Childbirth Leave is foreseeable, a faculty member must give thirty (30) days’ notice; otherwise he/she must give as much notice as practicable."
+    ],
+    "runs_concurrently_with": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_02_handbook_home_definition_applicability",
+    "2026_06_hr_fulltime_faculty_parental_medical_leaves"
+   ],
+   "flags": [
+    "ambiguous: restriction: the HR summary (2026_06) states limits the Faculty Handbook does not: 'The combination of childbirth and bonding/caregiving leave cannot exceed 32 weeks in a benefit year' and a general 26-week maximum of paid time off in 12 months for personal medical and family leaves; not recorded as limits because the governing handbook does not state them"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Childbirth Leave begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Unless otherwise stated, these policies apply to all full-time faculty employed by Boston University regardless of Tenure-Track, Tenured, or Non-Tenure-Track status."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Childbirth Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "Up to six (6) weeks of paid leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for the faculty member who gives birth."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular monthly salary; full pay (HR summary: 100% of base pay)",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Childbirth Leave begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment, birth parent, immediately prior to and following birth of child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave, no relief stated)",
+     "quote": "Full-time professorial faculty, lecturers, and instructors who are unable to work for a period of time for medical reasons related to childbirth may take a paid absence for up to 6 weeks immediately prior to and following childbirth."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c2",
+   "institution_label": "Family Leave – Child Bonding/Caregiving",
+   "description": "Paid bonding leave of up to 14 consecutive weeks (one semester) of full relief from all obligations at full salary, for a parent after a birth, adoption or new foster placement; option (a) of two.",
+   "mechanism": "employer_paid_leave",
+   "rule_applied": [
+    "V2",
+    "R3c",
+    "R15",
+    "R15b",
+    "R13",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Boston University professorial faculty, lecturers, and instructors",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "parent or non-birthing parent; birth or adoption of a child; assumption of new foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'are eligible for a leave that is paid'; approval by the Leave Administrator covers consistency with the policy (V2).",
+   "duration": {
+    "value": 14,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 14 consecutive weeks of full relief, which may be taken as a one-semester increment; the worked example runs one spring semester, January 25 to May 8.",
+   "time_window": "Must be completed within first 16 months of date of child's birth, adoption, or assumption of new foster care",
+   "pay_fraction": "regular monthly salary (twelve months rather than academic-year basis); 100% of base pay",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "'full relief ... from all obligations'.",
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA",
+    "MA PFML"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "boston_university_c1",
+     "note": "May be used in addition to Childbirth Leave and does not run concurrently with it; the HR page has the bonding claim start when the childbirth leave ends. The link applies to the birth parent only, since Childbirth Leave counts only for that role."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "boston_university_c3",
+     "note": "Option (a) full relief for one semester, or option (b) half relief over two semesters."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "Unless otherwise stated, these policies apply to all full-time faculty employed by Boston University regardless of Tenure-Track, Tenured, or Non-Tenure-Track status."
+    ],
+    "eligible_parent": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care.",
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    ],
+    "service_requirement": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    ],
+    "entitlement": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "The faculty member is entitled to take either up to 14 weeks (one semester) of full relief, or the equivalent of up to 28 weeks (two semesters) of half relief, over their leave benefit year"
+    ],
+    "duration": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "Paid, up to 14 weeks (or one semester increment) of relief; or the equivalent of 28 weeks (or two consecutive semester increments) of half relief from all obligations."
+    ],
+    "pay_fraction": [
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement.",
+     "100% of base pay"
+    ],
+    "relief": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    ],
+    "sequence": [
+     "Leave available for child bonding and caregiving reasons under Family Leave – Child Bonding/Caregiving may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently with leave benefits provided under those policies.",
+     "Please contact Sedgwick at least 2 weeks before your childbirth leave ends to initiate a bonding leave claim.",
+     "Therefore, the faculty member is entitled to take either the (a) spring semester at full relief, or (b) spring and fall semester at half relief."
+    ],
+    "time_window": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    ],
+    "runs_concurrently_with": [
+     "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_02_handbook_home_definition_applicability",
+    "2026_06_hr_fulltime_faculty_parental_medical_leaves"
+   ],
+   "flags": [
+    "conflicting_sources: 2026_06_hr_fulltime_faculty_parental_medical_leaves, 2026_01_handbook_faculty_personal_family_leave_policy (the HR summary says the bonding leave is taken 'within a 6-month period' and names surrogacy; the handbook says 'within first 16 months' and does not name surrogacy; the handbook governs)",
+    "ambiguous: restriction: the HR summary (2026_06) states a 32-week limit on childbirth plus bonding leave in a benefit year and a general 26-week limit on paid time off in 12 months, neither stated in the governing handbook; not recorded as limits"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "14 weeks, up_to",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular monthly salary; full pay (HR summary: 100% of base pay)",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    },
+    {
+     "field": "relief",
+     "rule": "schema",
+     "answer": "all duties relieved ('full relief ... from all obligations')",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the Childbirth Leave (birth parent): used in addition to it, not concurrently",
+     "quote": "Leave available for child bonding and caregiving reasons under Family Leave – Child Bonding/Caregiving may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently with leave benefits provided under those policies."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3c",
+     "answer": "in_lieu_of the half-relief option (c3)",
+     "quote": "Therefore, the faculty member is entitled to take either the (a) spring semester at full relief, or (b) spring and fall semester at half relief."
+    },
+    {
+     "field": "time_window",
+     "rule": "source_precedence",
+     "answer": "within first 16 months (handbook) over 'within a 6-month period' (HR summary)",
+     "quote": "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c3",
+   "institution_label": "Family Leave – Child Bonding/Caregiving",
+   "description": "Option (b) of the bonding leave: half relief from all obligations for up to 28 weeks (two semesters) at full salary, the equivalent of 14 weeks of full relief.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "Half relief from all obligations at regular salary over two semesters: relief on active service at full pay (R3), coded by its relief equivalent under R3c.",
+   "rule_applied": [
+    "R3",
+    "R3c",
+    "V2",
+    "R15",
+    "R15b"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Boston University professorial faculty, lecturers, and instructors",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "parent or non-birthing parent; birth or adoption of a child; assumption of new foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'are eligible for a leave that is paid for either ... or the equivalent of up to 28 weeks ... of half relief'; approval covers the arrangements (V2).",
+   "duration": {
+    "value": 14,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Coded at its relief equivalent (R3c): 'the equivalent of up to 28 weeks' of half relief, taken as two consecutive semester increments; the span (28 weeks, two semesters) is in relief_note.",
+   "time_window": "Must be completed within first 16 months of date of child's birth, adoption, or assumption of new foster care",
+   "pay_fraction": "regular monthly salary (twelve months rather than academic-year basis); 100% of base pay",
+   "payer": "employer",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "partially_relieved",
+    "research": "partially_relieved",
+    "advising_supervision": "partially_relieved",
+    "clinical": "partially_relieved"
+   },
+   "relief_note": "Half relief from all obligations, spread over up to 28 weeks (two consecutive semesters); equivalent to 14 weeks of full relief (R3c).",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "boston_university_c1",
+     "note": "Bonding leave may be used in addition to Childbirth Leave (birth parent only)."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "boston_university_c2",
+     "note": "Alternative to the one-semester full-relief option."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    ],
+    "eligible_parent": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    ],
+    "service_requirement": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    ],
+    "entitlement": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "The faculty member is entitled to take either up to 14 weeks (one semester) of full relief, or the equivalent of up to 28 weeks (two semesters) of half relief, over their leave benefit year"
+    ],
+    "duration": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "Paid, up to 14 weeks (or one semester increment) of relief; or the equivalent of 28 weeks (or two consecutive semester increments) of half relief from all obligations."
+    ],
+    "pay_fraction": [
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement."
+    ],
+    "relief": [
+     "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations.",
+     "Paid, up to 14 weeks (or one semester increment) of relief; or the equivalent of 28 weeks (or two consecutive semester increments) of half relief from all obligations."
+    ],
+    "sequence": [
+     "Leave available for child bonding and caregiving reasons under Family Leave – Child Bonding/Caregiving may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently with leave benefits provided under those policies.",
+     "Therefore, the faculty member is entitled to take either the (a) spring semester at full relief, or (b) spring and fall semester at half relief."
+    ],
+    "time_window": [
+     "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy"
+   ],
+   "flags": [
+    "conflicting_sources: 2026_06_hr_fulltime_faculty_parental_medical_leaves, 2026_01_handbook_faculty_personal_family_leave_policy (the HR summary puts the bonding leave 'within a 6-month period'; the handbook says 'within first 16 months'; the handbook governs)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "modified_duties",
+     "quote": "Paid, up to 14 weeks (or one semester increment) of relief; or the equivalent of 28 weeks (or two consecutive semester increments) of half relief from all obligations."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "For bonding (caregiving) after the birth or adoption of a child, or for the assumption of new foster care, Boston University professorial faculty, lecturers, and instructors are eligible for a leave that is paid for either up to 14 consecutive weeks (may be taken in a one semester increment) of full relief; or the equivalent of up to 28 weeks (may be taken in two semester increment) of half relief from all obligations."
+    },
+    {
+     "field": "duration",
+     "rule": "R3c",
+     "answer": "14 weeks relief equivalent (28 weeks at half relief), up_to",
+     "quote": "The faculty member is entitled to take either up to 14 weeks (one semester) of full relief, or the equivalent of up to 28 weeks (two semesters) of half relief, over their leave benefit year"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "regular monthly salary during half relief (full pay)",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Child Bonding/Caregiving begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "relief",
+     "rule": "R3c",
+     "answer": "all duties partially_relieved (half relief from all obligations)",
+     "quote": "Paid, up to 14 weeks (or one semester increment) of relief; or the equivalent of 28 weeks (or two consecutive semester increments) of half relief from all obligations."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment, for parent or non-birthing parent. Must be completed within first 16 months of date of child’s birth, adoption, or assumption of new foster care."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3c",
+     "answer": "in_lieu_of c2; consecutive_after the Childbirth Leave for the birth parent",
+     "quote": "Therefore, the faculty member is entitled to take either the (a) spring semester at full relief, or (b) spring and fall semester at half relief."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c4",
+   "institution_label": "Personal Medical Leave",
+   "description": "Leave of absence of up to 26 weeks in a leave benefit year for the faculty member's own serious health condition, including incapacity due to pregnancy or after childbirth; usable in addition to Childbirth Leave and bonding leave.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "U6: the policy grants a leave of absence for the employee's own serious health condition with full pay; coded as the leave (here) and its pay (c5, within it).",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "V2",
+    "R13",
+    "R15",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty (Faculty Handbook: all full-time faculty, tenure-track, tenured and non-tenure-track)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'Faculty are eligible for up to twenty-six (26) weeks'; the Leave Administrator approves leave consistent with the policy (V2).",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 26 weeks in a leave benefit year (52 weeks from the Sunday before the first day of leave); available during pregnancy or for up to 26 weeks after childbirth when the faculty member is unable to work.",
+   "time_window": "during pregnancy or for up to 26 weeks after childbirth",
+   "medical_certification": true,
+   "medical_certification_note": "A serious health condition involving inpatient care or continuing treatment by a health care provider.",
+   "notice": "30 days' notice when foreseeable; otherwise as much notice as practicable",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA",
+    "MA PFML"
+   ],
+   "sequence": [
+    {
+     "relation": "also_available",
+     "component_id": "boston_university_c1",
+     "note": "Used in addition to Childbirth Leave, not concurrently; the worked examples put it before or after the Childbirth Leave, so no order is fixed (R3d)."
+    },
+    {
+     "relation": "also_available",
+     "component_id": "boston_university_c2",
+     "note": "The bonding leave 'may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently' with them; no order stated (R3d, R15)."
+    },
+    {
+     "relation": "also_available",
+     "component_id": "boston_university_c3",
+     "note": "As for c2: the half-relief bonding option also adds to Personal Medical Leave (R3d, R15)."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider.",
+     "Unless otherwise stated, these policies apply to all full-time faculty employed by Boston University regardless of Tenure-Track, Tenured, or Non-Tenure-Track status."
+    ],
+    "eligible_parent": [
+     "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth may apply for paid leave under the Personal Medical Leave policy.",
+     "The term serious health condition includes any period of incapacity due to pregnancy or for prenatal care."
+    ],
+    "service_requirement": [
+     "Upon employment."
+    ],
+    "entitlement": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider.",
+     "Personal Medical Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    ],
+    "duration": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider.",
+     "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    ],
+    "sequence": [
+     "Leave for one’s own serious health condition under Personal Medical Leave may be used in addition to Childbirth Leave and Family Leave for Child Bonding/Caregiving.",
+     "Thus, Childbirth Leave may be used in addition to Personal Medical Leave or Family Leave for Child Bonding/Caregiving, and will not be deemed to run concurrently with leave benefits provided under those policies.",
+     "The faculty member continues to experience medical complications after the 6-week Childbirth Leave period is exhausted, and requests an additional 12 weeks of Personal Medical Leave.",
+     "Leave available for child bonding and caregiving reasons under Family Leave – Child Bonding/Caregiving may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently with leave benefits provided under those policies."
+    ],
+    "medical_certification": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    ],
+    "notice": [
+     "When the need for Personal Medical Leave is foreseeable, a faculty member must give thirty (30) days’ notice; otherwise they must give as much notice as practicable."
+    ],
+    "time_window": [
+     "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth may apply for paid leave under the Personal Medical Leave policy."
+    ],
+    "runs_concurrently_with": [
+     "Leaves available under paid Personal Medical Leave will be deemed to run concurrently with FMLA, MPLA, PFML, and any other applicable federal or state leave law."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_02_handbook_home_definition_applicability"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Unless otherwise stated, these policies apply to all full-time faculty employed by Boston University regardless of Tenure-Track, Tenured, or Non-Tenure-Track status."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition)",
+     "quote": "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth may apply for paid leave under the Personal Medical Leave policy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Personal Medical Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "26 weeks, up_to",
+     "quote": "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "also_available c1, c2, c3 (the leaves add; no order stated)",
+     "quote": "Leave available for child bonding and caregiving reasons under Family Leave – Child Bonding/Caregiving may be used in addition to Childbirth Leave and Personal Medical Leave, and will not be deemed to run concurrently with leave benefits provided under those policies."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c5",
+   "institution_label": "Personal Medical Leave",
+   "description": "Full salary during Personal Medical Leave for the faculty member's own serious health condition, up to 26 weeks in a leave benefit year, reduced by Social Security disability or workers' compensation benefits for the same period.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Pay for any serious health condition of the faculty member; the policy states no childbirth-specific period under it (the dedicated period is Childbirth Leave, c1), so V1 does not make it a childbirth benefit.",
+   "rule_applied": [
+    "U6",
+    "V1",
+    "V6",
+    "R2",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty (Faculty Handbook: all full-time faculty, tenure-track, tenured and non-tenure-track)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "regular monthly salary (twelve months rather than academic-year basis); 100% of base pay",
+   "pay_cap": "Salary is reduced by Social Security disability and workers' compensation benefits received or receivable for the same period.",
+   "payer": "employer",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "boston_university_c4"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    ],
+    "eligible_parent": [
+     "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth may apply for paid leave under the Personal Medical Leave policy."
+    ],
+    "service_requirement": [
+     "Upon employment."
+    ],
+    "entitlement": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider.",
+     "Personal Medical Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    ],
+    "duration": [
+     "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    ],
+    "pay_fraction": [
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when the leave begins will be the basis for computing the rate of salary entitlement.",
+     "If you need to take leave for your own serious health condition, injury, or childbirth, Paid Family and Medical Leave provides 100% of base pay for up to 26 weeks."
+    ],
+    "sequence": [
+     "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    ],
+    "pay_cap": [
+     "salary paid to a faculty member on Personal Medical Leave will be reduced by any of the following benefits received or receivable by or for the faculty member for the same period."
+    ],
+    "mechanism": [
+     "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider.",
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when the leave begins will be the basis for computing the rate of salary entitlement."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_06_hr_fulltime_faculty_parental_medical_leaves"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when the leave begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty are eligible for up to twenty-six (26) weeks of Personal Medical Leave under this policy when a faculty member’s own serious health condition, defined as an illness, injury, impairment, or physical or mental condition, involves inpatient care or continuing treatment by a health care provider."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "Individuals who are unable to work during pregnancy or for up to 26 weeks after childbirth may apply for paid leave under the Personal Medical Leave policy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Personal Medical Leave will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "26 weeks, up_to",
+     "quote": "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular monthly salary; HR summary: 100% of base pay",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when the leave begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within the Personal Medical Leave (c4)",
+     "quote": "Total of up to 26 weeks of paid leave over a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c6",
+   "institution_label": "Long-Term Disability Plan",
+   "description": "Long-term disability benefits for faculty unable to work for longer than six months because of a disability; plan terms not saved.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A long-term disability plan (schema §2): recorded without a duration.",
+   "rule_applied": [
+    "V6",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members (Faculty Handbook)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Faculty members who are unable to work for longer than six months because of a disability",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan': eligibility under the plan's terms, which are not saved.",
+   "time_window": "unable to work for longer than six months",
+   "payer": "insurance_plan",
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    ],
+    "eligible_parent": [
+     "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    ],
+    "entitlement": [
+     "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    ],
+    "time_window": [
+     "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_08_provost_non_academic_leaves_tenure_extension"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Boston University Long-Term Disability Plan (bu.edu/hr/health-wellness/disability/long-term-disability/)",
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "insurance_plan",
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty members who are unable to work for longer than six months because of a disability may also be eligible for benefits pursuant to the University’s Long-Term Disability Plan, administered through the University’s Leave Administrator."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c7",
+   "institution_label": "Family Leave – Illness/Medical Condition",
+   "description": "Up to 12 weeks of paid leave in a leave benefit year to care for a family member (including a spouse or domestic partner) with a serious health condition; runs concurrently with the bonding leave.",
+   "mechanism": "employer_paid_leave",
+   "rule_applied": [
+    "U5",
+    "V2",
+    "R13",
+    "R15"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Boston University professorial faculty, lecturers, and instructors",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "to care for a family member with a serious health condition; The spouse, domestic partner, child, parent, or parent of a spouse or domestic partner of the employee",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "medical_certification": true,
+   "medical_certification_note": "The family member's serious health condition.",
+   "pay_fraction": "regular monthly salary (twelve months rather than academic-year basis)",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA",
+    "MA PFML"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c2",
+     "note": "May not be used in addition to the bonding leave; runs concurrently with it."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    ],
+    "eligible_parent": [
+     "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition.",
+     "Family member: The spouse, domestic partner, child, parent, or parent of a spouse or domestic partner of the employee;"
+    ],
+    "service_requirement": [
+     "Upon employment."
+    ],
+    "entitlement": [
+     "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition.",
+     "Family Leave – Illness/Medical Condition will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    ],
+    "duration": [
+     "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition.",
+     "Total of twelve (12) weeks paid during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, to care for a family member with a serious health condition."
+    ],
+    "pay_fraction": [
+     "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Illness/Medical Condition begins will be the basis for computing the rate of salary entitlement."
+    ],
+    "sequence": [
+     "Leave to care for a family member with a serious health condition under Family Leave – Illness/Medical Condition may not be used in addition to Family Leaves described below, such as Family Leave – Child Bonding/Caregiving, and will be deemed to run concurrently with leave benefits provided under those family leave policies."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Illness/Medical Condition begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of a family member, the birth parent after the birth)",
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Family Leave – Illness/Medical Condition will be approved by the University’s Leave Administrator, provided such leave is consistent with this policy and applicable federal and state laws."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular monthly salary",
+     "quote": "The faculty member’s regular monthly salary (twelve months rather than academic-year basis) when Family Leave – Illness/Medical Condition begins will be the basis for computing the rate of salary entitlement."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with the bonding leave (c2)",
+     "quote": "Leave to care for a family member with a serious health condition under Family Leave – Illness/Medical Condition may not be used in addition to Family Leaves described below, such as Family Leave – Child Bonding/Caregiving, and will be deemed to run concurrently with leave benefits provided under those family leave policies."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Boston University professorial faculty, lecturers, and instructors are eligible for up to twelve (12) weeks of paid leave to care for a family member with a serious health condition."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c8",
+   "institution_label": "Personal – Other Leave",
+   "description": "Discretionary leave of one semester or more for personal reasons, usually unpaid; pay may be continued at the University's sole discretion.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13",
+    "R10"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty (Faculty Handbook)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "for personal reasons",
+   "caregiver_condition": "none",
+   "service_requirement": "Upon employment",
+   "entitlement": "discretionary",
+   "entitlement_note": "'There is no entitlement to this leave, as it is discretionary'.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "pay_fraction": "Usually unpaid",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "evidence": {
+    "faculty_group": [
+     "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    ],
+    "eligible_parent": [
+     "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    ],
+    "service_requirement": [
+     "Upon employment."
+    ],
+    "entitlement": [
+     "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons.",
+     "Personal Leave for Other Reasons may be approved when the dean’s office, in consultation with the Provost and Human Resources, determines such leave is appropriate, consistent with this policy and applicable federal and state laws."
+    ],
+    "duration": [
+     "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    ],
+    "pay_fraction": [
+     "Usually unpaid, but the University may, in its sole discretion, allow for continuation of pay and benefits extenuating circumstances."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Usually unpaid, but the University may, in its sole discretion, allow for continuation of pay and benefits extenuating circumstances."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Usually unpaid, but the University may, in its sole discretion, allow for continuation of pay and benefits extenuating circumstances."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent (personal reasons)",
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    },
+    {
+     "field": "duration",
+     "rule": "R10",
+     "answer": "1 semester, at_least",
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "Usually unpaid",
+     "quote": "Usually unpaid, but the University may, in its sole discretion, allow for continuation of pay and benefits extenuating circumstances."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "Upon employment",
+     "quote": "Upon employment."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "There is no entitlement to this leave, as it is discretionary, but it may be granted for one semester or more of additional leave during a leave benefit year, counted as the 52-week period beginning on the Sunday prior to the first day of leave, for personal reasons."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c9",
+   "institution_label": "Consequences of Paid Absence for Childbirth and Family Leave for Bonding/Caregiving for Tenure-Track Faculty in the Probationary Period",
+   "description": "A tenure-track faculty member who takes Childbirth Leave or bonding leave has the tenure-review deadline postponed automatically by one year; may opt to be reviewed on the original schedule.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U9",
+    "V2",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty in the probationary period",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'will have their deadline for consideration for tenure postponed for one year'; the tenure policy calls it automatic.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year per postponement; at most two postponements; the total extension of the probationary period may not exceed two years (the COVID-19 extension, in effect until the end of 2029-30, is outside that cap). No postponement follows a three-year extension granted at promotion review (flagged).",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "two postponements of the deadline for Tenure Review per faculty member, regardless of the number of leaves taken during the probationary period",
+   "evidence": {
+    "faculty_group": [
+     "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    ],
+    "eligible_parent": [
+     "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    ],
+    "entitlement": [
+     "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year.",
+     "Note that a Childbirth Leave and/or a period of Family Leave for Child Bonding or Caregiving results in an automatic one-year extension of the tenure review deadline, as described in the section on Childbirth Leave and Family Leave for Child Bonding or Caregiving."
+    ],
+    "duration": [
+     "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    ],
+    "use_limit": [
+     "In order to prevent undue prolongation of the probationary period, each faculty member is eligible for only two postponements of the deadline for Tenure Review, regardless of the number of Childbirth Leave and/or Family Leave – Child Bonding/Caregiving taken during the probationary period;"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_03_handbook_tenure_promotion_charles_river",
+    "2026_08_provost_non_academic_leaves_tenure_extension"
+   ],
+   "flags": [
+    "ambiguous: restriction: total extension of the probationary period may not exceed two years (cap on total time off the tenure clock, U9)",
+    "ambiguous: restriction: no postponement where a three-year extension of the probationary period was granted at promotion review"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster (through Childbirth Leave or bonding leave)",
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Note that a Childbirth Leave and/or a period of Family Leave for Child Bonding or Caregiving results in an automatic one-year extension of the tenure review deadline, as described in the section on Childbirth Leave and Family Leave for Child Bonding or Caregiving."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 postponements per career",
+     "quote": "In order to prevent undue prolongation of the probationary period, each faculty member is eligible for only two postponements of the deadline for Tenure Review, regardless of the number of Childbirth Leave and/or Family Leave – Child Bonding/Caregiving taken during the probationary period;"
+    },
+    {
+     "field": "duration",
+     "rule": "U9",
+     "answer": "two-year total cap recorded in duration_note with a flag",
+     "quote": "The total extension of the probationary period may not exceed two years, regardless of the combination of circumstances that resulted in the extension(s)."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c10",
+   "institution_label": "",
+   "description": "A tenure-track faculty member eligible for bonding leave who does not take it may request a one-year postponement of the tenure-review deadline within one year of the birth, adoption or foster placement.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "V2",
+    "U9",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty in the probationary period",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it; birth, adoption, or foster care placement of the child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request postponement' with no grant language; the Provost's Office approves deferments other than the automatic ones (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "The postponement is for one year (the deadline for Tenure Review is postponed for one year under the same section); counts toward the two-postponement limit and the two-year total cap.",
+   "time_window": "request made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "two postponements of the deadline for Tenure Review per faculty member",
+   "evidence": {
+    "faculty_group": [
+     "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    ],
+    "eligible_parent": [
+     "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    ],
+    "entitlement": [
+     "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process.",
+     "Provost’s Office: Deferments of tenure review tied to Faculty Personal and Family Leaves (except for automatic childbirth and child bonding deferments)"
+    ],
+    "duration": [
+     "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    ],
+    "time_window": [
+     "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    ],
+    "use_limit": [
+     "In order to prevent undue prolongation of the probationary period, each faculty member is eligible for only two postponements of the deadline for Tenure Review, regardless of the number of Childbirth Leave and/or Family Leave – Child Bonding/Caregiving taken during the probationary period;"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_03_handbook_tenure_promotion_charles_river",
+    "2026_08_provost_non_academic_leaves_tenure_extension"
+   ],
+   "flags": [
+    "ambiguous: restriction: total extension of the probationary period may not exceed two years (cap on total time off the tenure clock, U9)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A faculty member who would be eligible for Family Leave – Child Bonding/Caregiving but does not take it may request postponement of the deadline for Tenure Review provided the request is made within one year of the birth, adoption, or foster care placement of the child and prior to the initiation of the final Tenure Review process."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year (the section's postponement length)",
+     "quote": "Consequently, a faculty member on the tenure-track who takes Childbirth Leave and/or Family Leave – Child Bonding/Caregiving will have their deadline for consideration for tenure postponed for one year."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 postponements per career",
+     "quote": "In order to prevent undue prolongation of the probationary period, each faculty member is eligible for only two postponements of the deadline for Tenure Review, regardless of the number of Childbirth Leave and/or Family Leave – Child Bonding/Caregiving taken during the probationary period;"
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c11",
+   "institution_label": "Extension of the Probationary Period",
+   "description": "For extraordinary circumstances beyond the faculty member's control (a non-exhaustive list including medical leave of a semester or more), the dean may request a one-year postponement of the tenure-review deadline.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members holding tenure track probationary appointments (Charles River Campus)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Extraordinary circumstances beyond a faculty member’s control",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The dean 'may request' that the Associate Provost postpone the deadline (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "The total extension of the probationary period may not exceed two years.",
+   "time_window": "request made within one year of the beginning of the period of impact",
+   "evidence": {
+    "faculty_group": [
+     "Faculty members holding tenure track probationary appointments must be considered for tenure not later than in theirseventh year of service at Boston University unless the probationary period has been extended as described in Section 3, below.",
+     "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    ],
+    "eligible_parent": [
+     "Extraordinary circumstances beyond a faculty member’s control may have a significant negative impact on the ability of a faculty member to pursue their University responsibilities during the probationary period."
+    ],
+    "entitlement": [
+     "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    ],
+    "duration": [
+     "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    ],
+    "time_window": [
+     "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_handbook_tenure_promotion_charles_river"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: restriction: total extension of the probationary period may not exceed two years (cap on total time off the tenure clock, U9)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "This list is not exhaustive; please contact the Associate Provost for Faculty Affairs regarding these and other situations in which an extension request may be contemplated."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members holding tenure track probationary appointments must be considered for tenure not later than in theirseventh year of service at Boston University unless the probationary period has been extended as described in Section 3, below."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent (any extraordinary circumstance)",
+     "quote": "Extraordinary circumstances beyond a faculty member’s control may have a significant negative impact on the ability of a faculty member to pursue their University responsibilities during the probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "In these circumstances the faculty member’s Dean may request that the Associate Provost for Faculty Affairs postpone the tenure review deadline for one year, provided that the request is made within one year of the beginning of the period of impact, and before the submission deadline for the candidate’s promotion application within the School or College."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c12",
+   "institution_label": "FMLA (Family and Medical Leave Act)",
+   "description": "Federal job-protected unpaid leave of 12 workweeks in a 12-month period for a birth, adoption or foster placement, own serious health condition or care of a family member; runs concurrently with the University's leaves.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "eligible employees (the Faculty Leave Policy incorporates the FMLA)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth or care of a well newborn son or daughter or adoption of a son or daughter less than eighteen (18) years of age (unless a person over eighteen (18) is incapable of self-care) or foster care placement of son or daughter with the employee",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "The policy appendix says 'up to 12 weeks in a 12-month period'; the statute: 'a total of 12 workweeks of leave during any 12-month period'.",
+   "payer": "none",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c1",
+     "note": "FMLA leave for pregnancy, childbirth and recovery runs concurrently with Childbirth Leave (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c2",
+     "note": "FMLA bonding leave runs concurrently with the bonding leave (S1)."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The Family and Medical Leave Act allows eligible employees to take a period of up to 12 weeks in a 12-month period of job-protected leave under the following qualifying events:",
+     "To the extent applicable, leave provided for under federal and state laws will run concurrently with any leave requested or authorized under this Faculty Leave Policy and other applicable University policies"
+    ],
+    "eligible_parent": [
+     "birth or care of a well newborn son or daughter or adoption of a son or daughter less than eighteen (18) years of age (unless a person over eighteen (18) is incapable of self-care) or foster care placement of son or daughter with the employee;",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Because of the placement of a son or daughter with the employee for adoption or foster care."
+    ],
+    "service_requirement": [
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title; and",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "sequence": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave.",
+     "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "The Family and Medical Leave Act allows eligible employees to take a period of up to 12 weeks in a 12-month period of job-protected leave under the following qualifying events:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The Family and Medical Leave Act allows eligible employees to take a period of up to 12 weeks in a 12-month period of job-protected leave under the following qualifying events:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "birth or care of a well newborn son or daughter or adoption of a son or daughter less than eighteen (18) years of age (unless a person over eighteen (18) is incapable of self-care) or foster care placement of son or daughter with the employee;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "To the extent applicable, leave provided for under federal and state laws will run concurrently with any leave requested or authorized under this Faculty Leave Policy and other applicable University policies"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "birth or care of a well newborn son or daughter or adoption of a son or daughter less than eighteen (18) years of age (unless a person over eighteen (18) is incapable of self-care) or foster care placement of son or daughter with the employee;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, exact (a total of 12 workweeks)",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with Childbirth Leave (c1) and the bonding leave (c2)",
+     "quote": "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c13",
+   "institution_label": "Medical Leave",
+   "description": "Job-protected medical leave of up to 20 weeks in a benefit year under the University's PFML policy and M.G.L. c. 175M for the employee's own serious health condition, including incapacity due to pregnancy; runs concurrently with Childbirth Leave and Personal Medical Leave.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Example 8 / U3: a state program that pays and protects the job is coded as the protected leave (here) and the benefit (c14), linked concurrent_with.",
+   "rule_applied": [
+    "U4",
+    "U2",
+    "U5",
+    "S1",
+    "M1",
+    "R20"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Boston University employees meeting the financial eligibility requirement; all full-time faculty covered by the Faculty Handbook",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "unable to work due to their own serious health condition; The term serious health condition includes any period of incapacity due to pregnancy or for prenatal care.",
+   "caregiver_condition": "none",
+   "service_requirement": "minimum State published earnings requirement over the previous 12 months",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "20 weeks of medical leave in a benefit year; at most 26 weeks of family and medical leave together in a benefit year (leave_limits).",
+   "medical_certification": true,
+   "medical_certification_note": "Own serious health condition; return requires clearance with documentation from a health care provider.",
+   "notice": "up to 30 days in advance when practicable",
+   "payer": "none",
+   "statute_source": "M.G.L. c. 175M, s. 2(a)(2), (c)(1), (e)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c1",
+     "note": "PFML leave for pregnancy, childbirth and recovery runs concurrently with Childbirth Leave (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c4",
+     "note": "Personal Medical Leave runs concurrently with PFML."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,",
+     "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    ],
+    "eligible_parent": [
+     "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;",
+     "The term serious health condition includes any period of incapacity due to pregnancy or for prenatal care."
+    ],
+    "service_requirement": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    ],
+    "entitlement": [
+     "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive.",
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    ],
+    "duration": [
+     "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;",
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    ],
+    "sequence": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave.",
+     "Leaves available under paid Personal Medical Leave will be deemed to run concurrently with FMLA, MPLA, PFML, and any other applicable federal or state leave law."
+    ],
+    "job_protection": [
+     "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave",
+     "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave."
+    ],
+    "notice": [
+     "University employees seeking leave under this Policy must notify their supervisor and the Human Resources Service Center of their need for leave under this Policy up to thirty (30) days in advance when practicable."
+    ],
+    "medical_certification": [
+     "Prior to returning to work, employees on Medical Leave must be cleared to return by the Boston University Occupational Health Center by providing documentation from their health care provider that they are able to resume work."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_bu_pfml_law_policy",
+    "2026_07_hr_fulltime_faculty_pfml_eligibility",
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition, including pregnancy)",
+     "quote": "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks, up_to (not more than 20 weeks in a benefit year)",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "earnings requirement over the previous 12 months",
+     "quote": "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with Childbirth Leave (c1) and Personal Medical Leave (c4)",
+     "quote": "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c14",
+   "institution_label": "Medical Leave",
+   "description": "Weekly PFML benefit during medical leave for the employee's own serious health condition, up to 20 weeks, paid under the University's own PFML plan in place of the state plan; for faculty the full-salary Childbirth and Personal Medical Leave pay runs with it.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "M1: the medical-leave part of MA PFML is a benefit for the employee's own disability; the documents state no childbirth-specific period with a length under it, so it is a generic plan.",
+   "rule_applied": [
+    "M1",
+    "R14",
+    "R21",
+    "U2",
+    "V1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Boston University employees meeting the financial eligibility requirement; all full-time faculty covered by the Faculty Handbook",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "unable to work due to their own serious health condition",
+   "caregiver_condition": "none",
+   "service_requirement": "minimum State published earnings requirement over the previous 12 months",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "80 percent of average weekly wage up to 50 percent of the state average weekly wage, plus 50 percent of the portion above; maximum 64 percent of the state average weekly wage",
+   "pay_cap": "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML.",
+   "payer": "employer",
+   "statute_source": "M.G.L. c. 175M, s. 2(c)(1), s. 3(a)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c13",
+     "start_offset_weeks": 1,
+     "note": "Benefits are not payable for the first 7 calendar days of leave (c. 175M s. 3(a)); the University's full-salary leave pay covers those days for faculty."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,",
+     "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    ],
+    "eligible_parent": [
+     "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    ],
+    "service_requirement": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    ],
+    "entitlement": [
+     "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive."
+    ],
+    "duration": [
+     "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;",
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    ],
+    "pay_fraction": [
+     "The portion of an employee’s average weekly wage that is equal to or less than 50 percent of the state average weekly wage will be replaced at a rate of 80 percent; and the portion of an employee’s average weekly wage that is more than 50 percent of the state average weekly wage will be replaced at a rate of 50 percent.",
+     "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML."
+    ],
+    "sequence": [
+     "Benefits are payable after a waiting period of the first seven calendar days of an approved leave under this Policy.",
+     "No family or medical leave benefits shall be payable during the first 7 calendar days of such leave;"
+    ],
+    "pay_cap": [
+     "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML."
+    ],
+    "payer": [
+     "No paid leave benefits will be available to Eligible Employees from the State-sponsored benefit plan administered by the Massachusetts Department of Family and Medical Leave while this policy remains in effect.",
+     "University employees and former employees are entitled to the greater of any benefits provided by the Law, this BU PFMLL Policy, or any other applicable Boston University leave policies."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_bu_pfml_law_policy",
+    "2026_07_hr_fulltime_faculty_pfml_eligibility",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "No paid leave benefits will be available to Eligible Employees from the State-sponsored benefit plan administered by the Massachusetts Department of Family and Medical Leave while this policy remains in effect."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "20 weeks of Medical Leave if an employee is unable to work due to their own serious health condition;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks, up_to",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "staged weekly benefit formula; no single percentage",
+     "quote": "The portion of an employee’s average weekly wage that is equal to or less than 50 percent of the state average weekly wage will be replaced at a rate of 80 percent; and the portion of an employee’s average weekly wage that is more than 50 percent of the state average weekly wage will be replaced at a rate of 50 percent."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "earnings requirement over the previous 12 months",
+     "quote": "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with the PFML medical leave (c13), start_offset_weeks 1 (7-day wait)",
+     "quote": "Benefits are payable after a waiting period of the first seven calendar days of an approved leave under this Policy."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c15",
+   "institution_label": "Family Leave",
+   "description": "Job-protected family leave of up to 12 weeks in a benefit year to bond with a child in the first 12 months after a birth, adoption or foster placement; runs concurrently with the University's bonding leave.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Example 8 / U3: the job-protected leave under the state program; its pay is c16.",
+   "rule_applied": [
+    "U4",
+    "U2",
+    "S1",
+    "M1",
+    "R20"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Boston University employees meeting the financial eligibility requirement; all full-time faculty covered by the Faculty Handbook",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement",
+   "caregiver_condition": "none",
+   "service_requirement": "minimum State published earnings requirement over the previous 12 months",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Not more than 12 weeks of family leave in a benefit year; not taken intermittently or on a reduced schedule unless another University policy permits; 26 weeks of family and medical leave together at most (leave_limits).",
+   "time_window": "during the first 12 months after the child's birth, adoption, or foster care placement",
+   "notice": "up to 30 days in advance when practicable",
+   "payer": "none",
+   "statute_source": "M.G.L. c. 175M, s. 2(a)(1)(i), (c)(1), (e)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA",
+    "MPLA"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c2",
+     "note": "PFML bonding leave runs concurrently with the University's bonding leave (S1)."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,",
+     "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    ],
+    "eligible_parent": [
+     "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    ],
+    "service_requirement": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    ],
+    "entitlement": [
+     "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive.",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    ],
+    "duration": [
+     "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    ],
+    "sequence": [
+     "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving.",
+     "Leave taken pursuant to this BU PFMLL Policy shall run concurrently with leave taken under Boston University leave policies and other applicable federal and state leave laws"
+    ],
+    "time_window": [
+     "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    ],
+    "job_protection": [
+     "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave",
+     "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave."
+    ],
+    "notice": [
+     "University employees seeking leave under this Policy must notify their supervisor and the Human Resources Service Center of their need for leave under this Policy up to thirty (30) days in advance when practicable."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_bu_pfml_law_policy",
+    "2026_07_hr_fulltime_faculty_pfml_eligibility",
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An employee returning to work after taking Medical or Family Leave will be restored to their previous position or to an equivalent position, with the same status, pay, employment benefits, length-of-service credit and seniority as of the date of leave"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks, up_to",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "earnings requirement over the previous 12 months",
+     "quote": "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the bonding leave (c2)",
+     "quote": "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c16",
+   "institution_label": "Family Leave",
+   "description": "Weekly PFML benefit during bonding leave, up to 12 weeks, paid under the University's own PFML plan in place of the state plan; for faculty the full-salary bonding leave pay runs with it.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "M1: the family-leave part of MA PFML is a family-leave benefit (programs table: Massachusetts Paid Family and Medical Leave).",
+   "rule_applied": [
+    "M1",
+    "R14",
+    "R21",
+    "U2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Boston University employees meeting the financial eligibility requirement; all full-time faculty covered by the Faculty Handbook",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement",
+   "caregiver_condition": "none",
+   "service_requirement": "minimum State published earnings requirement over the previous 12 months",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "time_window": "during the first 12 months after the child's birth, adoption, or foster care placement",
+   "pay_fraction": "80 percent of average weekly wage up to 50 percent of the state average weekly wage, plus 50 percent of the portion above; maximum 64 percent of the state average weekly wage",
+   "pay_cap": "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML.",
+   "payer": "employer",
+   "statute_source": "M.G.L. c. 175M, s. 2(a)(1)(i), (c)(1), s. 3(a)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "boston_university_c15",
+     "start_offset_weeks": 1,
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "7-day waiting period (c. 175M s. 3(a)); the non-birth parent serves it."
+    },
+    {
+     "relation": "within",
+     "component_id": "boston_university_c15",
+     "roles": [
+      "birth"
+     ],
+     "note": "The 7-day wait is waived for family leave that immediately follows a documented pregnancy or childbirth medical leave (c. 175M s. 2(c)(1)); the birth parent serves one wait, on the medical leave (c14)."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,",
+     "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    ],
+    "eligible_parent": [
+     "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    ],
+    "service_requirement": [
+     "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    ],
+    "entitlement": [
+     "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive."
+    ],
+    "duration": [
+     "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    ],
+    "pay_fraction": [
+     "The portion of an employee’s average weekly wage that is equal to or less than 50 percent of the state average weekly wage will be replaced at a rate of 80 percent; and the portion of an employee’s average weekly wage that is more than 50 percent of the state average weekly wage will be replaced at a rate of 50 percent.",
+     "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML."
+    ],
+    "sequence": [
+     "Benefits are payable after a waiting period of the first seven calendar days of an approved leave under this Policy.",
+     "If an employee takes Medical Leave that is supported by documentation from a health care provider during pregnancy or recovery from childbirth and such leave is immediately followed by Family Leave to bond with a child, the seven-day waiting period shall not apply to the Family Leave.",
+     "No family or medical leave benefits shall be payable during the first 7 calendar days of such leave;"
+    ],
+    "pay_cap": [
+     "The maximum weekly benefit amount will be 64 percent of the state average weekly wage, as adjusted annually by the DFML."
+    ],
+    "payer": [
+     "No paid leave benefits will be available to Eligible Employees from the State-sponsored benefit plan administered by the Massachusetts Department of Family and Medical Leave while this policy remains in effect.",
+     "University employees and former employees are entitled to the greater of any benefits provided by the Law, this BU PFMLL Policy, or any other applicable Boston University leave policies."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_bu_pfml_law_policy",
+    "2026_07_hr_fulltime_faculty_pfml_eligibility",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "No paid leave benefits will be available to Eligible Employees from the State-sponsored benefit plan administered by the Massachusetts Department of Family and Medical Leave while this policy remains in effect."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All full-time and part-time faculty covered under the Boston University Faculty Handbook are eligible for Paid Family and Medical Leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "12 weeks of Family Leave to bond with a child during the first 12 months after the child’s birth, adoption, or foster care placement;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The leave benefits provided under this BU PFMLL Policy are the minimum benefits eligible employees of the University are entitled to receive."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks, up_to",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year;"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "staged weekly benefit formula; no single percentage",
+     "quote": "The portion of an employee’s average weekly wage that is equal to or less than 50 percent of the state average weekly wage will be replaced at a rate of 80 percent; and the portion of an employee’s average weekly wage that is more than 50 percent of the state average weekly wage will be replaced at a rate of 50 percent."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "earnings requirement over the previous 12 months",
+     "quote": "All Boston University employees, as defined below, are eligible to apply for benefits under this Policy if, over the previous 12 months, they have earned the minimum State published earnings requirement while working for the University or any other Massachusetts employer,"
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with the PFML bonding leave (c15): start_offset_weeks 1 for the non-birth parent; none for the birth parent (wait waived after pregnancy medical leave)",
+     "quote": "If an employee takes Medical Leave that is supported by documentation from a health care provider during pregnancy or recovery from childbirth and such leave is immediately followed by Family Leave to bond with a child, the seven-day waiting period shall not apply to the Family Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "boston_university_c17",
+   "institution_label": "Massachusetts Parental Leave Act (MPLA)",
+   "description": "State parental leave (M.G.L. c. 149, s. 105D): 8 weeks for giving birth or a placement for adoption, which the Faculty Leave Policy names as running concurrently with Childbirth Leave and the bonding leave.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U4",
+    "U2",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty under the Faculty Leave Policy, which names the Act",
+   "eligible_parent": [
+    "birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA; Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "payer": "none",
+   "statute_source": "M.G.L. c. 149, s. 105D",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c1"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "boston_university_c2"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "To the extent applicable, leave provided for under federal and state laws will run concurrently with any leave requested or authorized under this Faculty Leave Policy and other applicable University policies"
+    ],
+    "eligible_parent": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave.",
+     "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving.",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    ],
+    "entitlement": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave."
+    ],
+    "sequence": [
+     "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave.",
+     "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    ],
+    "duration": [
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_handbook_faculty_personal_family_leave_policy",
+    "2026_05_bu_pfml_law_policy",
+    "2026_180_ma_gl_149_s105d_parental_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "To the extent applicable, leave provided for under federal and state laws will run concurrently with any leave requested or authorized under this Faculty Leave Policy and other applicable University policies"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Leave for pregnancy, childbirth, and recovery available under the FMLA, MPLA, PFML, and any other applicable federal or state leave law will be deemed to run concurrently with paid Childbirth Leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with Childbirth Leave (c1) and the bonding leave (c2)",
+     "quote": "Leave available under the PFML, FMLA, and MPLA for bonding (caregiving) purposes will, where applicable, be deemed to run concurrently with paid Family Leave – Child Bonding/Caregiving."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, adoptive",
+     "quote": "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "8 weeks, exact (statute)",
+     "quote": "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child"
+    }
+   ],
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "exact"
+   }
+  }
+ ],
+ "notes": [
+  "Governing document for faculty parental leave: the Faculty Handbook's Faculty Personal and Family Leave Policies (approved by the University Council November 17, 2020; effective January 1, 2021), which applies to all full-time faculty, tenured, tenure-track and non-tenure-track, on both campuses; School of Medicine faculty with practice-plan contracts follow Boston University Medical Group policies instead. The tenure-deadline postponement is in the same policy and in the Faculty Handbook's Tenure and Promotion on the Charles River Campus (last revised April 16, 2024). The University's Paid Family and Medical Leave Law Policy (effective January 1, 2021) sets the Massachusetts PFML minimum benefits for all employees through the University's own plan ('No paid leave benefits will be available to Eligible Employees from the State-sponsored benefit plan ... while this policy remains in effect').",
+  "Each document is a live page or file read as in force on the reference date; none states a later effective date. The HR, Provost and Faculty Development pages are undated summaries of the handbook policy. The handbook home page (Revised January 2026) holds only the definition of the faculty and the handbook's scope.",
+  "Birth parent: Childbirth Leave up to 6 weeks at full salary (c1), then Family Leave – Child Bonding/Caregiving, either 14 weeks of full relief at full salary (c2) or half relief over up to 28 weeks (c3, coded at its 14-week equivalent, R3c). Personal Medical Leave (up to 26 weeks at full salary, c4 with pay c5) may be used in addition to both where the faculty member is unable to work; it is placed after the Childbirth Leave. FMLA (c12), the PFML medical leave (c13) and the MPLA (c17) run concurrently from the start of the Childbirth Leave; the PFML bonding leave (c15) and its benefit (c16) run with the bonding leave.",
+  "Chain, birth parent: Childbirth Leave 6 → bonding leave 14 (full relief; or half relief, 28 weeks span, in lieu); Personal Medical Leave up to 26 after the Childbirth Leave where a serious health condition continues; FMLA 12, PFML medical leave 20 (benefit from week 2) and MPLA alongside from the start of the Childbirth Leave; PFML bonding leave 12 and its benefit alongside the bonding leave (no second wait).",
+  "Chain, non-birth parent: bonding leave 14 (full relief; or half relief in lieu), with FMLA 12, MPLA, and the PFML bonding leave 12 (benefit from week 2) alongside; Family Leave – Illness/Medical Condition (12 weeks, care of the birth parent) runs concurrently with the bonding leave.",
+  "Calendar: the policy equates 14 weeks with one semester of full relief ('up to 14 weeks (one semester)'; worked example January 25 to May 8); recorded as the stated semester length.",
+  "Summaries that differ from the handbook: the HR page for full-time faculty says the bonding leave is taken 'within a 6-month period' (handbook: within the first 16 months), names surrogacy, says that childbirth and bonding leave together 'cannot exceed 32 weeks in a benefit year', and gives a general 26-week maximum of paid time off in 12 months for personal medical and family leaves. The handbook states none of these limits and says Personal Medical Leave may be used in addition to Childbirth and bonding leave; the handbook is followed and the HR limits are flagged, not recorded.",
+  "The bonding-leave section's approval sentence reads 'Family Leave – Illness/Medical Condition will be approved by the University’s Leave Administrator', which appears to be carried over from the preceding section; the bonding leave is read as approved by the Leave Administrator on the same terms.",
+  "MA PFML payer: the University meets the PFML obligation through its own policy and states that no benefits are available from the state plan while it is in effect; coded payer 'employer' (M1). For faculty, the University's full-salary leaves run concurrently with PFML, and employees receive the greater benefit.",
+  "Not components: military leave, jury duty leave, sympathy leave, domestic violence leave, military exigency and military caregiving family leaves (not usable for a birth or adoption); the COVID-19 tenure extension (pandemic-specific); sabbatical and Junior Scholar Leave (semesters with Childbirth Leave or bonding leave do not count as service toward them).",
+  "The SEIU Local 509 agreement (2021-2025, continuing year to year) covers non-tenure-track salaried lecturers and instructors and excludes all professors; it has no parental-leave provision and refers members to the Faculty Handbook for leave (Art. 15). It sets no figure for tenure-stream faculty.",
+  "Documents cited but not saved: the University's Long-Term Disability Plan; the Faculty and Staff Benefits Handbook; the Boston University Medical Group policies; the Employee Handbook Policies Manual Section 315 (staff); the Family and Medical Leave Policy for Temporary Employees, Part-Time Faculty, and Former Employees; the Reasonable Accommodations For Individuals With a Disability Policy; the Faculty Notice of Request for Non-Academic Leave of Absence form."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 26.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv",
+  "fmla_weeks_birth": 12.0,
+  "fmla_weeks_nonbirth": 12.0,
+  "state_floor": [
+   {
+    "jurisdiction": "MA",
+    "statutes": "MA PFML (c.175M): medical leave up to 20 + family leave 12, 26 in the aggregate",
+    "source_docs": "2026_95_ma_gl_175m_s2_leave; 2026_101_ma_gl_151a_s1_definitions",
+    "weeks_birth": 26.0,
+    "weeks_nonbirth": 12.0,
+    "note": "The medical leave counts at its cap; the Commonwealth's institutions of higher education are included.",
+    "table": "state_floor.csv"
+   }
+  ]
+ }
+}

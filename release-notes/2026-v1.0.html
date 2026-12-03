@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 data, v1.0: release notes · The Faculty Parental Leave Project</title>
+<meta name="description" content="Release notes for version 1.0 of the 2026 faculty parental-leave data: coverage, definitions, collection and checks, limitations and files.">
+<link rel="icon" href="../assets/logo_green.png">
+<link rel="stylesheet" href="../assets/site.css?v=2026-12-02f">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../assets/common.js?v=2026-12-02f" data-release="2026-v1.0"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="layout">
+<aside>
+  <a href="../index.html"><img class="logo" src="../assets/logo_green.png" alt="The Faculty Parental Leave Project: main page" width="400" height="400"></a>
+  <a class="t" href="../index.html">The Faculty Parental Leave Project</a>
+  <button class="menu-btn" type="button">Contents</button>
+  <nav id="toc" aria-label="Contents">
+    <a href="#top">Overview</a>
+    <a href="#institutions"><span>1</span>The institutions</a>
+    <a href="#measures"><span>2</span>What the values measure</a>
+    <a href="#collection"><span>3</span>Collection and checks</a>
+    <a href="#limitations"><span>4</span>Limitations</a>
+    <a href="#columns"><span>5</span>Columns shared with 2018</a>
+    <a href="#files-sec"><span>6</span>Files in this release</a>
+    <a href="#cite"><span>7</span>Citation and license</a>
+    <a href="../index.html"><span>←</span>Main page</a>
+  </nav>
+  <p class="official">Official site: aaronclauset.github.io/parental-leave</p>
+</aside>
+<main>
+  <section class="sec lead" id="top">
+    <h1 id="content" tabindex="-1">Release notes: the 2026 data, version 1.0</h1>
+    <p>These notes describe the first release of the 2026 data set on paid parental leave and related benefits that 
+      <span data-n="institutions"></span> universities in the United States and Canada provide to their tenured and tenure-track faculty. 
+      The data set records the universities' own policies as they stood in the 2026–27 academic year. These release notes describe which 
+      institutions and faculty the data cover, what the values measure, how the data were collected and checked, what limitations the data 
+      have, which columns the data set shares with the project's 2018 data, and what files the 2026 release contains.</p>
+    <p>Version 1.0 was released in December 2026.</p>
+  </section>
+
+  <section class="sec" id="institutions">
+    <h2><span class="num">1</span>The institutions</h2>
+    <ul>
+      <li><b>The sample.</b> The data cover the <span data-n="institutions"></span> PhD-granting institutions on the Computing Research Association's Forsythe List: <span data-n="us"></span> universities in the United States and <span data-n="ca"></span> in Canada. <span data-n="public"></span> are public and <span data-n="private"></span> private.</li>
+      <li><b>Overlap with 2018.</b> The same <span data-n="institutions"></span> institutions are used in both the 2026 and the 2018 data sets. Institutions have consistent identifiers (<code>institution_id</code>) in both years.</li>
+      <li><b>Values available.</b> Values were recorded for <span data-n="available"></span> of the <span data-n="institutions"></span> institutions. At <span data-n="unavailableWord"></span> (<span data-n="unavailableNames"></span>), the faculty policies that govern parental leave were not publicly accessible. Their value columns are empty, and <code>values_available</code> is <code>no</code>.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="measures">
+    <h2><span class="num">2</span>What the values measure</h2>
+    <ul>
+      <li><b>Whom the values describe.</b> A tenured or tenure-track faculty member on the main campus, with up to two years of service, who becomes a parent through a birth. Values are given for two parents: the <b>birth parent</b>, who gives birth, and the <b>non-birth parent</b>, the birth parent's partner. Adoption and foster provisions are recorded in the structured records but are not counted in the values.</li>
+      <li><b>Reference date.</b> Each value describes the policies in force on 15 November 2026. A policy adopted by that date but not yet in effect is recorded, but not counted.</li>
+      <li><b>Leave and relief.</b> Universities give two kinds of benefit for a birth: a <b>leave</b>, time away from all duties, often paid; and <b>relief</b> (or modified duties), which keeps the faculty member at full pay while removing some duties, usually teaching.</li>
+      <li><b>The primary value.</b> For each parent, the longer of two durations: the weeks of paid leave funded by the employer, and the weeks of relief from duties at full pay.
+        <ul>
+          <li>Relief that follows a leave adds to it.</li>
+          <li>Among alternatives a parent must choose between, the one worth the most weeks at full pay counts.</li>
+          <li>Pay drawn only from the faculty member's own sick or vacation balances counts as zero. So does a general sick-leave or disability plan that has no provision for childbirth.</li>
+          <li>An employer's top-up of a government benefit counts.</li>
+          <li>A duration stated as a range counts at its lower value; the upper value is kept in separate columns.</li>
+        </ul></li>
+      <li><b>Guaranteed and discretionary values.</b> Each value is given twice: the <b>guaranteed</b> value counts the benefits a faculty member is entitled to, including those granted on request; the value <b>with discretionary benefits</b> also counts benefits the institution may grant or refuse, or that are negotiated case by case.</li>
+      <li><b>Secondary values.</b> Four further measures describe pay and job protection more broadly:
+        <ul>
+          <li><b>full-pay-equivalent weeks:</b> weeks of employer-funded pay, each weighted by the share of salary paid;</li>
+          <li><b>paid weeks in total:</b> weeks with any pay because of the birth, from any source (employer, government benefit or insurance), excluding the faculty member's own balances;</li>
+          <li><b>sick-leave or disability plan weeks:</b> the weeks a birth parent could be paid through a general plan, at its short-term entitlement;</li>
+          <li><b>job-protected weeks:</b> the longest continuous period of job-protected leave because of the birth, including leave guaranteed by statute. It is a maximum, because some of these leaves require a medical condition.</li>
+        </ul></li>
+      <li><b>Statutory floor.</b> The job-protected leave guaranteed by law in the institution's jurisdiction: in the U.S., the federal Family and Medical Leave Act (12 weeks), or more where a state law that covers the institution gives more; in Canada, the provincial employment standards.</li>
+      <li><b>Terms.</b> A benefit stated in academic terms is converted to weeks with the term length the policy states. Failing that, it uses the institution's 2026–27 academic calendar (first day of classes to last day of exams, less recesses of three or more weekdays), or else 16 weeks for a semester and 11 for a quarter.</li>
+      <li><b>The structure of each policy.</b> What a new parent receives rarely comes from one policy. It can depend on a parental-leave policy, sick leave and disability plans, teaching relief, a collective agreement and statutes. Each institution's policy is therefore recorded as a set of <b>components</b>, one for each provision a document grants. Each component is linked in time to the others: it can run within, alongside or after another, or be an alternative to it. The values are computed by placing the components on a timeline for each parent. The <span data-n="institutions"></span> records hold <span data-n="components"></span> components.</li>
+      <li><b>Data dictionary.</b> All columns in the data set are described in the <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/2026/v1.0/DATA_DICTIONARY.md">data dictionary</a>, including
+        <ul>
+          <li><code>collective_agreement</code>: whether a collective agreement covering the faculty is among the institution's governing documents;</li>
+          <li><code>source_gaps</code>: values that may rest on a document that could not be obtained;</li>
+          <li><code>population_exception</code>: the faculty group coded at an institution with no tenure-track faculty. The one such institution is <span data-n="popException"></span>, whose regular full-time faculty on renewable letters of agreement are coded.</li>
+        </ul></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="collection">
+    <h2><span class="num">3</span>How the data were collected and checked</h2>
+    <p>The collection was largely automated, combining large language models (Claude) and deterministic code, under the research team's oversight. The team obtained the documents the automated search could not reach, decided every question the coding guide did not settle, approved each change to the guide and the corrections to the records, and approved the final data. Each step leaves a record that the release files preserve.</p>
+    <ul>
+      <li><b>Finding the documents.</b> For each institution, AI agents searched the institution's own web pages for the documents that govern parental leave: collective agreements, faculty handbooks, leave policies and benefit summaries. Each was saved with its address, retrieval date and a SHA-256 hash. The research team saved, through a web browser, the pages the agents could not fetch, and asked institutions' human-resources offices for documents not published online.</li>
+      <li><b>Reading.</b> One reader (Claude Opus 5.5) read every usable document for an institution and wrote a structured record of its policies under a written coding guide. Each coded provision carries the verbatim passages it rests on. Each batch of records was reviewed by independent reviewer models, and the questions they raised went to the research team.</li>
+      <li><b>Checking.</b> Deterministic code tested every record: every quote verbatim against the saved documents; every required field present; every link between components consistent. Every component counted in a value was checked against the reference date, and flagged where its version in force could not be confirmed.</li>
+      <li><b>Rule questions.</b> Where the coding guide did not settle a reading, the institution's own published explanations were searched first. A question that remained was decided by the research team and written into the guide, so that the same wording is read the same way everywhere. The guide changed only by the team's decision, on its exact wording. Every correction to a record was written down as a recorded change and applied by code.</li>
+      <li><b>Statutory floors.</b> Each jurisdiction's floor is computed from the statute texts. These are saved and listed with the other sources.</li>
+      <li><b>Independent audits.</b> Two audits each re-read the sources of 20 institutions drawn at random, with a model from a different family (GPT-6.1 Sol), and gave a verdict on 30 values per institution. The research team reviewed each disputed value against the source and decided the corrections. Pooled, 1,175 of 1,200 values (97.9%) were correct (96.7–99.0%, resampling institutions). All 80 guaranteed primary values were correct. Every confirmed error was corrected, and all records were checked for the same pattern.</li>
+      <li><b>A second reading.</b> A second reader, which did not see the first reading, re-read the 20 institutions of the first audit from the same documents and guide. Every disagreement was traced to its cause.</li>
+      <li><b>Web archive.</b> The source documents were submitted to the Internet Archive, so that each can be read later as it stood. <span data-n="captured"></span> of the <span data-n="documents"></span> documents the records cite or quote have a capture. For each of the others, the provenance index says how the copy was obtained.</li>
+      <li><b>Cost.</b> The whole collection processed about 250 million tokens, not counting cache re-reads, and cost about $3,000 at API list prices as of December 2026.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="limitations">
+    <h2><span class="num">4</span>Limitations</h2>
+    <p>The values are as accurate as the documents and the readings behind them.</p>
+    <ul>
+      <li><b>Unresolved readings.</b> At 13 places, the policy text supports two readings and no official explanation decides between them. The record keeps the reading the coding rules favor and flags the other. Four of these affect a primary value.</li>
+      <li><b>Missing documents.</b> At <span data-n="gapInstitutions"></span> institutions a value may rest on a document known to exist but not obtainable, most often because it is behind a sign-in. The <code>source_gaps</code> column names the values and the document; <code>reference/source_gaps.csv</code> gives one row per value and document.</li>
+      <li><b>Versions.</b> <span data-n="uncertainComponents"></span> components at <span data-n="uncertainInstitutions"></span> institutions rest on a document whose version in force on the reference date could not be confirmed. The column <code>n_version_uncertain</code> counts them for each institution.</li>
+      <li><b>Readings without a rule.</b> A few questions about how to read particular wordings have no rule in the coding guide yet (for example, whether a sick-pay clause also grants a leave). None of them changes a primary or secondary value.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="columns">
+    <h2><span class="num">5</span>Columns shared with the 2018 data</h2>
+    <p>The project's 2018 data set (version 2.1, released alongside this one) covers the same <span data-n="institutions"></span> institutions.</p>
+    <ul>
+      <li><b>In both 2026 and 2018:</b> <span data-n="sharedColumns"></span> of this data set's <span data-n="columns"></span> columns have the same names, definitions and order in the 2018 data set (version 2.1).</li>
+      <li><b>Only in 2026:</b> <span data-n="onlyHere"></span>.</li>
+      <li><b>Only in 2018:</b> <span data-n="only2018"></span>.</li>
+      <li><b>Join columns.</b> <code>institution_id</code>, <code>institution_full</code> and <code>institution_short</code> are the same in both.</li>
+      <li><b>Values for each year's date.</b> The value columns, <code>values_available</code>, <code>statutory_floor_*</code>, <code>term_weeks</code> and <code>term_source</code> describe each data set's own reference date. In this data set, the date is 15 November 2026, and term lengths taken from a calendar use the 2026–27 calendars.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="files-sec">
+    <h2><span class="num">6</span>Files in this release</h2>
+    <p>The files are in the folder <code>data/2026/v1.0/</code> of the GitHub repository <a href="https://github.com/aaronclauset/parental-leave">aaronclauset/parental-leave</a>. The data files listed in <code>files.json</code> total about <span data-n="totalSize"></span>, most of it the structured records (<span data-n="recordsSize"></span>).</p>
+    <ul>
+      <li><code>parental_leave_2026_v1.0.csv</code>: the data set, one row per institution. <code>DATA_DICTIONARY.md</code> describes its columns.</li>
+      <li><code>records/</code>: the structured record of each institution's policies, with the verbatim quotes behind every coded field.</li>
+      <li><code>guidance/</code>: the coding guide (version 1.27): rules, schema, checklist, field meanings and reader instructions.</li>
+      <li><code>provenance/index.csv</code>: each source document, with its address where one is public, its web-archive capture where one exists, its retrieval date and hash. The documents themselves are not released.</li>
+      <li><code>reference/</code>: the tables the data set is built from: institutions, component tiers, academic calendars, government programs, statutory floors, collective agreements and source gaps.</li>
+      <li><code>timelines.json</code>: each institution's components on a timeline.</li>
+      <li><code>code/</code>: the Python code that rebuilds the data files from the records. <code>code/test_rebuild.py</code> rebuilds them and checks them byte for byte against the released files.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="cite">
+    <h2><span class="num">7</span>Citation and license</h2>
+    <ul>
+      <li><b>The 2026 data set:</b> A. Clauset, "Faculty parental-leave policies at U.S. and Canadian universities, 2026 v1.0" (2026), https://github.com/aaronclauset/parental-leave.</li>
+      <li><b>Licenses:</b> the data, records, coding guide and reference tables are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the BSD 3-Clause license. The verbatim quotes in the records are short excerpts of documents whose copyright remains with their owners.</li>
+    </ul>
+  </section>
+</main>
+</div>
+<script>
+(async () => {
+  PL.sideNav();
+  const set = (k, v) => document.querySelectorAll(`[data-n="${k}"]`).forEach(e => (e.textContent = v));
+  const list = names => (names.length < 2 ? names.join("") : names.slice(0, -1).join(", ") + " and " + names[names.length - 1]);
+  const WORD = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+  const n = v => v.toLocaleString("en-US");
+  const { csv, manifest, provenance } = await PL.load("csv", "manifest", "provenance");
+  // 1. the institutions
+  const unavailable = csv.filter(d => d.values_available !== "yes");
+  set("institutions", csv.length);
+  set("us", csv.filter(d => d.country === "US").length);
+  set("ca", csv.filter(d => d.country !== "US").length);
+  set("public", csv.filter(d => d.control === "public").length);
+  set("private", csv.filter(d => d.control === "private").length);
+  set("available", csv.length - unavailable.length);
+  set("unavailableWord", WORD[unavailable.length] || unavailable.length);
+  set("unavailableNames", list(unavailable.map(PL.fullName)));
+  // 2. what the values measure
+  set("components", n(d3.sum(csv, d => d.n_components)));
+  set("popException", list(csv.filter(d => d.population_exception).map(PL.fullName)));
+  // 3. the web archive, from the provenance index
+  set("documents", n(provenance.length));
+  set("captured", n(provenance.filter(d => d.wayback_url).length));
+  // 4. limitations
+  set("gapInstitutions", csv.filter(d => (d.source_gaps || "").trim()).length);
+  set("uncertainComponents", n(d3.sum(csv, d => d.n_version_uncertain || 0)));
+  set("uncertainInstitutions", csv.filter(d => d.n_version_uncertain > 0).length);
+  // 5. columns shared with the 2018 data, from the two files' headers
+  const cols = csv.columns;
+  d3.csv(PL.BASE + "data/2018/v2.1/parental_leave_2018_v2.1.csv").then(r18 => {
+    const c18 = r18.columns, code = cs => list(cs.map(c => `<code>${c}</code>`));
+    set("columns", cols.length);
+    set("sharedColumns", cols.filter(c => c18.includes(c)).length);
+    document.querySelector('[data-n="onlyHere"]').innerHTML = code(cols.filter(c => !c18.includes(c)));
+    document.querySelector('[data-n="only2018"]').innerHTML = code(c18.filter(c => !cols.includes(c)));
+  }).catch(() => {});
+  // the total size of the release's data files, from the release's own file list (files.json)
+  const bytes = s => { const m = /([\d.]+)\s*(KB|MB|GB|B)\b/.exec(s.split(", ").pop()); return m ? +m[1] * { B: 1, KB: 1e3, MB: 1e6, GB: 1e9 }[m[2]] : 0; };
+  const mb = v => `${(v / 1e6).toFixed(1)} MB`;
+  const records = manifest.files.find(f => f.path === "records/");
+  set("totalSize", mb(d3.sum(manifest.files, f => bytes(f.size))));
+  set("recordsSize", records ? mb(bytes(records.size)) : "–");
+  setTimeout(PL.settleAnchor, 0);
+})();
+</script>
+</body>
+</html>

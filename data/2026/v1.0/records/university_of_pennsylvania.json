@@ -1,0 +1,2517 @@
+{
+ "institution": "University of Pennsylvania",
+ "slug": "university_of_pennsylvania",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "term_weeks": 14,
+  "kind": "semester",
+  "note": "(approximately 14 weeks) without teaching duties. In addition,"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_faculty_handbook_IIE_terms_conditions",
+   "url": "https://catalog.upenn.edu/faculty-handbook/ii/ii-e/ii-e.pdf",
+   "title": "Handbook for Faculty and Academic Administrators, II.E. Terms and Conditions of Faculty Appointments (2026-27 Catalog)",
+   "version_or_effective_date": "2026-27 Catalog, generated 08/07/26; II.E.4 revised Almanac May 27, 2025; II.E.3 revised Almanac May 26, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_hr_policy_635_paid_parental_leave",
+   "url": "https://www.hr.upenn.edu/policies-and-procedures/policy-manual/time-off/paid-parental-leave-policy",
+   "title": "Penn HR Policy Manual, Policy 635 Paid Parental Leave",
+   "version_or_effective_date": "Effective 09/01/2018; last reviewed 07/30/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_hr_policy_613_sick_leave_std_faculty",
+   "url": "https://www.hr.upenn.edu/policies-and-procedures/policy-manual/time-off/sick-leave-and-std-for-faculty-and-employees-in-job-profiles-level-9-and-above",
+   "title": "Penn HR Policy Manual, Policy 613 Sick Leave and Short-Term Disability (STD) for Faculty and Employees in Job Profiles Level 9 or Above",
+   "version_or_effective_date": "Effective 10/24/2016; last reviewed 03/28/2025; revised 07/30/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr_policy_631_fmla",
+   "url": "https://www.hr.upenn.edu/policies-and-procedures/policy-manual/time-off/family-and-medical-leave-(fmla)",
+   "title": "Penn HR Policy Manual, Policy 631 Family and Medical Leave (FMLA)",
+   "version_or_effective_date": "Effective 07/01/2016; revised 07/01/2019; last reviewed 9/15/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_hr_policy_616_leave_without_pay",
+   "url": "https://www.hr.upenn.edu/policies-and-procedures/policy-manual/time-off/leave-of-absence-without-pay",
+   "title": "Leave of Absence Without Pay - Policy 616 (Penn HR Policy Manual)",
+   "version_or_effective_date": "Revised Date: 05/13/2024",
+   "retrieved": "2026-11-26"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_pennsylvania_c1",
+   "institution_label": "Paid Parental Leave",
+   "description": "Up to four consecutive weeks of paid parental leave at 100% of academic base salary for full-time faculty who are caregivers of a child newly arrived through birth, surrogacy or adoption; taken in one continuous period within 12 months of the birth or arrival.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.4.A: 'full time Penn faculty and staff who meet applicable service requirements'; Policy 635.1: 'a full-time faculty or full-time staff member employed by the University'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "surrogacy"
+   ],
+   "eligible_parent_wording": "Have given birth to a child; Be the spouse of a woman who has given birth to a child; Be the biological parent, or spouse of the biological parent, of the child; Have adopted a child who is 17 years old or younger; of children newly arrived in their homes through birth, surrogacy, or",
+   "caregiver_condition": "other",
+   "caregiver_condition_wording": "staff who meet applicable service requirements and are caregivers",
+   "service_requirement": "12 months of employment and 1,250 hours in the 12 consecutive months before the leave",
+   "dual_employee_rule": "each may take: both parents employed by the University are each eligible",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The handbook makes eligible faculty 'eligible for' the leave and the HR policy says the University 'will provide' it; the approval covers the schedule ('Approved paid parental leave may be taken at any time during the 12-month period'), not whether the leave is given (V2).",
+   "duration": {
+    "value": 4,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to four consecutive weeks' (handbook); 'up to a maximum of four (4) weeks (20 work days) ... per birth or adoption'. In no case more than four weeks in a rolling 12-month period, whatever the number of births or adoptions; a multiple birth does not increase it. Taken in one continuous period, not intermittently.",
+   "pay_fraction": "100% of a staff member’s regular base pay; for faculty, academic base salary only",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "'While on paid parental leave, the faculty member should perform no work for the University.'",
+   "time_window": "within 12 months of the birth or arrival of the child; completed before the child's first birthday or first anniversary of the adoption",
+   "notice": "written notice of preferred leave schedule to department chair and/or dean at an early date; request through Workday",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_pennsylvania_c4",
+     "roles": [
+      "birth"
+     ],
+     "note": "Policy 635.3: the birth parent receives short-term disability payments first, then paid parental leave."
+    },
+    {
+     "relation": "within",
+     "component_id": "university_of_pennsylvania_c2",
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "Handbook II.E.4.B: the first semester of teaching relief normally coincides with the semester in which the Paid Parental Leave is taken, and faculty are expected to take the leave during the semester of teaching relief (R3b)."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R5",
+    "R6",
+    "R15",
+    "R3b",
+    "S1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "full time Penn faculty and",
+     "Be a full-time faculty or full-time staff member employed by the University"
+    ],
+    "eligible_parent": [
+     "Have given birth to a child",
+     "Be the spouse of a woman who has given birth to a child",
+     "Be the biological parent, or spouse of the biological parent, of the child",
+     "Have adopted a child who is 17 years old or younger",
+     "of children newly arrived in their homes through birth, surrogacy, or"
+    ],
+    "caregiver_condition": [
+     "staff who meet applicable service requirements and are caregivers"
+    ],
+    "entitlement": [
+     "adoption are eligible for up to four consecutive weeks of paid parental",
+     "The University of Pennsylvania will provide up to a maximum of four (4) weeks of paid parental leave to eligible employees following the birth of an employee’s child or the placement of a child with an employee in connection with adoption.",
+     "Approved paid parental leave may be taken at any time during the 12-month period immediately following the birth or adoption of a child."
+    ],
+    "duration": [
+     "adoption are eligible for up to four consecutive weeks of paid parental",
+     "Eligible employees will receive up to a maximum of four (4) weeks (20 work days) of paid parental leave per birth or adoption of a child.",
+     "in no case will an employee receive more than four (4) weeks of paid parental leave in a rolling"
+    ],
+    "pay_fraction": [
+     "Each week of paid parental leave is compensated at 100% of a staff member’s regular base pay.",
+     "this means academic base salary only."
+    ],
+    "relief": [
+     "faculty member should perform no work for the University. Eligible"
+    ],
+    "service_requirement": [
+     "Have been employed with the University for at least 12 months (the 12 months do not need to be consecutive) and have worked at least 1,250 hours during the 12 consecutive months immediately preceding the date the leave would begin;"
+    ],
+    "dual_employee_rule": [
+     "If both parents are employees of the University at the time of the birth or adoption of the child, both parents are eligible for the paid parental leave.",
+     "parent is entitled to paid parental leave or teaching relief as otherwise"
+    ],
+    "time_window": [
+     "months of the birth or arrival of the child.",
+     "Approved paid parental leave may be taken at any time during the 12-month period immediately following the birth or adoption of a child."
+    ],
+    "sequence": [
+     "For an employee who has given birth to a child, the employee will receive short-term disability payments first, followed by paid parental leave.",
+     "she should complete the short-term disability",
+     "teaching relief, eligible faculty are expected to take",
+     "in which the child is born or arrives in the home and the"
+    ],
+    "runs_concurrently_with": [
+     "This policy will run concurrently with leave under the Family and Medical Leave Act (FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions",
+    "2026_02_hr_policy_635_paid_parental_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "The University of Pennsylvania will provide up to a maximum of four (4) weeks of paid parental leave to eligible employees following the birth of an employee’s child or the placement of a child with an employee in connection with adoption."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Each week of paid parental leave is compensated at 100% of a staff member’s regular base pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "leave for purposes of bonding. While on paid parental leave, the"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Be a full-time faculty or full-time staff member employed by the University"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, surrogacy",
+     "quote": "of children newly arrived in their homes through birth, surrogacy, or"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "other",
+     "quote": "staff who meet applicable service requirements and are caregivers"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Approved paid parental leave may be taken at any time during the 12-month period immediately following the birth or adoption of a child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "4 weeks, up_to",
+     "quote": "Eligible employees will receive up to a maximum of four (4) weeks (20 work days) of paid parental leave per birth or adoption of a child."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of academic base salary",
+     "quote": "Each week of paid parental leave is compensated at 100% of a staff member’s regular base pay."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved: no work is to be performed during the leave",
+     "quote": "faculty member should perform no work for the University. Eligible"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours, within two years of service",
+     "quote": "Have been employed with the University for at least 12 months (the 12 months do not need to be consecutive) and have worked at least 1,250 hours during the 12 consecutive months immediately preceding the date the leave would begin;"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the pregnancy short-term disability period for the birth parent",
+     "quote": "For an employee who has given birth to a child, the employee will receive short-term disability payments first, followed by paid parental leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the semester of teaching relief for the non-birth parent",
+     "quote": "teaching relief, eligible faculty are expected to take"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c2",
+   "institution_label": "Parental Teaching Relief",
+   "description": "A member of the Standing or Practice Faculty who teaches semester-length courses and is the caregiver of a child newly arrived through birth, surrogacy or adoption is entitled to one academic semester without teaching duties, without reduction in pay, within 12 months of the arrival.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.4.B.a: 'Standing Faculty and Practice Faculty' who are responsible for teaching semester-length courses.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "surrogacy"
+   ],
+   "eligible_parent_wording": "newly arrived in their home through birth, surrogacy, or adoption,",
+   "caregiver_condition": "other",
+   "caregiver_condition_wording": "semester-length courses and who is the caregiver of a child",
+   "dual_employee_rule": "each may take: when both parents are faculty members each parent is entitled",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "'an academic semester (approximately 14 weeks) without teaching duties'.",
+   "pay_fraction": "without reduction in pay",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Teaching relief is defined as relief from responsibilities related to course instruction; other duties are not named and continue (R4b).",
+   "time_window": "approved and taken within 12 months of the birth or arrival of the child; normally the semester in which the child arrives, or the following fall after a summer arrival",
+   "notice": "written notice of preferred teaching schedule to department chair and/or dean at an early date",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_pennsylvania_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "For the birth parent the additional semester corresponds to the semester of the birth; the caregiver semester is the second semester without teaching, within 12 months of the birth (R3f)."
+    }
+   ],
+   "rule_applied": [
+    "R4",
+    "R4b",
+    "R3",
+    "R3f",
+    "R5",
+    "R6",
+    "R8",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a. Standing Faculty and Practice Faculty: A member of the Standing"
+    ],
+    "eligible_parent": [
+     "newly arrived in their home through birth, surrogacy, or adoption,"
+    ],
+    "caregiver_condition": [
+     "semester-length courses and who is the caregiver of a child"
+    ],
+    "entitlement": [
+     "is entitled, without reduction in pay, to an academic semester"
+    ],
+    "duration": [
+     "is entitled, without reduction in pay, to an academic semester",
+     "(approximately 14 weeks) without teaching duties. In addition,"
+    ],
+    "pay_fraction": [
+     "is entitled, without reduction in pay, to an academic semester"
+    ],
+    "relief": [
+     "Teaching relief is deﬁned as relief from responsibilities",
+     "related to course instruction. During the semester of"
+    ],
+    "time_window": [
+     "approved and taken within 12 months of the baby’s birth",
+     "teaching relief will normally coincide with the semester"
+    ],
+    "sequence": [
+     "is entitled to an additional semester without teaching duties",
+     "corresponding to the semester in which the birth occurs.",
+     "approved and taken within 12 months of the baby’s birth"
+    ],
+    "dual_employee_rule": [
+     "parent is entitled to paid parental leave or teaching relief as otherwise"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4",
+     "answer": "modified_duties",
+     "quote": "(approximately 14 weeks) without teaching duties. In addition,"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "is entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "newly arrived in their home through birth, surrogacy, or adoption,"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a. Standing Faculty and Practice Faculty: A member of the Standing"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, surrogacy",
+     "quote": "newly arrived in their home through birth, surrogacy, or adoption,"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "other",
+     "quote": "semester-length courses and who is the caregiver of a child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "is entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "duration",
+     "rule": "R8",
+     "answer": "1 semester; the text states approximately 14 weeks",
+     "quote": "(approximately 14 weeks) without teaching duties. In addition,"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "without reduction in pay (full pay)",
+     "quote": "is entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; research, service, advising and clinical duties not named, continue",
+     "quote": "related to course instruction. During the semester of"
+    },
+    {
+     "field": "sequence",
+     "rule": "R3f",
+     "answer": "consecutive_after the birth-semester relief for the birth parent",
+     "quote": "corresponding to the semester in which the birth occurs."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c3",
+   "institution_label": "",
+   "description": "A member of the Standing or Practice Faculty who gives birth is entitled to an additional semester without teaching duties, corresponding to the semester in which the birth occurs, without reduction in pay.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.4.B.a: 'a member of the Standing or Practice Faculty who gives birth'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "who gives birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "One additional semester without teaching duties, the semester in which the birth occurs; the handbook gives an academic semester as approximately 14 weeks.",
+   "pay_fraction": "without reduction in pay",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "'an additional semester without teaching duties'; teaching relief is relief from responsibilities related to course instruction; other duties continue (R4b). The pay level is read from the same paragraph's 'without reduction in pay'.",
+   "time_window": "the semester in which the birth occurs",
+   "rule_applied": [
+    "R4",
+    "R4b",
+    "R3",
+    "R3f",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a member of the Standing or Practice Faculty who gives birth"
+    ],
+    "eligible_parent": [
+     "a member of the Standing or Practice Faculty who gives birth"
+    ],
+    "entitlement": [
+     "is entitled to an additional semester without teaching duties"
+    ],
+    "duration": [
+     "is entitled to an additional semester without teaching duties",
+     "corresponding to the semester in which the birth occurs."
+    ],
+    "pay_fraction": [
+     "is entitled, without reduction in pay, to an academic semester"
+    ],
+    "relief": [
+     "is entitled to an additional semester without teaching duties",
+     "related to course instruction. During the semester of"
+    ],
+    "time_window": [
+     "corresponding to the semester in which the birth occurs."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4",
+     "answer": "modified_duties",
+     "quote": "is entitled to an additional semester without teaching duties"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "is entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "a member of the Standing or Practice Faculty who gives birth"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a member of the Standing or Practice Faculty who gives birth"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "a member of the Standing or Practice Faculty who gives birth"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "is entitled to an additional semester without teaching duties"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, exact",
+     "quote": "is entitled to an additional semester without teaching duties"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "without reduction in pay, stated in the same paragraph (B.a)",
+     "quote": "is entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; other duties continue",
+     "quote": "is entitled to an additional semester without teaching duties"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c4",
+   "institution_label": "Short-Term Disability (STD)",
+   "description": "Under the faculty sick leave and short-term disability policy, medical leave resulting from pregnancy entitles the employee to benefits for up to eight weeks, or as long as medically necessary as certified, at 100% of academic-year base pay, after the employer-granted sick reserve is used.",
+   "mechanism": "employer_childbirth_benefit",
+   "payer": "employer",
+   "mechanism_note": "V1: a childbirth-specific period ('Medical leave resulting from pregnancy'), a length ('up to eight (8) weeks') and a pay level (100% of base pay) are all stated. The sick reserve drawn first is itself granted up front by the University and renewed each July 1, and the STD benefits are paid by the University, so the employer guarantees pay for the whole period (R1c).",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 613 eligibility: 'Full-time faculty'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Medical leave resulting from pregnancy",
+   "caregiver_condition": "none",
+   "service_requirement": "coverage from the first of the month following hire",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician'. The period begins on the first day of absence and includes the sick reserve used first; a longer certified period falls under the plan's 26-week combined limit (component c5).",
+   "pay_fraction": "100% of base pay (academic year base pay for faculty)",
+   "pay_fraction_pct": 100,
+   "must_exhaust_first": [
+    "sick"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "the disabling health condition must be certified by a physician and approved by the FMLA Administrator",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_pennsylvania_c5",
+     "note": "The pregnancy period is the childbirth period of the sick leave and short-term disability plan."
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "R1c",
+    "R1",
+    "R13",
+    "R9",
+    "U6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician.",
+     "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    ],
+    "faculty_group": [
+     "Full-time faculty, and"
+    ],
+    "eligible_parent": [
+     "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    ],
+    "entitlement": [
+     "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    ],
+    "duration": [
+     "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    ],
+    "pay_fraction": [
+     "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    ],
+    "payer": [
+     "Benefits under this policy are paid by the University."
+    ],
+    "must_exhaust_first": [
+     "STD benefits are payable after an eligible employee has exhausted all of his/her available sick leave."
+    ],
+    "medical_certification": [
+     "the employee’s disabling health condition must be certified by a physician and approved by the FMLA Administrator."
+    ],
+    "service_requirement": [
+     "Eligibility for benefits under this policy begins as of the 1st of the month following date of hire."
+    ],
+    "sequence": [
+     "Combined sick and STD benefits paid under this policy are limited to 132 consecutive work days (equivalent to 26 weeks) in a rolling 12 month period, measured from the employee's disability date."
+    ],
+    "runs_concurrently_with": [
+     "Any leave taken on account of Disability will run concurrently with leave periods permitted under Policy 631 (Family and Medical Leave), subject to the terms of such Policy."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_policy_613_sick_leave_std_faculty",
+    "2026_02_hr_policy_635_paid_parental_leave"
+   ],
+   "flags": [
+    "ambiguous: duration: the pregnancy period may run longer than eight weeks where medically necessary as certified, within the plan's 26-week combined limit; no longer childbirth length is stated",
+    "cross_reference_not_saved: Short-Term Disability - Policy 404"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "payer",
+     "rule": "R1c",
+     "answer": "employer",
+     "quote": "Benefits under this policy are paid by the University."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty, and"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks, up_to",
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of academic-year base pay",
+     "quote": "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved: a medical leave with no relief stated",
+     "quote": "Medical leave resulting from pregnancy shall entitle employees to STD benefits for up to eight (8) weeks, or the length of time determined to be medically necessary as certified by the employee's physician."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "coverage from the first of the month after hire",
+     "quote": "Eligibility for benefits under this policy begins as of the 1st of the month following date of hire."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the sick leave and short-term disability plan",
+     "quote": "Combined sick and STD benefits paid under this policy are limited to 132 consecutive work days (equivalent to 26 weeks) in a rolling 12 month period, measured from the employee's disability date."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c5",
+   "institution_label": "Sick Leave and Short-Term Disability (STD) for Faculty",
+   "description": "Salary continuation for the employee's own illness or disability: an up-front sick reserve of 176 hours renewed each July 1, then short-term disability at 100% of academic-year base pay, the two together limited to 132 consecutive work days (26 weeks) in a rolling 12-month period.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "mechanism_note": "A fixed sick allotment granted up front and restored each July 1 (R1, employer plan), followed by University-paid STD; childbirth is one disability among others apart from the stated pregnancy period coded in c4 (V1, V6).",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 613 eligibility: 'Full-time faculty'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "c) pregnancy",
+   "caregiver_condition": "none",
+   "service_requirement": "coverage from the first of the month following hire",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Combined sick and STD benefits limited to 132 consecutive work days (equivalent to 26 weeks) in a rolling 12-month period from the disability date; the sick reserve is 176 hours (22 working days) per benefit year.",
+   "pay_fraction": "100% of base pay (academic year base pay for faculty)",
+   "pay_fraction_pct": 100,
+   "medical_certification": true,
+   "medical_certification_note": "the disabling health condition must be certified by a physician and approved by the FMLA Administrator",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "rule_applied": [
+    "R1",
+    "V1",
+    "V6",
+    "U5",
+    "U6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Faculty and staff covered by this policy receive an up-front initial reserve of 176 hours at the time of hire.",
+     "Sick balances will be renewed every July 1.",
+     "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    ],
+    "faculty_group": [
+     "Full-time faculty, and"
+    ],
+    "eligible_parent": [
+     "impairment, or physical or mental condition involving: a) inpatient care in a hospital, hospice or residential medical care facility, b) appropriate and continuing treatment by a physician, or c) pregnancy."
+    ],
+    "entitlement": [
+     "Eligible employees who must be absent because of illness or injury are entitled to salary continuation for any days of illness or injury up to a cumulative total equal to one (1) month of sick leave in each benefit year.",
+     "STD benefits are payable after an eligible employee has exhausted all of his/her available sick leave."
+    ],
+    "duration": [
+     "Combined sick and STD benefits paid under this policy are limited to 132 consecutive work days (equivalent to 26 weeks) in a rolling 12 month period, measured from the employee's disability date.",
+     "Maximum Benefit Period – 132 consecutive days (including the use of available sick time)."
+    ],
+    "pay_fraction": [
+     "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    ],
+    "payer": [
+     "Benefits under this policy are paid by the University."
+    ],
+    "service_requirement": [
+     "Eligibility for benefits under this policy begins as of the 1st of the month following date of hire."
+    ],
+    "medical_certification": [
+     "the employee’s disabling health condition must be certified by a physician and approved by the FMLA Administrator."
+    ],
+    "runs_concurrently_with": [
+     "Any leave taken on account of Disability will run concurrently with leave periods permitted under Policy 631 (Family and Medical Leave), subject to the terms of such Policy."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_policy_613_sick_leave_std_faculty",
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: Short-Term Disability - Policy 404"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Sick balances will be renewed every July 1."
+    },
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "impairment, or physical or mental condition involving: a) inpatient care in a hospital, hospice or residential medical care facility, b) appropriate and continuing treatment by a physician, or c) pregnancy."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Benefits under this policy are paid by the University."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible employees who must be absent because of illness or injury are entitled to salary continuation for any days of illness or injury up to a cumulative total equal to one (1) month of sick leave in each benefit year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty, and"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: the employee's own illness or disability",
+     "quote": "impairment, or physical or mental condition involving: a) inpatient care in a hospital, hospice or residential medical care facility, b) appropriate and continuing treatment by a physician, or c) pregnancy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible employees who must be absent because of illness or injury are entitled to salary continuation for any days of illness or injury up to a cumulative total equal to one (1) month of sick leave in each benefit year."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "26 weeks up_to, the plan's short-term entitlement",
+     "quote": "Combined sick and STD benefits paid under this policy are limited to 132 consecutive work days (equivalent to 26 weeks) in a rolling 12 month period, measured from the employee's disability date."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of academic-year base pay",
+     "quote": "The STD benefit is equivalent to 100% of base pay (meaning academic year base pay for faculty members)."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "coverage from the first of the month after hire",
+     "quote": "Eligibility for benefits under this policy begins as of the 1st of the month following date of hire."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c6",
+   "institution_label": "Family and Medical Leave (FMLA)",
+   "description": "Up to 12 workweeks of unpaid, job-protected leave under the federal Family and Medical Leave Act for the birth and care of a child or placement of a child for adoption or foster care, for employees with 12 months of employment and 1,250 hours; runs concurrently with paid parental leave, sick leave and short-term disability.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 631: 'Applicability: All Faculty & Staff'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth and care of the employee's child; Placement with the employee of a child for adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "dual_employee_rule": "each may take: spouses both employed by the University are each entitled to twelve weeks",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Policy 631: 'up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period'; statute: 'a total of 12 workweeks of leave during any 12-month period'. Paid sick leave, paid parental leave and STD run concurrently and count toward the 12 weeks.",
+   "pay_fraction": "unpaid",
+   "time_window": "must conclude within 12 months of the birth or placement",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "medical_certification": false,
+   "medical_certification_note": "certification is required for leave based on a serious health condition, not for birth or placement leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_pennsylvania_c4",
+     "note": "STD and FMLA run concurrently (Policy 613.6); for the birth parent FMLA starts with the pregnancy disability period (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_pennsylvania_c1",
+     "note": "Paid parental leave runs concurrently with FMLA (Policy 635; 631.8); unpaid remainder of the 12 weeks follows (S1)."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U7",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Applicability: All Faculty & Staff"
+    ],
+    "eligible_parent": [
+     "The birth and care of the employee's child",
+     "Placement with the employee of a child for adoption or foster care"
+    ],
+    "entitlement": [
+     "The University will grant FMLA leave to eligible employees for the following reasons:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "Eligible employees may be entitled to up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "To be eligible for FMLA benefits, an employee must have been employed by the University for at least twelve (12) months and have worked for at least 1,250 hours during the 12-month period immediately preceding the start of the leave.",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "dual_employee_rule": [
+     "Where both spouses are employed by the University, they are each entitled to twelve (12) weeks of FMLA leave for the birth and care of their newborn child"
+    ],
+    "time_window": [
+     "Leave for the birth and care, or placement and care of a child must conclude within twelve (12) months of the birth or placement of the child."
+    ],
+    "sequence": [
+     "However, if the employee takes leave under the University’s Sick Leave, Paid Parental Leave, Paid Time Off and/or Short-Term Disability programs in these circumstances, the twelve (12) weeks of unpaid FMLA will run concurrently with any",
+     "Any leave taken on account of Disability will run concurrently with leave periods permitted under Policy 631 (Family and Medical Leave), subject to the terms of such Policy.",
+     "This policy will run concurrently with leave under the Family and Medical Leave Act (FMLA)."
+    ],
+    "pay_fraction": [
+     "Eligible employees may be entitled to up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period"
+    ]
+   },
+   "doc_ids": [
+    "2026_04_hr_policy_631_fmla",
+    "2026_02_hr_policy_635_paid_parental_leave",
+    "2026_03_hr_policy_613_sick_leave_std_faculty",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Eligible employees may be entitled to up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Eligible employees may be entitled to up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University will grant FMLA leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Applicability: All Faculty & Staff"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Placement with the employee of a child for adoption or foster care"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The University will grant FMLA leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks up_to (policy 'up to twelve (12) weeks'; statute 12 workweeks)",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "unpaid",
+     "quote": "Eligible employees may be entitled to up to twelve (12) weeks of unpaid FMLA leave during any rolling 12-month period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours, within two years of service",
+     "quote": "To be eligible for FMLA benefits, an employee must have been employed by the University for at least twelve (12) months and have worked for at least 1,250 hours during the 12-month period immediately preceding the start of the leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the pregnancy STD period and the paid parental leave",
+     "quote": "However, if the employee takes leave under the University’s Sick Leave, Paid Parental Leave, Paid Time Off and/or Short-Term Disability programs in these circumstances, the twelve (12) weeks of unpaid FMLA will run concurrently with any"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c7",
+   "institution_label": "New Child in Home",
+   "description": "A non-tenured member of the Standing Faculty into whose household a child is born, adopted or placed for foster care, and who is the primary or co-equal parental caregiver, is eligible for a one-year extension of the tenure probationary period; the University approves unless specific and compelling factors require denial.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.3.A: 'A non-tenured member of the Standing Faculty'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "1. New Child in Home. A child is born, adopted, or placed for foster",
+   "caregiver_condition": "equal_or_more_than_partner",
+   "caregiver_condition_wording": "member is the primary or co-equal parental caregiver;",
+   "dual_employee_rule": "each may take: if both spouses or partners are co-equal caregivers, both may obtain extensions",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'shall be eligible for an extension'; 'the University will approve the application unless specific and compelling factors require its denial' (V2b).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "Each extension is one year. Up to three extensions for any combination of the grounds may be approved; for tenure-track Standing Faculty the total probationary period cannot exceed ten years.",
+   "use_limit": [
+    {
+     "times": 3,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "'Up to three extensions for any combination of grounds included in above paragraph A (1) – (5) may be approved.'",
+   "time_window": "request within one year of the birth or arrival; events within a year before hire are eligible if timely requested",
+   "notice": "Notification of Extension form transmitted through the chair or dean to the Provost's office within one year of the start of the conditions",
+   "rule_applied": [
+    "V2",
+    "V2b",
+    "U9",
+    "R5",
+    "R6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A. A non-tenured member of the Standing Faculty shall be eligible"
+    ],
+    "eligible_parent": [
+     "1. New Child in Home. A child is born, adopted, or placed for foster"
+    ],
+    "caregiver_condition": [
+     "member is the primary or co-equal parental caregiver;"
+    ],
+    "entitlement": [
+     "A. A non-tenured member of the Standing Faculty shall be eligible",
+     "for an extension of the tenure probationary period, and a Standing",
+     "extension of the probationary period, the University will approve the",
+     "application unless speciﬁc and compelling factors require its denial."
+    ],
+    "duration": [
+     "B. The length of each extension shall be one year."
+    ],
+    "use_limit": [
+     "B. The length of each extension shall be one year. Up to three extensions"
+    ],
+    "dual_employee_rule": [
+     "G. If both spouses or partners are co-equal caregivers, then both may"
+    ],
+    "time_window": [
+     "year of the birth/arrival of the child."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "conditional_refusal: specific and compelling factors require its denial",
+    "ambiguous: restriction: total probationary period for tenure-track Standing Faculty cannot exceed ten years"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "for an extension of the tenure probationary period, and a Standing"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "for an extension of the tenure probationary period, and a Standing"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "1. New Child in Home. A child is born, adopted, or placed for foster"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A. A non-tenured member of the Standing Faculty shall be eligible"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "1. New Child in Home. A child is born, adopted, or placed for foster"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "equal_or_more_than_partner",
+     "quote": "member is the primary or co-equal parental caregiver;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "application unless speciﬁc and compelling factors require its denial."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "B. The length of each extension shall be one year."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "three extensions for any combination of grounds",
+     "quote": "B. The length of each extension shall be one year. Up to three extensions"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c8",
+   "institution_label": "",
+   "description": "A one-year extension of the tenure probationary period where a serious health condition, persisting for a substantial portion of the period, makes the faculty member unable to perform the position's functions, or requires the member to act as primary or co-equal caregiver for a parent, child, spouse or domestic partner.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.3.A: 'A non-tenured member of the Standing Faculty'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "the primary or co-equal caregiver for a parent, child, spouse, or",
+   "caregiver_condition": "other",
+   "caregiver_condition_wording": "the primary or co-equal caregiver for a parent, child, spouse, or",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'shall be eligible for an extension'; approved unless specific and compelling factors require denial (V2b).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "Each extension is one year; up to three extensions for any combination of grounds; total probationary period for tenure-track Standing Faculty cannot exceed ten years.",
+   "use_limit": [
+    {
+     "times": 3,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "'Up to three extensions for any combination of grounds included in above paragraph A (1) – (5) may be approved.'",
+   "time_window": "request within one year of the start of the condition",
+   "rule_applied": [
+    "U5",
+    "V2b",
+    "U9",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A. A non-tenured member of the Standing Faculty shall be eligible"
+    ],
+    "eligible_parent": [
+     "the primary or co-equal caregiver for a parent, child, spouse, or",
+     "3. Serious Health Condition. By reason of a serious health condition",
+     "which the extension is sought, the faculty member is unable to"
+    ],
+    "caregiver_condition": [
+     "the primary or co-equal caregiver for a parent, child, spouse, or"
+    ],
+    "entitlement": [
+     "A. A non-tenured member of the Standing Faculty shall be eligible",
+     "application unless speciﬁc and compelling factors require its denial."
+    ],
+    "duration": [
+     "B. The length of each extension shall be one year."
+    ],
+    "use_limit": [
+     "B. The length of each extension shall be one year. Up to three extensions"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "conditional_refusal: specific and compelling factors require its denial",
+    "ambiguous: restriction: total probationary period for tenure-track Standing Faculty cannot exceed ten years"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "for an extension of the tenure probationary period, and a Standing"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "for an extension of the tenure probationary period, and a Standing"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "3. Serious Health Condition. By reason of a serious health condition"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A. A non-tenured member of the Standing Faculty shall be eligible"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition) and non_birth_parent (care of a family member)",
+     "quote": "the primary or co-equal caregiver for a parent, child, spouse, or"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "other",
+     "quote": "the primary or co-equal caregiver for a parent, child, spouse, or"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "application unless speciﬁc and compelling factors require its denial."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "B. The length of each extension shall be one year."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "three extensions for any combination of grounds",
+     "quote": "B. The length of each extension shall be one year. Up to three extensions"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c9",
+   "institution_label": "Reduction in Duties",
+   "description": "Members of the Standing Faculty may request a reduction of up to fifty percent of duties, in whole years for renewable one-year terms up to six years, for good and sufficient reason such as illness, family care or care of dependent children, with a proportional reduction in salary.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "mechanism_note": "Pay falls in proportion to the reduction in duties (R3).",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.2: 'Members of the Standing Faculty, the Research Faculty and Academic Clinicians'.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "care of dependent children",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may request'; 'will generally be granted for good and sufficient reason' (V2d); Provost approval required before the reduction starts.",
+   "duration": {
+    "value": 6,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Granted for whole years, for renewable terms of one year, for a period not to exceed six years; reduction not to exceed fifty percent of full duties.",
+   "pay_fraction": "proportional reduction in salary",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "partially_relieved",
+    "research": "partially_relieved",
+    "advising_supervision": "partially_relieved",
+    "clinical": "partially_relieved"
+   },
+   "relief_note": "A percentage of full duties, not to exceed fifty percent.",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Members of the Standing Faculty, the Research Faculty and Academic"
+    ],
+    "eligible_parent": [
+     "ill family member, care of dependent children, or elder care. A reduction"
+    ],
+    "entitlement": [
+     "Clinicians may request a reduction in duties for a period not to exceed",
+     "in their initial request. A reduction in duties will generally be granted for"
+    ],
+    "duration": [
+     "Clinicians may request a reduction in duties for a period not to exceed",
+     "six years. Such a reduction is granted only for whole years and requires"
+    ],
+    "pay_fraction": [
+     "Reduction in duties is always accompanied by a proportional reduction"
+    ],
+    "relief": [
+     "in duties is for a percentage of full duties not to exceed ﬁfty percent."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: will generally be granted for good and sufficient reason"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Reduction in duties is always accompanied by a proportional reduction"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Reduction in duties is always accompanied by a proportional reduction"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "good and sufﬁcient reason such as serious illness or injury, care of an"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Members of the Standing Faculty, the Research Faculty and Academic"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "ill family member, care of dependent children, or elder care. A reduction"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "in their initial request. A reduction in duties will generally be granted for"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 years, up_to",
+     "quote": "Clinicians may request a reduction in duties for a period not to exceed"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "salary reduced in proportion to duties",
+     "quote": "Reduction in duties is always accompanied by a proportional reduction"
+    },
+    {
+     "field": "relief",
+     "rule": "R3",
+     "answer": "all duties partially relieved, up to fifty percent",
+     "quote": "in duties is for a percentage of full duties not to exceed ﬁfty percent."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c10",
+   "institution_label": "",
+   "description": "For untenured tenure-track Standing Faculty, a reduction in duties extends the probationary period: fifty percent for two years, or smaller reductions summing to one, gives a one-year extension.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.2: 'untenured members of the Standing Faculty on the tenure track'.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "care of dependent children",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'the probationary period shall be extended' once the reduction taken equals one; the reduction itself is generally granted on request (c9).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "A fifty percent reduction for two years, or reductions whose proportion times years equals or exceeds one, extends the probationary period by one year; the extension does not take effect until the reduction taken equals one.",
+   "rule_applied": [
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For untenured members of the Standing Faculty on the tenure track,"
+    ],
+    "eligible_parent": [
+     "ill family member, care of dependent children, or elder care. A reduction"
+    ],
+    "entitlement": [
+     "shall be extended, subject to Policy on Extension of the Probationary"
+    ],
+    "duration": [
+     "1. A reduction of duties of ﬁfty percent for two years results in the",
+     "extension of the probationary period by one year; or"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "shall be extended, subject to Policy on Extension of the Probationary"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "shall be extended, subject to Policy on Extension of the Probationary"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "good and sufﬁcient reason such as serious illness or injury, care of an"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For untenured members of the Standing Faculty on the tenure track,"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "ill family member, care of dependent children, or elder care. A reduction"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "shall be extended, subject to Policy on Extension of the Probationary"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "extension of the probationary period by one year; or"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c11",
+   "institution_label": "Other Leaves",
+   "description": "Leaves of absence for purposes other than scholarly study or employment elsewhere, which the University will endeavor to grant as generously as possible when compatible with the interests of the faculty member, students and University; pay is not stated. Policy 613's route to a leave of absence without pay under Policy 616, for an employee absent beyond the STD maximum, is coded as c17.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "mechanism_note": "No pay is stated for these leaves; coded as leave without stated pay.",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.2 'Other Leaves': 'faculty members'.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The University 'will endeavor to be as generous as possible in granting these requests' when compatible with the best interests of all concerned: the approval decides whether there is a leave (V2).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The University recognizes that occasions may arise when faculty"
+    ],
+    "eligible_parent": [
+     "members may wish, or be forced, to request leaves of absence for",
+     "purposes other than scholarly study or employment elsewhere. It will"
+    ],
+    "entitlement": [
+     "endeavor to be as generous as possible in granting these requests when"
+    ],
+    "cross_reference": [
+     "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay)"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions",
+    "2026_03_hr_policy_613_sick_leave_std_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "members may wish, or be forced, to request leaves of absence for"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "members may wish, or be forced, to request leaves of absence for"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "purposes other than scholarly study or employment elsewhere. It will"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The University recognizes that occasions may arise when faculty"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "members may wish, or be forced, to request leaves of absence for"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "endeavor to be as generous as possible in granting these requests when"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "members may wish, or be forced, to request leaves of absence for"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c12",
+   "institution_label": "Inactive Status",
+   "description": "Special arrangements, approved by the dean and handled within the schools, that release faculty members from academic duties for periods shorter than a single semester; purpose and pay are not stated.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Handbook II.E.2 'Inactive Status': 'faculty members'.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Such arrangements 'require the approval of the dean'; no grant language (V2).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "'released from academic duties for periods of time shorter than a single semester'.",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Special arrangements whereby faculty members are released from"
+    ],
+    "eligible_parent": [
+     "Special arrangements whereby faculty members are released from"
+    ],
+    "entitlement": [
+     "not called leaves. Such arrangements require the approval of the dean"
+    ],
+    "relief": [
+     "Special arrangements whereby faculty members are released from",
+     "academic duties for periods of time shorter than a single semester are"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: pay level not stated; full pay inferred (R3)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "modified_duties",
+     "quote": "academic duties for periods of time shorter than a single semester are"
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "academic duties for periods of time shorter than a single semester are"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Special arrangements whereby faculty members are released from"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Special arrangements whereby faculty members are released from"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Special arrangements whereby faculty members are released from"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "not called leaves. Such arrangements require the approval of the dean"
+    },
+    {
+     "field": "relief",
+     "rule": "schema",
+     "answer": "released from academic duties",
+     "quote": "academic duties for periods of time shorter than a single semester are"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c13",
+   "institution_label": "",
+   "description": "Up to five days of sick leave per calendar year may be used for a family member's illness or care, or for paternity, adoption and foster care.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "mechanism_note": "Up to five days a year of the University's sick reserve (176 hours granted up front, renewed every July 1; c5) usable for paternity, adoption and family care: a use of the employer plan (R1), not a childbirth-specific period (V1).",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 613 eligibility: 'Full-time faculty'.",
+   "eligible_parent": [
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "paternity, adoption and foster care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may be used' by the employee for the stated reasons; approval is not stated as deciding the use (V2).",
+   "duration": {
+    "value": 5,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to five days per calendar year, drawn from the sick balance.",
+   "rule_applied": [
+    "V1",
+    "R1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time faculty, and"
+    ],
+    "mechanism": [
+     "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    ],
+    "eligible_parent": [
+     "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    ],
+    "entitlement": [
+     "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    ],
+    "duration": [
+     "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_policy_613_sick_leave_std_faculty"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty, and"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "non_birth_parent, adoptive, foster",
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "5 days, up_to",
+     "quote": "Sick leave of up to five (5) days per calendar year may be used for a member of the employee's family* for the reasons outlined above or for paternity, adoption and foster care."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c14",
+   "institution_label": "Long-Term Disability",
+   "description": "An employee whose disability is expected to last longer than six months should apply for long-term disability benefits under Policy 405, which is not saved.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "insurance_plan",
+   "mechanism_note": "Long-term disability (schema §2): recorded without a duration. The funding is not stated in the saved documents; payer recorded as a disability plan.",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 613 eligibility: 'Full-time faculty'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The employee 'should also apply'; the plan's terms are in the unsaved Policy 405.",
+   "time_window": "medical leave expected to last longer than six months",
+   "rule_applied": [
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time faculty, and"
+    ],
+    "eligible_parent": [
+     "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    ],
+    "entitlement": [
+     "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405.",
+     "Long-Term Disability (Policy 405) or Workers’ Compensation benefits to which they are entitled"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_policy_613_sick_leave_std_faculty",
+    "2026_04_hr_policy_631_fmla"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: Long-Term Disability - Policy 405"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "insurance_plan",
+     "quote": "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty, and"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "If a medical leave is expected to last longer than six (6) months, and the employee continues to have a Disability, the employee should also apply for long-term disability benefits under Policy 405."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c15",
+   "institution_label": "Other Full-Time Faculty Teaching Semester-Long Courses",
+   "description": "Full-time faculty in named lecturer tracks who teach semester-long courses, are caregivers of a child newly arrived through birth, surrogacy or adoption, and have one year of continuous full-time employment are entitled to an academic semester without teaching duties, without reduction in pay.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "Other full-time faculty in eligible lecturer tracks (Senior Lecturer, Lecturer in Foreign Languages, Lecturer in Critical Writing, Lecturer in Educational Practice and others named)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "surrogacy"
+   ],
+   "eligible_parent_wording": "adoption, is employed full-time, and",
+   "caregiver_condition": "other",
+   "caregiver_condition_wording": "is the caregiver of a",
+   "service_requirement": "at least one year of continuous and contiguous full-time employment",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "pay_fraction": "without reduction in pay",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "rule_applied": [
+    "R4b",
+    "V3",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "b. Other Full-Time Faculty Teaching Semester-Long Courses: An"
+    ],
+    "eligible_parent": [
+     "adoption, is employed full-time, and"
+    ],
+    "caregiver_condition": [
+     "is the caregiver of a"
+    ],
+    "entitlement": [
+     "entitled, without reduction in pay, to an academic semester"
+    ],
+    "duration": [
+     "entitled, without reduction in pay, to an academic semester"
+    ],
+    "pay_fraction": [
+     "entitled, without reduction in pay, to an academic semester"
+    ],
+    "relief": [
+     "related to course instruction. During the semester of"
+    ],
+    "service_requirement": [
+     "continuous and contiguous full-time employment at Penn is"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4",
+     "answer": "modified_duties",
+     "quote": "entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "b. Other Full-Time Faculty Teaching Semester-Long Courses: An"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Other full-time faculty in eligible lecturer tracks (Senior Lecturer, Lecturer in Foreign Languages, Lecturer in Critical Writing, Lecturer in Educational Practice and others named)",
+     "quote": "b. Other Full-Time Faculty Teaching Semester-Long Courses: An"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, surrogacy",
+     "quote": "adoption, is employed full-time, and"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "other",
+     "quote": "is the caregiver of a"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester",
+     "quote": "entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without reduction in pay",
+     "quote": "entitled, without reduction in pay, to an academic semester"
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; other duties continue",
+     "quote": "related to course instruction. During the semester of"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "one year of continuous full-time employment",
+     "quote": "continuous and contiguous full-time employment at Penn is"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c16",
+   "institution_label": "Extension of the appointment term",
+   "description": "Associated Faculty (including Practice Faculty) and Academic Support Staff who receive semester-length parental teaching relief have their term of appointment extended by the length of the relief.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "Associated Faculty (including Practice Faculty) and Academic Support Staff",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "surrogacy"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration_note": "Extended by the length of the parental teaching relief.",
+   "rule_applied": [
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "F. Extension of the appointment term: Associated Faculty (including"
+    ],
+    "eligible_parent": [
+     "length teaching relief under this policy will have their term of"
+    ],
+    "entitlement": [
+     "appointment extended by the length of the parental teaching relief."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_IIE_terms_conditions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "appointment extended by the length of the parental teaching relief."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "appointment extended by the length of the parental teaching relief."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "appointment extended by the length of the parental teaching relief."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Associated Faculty (including Practice Faculty) and Academic Support Staff",
+     "quote": "F. Extension of the appointment term: Associated Faculty (including"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "the parents who receive parental teaching relief",
+     "quote": "length teaching relief under this policy will have their term of"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "appointment extended by the length of the parental teaching relief."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_pennsylvania_c17",
+   "institution_label": "Leave of Absence Without Pay",
+   "description": "Leave of absence without pay for an employee who must be absent beyond the short-term disability maximum (Policy 613), under Policy 616: up to one year, at the department head's discretion, without loss of service credit and position.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Policy 613 covers full-time faculty and routes an employee absent beyond the STD maximum to Policy 616; 616's own applicability names regular staff.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "616: a leave 'may be granted', and the department head approves or denies it after weighing operating needs: the approval decides whether there is a leave (V2).",
+   "service_requirement": "none stated",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one year (616), after the combined sick and STD maximum of 26 weeks (c5).",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_pennsylvania_c5",
+     "note": "Policy 613: the route applies to an employee who must be absent longer than the STD maximum."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U5",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time faculty, and"
+    ],
+    "eligible_parent": [
+     "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    ],
+    "entitlement": [
+     "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year",
+     "Before approving or denying a leave request, the department head considers the department's operating needs and the staff member's needs, job performance and length of service."
+    ],
+    "duration": [
+     "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    ],
+    "service_requirement": [
+     "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    ],
+    "mechanism": [
+     "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA).",
+     "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    ],
+    "job_protection": [
+     "without loss of University service credit and position"
+    ],
+    "sequence": [
+     "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_policy_613_sick_leave_std_faculty",
+    "2026_05_hr_policy_616_leave_without_pay"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "ambiguous: faculty_group: Policy 616's applicability names regular full-time and part-time staff; Policy 613, which covers faculty, routes an employee absent beyond the STD maximum to it"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty, and"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent (own disability)",
+     "quote": "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Before approving or denying a leave request, the department head considers the department's operating needs and the staff member's needs, job performance and length of service."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "up to 1 year",
+     "quote": "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after university_of_pennsylvania_c5",
+     "quote": "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A leave of absence without pay may be granted to regular full-time and regular part-time staff members for periods up to one (1) year"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employee who must be absent longer than the maximum number of weeks allowed under the STD policy may apply for an accommodation under the Americans With Disabilities Act or a leave of absence without pay under Policy 616 (Leave of Absence without Pay) or Policy 631 (FMLA)."
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_pennsylvania_c1",
+    "university_of_pennsylvania_c4"
+   ]
+  },
+  "C2": {
+   "components": [
+    "university_of_pennsylvania_c2",
+    "university_of_pennsylvania_c3",
+    "university_of_pennsylvania_c15"
+   ]
+  },
+  "C3": {
+   "components": [
+    "university_of_pennsylvania_c4",
+    "university_of_pennsylvania_c5",
+    "university_of_pennsylvania_c13",
+    "university_of_pennsylvania_c14",
+    "university_of_pennsylvania_c17"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_pennsylvania_c6"
+   ],
+   "not_components": [
+    {
+     "statute": "Americans with Disabilities Act",
+     "reason": "Disability accommodation statute, named as an option after STD or FMLA is exhausted; not a provision for becoming a parent (U4)."
+    },
+    {
+     "statute": "Workers' Compensation",
+     "reason": "Occupational injury or illness benefits, named only as a benefit running concurrently with FMLA; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "FMLA military caregiver and qualifying exigency leave (29 U.S.C. 2612(a)(1)(E), (a)(3))",
+     "reason": "Sections of the Act for military family purposes, not relied on for a birth or adoption (U4)."
+    },
+    {
+     "statute": "State paid family leave programs (California, Colorado, Connecticut, Massachusetts, New Jersey, New York, Oregon, Rhode Island, Washington, Washington D.C.)",
+     "reason": "Listed in Policy 635.6 only for staff working outside Pennsylvania; main-campus faculty work in Pennsylvania, which the list does not include (U4, U8)."
+    },
+    {
+     "statute": "Philadelphia Code section 9-1102",
+     "reason": "Cited only to define 'Life Partner' for sick-leave family use; gives no leave of its own (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_pennsylvania_c6",
+    "university_of_pennsylvania_c8",
+    "university_of_pennsylvania_c13"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_pennsylvania_c11",
+    "university_of_pennsylvania_c12"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_pennsylvania_c7",
+    "university_of_pennsylvania_c8",
+    "university_of_pennsylvania_c10",
+    "university_of_pennsylvania_c16"
+   ]
+  },
+  "C8": {
+   "components": [
+    "university_of_pennsylvania_c9"
+   ]
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_IIE_terms_conditions",
+     "2026_02_hr_policy_635_paid_parental_leave",
+     "2026_03_hr_policy_613_sick_leave_std_faculty",
+     "2026_04_hr_policy_631_fmla"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnan",
+     "lactation",
+     "hazard",
+     "transfer",
+     "light duty",
+     "discriminat"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_IIE_terms_conditions",
+     "2026_02_hr_policy_635_paid_parental_leave",
+     "2026_03_hr_policy_613_sick_leave_std_faculty",
+     "2026_04_hr_policy_631_fmla"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_faculty_handbook_IIE_terms_conditions#001": {
+   "not_relevant": "Statement on Faculty Responsibility: teaching, availability, research and service obligations; no leave provision."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#002": {
+   "not_relevant": "Teaching duties and the opening of II.E.2 on scholarly leaves; scholarly leave serves study and research, not a birth."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#003": {
+   "used_in": [
+    "university_of_pennsylvania_c9",
+    "university_of_pennsylvania_c10"
+   ]
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#004": {
+   "used_in": [
+    "university_of_pennsylvania_c11",
+    "university_of_pennsylvania_c12"
+   ]
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#005": {
+   "used_in": [
+    "university_of_pennsylvania_c7",
+    "university_of_pennsylvania_c8"
+   ]
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#006": {
+   "used_in": [
+    "university_of_pennsylvania_c1",
+    "university_of_pennsylvania_c2",
+    "university_of_pennsylvania_c3",
+    "university_of_pennsylvania_c7"
+   ]
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#007": {
+   "used_in": [
+    "university_of_pennsylvania_c1",
+    "university_of_pennsylvania_c2",
+    "university_of_pennsylvania_c7",
+    "university_of_pennsylvania_c15",
+    "university_of_pennsylvania_c16"
+   ]
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#008": {
+   "not_relevant": "Retirement benefits and acceptance of appointments elsewhere; no parental provision."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#009": {
+   "not_relevant": "Faculty grievance procedure: findings and confidentiality."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#010": {
+   "not_relevant": "Faculty grievance procedure: distribution of reports and SCAFR hearings."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#011": {
+   "not_relevant": "Procedures for departments and extension of appointments when a school is discontinued; not related to a birth."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#012": {
+   "not_relevant": "Procedures for closing departments and schools."
+  },
+  "2026_01_faculty_handbook_IIE_terms_conditions#013": {
+   "not_relevant": "Removal for financial exigency and safeguarding University assets."
+  },
+  "2026_02_hr_policy_635_paid_parental_leave#001": {
+   "used_in": [
+    "university_of_pennsylvania_c1",
+    "university_of_pennsylvania_c4",
+    "university_of_pennsylvania_c6"
+   ]
+  },
+  "2026_03_hr_policy_613_sick_leave_std_faculty#001": {
+   "used_in": [
+    "university_of_pennsylvania_c4",
+    "university_of_pennsylvania_c5",
+    "university_of_pennsylvania_c13"
+   ]
+  },
+  "2026_03_hr_policy_613_sick_leave_std_faculty#002": {
+   "used_in": [
+    "university_of_pennsylvania_c5",
+    "university_of_pennsylvania_c11",
+    "university_of_pennsylvania_c14"
+   ]
+  },
+  "2026_03_hr_policy_613_sick_leave_std_faculty#003": {
+   "used_in": [
+    "university_of_pennsylvania_c4",
+    "university_of_pennsylvania_c5"
+   ]
+  },
+  "2026_03_hr_policy_613_sick_leave_std_faculty#004": {
+   "not_relevant": "Staff in other jurisdictions, employee assistance program and policy footer."
+  },
+  "2026_04_hr_policy_631_fmla#001": {
+   "used_in": [
+    "university_of_pennsylvania_c6"
+   ]
+  },
+  "2026_04_hr_policy_631_fmla#002": {
+   "used_in": [
+    "university_of_pennsylvania_c6",
+    "university_of_pennsylvania_c11"
+   ]
+  },
+  "2026_04_hr_policy_631_fmla#003": {
+   "not_relevant": "Employees outside Pennsylvania and policy footer (effective, revised and reviewed dates)."
+  },
+  "2026_05_hr_policy_616_leave_without_pay#001": {
+   "used_in": [
+    "university_of_pennsylvania_c17"
+   ]
+  },
+  "2026_05_hr_policy_616_leave_without_pay#002": {
+   "not_relevant": "Benefits continuation during the leave and staff under collective bargaining agreements; no further provision for a new parent at Penn."
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_pennsylvania_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "university_of_pennsylvania_c4"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "university_of_pennsylvania_c5",
+    "university_of_pennsylvania_c14",
+    "university_of_pennsylvania_c13"
+   ]
+  },
+  "own_accrual": {
+   "components": []
+  },
+  "donated_leave": {
+   "absent": "No sick-leave bank or donated leave in the handbook II.E or Policies 613, 631, 635; terms searched: donat, bank, pool, shared leave."
+  },
+  "government_benefit": {
+   "absent": "No government benefit applies to Pennsylvania faculty in the saved documents; state paid family leave programs are listed only for staff outside Pennsylvania (Policy 635.6). Terms searched: paid family leave, state, disability insurance, unemployment."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit in the saved documents; terms searched: top-up, supplement, difference, integrated."
+  },
+  "modified_duties": {
+   "components": [
+    "university_of_pennsylvania_c2",
+    "university_of_pennsylvania_c3",
+    "university_of_pennsylvania_c12",
+    "university_of_pennsylvania_c15"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_pennsylvania_c6",
+    "university_of_pennsylvania_c11",
+    "university_of_pennsylvania_c17"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_pennsylvania_c7",
+    "university_of_pennsylvania_c8",
+    "university_of_pennsylvania_c10",
+    "university_of_pennsylvania_c16"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "university_of_pennsylvania_c9"
+   ]
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, hazard program or equal-treatment provision in the saved documents; terms searched: accommodation, pregnan, hazard, transfer, equal."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "university_of_pennsylvania_c6"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees; the University is a private employer."
+  }
+ },
+ "notes": [
+  "Governing documents: the Handbook for Faculty and Academic Administrators, section II.E (2026-27 catalog), whose II.E.4 Faculty Parental Leave and Teaching Relief Policy (revised May 27, 2025) and II.E.3 probationary-period extension policy (revised May 26, 2026) govern tenure-stream faculty; HR Policy 635 Paid Parental Leave, to which II.E.4.A refers; HR Policy 613 Sick Leave and Short-Term Disability for faculty, to which handbook II.E.6 refers for absence for illness; and HR Policy 631 FMLA, applicable to all faculty and staff. All four are live pages in force on the reference date; none shows a later change.",
+  "Birth parent: pregnancy short-term disability, up to 8 weeks at full pay (sick reserve used first, within the sick leave and STD plan) -> paid parental leave 4 weeks; FMLA 12 workweeks runs alongside from the start of the disability period. Relief: semester of the birth without teaching -> caregiver semester without teaching, both at full pay, within 12 months of the birth.",
+  "Non-birth parent: paid parental leave 4 weeks, taken within the semester of teaching relief (one semester without teaching, full pay); FMLA 12 workweeks runs alongside from the start of the paid parental leave. Up to five days of the sick balance may also be used for paternity.",
+  "Policy 635.3 states that STD comes first for a birth parent, then paid parental leave, and that the two cannot be received at the same time. It also mentions a 14-day STD waiting period covered by sick time or PTO; that passage refers to the staff STD policy (Policy 404, not saved). The faculty plan (Policy 613) pays STD after the sick reserve is exhausted and states no waiting period.",
+  "Teaching relief: handbook II.E.4.B gives one academic semester ('approximately 14 weeks') without teaching to a caregiver of a newly arrived child, and an additional semester corresponding to the semester of the birth to a faculty member who gives birth. The first semester normally coincides with the semester of the arrival and of the paid parental leave; after a summer arrival it is the following fall. Schools may adopt teaching-relief policies that build on the University's; none is saved.",
+  "Handbook II.E.4.D: scholarly leaves and leaves for employment elsewhere may not be taken immediately after a parental leave and semester of teaching relief without the dean's prior approval. Scholarly leaves and leaves for employment elsewhere serve study or outside employment and are not components.",
+  "Policy 635 excludes the adoption of a stepchild and the placement of a foster child, but a foster placement with the intention of permanent adoption may qualify while the adoption is pending; postdoctoral researchers are referred to a separate New Child Leave policy, not saved.",
+  "Cited but not saved: Policy 404 Short-Term Disability (staff); Policy 405 Long-Term Disability; Policy 616 Leave of Absence without Pay; Policy 607 Paid Time Off and Policy 612 Sick Leave Accrued (staff plans); Policy 628 Position Discontinuation and Staff Transition Program; Policies 001, 002, 112, 603, 629 and 714; the Domestic or Sexual Violence Policy; the New Child Leave policy for postdoctoral researchers; the domestic partner benefits policy; Faculty Handbook II.B.4; school teaching-relief policies; and the Almanac notices cited as sources of the handbook sections. Paid Time Off (Policy 607) is mentioned for the non-birth parent's FMLA period in Policy 635.3, but no saved document grants PTO to faculty, so no component is recorded for it.",
+  "The tenure-clock extension policy also allows extensions for catastrophic personal or professional events and for mandatory military service; these cannot be used for a birth and are not components."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

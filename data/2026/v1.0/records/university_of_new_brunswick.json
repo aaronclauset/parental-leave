@@ -1,0 +1,2167 @@
+{
+ "institution": "University of New Brunswick",
+ "slug": "university_of_new_brunswick",
+ "country": "Canada",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "term",
+  "note": "The individual teaching load of Professors shall normally be scheduled for the Fall and Winter terms of the Regular Session."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_aunbt_ft_collective_agreement_2025_2029",
+   "url": "https://www.unb.ca/hr/_assets/documents/aunbt-2025-2029.pdf",
+   "title": "Sixteenth Collective Agreement between the University of New Brunswick and the Association of University of New Brunswick Teachers, Full-Time (Group 1), July 1, 2025 - June 30, 2029",
+   "version_or_effective_date": "July 1, 2025 - June 30, 2029 (Art. 47.01: comes into effect on July 1, 2025 and expires on June 30, 2029; other provisions effective from the date of signing, Art. 46.03)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_nb_employment_standards_act",
+   "url": "https://laws.gnb.ca/en/document/cs/E-7.2",
+   "title": "Employment Standards Act, S.N.B. 1982, c. E-7.2 (official consolidation)",
+   "version_or_effective_date": "page header 'Current to 1 January 2024'; closing note 'This Act is consolidated to June 12, 2026'",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c2",
+    "university_of_new_brunswick_c3",
+    "university_of_new_brunswick_c4",
+    "university_of_new_brunswick_c5",
+    "university_of_new_brunswick_c6"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_aunbt_ft_collective_agreement_2025_2029"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching relief",
+     "course release",
+     "reduced teaching load",
+     "workload reduction",
+     "return to normal duties",
+     "parent",
+     "maternity"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "university_of_new_brunswick_c7",
+    "university_of_new_brunswick_c8",
+    "university_of_new_brunswick_c13"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c3",
+    "university_of_new_brunswick_c4",
+    "university_of_new_brunswick_c6"
+   ],
+   "not_components": [
+    {
+     "statute": "Employment Standards Act (N.B.) s. 42 (no dismissal, suspension or lay-off for pregnancy)",
+     "reason": "Not relied on by the agreement, which invokes the Act only for the timing and duration of maternity and parental leave (U4); protection only, no leave of its own."
+    },
+    {
+     "statute": "Employment Standards Act (N.B.) s. 44.021 sick leave, s. 44.022 family responsibility leave, s. 44.024 compassionate care leave, s. 44.025 critically ill child leave, s. 44.0251 critically ill adult leave, s. 44.029 long-term illness and injury leave",
+     "reason": "Other sections of the Act, not invoked by the agreement (U4); the statutory floor is applied by the pipeline (U7)."
+    },
+    {
+     "statute": "Employment Standards Act (N.B.) other parts (minimum wage, hours, vacation, termination notice, reservist, court, bereavement, violence and emergency leaves)",
+     "reason": "Unrelated to becoming a parent or not invoked (U4)."
+    },
+    {
+     "statute": "Industrial Relations Act (N.B.)",
+     "reason": "Named for the union, the employer and arbitration; unrelated to parental leave (U4)."
+    },
+    {
+     "statute": "Occupational Health and Safety Act (N.B.)",
+     "reason": "General health and safety compliance (Art. 49.02); no pregnancy provision (U4)."
+    },
+    {
+     "statute": "University of New Brunswick Act",
+     "reason": "Governance of the University; unrelated to parental leave (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "absent": {
+    "documents": [
+     "2026_01_aunbt_ft_collective_agreement_2025_2029"
+    ],
+    "terms": [
+     "family care",
+     "family responsibility",
+     "compassionate",
+     "ill family member",
+     "critically ill",
+     "caregiver",
+     "dependant"
+    ]
+   }
+  },
+  "C6": {
+   "components": [
+    "university_of_new_brunswick_c9"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "C8": {
+   "components": [
+    "university_of_new_brunswick_c11",
+    "university_of_new_brunswick_c12"
+   ]
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_aunbt_ft_collective_agreement_2025_2029"
+    ],
+    "terms": [
+     "pregnan",
+     "accommodation",
+     "health and safety",
+     "hazard",
+     "non-discrimination",
+     "family status"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_aunbt_ft_collective_agreement_2025_2029"
+    ],
+    "terms": [
+     "FMLA",
+     "first days",
+     "any qualifying absence",
+     "emergency leave with pay"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "absent": "No employer-paid parental leave other than the SEB top-ups; searched the agreement for 'leave with pay', 'paid leave', 'full pay' (only court, public office, bereavement and sick leave)."
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific period in the sick-leave or disability provisions; searched 'childbirth', 'birth', 'pregnan', 'delivery' in the agreement."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "university_of_new_brunswick_c7",
+    "university_of_new_brunswick_c8"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "university_of_new_brunswick_c13"
+   ]
+  },
+  "donated_leave": {
+   "absent": "No donated or shared leave bank; searched 'donat', 'bank', 'shared leave' in the agreement."
+  },
+  "government_benefit": {
+   "components": [
+    "university_of_new_brunswick_c3",
+    "university_of_new_brunswick_c6"
+   ]
+  },
+  "employer_topup": {
+   "components": [
+    "university_of_new_brunswick_c2",
+    "university_of_new_brunswick_c5"
+   ]
+  },
+  "modified_duties": {
+   "absent": "No modified duties or teaching relief for new parents; searched 'modified', 'relief', 'reduced', 'release', 'return to normal duties' in the agreement."
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c4",
+    "university_of_new_brunswick_c9"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "university_of_new_brunswick_c11",
+    "university_of_new_brunswick_c12"
+   ]
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, hazard or equal-treatment provision; searched 'pregnan', 'accommodat', 'hazard', 'Health and Safety' in the agreement."
+  }
+ },
+ "baseline_accounting": {
+  "Employment Standards Act: maternity and child care leave": {
+   "components": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c4"
+   ]
+  },
+  "Employment Insurance maternity and parental benefits": {
+   "components": [
+    "university_of_new_brunswick_c3",
+    "university_of_new_brunswick_c6"
+   ]
+  }
+ },
+ "leave_limits": [
+  {
+   "weeks": 78,
+   "components": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c4"
+   ],
+   "roles": [
+    "birth"
+   ],
+   "note": "Combined maximum of maternity and parental leave consistent with the Employment Standards Act: maternity and child care leave for the same birth may not exceed seventy-eight weeks (s. 44.02(12.2)).",
+   "evidence": [
+    "For an Employee who takes both maternity and parental leave, the combined maximum shall be consistent in duration with the Employment Standards Act of New Brunswick.",
+    "with respect to the same birth shall not exceed seventy-eight weeks."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "78 weeks (stated in weeks) over c1 and c4, birth parent",
+     "quote": "For an Employee who takes both maternity and parental leave, the combined maximum shall be consistent in duration with the Employment Standards Act of New Brunswick."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [
+  {
+   "weeks": 52,
+   "components": [
+    "university_of_new_brunswick_c2",
+    "university_of_new_brunswick_c5"
+   ],
+   "roles": [
+    "birth"
+   ],
+   "note": "For an Employee who takes both maternity and parental leave, the combined SEB top-up period is at most 52 weeks (17 + 37 = 54 otherwise).",
+   "evidence": [
+    "For an Employee who takes both maternity and parental leave, the combined maximum leave period for the SEB plan top-up shall be 52 weeks."
+   ]
+  }
+ ],
+ "components": [
+  {
+   "component_id": "university_of_new_brunswick_c1",
+   "institution_label": "Maternity Leave",
+   "description": "Unpaid maternity leave for a pregnant Employee, granted by Art. 32E.01 'consistent in timing and duration with' the New Brunswick Employment Standards Act: s. 43 gives seventeen weeks (or a shorter period the employee requests), taken from up to thirteen weeks before the expected delivery, with return to the same or an equivalent position (s. 44(1)).",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The agreement restates the statutory leave without adding length, so the component is coded as the statute (schema, statute_source).",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnant Employee; pregnant employee",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The agreement says the University 'shall grant' the leave on request, and the statute makes it an entitlement; a statutory leave stays guaranteed even where it requires notice or an application (schema).",
+   "duration": {
+    "value": 17,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Seventeen weeks 'or such shorter period as the employee requests' (ESA s. 43(1)); may start up to thirteen weeks before the expected delivery date. The employer may require the leave to start where the duties cannot reasonably be performed (s. 43(4)).",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "medical_certification": true,
+   "medical_certification_note": "Certificate of a medical practitioner, nurse practitioner or midwife stating that the employee is pregnant and the expected date of delivery (ESA s. 43(1)).",
+   "notice": "Advise the Dean in writing of the expected date of delivery and the anticipated commencement date and duration 'as early as possible' (Art. 32E.02); statute: four months before the projected delivery date or as soon as the pregnancy is confirmed, and two weeks' notice of the start (ESA s. 43(2)).",
+   "service_requirement": "none stated",
+   "statute_source": "Employment Standards Act, S.N.B. 1982, c. E-7.2, s. 43(1) (length), s. 44(1) (return to work)",
+   "statute_verified": true,
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit",
+     "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    ],
+    "eligible_parent": [
+     "Upon request by a pregnant Employee, the University shall grant maternity leave consistent in timing and duration with the Employment Standards Act of New Brunswick."
+    ],
+    "entitlement": [
+     "Upon request by a pregnant Employee, the University shall grant maternity leave consistent in timing and duration with the Employment Standards Act of New Brunswick."
+    ],
+    "duration": [
+     "grant the employee leave of absence without pay of seventeen weeks or such shorter period as the employee requests."
+    ],
+    "service_requirement": [
+     "Upon request by a pregnant Employee, the University shall grant maternity leave"
+    ],
+    "job_protection": [
+     "the employer shall permit the employee to resume work in the position the employee held immediately before the commencement of the leave or an equivalent position with no decrease in pay and with no loss of benefits accrued up to the commencement of the leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029",
+    "2026_02_nb_employment_standards_act"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U2",
+     "answer": "unpaid_leave",
+     "quote": "grant the employee leave of absence without pay of seventeen weeks or such shorter period as the employee requests."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "grant the employee leave of absence without pay of seventeen weeks or such shorter period as the employee requests."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "17 weeks, up_to ('or such shorter period as the employee requests')",
+     "quote": "grant the employee leave of absence without pay of seventeen weeks or such shorter period as the employee requests."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "the University shall grant maternity leave consistent in timing and duration with the Employment Standards Act of New Brunswick."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Upon request by a pregnant Employee"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave, no relief stated)",
+     "quote": "grant the employee leave of absence without pay of seventeen weeks"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "none stated in the agreement or ss. 43-44",
+     "quote": "Upon request by a pregnant Employee, the University shall grant maternity leave"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Upon request by a pregnant Employee, the University shall grant maternity leave"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c2",
+   "institution_label": "supplementary employment benefit (SEB)",
+   "description": "During maternity leave the University maintains the Employee's salary at 95% of regular weekly earnings for up to 17 weeks through a supplementary employment benefit that makes up the difference between EI maternity benefits and 95% of nominal salary; the Employee must apply for and be eligible for EI maternity benefits.",
+   "mechanism": "employer_topup",
+   "mechanism_note": "Pay added to the EI maternity benefit, up to 95% of salary, within the statutory maternity leave. The text states one envelope ('salary will be maintained at 95 percent ... for a maximum of 17 weeks'), so it is one component coded as written, starting with the leave (V4).",
+   "rule_applied": [
+    "V4",
+    "R7",
+    "R15",
+    "S1",
+    "R18",
+    "U8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees on probationary, tenure track, tenured appointments (and term appointees meeting the service condition)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Employee’s salary will be maintained at 95 percent of their regular weekly earnings for a maximum of 17 weeks of Maternity Leave",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 17,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 17 weeks of maternity leave. Combined with the parental SEB, the top-up covers at most 52 weeks (Art. 32F.05; record paid_caps).",
+   "pay_fraction": "95 percent of their regular weekly earnings (EI plus SEB)",
+   "pay_fraction_pct": 95,
+   "pay_cap": "In any week, the total amount of benefits and earnings received by the Employee will not exceed 95 percent of the Employee’s normal weekly earnings.",
+   "payer": "employer",
+   "service_requirement": "none stated for probationary, tenure-track or tenured appointments; term appointees need a cumulative 12 months in the past 16 months and are not eligible in the first academic year of a term appointment (Art. 32E.04)",
+   "return_obligation": "Expected to return to normal duties on completion of a maternity/parental leave for which a SEB is received; may be deferred or waived on application to the President in case of hardship or when substantial professional advancement would be denied (Art. 32G).",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_new_brunswick_c1",
+     "note": "SEB paid during the maternity leave (Art. 32E.03); envelope stated from the start of the leave, no offset."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For Employees on probationary, tenure track, tenured appointments, or for Employees who have been in term position(s), the cumulative total of at least 12 months in the past 16 months"
+    ],
+    "eligible_parent": [
+     "the Employee’s salary will be maintained at 95 percent of their regular weekly earnings for a maximum of 17 weeks of Maternity Leave."
+    ],
+    "entitlement": [
+     "the Employee’s salary will be maintained at 95 percent of their regular weekly earnings for a maximum of 17 weeks of Maternity Leave."
+    ],
+    "duration": [
+     "for a maximum of 17 weeks of Maternity Leave."
+    ],
+    "pay_fraction": [
+     "The Employer will provide a supplementary employment benefit (SEB) which will make up the difference between the Employment Insurance (EI) benefits received and 95 percent of the Employee’s nominal salary."
+    ],
+    "service_requirement": [
+     "For Employees on probationary, tenure track, tenured appointments, or for Employees who have been in term position(s), the cumulative total of at least 12 months in the past 16 months",
+     "No employee shall be eligible for supplementary employment benefits during the first academic year in which a term appointment is held."
+    ],
+    "sequence": [
+     "The Employee is required to apply for the EI maternity leave benefit and must be eligible for the benefit for this plan to apply."
+    ],
+    "return_obligation": [
+     "Employees are expected to return to normal duties on completion of a maternity/parental leave for which they receive a SEB benefit."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V4",
+     "answer": "employer_topup",
+     "quote": "the Employee’s salary will be maintained at 95 percent of their regular weekly earnings for a maximum of 17 weeks of Maternity Leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The Employer will provide a supplementary employment benefit (SEB)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "the Employee’s salary will be maintained at 95 percent"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the maternity leave (c1), from its start",
+     "quote": "for a maximum of 17 weeks of Maternity Leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "17 weeks, up_to ('for a maximum of')",
+     "quote": "for a maximum of 17 weeks of Maternity Leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none for tenure-stream appointments; EI eligibility assumed for the member",
+     "quote": "For Employees on probationary, tenure track, tenured appointments, or for Employees who have been in term position(s), the cumulative total of at least 12 months in the past 16 months"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "for a maximum of 17 weeks of Maternity Leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R7",
+     "answer": "95% integrated with EI",
+     "quote": "make up the difference between the Employment Insurance (EI) benefits received and 95 percent of the Employee’s nominal salary."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "for a maximum of 17 weeks of Maternity Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c3",
+   "institution_label": "EI maternity leave benefit",
+   "description": "Employment Insurance maternity benefits, which the Employee must apply for to receive the SEB: up to 15 weeks at 55% of insurable earnings, after a one-week unpaid waiting period.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "Program table: EI maternity, parental and adoption benefits, government_benefit (M1).",
+   "rule_applied": [
+    "M1",
+    "R7",
+    "R21",
+    "U2",
+    "U8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "because of pregnancy",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 15,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "EI Act s. 12(3)(a): maximum 15 weeks because of pregnancy; start placed by the sequence link (EI Act s. 13).",
+   "pay_fraction": "55% of weekly insurable earnings",
+   "pay_fraction_pct": 55,
+   "payer": "government",
+   "service_requirement": "EI eligibility (insurable hours); assumed met for the member (U8)",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_new_brunswick_c1",
+     "start_offset_weeks": 1,
+     "note": "One-week unpaid EI waiting period (EI Act s. 13; program table)."
+    }
+   ],
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, s. 12(3)(a), s. 13, s. 14(1)",
+   "statute_verified": true,
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit"
+    ],
+    "eligible_parent": [
+     "(a) because of pregnancy is 15;"
+    ],
+    "entitlement": [
+     "The Employee is required to apply for the EI maternity leave benefit and must be eligible for the benefit for this plan to apply."
+    ],
+    "duration": [
+     "The maximum number of weeks for which benefits may be paid in a benefit period",
+     "(a) because of pregnancy is 15;"
+    ],
+    "pay_fraction": [
+     "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings"
+    ],
+    "service_requirement": [
+     "must be eligible for the benefit for this plan to apply."
+    ],
+    "sequence": [
+     "the claimant has served a waiting period of one week of unemployment for which benefits would otherwise be payable."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029",
+    "2026_13_ca_ei_act_s9_13",
+    "2026_14_ca_ei_act_s13_23"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "The Employee is required to apply for the EI maternity leave benefit"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "government",
+     "quote": "The Employee is required to apply for the EI maternity leave benefit"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The maximum number of weeks for which benefits may be paid in a benefit period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "15 weeks up_to, from the saved EI Act",
+     "quote": "(a) because of pregnancy is 15;"
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with c1, start_offset_weeks 1",
+     "quote": "the claimant has served a waiting period of one week of unemployment for which benefits would otherwise be payable."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "member assumed eligible for EI",
+     "quote": "must be eligible for the benefit for this plan to apply."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "(a) because of pregnancy is 15;"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "55%",
+     "quote": "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "(a) because of pregnancy is 15;"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c4",
+   "institution_label": "Parental Leave",
+   "description": "Unpaid parental leave for a biological parent of a newborn or unborn child or an adopting parent, granted by Art. 32F.01 consistent with the Employment Standards Act child care leave: sixty-two consecutive weeks (or a shorter period requested), ending within 78 weeks of the child coming into care; for the birth parent it starts immediately after maternity leave unless otherwise agreed.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The agreement restates the statutory child care leave (ESA s. 44.02) without adding length, so it is coded as the statute (schema).",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "R13",
+    "R5",
+    "R15",
+    "R20"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "who is the biological parent of a newborn or unborn child; who is adopting or has adopted a child; who is the natural parent of a newborn or unborn child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'the University shall grant' on request; statutory entitlement (schema).",
+   "duration": {
+    "value": 62,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Sixty-two consecutive weeks 'or such shorter period as the employee requests' (ESA s. 44.02(2)). Two parents together may take at most 62 weeks for the same birth (s. 44.02(12.1)); maternity and child care leave for the same birth may not exceed 78 weeks (s. 44.02(12.2); record leave_limits).",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "dual_employee_rule": "may be taken wholly by one (1), or shared by two (2), employed parent(s); aggregate for the same birth or adoption not to exceed sixty-two weeks (ESA s. 44.02(12.1))",
+   "time_window": "commence not earlier than the date on which the newborn or adopted child came into the employee's care and custody and end not later than seventy-eight weeks after that date (ESA s. 44.02(8))",
+   "medical_certification": true,
+   "medical_certification_note": "For a birth, a certificate of a medical practitioner, nurse practitioner or midwife specifying the expected or actual date of delivery (ESA s. 44.02(3)).",
+   "notice": "Advise the Dean in writing of the expected date of delivery/adoption and of the intended commencement date and duration as early as possible (Art. 32F.02); statute: four weeks' written notice for a birth (ESA s. 44.02(3)(b)).",
+   "service_requirement": "none stated",
+   "statute_source": "Employment Standards Act, S.N.B. 1982, c. E-7.2, s. 44.02(2), (8), (10), (12)-(13)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_new_brunswick_c1",
+     "roles": [
+      "birth"
+     ],
+     "note": "Art. 32F.01 and ESA s. 44.02(10): parental leave taken in addition to maternity leave must commence immediately on its expiry unless the University and the Employee agree otherwise."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit",
+     "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    ],
+    "eligible_parent": [
+     "who is the biological parent of a newborn or unborn child, or",
+     "who is adopting or has adopted a child,"
+    ],
+    "entitlement": [
+     "the University shall grant parental leave consistent in timing and duration with the Employment Standards Act of New Brunswick."
+    ],
+    "duration": [
+     "grant the employee a leave of absence without pay of sixty-two consecutive weeks or such shorter period as the employee requests so as to enable the employee to care for the child."
+    ],
+    "sequence": [
+     "Where an Employee takes parental leave in addition to maternity leave pursuant to Article 32E, the Employee must commence the parental leave immediately on the expiry of maternity leave, unless the University and the Employee agree otherwise."
+    ],
+    "service_requirement": [
+     "Upon request by an Employee,"
+    ],
+    "dual_employee_rule": [
+     "Subject to the Act, such leave may be taken wholly by one (1), or shared by two (2), employed parent(s)."
+    ],
+    "time_window": [
+     "end not later than seventy-eight weeks after that date."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029",
+    "2026_02_nb_employment_standards_act"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U2",
+     "answer": "unpaid_leave",
+     "quote": "grant the employee a leave of absence without pay of sixty-two consecutive weeks or such shorter period as the employee requests"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "grant the employee a leave of absence without pay of sixty-two consecutive weeks"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "62 weeks, up_to",
+     "quote": "sixty-two consecutive weeks or such shorter period as the employee requests"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "the University shall grant parental leave consistent in timing and duration with the Employment Standards Act of New Brunswick."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c1 for the birth parent only",
+     "quote": "the Employee must commence the parental leave immediately on the expiry of maternity leave, unless the University and the Employee agree otherwise."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "who is the biological parent of a newborn or unborn child, or"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave, no relief stated)",
+     "quote": "grant the employee a leave of absence without pay of sixty-two consecutive weeks"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "none stated in the agreement or s. 44.02",
+     "quote": "Upon request by an Employee,"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "so as to enable the employee to care for the child."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c5",
+   "institution_label": "supplementary employment benefit (SEB)",
+   "description": "During parental leave the University maintains the Employee's salary at 95% of regular weekly earnings for up to 37 weeks 'based on standard parental benefits', through a SEB topping up EI parental benefits; an Employee who elects extended EI parental benefits receives the same SEB amount as under standard benefits. Combined with the maternity SEB, at most 52 weeks.",
+   "mechanism": "employer_topup",
+   "mechanism_note": "Pay added to EI parental benefits within the parental leave; the 37-week envelope at 95% is stated as one benefit (V4).",
+   "rule_applied": [
+    "V4",
+    "R7",
+    "R15",
+    "R18",
+    "R20",
+    "U2",
+    "U8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees on probationary, tenure track, tenured appointments (and term appointees meeting the service condition)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "who is the biological parent of a newborn or unborn child; who is adopting or has adopted a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 37,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 37 weeks of parental leave 'based on standard parental benefits'. For an Employee who takes both maternity and parental leave, the combined SEB top-up period is at most 52 weeks (Art. 32F.05; record paid_caps). The top-up is calculated on the standard EI rate (55%) whatever EI option is elected (Art. 32F.05).",
+   "pay_fraction": "95 percent of regular weekly earnings (EI plus SEB)",
+   "pay_fraction_pct": 95,
+   "pay_cap": "In any week, the total amount of benefits and earnings received by the Employee will not exceed 95 percent of the Employee’s normal weekly earnings.",
+   "payer": "employer",
+   "service_requirement": "none stated for probationary, tenure-track or tenured appointments; term appointees need a cumulative 12 months in the past 16 months and are not eligible in the first academic year of a term appointment (Art. 32F.04)",
+   "return_obligation": "Expected to return to normal duties on completion of a maternity/parental leave for which a SEB is received; may be deferred or waived on application to the President (Art. 32G).",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_new_brunswick_c4",
+     "note": "SEB paid during the parental leave (Art. 32F.03); envelope stated from the start of the leave, no offset."
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For Employees on probationary, tenure track, tenured appointments or for Employees who have been in term position(s), the cumulative total of 12 months in the past 16 months"
+    ],
+    "eligible_parent": [
+     "the Employee’s salary will be maintained at 95 percent of regular weekly earnings for a maximum of 37 weeks of parental leave based on standard parental benefits."
+    ],
+    "entitlement": [
+     "the Employee’s salary will be maintained at 95 percent of regular weekly earnings for a maximum of 37 weeks of parental leave based on standard parental benefits."
+    ],
+    "duration": [
+     "for a maximum of 37 weeks of parental leave based on standard parental benefits."
+    ],
+    "pay_fraction": [
+     "The Employer will provide a supplementary employment benefit (SEB) which will make up the difference between the Employment Insurance (EI) benefits received and 95 percent of the Employee’s nominal salary."
+    ],
+    "service_requirement": [
+     "For Employees on probationary, tenure track, tenured appointments or for Employees who have been in term position(s), the cumulative total of 12 months in the past 16 months",
+     "No employee shall be eligible for supplementary employment benefits during the first academic year in which a term appointment is held."
+    ],
+    "sequence": [
+     "The Employee is required to apply for the EI parental leave benefit and must be eligible for the benefit for this plan to apply."
+    ],
+    "return_obligation": [
+     "Employees are expected to return to normal duties on completion of a maternity/parental leave for which they receive a SEB benefit."
+    ],
+    "flags": [
+     "The amended Article 32F will apply to all Employees hired at the University after the date of signing of this Collective Agreement;",
+     "The provisions of Article 32F, as they were prior to the negotiation of this Collective Agreement, shall continue to apply to all Employees hired at the University prior to the date of signing of this Collective Agreement."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "ambiguous: version of Article 32F by hire date: MOU 23 (Supplemental Employment Benefits, signed October 27, 2022 and continued by MOU 19) applies the amended Article 32F to Employees hired after 'the date of signing of this Collective Agreement' and the earlier text to those hired before; the agreement does not say whether that is the signing of the agreement negotiated in 2022 or of the 2025-2029 agreement. The amendments concern the SEB of Employees who take the longer parental leave (extended EI benefits); the standard-benefit terms coded here are read as common to both texts",
+    "cross_reference_not_saved: Article 32F as it read before the September 2022 amendments"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V4",
+     "answer": "employer_topup",
+     "quote": "the Employee’s salary will be maintained at 95 percent of regular weekly earnings for a maximum of 37 weeks of parental leave based on standard parental benefits."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The Employer will provide a supplementary employment benefit (SEB)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "the Employee’s salary will be maintained at 95 percent of regular weekly earnings"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the parental leave (c4), from its start",
+     "quote": "for a maximum of 37 weeks of parental leave based on standard parental benefits."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "37 weeks, up_to",
+     "quote": "for a maximum of 37 weeks of parental leave"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none for tenure-stream appointments; EI eligibility assumed",
+     "quote": "For Employees on probationary, tenure track, tenured appointments or for Employees who have been in term position(s), the cumulative total of 12 months in the past 16 months"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (the parents eligible for the parental leave)",
+     "quote": "who is the biological parent of a newborn or unborn child, or"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R7",
+     "answer": "95% integrated with EI",
+     "quote": "make up the difference between the Employment Insurance (EI) benefits received and 95 percent of the Employee’s nominal salary."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "for a maximum of 37 weeks of parental leave"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c6",
+   "institution_label": "EI parental leave benefit",
+   "description": "Employment Insurance parental benefits, which the Employee must apply for to receive the parental SEB: standard option up to 35 weeks at 55% (extended option 61 weeks at 33%). For the birth parent they follow EI maternity benefits; for the other parent they start after the one-week waiting period.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "Program table: EI maternity, parental and adoption benefits, government_benefit (M1).",
+   "rule_applied": [
+    "M1",
+    "R7",
+    "R21",
+    "U2",
+    "U8",
+    "R15"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "because the claimant is caring for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 35,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Standard option 35 weeks (EI Act s. 12(3)(b)(i)); counted in full for each parent as if the other took none (U2). When two parents share, up to 40 weeks in all (s. 23(4)).",
+   "duration_variants": "extended option: 61 weeks at 33% (s. 12(3)(b)(ii), s. 14(1)); not counted (U2). The SEB is unchanged by the election (Art. 32F.03, 32F.05).",
+   "pay_fraction": "55% of weekly insurable earnings (standard option)",
+   "pay_fraction_pct": 55,
+   "payer": "government",
+   "service_requirement": "EI eligibility; assumed met for the member (U8)",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_new_brunswick_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "EI parental benefits follow EI maternity benefits; the waiting period is served once per birth (R21)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_new_brunswick_c4",
+     "start_offset_weeks": 1,
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "The non-birth parent serves its own one-week waiting period (EI Act s. 13); s. 23(5) allows deferral where the other parent has served one."
+    }
+   ],
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, s. 12(3)(b), s. 13, s. 14(1), s. 23",
+   "statute_verified": true,
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit"
+    ],
+    "eligible_parent": [
+     "because the claimant is caring for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption"
+    ],
+    "entitlement": [
+     "The Employee is required to apply for the EI parental leave benefit and must be eligible for the benefit for this plan to apply."
+    ],
+    "duration": [
+     "The maximum number of weeks for which benefits may be paid in a benefit period",
+     "(i) 35, or"
+    ],
+    "pay_fraction": [
+     "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings"
+    ],
+    "service_requirement": [
+     "must be eligible for the benefit for this plan to apply."
+    ],
+    "sequence": [
+     "the claimant has served a waiting period of one week of unemployment for which benefits would otherwise be payable."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029",
+    "2026_13_ca_ei_act_s9_13",
+    "2026_14_ca_ei_act_s13_23"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "The Employee is required to apply for the EI parental leave benefit"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "government",
+     "quote": "The Employee is required to apply for the EI parental leave benefit"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The maximum number of weeks for which benefits may be paid in a benefit period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "35 weeks up_to (standard option); extended 61 in duration_variants",
+     "quote": "(i) 35, or"
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "birth: consecutive_after c3; non-birth: concurrent_with c4, start_offset_weeks 1",
+     "quote": "the claimant has served a waiting period of one week of unemployment for which benefits would otherwise be payable."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "member assumed eligible for EI",
+     "quote": "must be eligible for the benefit for this plan to apply."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "because the claimant is caring for one or more new-born children of the claimant"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "55% (standard option)",
+     "quote": "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "because the claimant is caring for one or more new-born children of the claimant"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c7",
+   "institution_label": "INCOME PROTECTION – SHORT TERM SICK LEAVE",
+   "description": "Full pay and benefits during an absence due to medically verifiable illness or injury, for up to six months (130 days), after which long-term disability benefits may begin. No childbirth period is stated.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Childbirth is not mentioned and no childbirth period is stated, so the plan stays generic (V1, R2). An employer-paid entitlement restored per absence, not an accrued balance (R1). The text grants pay for an absence ('sufficient sick leave to provide full pay and benefits'), with no separate grant of leave status for a stated period, so no leave component is coded beside it (U6).",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "R1",
+    "V6",
+    "U5",
+    "U6",
+    "R11"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "an Employee",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum period for full pay and benefits six months (130 days).",
+   "pay_fraction": "full pay and benefits",
+   "pay_fraction_pct": 100,
+   "payer": "employer",
+   "medical_certification": true,
+   "medical_certification_note": "Medical evidence verifying the illness upon request by the Dean; a second medical opinion may be required for extended or frequent use (Art. 32D.03-32D.04).",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit"
+    ],
+    "eligible_parent": [
+     "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    ],
+    "entitlement": [
+     "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    ],
+    "duration": [
+     "The maximum period for full pay and benefits shall be six (6) months (130 days) after which the Long Term Disability Plan benefits may begin."
+    ],
+    "pay_fraction": [
+     "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    ],
+    "service_requirement": [
+     "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    ],
+    "mechanism": [
+     "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    },
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "sufficient sick leave to provide full pay and benefits for the duration of an absence"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an Employee shall be entitled to sufficient sick leave"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 months, up_to ('The maximum period')",
+     "quote": "The maximum period for full pay and benefits shall be six (6) months (130 days)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "an absence due to medically verifiable illness or injury"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100",
+     "quote": "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "an Employee shall be entitled to sufficient sick leave to provide full pay and benefits for the duration of an absence due to medically verifiable illness or injury"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "an absence due to medically verifiable illness or injury"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c8",
+   "institution_label": "Group Long term Disability Plan",
+   "description": "Long-term disability plan, which may begin after the six-month short-term sick leave (six-month qualification period); recorded without a length.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: one component, no duration (schema §2).",
+   "rule_applied": [
+    "V6",
+    "M1",
+    "U5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Employees who are prevented from performing the essential duties of their own occupation",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The agreement continues the plan and Employees' eligibility (Art. 35.01, 35.03); changes require the Association's agreement (Art. 35.04).",
+   "payer": "insurance_plan",
+   "time_window": "after the six (6) month qualification period (Appendix B, Note 1)",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "The University agrees to continue the fringe benefits under the plans set out in Article 35.03 and the cost sharing arrangements (if any) of these plans, and the eligibility of Employees for participation in these plans"
+    ],
+    "eligible_parent": [
+     "This policy is consistent with the University's Long Term Disability Benefit plan, which provides a disability benefit for Employees who are prevented from performing the essential duties of their own occupation during the six (6) month qualification period"
+    ],
+    "entitlement": [
+     "The University agrees to continue the fringe benefits under the plans set out in Article 35.03"
+    ],
+    "service_requirement": [
+     "Group Long term Disability Plan"
+    ],
+    "time_window": [
+     "This policy is consistent with the University's Long Term Disability Benefit plan, which provides a disability benefit for Employees who are prevented from performing the essential duties of their own occupation during the six (6) month qualification period"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Group Long term Disability Plan"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "a medical assessment by the LTD provider"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The University agrees to continue the fringe benefits under the plans set out in Article 35.03"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "This policy is consistent with the University's Long Term Disability Benefit plan, which provides a disability benefit for Employees who are prevented from performing the essential duties of their own occupation during the six (6) month qualification period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Group Long term Disability Plan"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "This policy is consistent with the University's Long Term Disability Benefit plan, which provides a disability benefit for Employees who are prevented from performing the essential duties of their own occupation during the six (6) month qualification period"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c9",
+   "institution_label": "SPECIAL LEAVE",
+   "description": "Special leave, with or without pay, for any leave not specified elsewhere in the agreement, which the University may grant at any time for any period; leave without pay may not exceed two consecutive years, and normally earns no credit toward tenure, promotion or sabbatical.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Coded as a leave; whether any pay is attached is at the University's discretion. As a general-purpose leave it counts in no figure (U1).",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in the bargaining unit (Art. 1.01: Professors, Teaching Professors, Librarians and Archivists, Research Associates), which holds the tenured and tenure-track professoriate on both campuses",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "to an Employee",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may be granted'; leaves without pay of six months or more require the approval of the Provost, the President and the Board of Governors (Art. 32C.03).",
+   "duration": {
+    "value": 2,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Leave without pay shall not exceed two consecutive years (Art. 32C.07); special leave otherwise 'for any period of time'.",
+   "pay_fraction": "with or without pay",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "notice": "Applications for leave without pay of six months or more nine months before the leave (Art. 32C.04).",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "Employee: is an Employee of the University of New Brunswick included in the Bargaining Unit"
+    ],
+    "eligible_parent": [
+     "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    ],
+    "entitlement": [
+     "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    ],
+    "duration": [
+     "Leave without pay shall not exceed two (2) consecutive years."
+    ],
+    "pay_fraction": [
+     "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    ],
+    "service_requirement": [
+     "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    ],
+    "general_purpose": [
+     "Special Leave may be with or without pay and includes all leaves of a type not specified in other Articles of this Collective Agreement."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U1",
+     "answer": "unpaid_leave",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leave without pay shall not exceed two (2) consecutive years."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "2 years, up_to ('shall not exceed')",
+     "quote": "Leave without pay shall not exceed two (2) consecutive years."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "V2",
+     "answer": "with or without pay, at the University's discretion",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Special Leave, with or without pay may be granted by the University of New Brunswick to an Employee at any time for any period of time."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Special Leave may be with or without pay and includes all leaves of a type not specified in other Articles of this Collective Agreement."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c10",
+   "institution_label": "",
+   "description": "A Professor (and, in parallel articles, a Teaching Professor, Librarian or Archivist) may for good cause request deferral of the probationary assessment, and again of the tenure assessment, by up to two additional years; requests shall not be unreasonably denied. The maternity and parental leave articles point Employees on those leaves to this deferral, and state that leave normally accumulates credit toward tenure.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2d",
+    "U9",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Professors holding probationary appointments (Art. 23A; parallel 23B for Teaching Professors and 23C for Librarians and Archivists)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "An Employee may request deferral of assessment for tenure and/or promotion",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Requests 'shall not be unreasonably denied' (V2d), though considered on their merits by the Provost.",
+   "duration": {
+    "value": 2,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to two additional years at the fourth-year probationary assessment (Art. 23A.01) and up to two at the tenure assessment of a continued appointment (Art. 23A.07); no total cap stated beyond these.",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "The performance of Professors holding probationary appointments shall be assessed during the fourth year of the appointment."
+    ],
+    "eligible_parent": [
+     "An Employee on maternity leave will normally accumulate credit toward sabbatical leave, tenure and/or promotion. An Employee may request deferral of assessment for tenure and/or promotion in accordance with Articles 23A, 23B, 23C and 24A,"
+    ],
+    "entitlement": [
+     "A Professor may, for good cause, voluntarily request a deferral for up to a maximum of two (2) additional years. Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    ],
+    "duration": [
+     "voluntarily request a deferral for up to a maximum of two (2) additional years."
+    ],
+    "service_requirement": [
+     "A Professor may, for good cause, voluntarily request a deferral for up to a maximum of two (2) additional years. Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: considered on their merits by the Provost; shall not be unreasonably denied"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A Professor may, for good cause, voluntarily request a deferral for up to a maximum of two (2) additional years. Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "2 years, up_to",
+     "quote": "for up to a maximum of two (2) additional years."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated (probationary appointment)",
+     "quote": "A Professor may, for good cause, voluntarily request a deferral for up to a maximum of two (2) additional years. Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "An Employee may request deferral of assessment for tenure and/or promotion"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable (no pay)",
+     "quote": "A Professor may, for good cause, voluntarily request a deferral for up to a maximum of two (2) additional years. Such requests shall be considered on their merits by the Provost, and shall not be unreasonably denied."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A Professor may, for good cause, voluntarily request a deferral"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c11",
+   "institution_label": "Temporary Workload Reduction for Full-time Employees",
+   "description": "A tenured or probationary Employee with at least three years of service may apply for a temporary workload reduction of up to one-half for up to two academic years, with salary reduced in proportion; requests are not to be unreasonably denied, subject to coverage arrangements and six months' notice.",
+   "mechanism": "part_time_option",
+   "mechanism_note": "Salary falls by the same factor as the workload (R3).",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "U8",
+    "V2b",
+    "V2d",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenured or probationary Employee with at least three (3) years of service",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "An Employee may apply for a temporary workload reduction at any time.",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'Such application shall be granted provided that' the stated conditions hold, including that the Dean can arrange coverage; requests 'shall not be unreasonably denied' (V2b, V2d).",
+   "duration": {
+    "value": 2,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one-half of the normal workload, for no longer than two academic years.",
+   "pay_fraction": "salary reduced by the same reduction factor as the workload",
+   "payer": "employer",
+   "service_requirement": "tenured or probationary Employee with at least three (3) years of service",
+   "notice": "Application at least six months before the requested start; less notice considered in exceptional circumstances (Art. 20A.06(b)).",
+   "return_obligation": "Resume the normal workload for at least one year after the reduced period (Art. 20A.06(e)).",
+   "evidence": {
+    "faculty_group": [
+     "the individual making the application is a tenured or probationary Employee with at least three (3) years of service;"
+    ],
+    "eligible_parent": [
+     "An Employee may apply for a temporary workload reduction at any time."
+    ],
+    "entitlement": [
+     "Such application shall be granted provided that:",
+     "Requests for a temporary workload reduction shall not be unreasonably denied."
+    ],
+    "duration": [
+     "the proposed temporary reduction does not exceed one-half (½) of the Employee's normal workload, and does not extend for longer than two (2) academic years;"
+    ],
+    "pay_fraction": [
+     "The salary of an Employee shall be reduced by the same reduction factor as is the Employee's workload."
+    ],
+    "service_requirement": [
+     "the individual making the application is a tenured or probationary Employee with at least three (3) years of service;"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "general_purpose",
+    "service_over_two_years",
+    "conditional_refusal: the Dean can make suitable arrangements to cover the Employee's workload; not unreasonably denied"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "The salary of an Employee shall be reduced by the same reduction factor as is the Employee's workload."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The salary of an Employee shall be reduced by the same reduction factor as is the Employee's workload."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "Such application shall be granted provided that:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Requests for a temporary workload reduction shall not be unreasonably denied."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "2 academic years, up_to",
+     "quote": "does not extend for longer than two (2) academic years;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "three years of service: flag service_over_two_years",
+     "quote": "a tenured or probationary Employee with at least three (3) years of service;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "An Employee may apply for a temporary workload reduction at any time."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay in proportion to duties",
+     "quote": "The salary of an Employee shall be reduced by the same reduction factor as is the Employee's workload."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "An Employee may apply for a temporary workload reduction at any time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c12",
+   "institution_label": "Continuing Workload Reduction for Full-time Employees",
+   "description": "A tenured or probationary Employee may apply for a reduced-load appointment for an indefinite period, at a mutually agreed reduction with salary prorated; it needs the University's and the Association's approval, and the Employee may resume full load within 60 months on twelve months' notice.",
+   "mechanism": "part_time_option",
+   "mechanism_note": "Salary prorated from the nominal salary according to the reduction in workload (R3).",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "A tenured or probationary Employee",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "A tenured or probationary Employee may, on a wholly voluntary basis, apply to their Dean for a reduced-load appointment.",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "pay_fraction": "actual salary prorated from the nominal salary according to the reduction in the workload",
+   "payer": "employer",
+   "duration_note": "For an indefinite period of time; right to resume full-load status within 60 months on twelve months' notice (Art. 20A.14).",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "A tenured or probationary Employee may, on a wholly voluntary basis, apply to their Dean for a reduced-load appointment."
+    ],
+    "eligible_parent": [
+     "A tenured or probationary Employee may, on a wholly voluntary basis, apply to their Dean for a reduced-load appointment."
+    ],
+    "entitlement": [
+     "A continuing reduced-load appointment is defined as one in which an Employee, at their request and with the approval of the University of New Brunswick, carries, for an indefinite period of time, a workload reduced by a mutually agreed factor."
+    ],
+    "pay_fraction": [
+     "Each such Employee shall receive an actual salary prorated from the nominal salary according to the reduction in the workload."
+    ],
+    "service_requirement": [
+     "A tenured or probationary Employee may, on a wholly voluntary basis, apply to their Dean for a reduced-load appointment."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Each such Employee shall receive an actual salary prorated from the nominal salary according to the reduction in the workload."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Each such Employee shall receive an actual salary prorated from the nominal salary according to the reduction in the workload."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "at their request and with the approval of the University of New Brunswick"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "tenured or probationary; no length of service stated",
+     "quote": "A tenured or probationary Employee may, on a wholly voluntary basis, apply to their Dean for a reduced-load appointment."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "A tenured or probationary Employee may, on a wholly voluntary basis, apply"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay in proportion to duties",
+     "quote": "Each such Employee shall receive an actual salary prorated from the nominal salary according to the reduction in the workload."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A continuing reduced-load appointment is defined as one in which an Employee, at their request and with the approval of the University of New Brunswick, carries, for an indefinite period of time, a workload reduced by a mutually agreed factor."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_new_brunswick_c13",
+   "institution_label": "VACATION AND HOLIDAYS",
+   "description": "Paid vacation of 22 working days a year (27 after ten years), normally taken between regular academic years; use during the regular academic year depends on the Dean's judgment that it would not unreasonably interfere with the Employee's responsibilities.",
+   "mechanism": "own_accrual",
+   "mechanism_note": "The Employee's own vacation balance (R1); counts in no figure.",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "R11"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Each Employee",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Each Employee",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 22,
+    "units": "day",
+    "qualifier": "exact"
+   },
+   "duration_note": "Twenty-two days a year ('Day: means working day', Art. 1.01); 27 after ten years of continuous service; carry-over normally up to 1.5 and never more than 2 times the annual entitlement (Art. 34.04).",
+   "pay_fraction": "paid vacation",
+   "payer": "own_balance",
+   "service_requirement": "none stated",
+   "evidence": {
+    "faculty_group": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ],
+    "eligible_parent": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ],
+    "entitlement": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ],
+    "duration": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ],
+    "pay_fraction": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ],
+    "service_requirement": [
+     "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aunbt_ft_collective_agreement_2025_2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "22 working days (day: working day)",
+     "quote": "Day: means working day."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated (27 days after ten years)",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "paid from the Employee's own vacation entitlement",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Professor: is an Employee with the rank of Full Professor, Associate Professor, Assistant Professor or Lecturer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Each Employee is entitled to paid vacation at the rate of twenty-two days per year."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing document: the Sixteenth Collective Agreement between the University and the Association of University of New Brunswick Teachers, Full-Time (Group 1), July 1, 2025 - June 30, 2029, which covers the professoriate on both campuses (Fredericton and Saint John). Read as the version in force on the reference date. Its Appendix A (certification order) and signature page are images with no text, so the signing date is not in the text.",
+  "Maternity (Art. 32E) and parental (Art. 32F) leave are granted 'consistent in timing and duration with the Employment Standards Act of New Brunswick', so their lengths come from the saved Act: maternity 17 weeks (s. 43(1)), child care 62 weeks (s. 44.02(2)), combined maximum 78 weeks for the same birth (s. 44.02(12.2)). The saved consolidation's header reads 'Current to 1 January 2024' while its closing note reads 'consolidated to June 12, 2026' and it includes a 2026 amendment (s. 44.029); ss. 43 and 44.02 are read as in force.",
+  "Pay: a supplementary employment benefit brings EI benefits up to 95% of salary for up to 17 weeks of maternity leave and up to 37 weeks of parental leave, at most 52 weeks combined for an Employee who takes both; the Employee must apply for and be eligible for EI. Employees on extended EI parental benefits receive the same SEB as under standard benefits. Benefit plan contributions continue at 100% of salary, and the leave may be recognized as pensionable service on election after return.",
+  "MOU 23 (Supplemental Employment Benefits, signed October 27, 2022, continued by MOU 19) phases in the September 2022 amendments to Article 32F: the amended article applies to Employees hired after 'the date of signing of this Collective Agreement', the earlier text (not saved) to those hired before, for ten years from signing. Which agreement's signing date governs is not stated; the amendments concern Employees who take the longer parental leave, and the coding uses the current text.",
+  "Employees on maternity or parental leave 'will normally accumulate credit toward sabbatical leave, tenure and/or promotion' and may request deferral of assessment under Articles 23A-23C and 24A-24C (the good-cause deferral of up to two years is coded as the tenure-clock component). Promotion reviews may also be deferred by one or two years on notice (Art. 24A.04); this is not a tenure-clock provision and is not coded.",
+  "Employees are expected to return to normal duties after a maternity or parental leave paid with the SEB (Art. 32G), which may be deferred or waived in hardship.",
+  "Not components: court leave, public office leave, bereavement leave and retraining leave (purposes a parent could not use for a birth); sabbatical leave (academic purpose, requires tenure and service). Article 15 bars discrimination on sex, marital status and family relationship but sets no pregnancy provision. Article 57 and Appendix B concern disability accommodation and release after long-term disability.",
+  "Birth parent chain: maternity leave 17 (ESA s. 43; SEB top-up 17 within it from its start; EI maternity 15 from week 2) -> parental leave 62 (ESA s. 44.02; SEB top-up 37 within it; EI parental 35 after EI maternity), leaves capped at 78 combined, top-ups capped at 52 combined.",
+  "Non-birth parent chain: parental leave 62 (ESA s. 44.02) with SEB top-up 37 within it from its start; EI parental 35 from week 2 of the leave."
+ ],
+ "passage_dispositions": {
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#002": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#003": {
+   "not_relevant": "professional responsibilities of Professors"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#004": {
+   "not_relevant": "professional responsibilities of Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#005": {
+   "not_relevant": "appointments of Professors (term appointments, including to replace a Professor on leave)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#006": {
+   "not_relevant": "appointments of Professors (probationary period length)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#007": {
+   "not_relevant": "appointment procedures"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#008": {
+   "not_relevant": "appointments of Teaching Professors"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#009": {
+   "not_relevant": "appointments of Teaching Professors"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#010": {
+   "not_relevant": "appointments of Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#011": {
+   "not_relevant": "appointment procedures for Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#015": {
+   "not_relevant": "tenure decisions for Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#016": {
+   "not_relevant": "promotion of Professors (leave without pay and promotion eligibility)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#017": {
+   "not_relevant": "promotion of Teaching Professors"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#018": {
+   "not_relevant": "promotion of Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#019": {
+   "not_relevant": "assessment committees"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#020": {
+   "not_relevant": "assessment committees"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#021": {
+   "not_relevant": "assessment procedures and deadlines"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#022": {
+   "not_relevant": "assessment procedures"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#023": {
+   "not_relevant": "assessment procedures"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#024": {
+   "not_relevant": "assessment procedures"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#025": {
+   "not_relevant": "assessment procedures for Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#026": {
+   "not_relevant": "assessment procedures for Librarians and Archivists"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#027": {
+   "not_relevant": "assessment criteria"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#028": {
+   "not_relevant": "assessment criteria"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#029": {
+   "not_relevant": "assessment criteria and teaching dossiers"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#032": {
+   "not_relevant": "bereavement and retraining leave (not usable for a birth)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#034": {
+   "not_relevant": "retirement allowance"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#035": {
+   "not_relevant": "fringe benefit plans list and layoff benefits; the long-term disability plan is coded from Art. 35.03 and Appendix B"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#036": {
+   "not_relevant": "salary structure"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#037": {
+   "not_relevant": "termination of employment"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#038": {
+   "not_relevant": "grievance procedure"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#039": {
+   "not_relevant": "professional expenses and employment equity"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#040": {
+   "not_relevant": "employment equity reporting"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#042": {
+   "not_relevant": "Appendix B (release after disability) and MOU on Association service"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#043": {
+   "not_relevant": "discipline guidelines"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#044": {
+   "not_relevant": "accountability memorandum (summary of reviews)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#045": {
+   "not_relevant": "accountability memorandum (summary of reviews)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#046": {
+   "not_relevant": "accountability memorandum (summary of reviews)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#047": {
+   "not_relevant": "offshore programs memorandum"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#048": {
+   "not_relevant": "fringe benefits beyond normal retirement date"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#050": {
+   "not_relevant": "gendered pay equity memorandum (study committee)"
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#012": {
+   "used_in": [
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#013": {
+   "used_in": [
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#014": {
+   "used_in": [
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#030": {
+   "used_in": [
+    "university_of_new_brunswick_c9"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#031": {
+   "used_in": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c2",
+    "university_of_new_brunswick_c3",
+    "university_of_new_brunswick_c4",
+    "university_of_new_brunswick_c5",
+    "university_of_new_brunswick_c6",
+    "university_of_new_brunswick_c7",
+    "university_of_new_brunswick_c9",
+    "university_of_new_brunswick_c10"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#033": {
+   "used_in": [
+    "university_of_new_brunswick_c13"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#041": {
+   "used_in": [
+    "university_of_new_brunswick_c8"
+   ]
+  },
+  "2026_01_aunbt_ft_collective_agreement_2025_2029#049": {
+   "used_in": [
+    "university_of_new_brunswick_c5"
+   ]
+  },
+  "2026_02_nb_employment_standards_act#005": {
+   "used_in": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c4"
+   ]
+  },
+  "2026_02_nb_employment_standards_act#010": {
+   "used_in": [
+    "university_of_new_brunswick_c1",
+    "university_of_new_brunswick_c4"
+   ]
+  },
+  "2026_02_nb_employment_standards_act#001": {
+   "not_relevant": "table of contents and definitions"
+  },
+  "2026_02_nb_employment_standards_act#002": {
+   "not_relevant": "exemptions and Board referrals"
+  },
+  "2026_02_nb_employment_standards_act#003": {
+   "not_relevant": "minimum wage and hours"
+  },
+  "2026_02_nb_employment_standards_act#004": {
+   "not_relevant": "foreign worker provisions"
+  },
+  "2026_02_nb_employment_standards_act#006": {
+   "not_relevant": "critically ill adult, death or disappearance, violence, emergency and long-term illness leaves (not invoked by the agreement)"
+  },
+  "2026_02_nb_employment_standards_act#007": {
+   "not_relevant": "bereavement and reservist leave"
+  },
+  "2026_02_nb_employment_standards_act#008": {
+   "not_relevant": "reservist leave"
+  },
+  "2026_02_nb_employment_standards_act#009": {
+   "not_relevant": "reservist leave"
+  },
+  "2026_02_nb_employment_standards_act#011": {
+   "not_relevant": "administration"
+  },
+  "2026_02_nb_employment_standards_act#012": {
+   "not_relevant": "Board procedure"
+  },
+  "2026_02_nb_employment_standards_act#013": {
+   "not_relevant": "employer records"
+  },
+  "2026_02_nb_employment_standards_act#014": {
+   "not_relevant": "employer records"
+  },
+  "2026_02_nb_employment_standards_act#015": {
+   "not_relevant": "complaints"
+  },
+  "2026_02_nb_employment_standards_act#016": {
+   "not_relevant": "mediation and enforcement"
+  },
+  "2026_02_nb_employment_standards_act#017": {
+   "not_relevant": "offences"
+  },
+  "2026_02_nb_employment_standards_act#018": {
+   "not_relevant": "regulation-making powers"
+  },
+  "2026_02_nb_employment_standards_act#019": {
+   "not_relevant": "regulation-making powers"
+  },
+  "2026_02_nb_employment_standards_act#020": {
+   "not_relevant": "repeals, commencement and website navigation"
+  }
+ },
+ "statutory_floor": {
+  "jurisdiction": "NB",
+  "year": "2026",
+  "weeks_birth": 78.0,
+  "weeks_nonbirth": 62.0,
+  "statute": "Employment Standards Act: maternity and child care leave (SNB 1982 c. E-7.2, s. 43-44)",
+  "source_doc": "2026_26_nb_esa",
+  "table": "statutory_baseline.csv"
+ }
+}

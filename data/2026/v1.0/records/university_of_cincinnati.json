@@ -1,0 +1,2546 @@
+{
+ "institution": "University of Cincinnati",
+ "slug": "university_of_cincinnati",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The Academic Year of the University runs from August 15 through August 14 and includes three (3) academic semesters: Fall, Spring, and Summer."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_aaup_cba_2025_2028",
+   "url": "https://www.uc.edu/content/dam/refresh/provost-62/offices/academic-pers-/COLLECTIVE%20BARGAINING%20AGREEMENT%202025.pdf",
+   "title": "Collective Bargaining Agreement between University of Cincinnati and American Association of University Professors University of Cincinnati Chapter",
+   "version_or_effective_date": "Effective Date: July 1, 2025; Expiration Date: June 30, 2028",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_board_rule_30_31_09_paid_parental_leave",
+   "url": "https://www.uc.edu/content/dam/uc/trustees/docs/rules_30/30-31-09.pdf",
+   "title": "Board of Trustees rule 3361:30-31-09, Time off from work: policy regarding paid parental leave and leave for adoption and childrearing",
+   "version_or_effective_date": "Effective: July 14, 2021",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_cincinnati_c1",
+    "university_of_cincinnati_c4",
+    "university_of_cincinnati_c19",
+    "university_of_cincinnati_c20"
+   ]
+  },
+  "C2": {
+   "components": [
+    "university_of_cincinnati_c2"
+   ]
+  },
+  "C3": {
+   "components": [
+    "university_of_cincinnati_c7",
+    "university_of_cincinnati_c8",
+    "university_of_cincinnati_c9",
+    "university_of_cincinnati_c10",
+    "university_of_cincinnati_c13",
+    "university_of_cincinnati_c17"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_cincinnati_c18"
+   ],
+   "not_components": [
+    {
+     "statute": "Ohio Revised Code 124.14(F) and 124.385 (named in Board rule 3361:30-31-09(E))",
+     "reason": "The Board rule states that it supersedes these sections (state civil-service leave provisions); the rule does not apply to bargaining-unit faculty, and the sections give no leave relied on for them."
+    },
+    {
+     "statute": "Ohio Revised Code 111.15 and 3361.03 (Board rule authority)",
+     "reason": "Rule-making and university-governance authority; no leave, pay or job protection."
+    },
+    {
+     "statute": "State Teachers Retirement System (STRS) and Ohio Public Employees Retirement System (OPERS); Ohio Revised Code 145.01 and 3307.01(L)",
+     "reason": "Retirement systems; members of them 'must use the benefits available to them under those systems' during extended medical absence (Art. 17.10.5, 17.11.2), but those benefits are retirement-system disability income, not leave or pay for becoming a parent, and their terms are not in the saved documents. The record follows the Alternative Retirement Program path, where the agreement's own extended medical leave applies (U8)."
+    },
+    {
+     "statute": "Federal and State Veterans Employment Acts (Art. 19.4, military leave)",
+     "reason": "Military leave; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Internal Revenue Code excise tax, Affordable Care Act, Ohio Revised Code 3345.311 and 4117.10 (Art. 16.1.2)",
+     "reason": "Health-insurance cost provisions; no leave."
+    },
+    {
+     "statute": "COBRA continuation coverage (Art. 17.14)",
+     "reason": "Continuation of health coverage after release; no leave."
+    },
+    {
+     "statute": "Ohio Revised Code 4117.07, 4117.08(C), 4117.14 (collective bargaining), 102.03 (ethics), Intergovernmental Personnel Act, Title IX",
+     "reason": "Bargaining, ethics, mobility and discipline provisions; no leave for becoming a parent."
+    },
+    {
+     "statute": "Federal or Ohio law prohibiting discrimination (Art. 4.1)",
+     "reason": "General non-discrimination clause, no statute named for a leave; the agreement's own equal-treatment clause for pregnancy disability is coded (c12)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_cincinnati_c7",
+    "university_of_cincinnati_c9",
+    "university_of_cincinnati_c18"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_cincinnati_c14",
+    "university_of_cincinnati_c16"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_cincinnati_c3",
+    "university_of_cincinnati_c6",
+    "university_of_cincinnati_c11",
+    "university_of_cincinnati_c15"
+   ]
+  },
+  "C8": {
+   "components": [
+    "university_of_cincinnati_c5"
+   ]
+  },
+  "C9": {
+   "components": [
+    "university_of_cincinnati_c12"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_aaup_cba_2025_2028",
+     "2026_02_board_rule_30_31_09_paid_parental_leave"
+    ],
+    "terms": [
+     "FMLA",
+     "first days",
+     "qualifying absence",
+     "regular work time",
+     "paid"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_cincinnati_c1",
+    "university_of_cincinnati_c19"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific employer benefit beyond PPL; pregnancy disability is treated as any other illness (Art. 17.6). Searched 2026_01_aaup_cba_2025_2028, 2026_02_board_rule_30_31_09_paid_parental_leave: maternity, childbirth, pregnancy, disability, recovery."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "university_of_cincinnati_c8",
+    "university_of_cincinnati_c13"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "university_of_cincinnati_c7",
+    "university_of_cincinnati_c17"
+   ]
+  },
+  "donated_leave": {
+   "absent": "The Sick Leave Bank is maintained by the University with no member donations stated (coded as an employer plan, c8). Searched 2026_01_aaup_cba_2025_2028, 2026_02_board_rule_30_31_09_paid_parental_leave: donate, donation, bank, contribute, shared leave."
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid benefit program is named. Searched 2026_01_aaup_cba_2025_2028, 2026_02_board_rule_30_31_09_paid_parental_leave: state program, paid family leave, disability insurance, benefit, Ohio."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit. Searched 2026_01_aaup_cba_2025_2028, 2026_02_board_rule_30_31_09_paid_parental_leave: supplement, top-up, difference, benefit."
+  },
+  "modified_duties": {
+   "components": [
+    "university_of_cincinnati_c2"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_cincinnati_c4",
+    "university_of_cincinnati_c9",
+    "university_of_cincinnati_c10",
+    "university_of_cincinnati_c14",
+    "university_of_cincinnati_c16",
+    "university_of_cincinnati_c18",
+    "university_of_cincinnati_c20"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_cincinnati_c3",
+    "university_of_cincinnati_c6",
+    "university_of_cincinnati_c11",
+    "university_of_cincinnati_c15"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "university_of_cincinnati_c5"
+   ]
+  },
+  "other": {
+   "components": [
+    "university_of_cincinnati_c12"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "university_of_cincinnati_c18"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Applies to federal civilian employees; university faculty are not covered, and no saved document mentions it."
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_cincinnati_c1",
+   "institution_label": "Paid Parental Leave (PPL)",
+   "description": "Up to six continuous weeks of full release from all duties at full salary for a faculty member who is the primary caregiver after the birth of their child or the placement of an adopted child; not drawn from sick or vacation leave.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "the birth of a Faculty Member’s child; a newly adopted child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child.; PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time.",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The agreement makes faculty 'eligible for PPL' and says they 'may receive' it on written notice and an affidavit; no approval of the leave is required; scheduling with input from the Academic Unit Head concerns the arrangements (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to six continuous weeks; may not be taken intermittently; the number of children in one birth or adoption does not increase the length.",
+   "pay_fraction": "will be paid his/her salary",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "Full release from all duties.",
+   "time_window": "Taken in the semester of the birth or adoption or in the immediate next primary semester; completed within six calendar months after the birth or placement (12 calendar months for a couple who are both bargaining-unit faculty).",
+   "dual_employee_rule": "each may take PPL, but only one may be on such leave at a time",
+   "notice": "written notification at least ninety (90) days in advance of the leave, or as soon as is practicable",
+   "medical_certification": true,
+   "medical_certification_note": "appropriate medical documentation for the birth of the child (FMLA certification where the member is FMLA-eligible); adoption documentation for an adoption",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_cincinnati_c2",
+     "note": "The course release covers the whole semester in which PPL is taken and contains it (R3b)."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R5",
+    "R6",
+    "R3b",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    ],
+    "caregiver_condition": [
+     "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child.",
+     "PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time."
+    ],
+    "entitlement": [
+     "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)",
+     "Faculty Members eligible to utilize PPL may receive:"
+    ],
+    "duration": [
+     "Full release from all duties for up to six (6) continuous weeks which shall not be taken from sick leave or vacation leave, and which will run concurrently with FMLA leave as appropriate"
+    ],
+    "pay_fraction": [
+     "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    ],
+    "relief": [
+     "Full release from all duties for up to six (6) continuous weeks which shall not be taken from sick leave or vacation leave, and which will run concurrently with FMLA leave as appropriate"
+    ],
+    "sequence": [
+     "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken."
+    ],
+    "time_window": [
+     "PPL is to be taken in the semester of the birth or adoption or in the immediate next primary semester (or immediate next semester for 12-month faculty).",
+     "PPL must be completed within six (6) calendar months after the birth of the child or the placement of a child for adoption."
+    ],
+    "dual_employee_rule": [
+     "If both parents are Faculty Members, each may take PPL, but only one may be on such leave at a time."
+    ],
+    "runs_concurrently_with": [
+     "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Full release from all duties for up to six (6) continuous weeks which shall not be taken from sick leave or vacation leave, and which will run concurrently with FMLA leave as appropriate"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive: the birth of a member's child (either parent) or an adoption",
+     "quote": "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty Members eligible to utilize PPL may receive:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "Full release from all duties for up to six (6) continuous weeks which shall not be taken from sick leave or vacation leave, and which will run concurrently with FMLA leave as appropriate"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary",
+     "quote": "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "Full release from all duties for up to six (6) continuous weeks which shall not be taken from sick leave or vacation leave, and which will run concurrently with FMLA leave as appropriate"
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within c2 (the semester of course release that contains the PPL)",
+     "quote": "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c2",
+   "institution_label": "",
+   "description": "Release from assigned course teaching for the whole semester in which Paid Parental Leave is taken, with other duties continuing outside the PPL weeks and agreed alternative assignments during the release.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "the birth of a Faculty Member’s child; a newly adopted child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child.; PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time.",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Faculty eligible for PPL 'may receive' the release; the PPL notice states 'whether teaching release is requested'. The plan for alternative assignments is agreed with the Academic Unit Head, which concerns the arrangements (V2).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "The academic semester during which PPL is taken.",
+   "pay_fraction": "will be paid his/her salary",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_note": "Release from specifically assigned course teaching for the semester; all other duties continue outside the PPL weeks. The member and the Academic Unit Head agree a plan of alternative assignments related to the position for the release time, of no more than an equivalent load; the member carries no more than a normal load before or after PPL.",
+   "dual_employee_rule": "each may take PPL, but only one may be on such leave at a time",
+   "sequence": [],
+   "rule_applied": [
+    "V2",
+    "R3",
+    "R3b",
+    "R4",
+    "R16"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    ],
+    "caregiver_condition": [
+     "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child.",
+     "PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time."
+    ],
+    "entitlement": [
+     "Faculty Members eligible to utilize PPL may receive:",
+     "(d) whether teaching release is requested"
+    ],
+    "duration": [
+     "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken."
+    ],
+    "pay_fraction": [
+     "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    ],
+    "relief": [
+     "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken.",
+     "All other duties are expected to continue during the semester of course release, except during the PPL time established under Article 19.5.3.1.",
+     "The Faculty Member and the Academic Unit Head shall mutually agree on a plan for alternative assignments related to the Faculty Member’s position to be completed during the course release time.",
+     "A Faculty Member receiving course release under this Article shall not be required to carry more than a normal load before or after PPL, or more than an equivalent load of alternative duties during the time of course release."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "ambiguous: rule gap: the released course teaching is replaced by agreed alternative assignments related to the position, of up to an equivalent load; coded as teaching relief because teaching is released and the load is not moved to another term (R16 does not settle substituted non-teaching assignments)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (same eligibility as PPL)",
+     "quote": "Faculty Members are eligible for PPL upon (a) the birth of a Faculty Member’s child, (b) the placement within a Faculty Member’s home of a newly adopted child under the age of seven (7)"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "During the period of the PPL, the Faculty Member must be the Primary Caregiver for the child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty Members eligible to utilize PPL may receive:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, exact (the semester in which PPL is taken)",
+     "quote": "Release from specifically assigned course teaching duties for the same academic semester during which PPL is taken."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary for the time outlined in the PPL article",
+     "quote": "A Faculty Member who is taking PPL under this Article will be paid his/her salary for the specified amount of time outlined in this policy."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching relieved; all other duties continue (stated)",
+     "quote": "All other duties are expected to continue during the semester of course release, except during the PPL time established under Article 19.5.3.1."
+    },
+    {
+     "field": "relief",
+     "rule": "R16",
+     "answer": "teaching released and not shifted to another term; alternative assignments do not make it a rearrangement",
+     "quote": "A Faculty Member receiving course release under this Article shall not be required to carry more than a normal load before or after PPL, or more than an equivalent load of alternative duties during the time of course release."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c3",
+   "institution_label": "",
+   "description": "A primary caregiver of a newborn or newly adopted child may request, within the first year, an extension of the appointment period (probationary clock) of up to one year per birth or adoption, approved by the unit head, dean and provost.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "a newly born infant; a newly adopted child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "A Faculty Member who is the Primary Caregiver of a newly born infant; PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time.",
+   "entitlement": "discretionary",
+   "entitlement_note": "The member may request the extension; the request 'must be approved' by the Academic Unit Head, Dean and Provost, so the approval decides whether there is an extension (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one year for each birth or adoption. Cap on total time off the clock: time off the clock for child care, combined with any other approved time off the clock, cannot exceed two years. No formal leave of absence is required. A member taking PPL may request it under this article.",
+   "time_window": "Requested within the first year of the birth or adoption; not granted where substantial child-care responsibilities begin after the start of the Spring Semester of the penultimate year of service.",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "U9",
+    "R6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of"
+    ],
+    "caregiver_condition": [
+     "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of",
+     "PRIMARY CAREGIVER shall mean someone who has primary responsibility for the care of a child following the birth or the coming of the child into the custody, care, and control of the parent for the first time."
+    ],
+    "entitlement": [
+     "The request must be approved by the Academic Unit Head, Dean and Provost."
+    ],
+    "duration": [
+     "the appointment period of up to one year for each event of birth or adoption.",
+     "Time off the clock granted under the provision of childcare responsibilities in combination with any other approved time off the clock, cannot exceed two years."
+    ],
+    "time_window": [
+     "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "ambiguous: restriction: cap on total time off the tenure clock of two years, combined with any other approved time off the clock"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "the appointment period of up to one year for each event of birth or adoption."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "the appointment period of up to one year for each event of birth or adoption."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (primary caregiver of a newborn or newly adopted child)",
+     "quote": "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "A Faculty Member who is the Primary Caregiver of a newly born infant or a newly adopted child under the age of seven (7) may request, within the first year of birth or adoption, an extension of"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The request must be approved by the Academic Unit Head, Dean and Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "U9",
+     "answer": "1 year up_to per event; two-year total cap recorded in duration_note with a flag",
+     "quote": "Time off the clock granted under the provision of childcare responsibilities in combination with any other approved time off the clock, cannot exceed two years."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c4",
+   "institution_label": "Child-Rearing Leave",
+   "description": "Unpaid leave of absence of up to one year (extendable to two) to meet child-rearing needs, including foster care; granted by the Provost; fringe benefits continue for the leave or 14 weeks, whichever is less.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "child-rearing needs of the member's family; Rearing Leave also applies to foster care of children.",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may be granted by the Provost' on the recommendation of the Academic Unit Head and with the Dean's concurrence (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one year; extensions up to a maximum of two years by the same procedure. University-paid fringe benefits (other than retirement) continue for the period of the leave or 14 weeks, whichever is less.",
+   "notice": "normally at least ninety (90) calendar days in advance of the date the proposed leave shall begin",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_cincinnati_c1",
+     "note": "Time off after PPL ends is taken under the agreement's other leave provisions; the child-rearing leave can start when PPL ends."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U1",
+    "R5",
+    "R15",
+    "U3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family",
+     "Rearing Leave also applies to foster care of children."
+    ],
+    "entitlement": [
+     "Upon the recommendation of the Academic Unit Head, and subject to the concurrence of the Dean, a Child-Rearing Leave may be granted by the Provost."
+    ],
+    "duration": [
+     "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family",
+     "Extensions of Child-Rearing Leave up to the maximum of two (2) years shall be handled by the same procedure."
+    ],
+    "sequence": [
+     "A Faculty Member may not use accrued sick leave or vacation days to extend the length of a PPL at the conclusion of the PPL without complying with applicable University policies. In such cases, any additional necessary time off will be subject to other leave provisions in this Agreement."
+    ],
+    "runs_concurrently_with": [
+     "Childrearing time will be concurrently designated as FMLA time, if appropriate and applicable."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any parent meeting child-rearing needs, and foster parents",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Upon the recommendation of the Academic Unit Head, and subject to the concurrence of the Dean, a Child-Rearing Leave may be granted by the Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to; extensions to 2 years noted",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c1: additional time off at the end of PPL falls under other leave provisions",
+     "quote": "A Faculty Member may not use accrued sick leave or vacation days to extend the length of a PPL at the conclusion of the PPL without complying with applicable University policies. In such cases, any additional necessary time off will be subject to other leave provisions in this Agreement."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c5",
+   "institution_label": "",
+   "description": "Option of reduced responsibilities, paid in proportion, in place of a full child-rearing leave of absence.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "child-rearing needs of the member's family; Rearing Leave also applies to foster care of children.",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Part of a Child-Rearing Leave, which 'may be granted by the Provost' (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Within a child-rearing leave of up to one year (extendable to two).",
+   "pay_fraction": "compensated proportionally",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "university_of_cincinnati_c4",
+     "note": "Reduced responsibilities instead of a full absence."
+    }
+   ],
+   "rule_applied": [
+    "R3",
+    "V2",
+    "V4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family",
+     "Rearing Leave also applies to foster care of children."
+    ],
+    "entitlement": [
+     "Upon the recommendation of the Academic Unit Head, and subject to the concurrence of the Dean, a Child-Rearing Leave may be granted by the Provost."
+    ],
+    "duration": [
+     "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    ],
+    "pay_fraction": [
+     "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    ],
+    "sequence": [
+     "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "as for the child-rearing leave",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Upon the recommendation of the Academic Unit Head, and subject to the concurrence of the Dean, a Child-Rearing Leave may be granted by the Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay in proportion to the reduced responsibilities",
+     "quote": "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    },
+    {
+     "field": "sequence",
+     "rule": "V4",
+     "answer": "in_lieu_of c4",
+     "quote": "This leave may include the option of reduced responsibilities, for which the person on leave would be compensated proportionally."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c6",
+   "institution_label": "",
+   "description": "A member on full-time child-rearing leave of at least one year may agree in writing that the leave does not count toward the current appointment term, which extends the term by the length of the leave.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "child-rearing needs of the member's family; Rearing Leave also applies to foster care of children.",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'shall have the option of agreeing in writing' once on a full-time child-rearing leave of at least one year (V2); the underlying leave itself is discretionary.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 2,
+    "units": "year"
+   },
+   "duration_note": "The term is extended by the period of the leave, which must be full-time and at least one year; the leave may run to two years with extensions.",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "R13b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family",
+     "Rearing Leave also applies to foster care of children."
+    ],
+    "entitlement": [
+     "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    ],
+    "duration": [
+     "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term.",
+     "Such an agreement will act automatically to extend the term of the current appointment for a period of time equal to the period of leave.",
+     "Extensions of Child-Rearing Leave up to the maximum of two (2) years shall be handled by the same procedure."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "as for the child-rearing leave",
+     "quote": "A Faculty Member may request a Child-Rearing Leave of Absence without pay for up to one (1) year to fulfill child-rearing needs of the member's family"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "at least 1 year (the leave's length), max 2 years",
+     "quote": "A Faculty Member on a full-time Child-Rearing Leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered toward the current appointment term."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c7",
+   "institution_label": "Sick Leave",
+   "description": "Sick leave accrued at 15 days a year up to 300 days, usable for the member's own illness or disability (pregnancy and childbirth disability treated like any other) and for illness in the immediate family; may cover the medical certification period before PPL.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "personal illness; illness, injury or death in his or her Immediate Family",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration_note": "Accrues at 15 days per calendar year up to 300 days; no childbirth period stated. Normal childbirth may be covered by sick leave during a period of medical certification where the parent is not eligible for PPL; a member may use sick time for the medical certification period before using PPL. Sick leave may not be used to extend PPL at its end without complying with applicable University policies.",
+   "pay_fraction": "regular compensation",
+   "medical_certification": true,
+   "medical_certification_note": "Certification of Health Care Provider form citing the expected date of delivery and the final date of medical certification (childbirth use)",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_cincinnati_c9",
+     "note": "Accumulated sick leave pays an Extended Medical Leave of Absence with Pay; the unpaid leave follows its exhaustion."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "R1b",
+    "U5",
+    "U6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    ],
+    "entitlement": [
+     "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family.",
+     "Persons using accumulated sick leave shall receive their regular compensation during the period of leave"
+    ],
+    "pay_fraction": [
+     "Persons using accumulated sick leave shall receive their regular compensation during the period of leave"
+    ],
+    "sequence": [
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay.",
+     "While on Extended Medical Leave of Absence with Pay, the Faculty Member’s base salary and benefits will continue"
+    ],
+    "duration_note": [
+     "Faculty Members will accumulate sick leave at the rate of fifteen (15) days per calendar year pro-rated on a monthly basis while in active pay status up to a maximum of three-hundred (300) days.",
+     "Accumulated sick leave may also be used for normal childbirth during a period of medical certification when the parent is not eligible for Paid Parental Leave.",
+     "A Faculty Member may use their accrued sick time to cover the medical certification period before using PPL."
+    ],
+    "runs_concurrently_with": [
+     "Paid sick time will be concurrently designated as FMLA time if appropriate and applicable."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Faculty Members will accumulate sick leave at the rate of fifteen (15) days per calendar year pro-rated on a monthly basis while in active pay status up to a maximum of three-hundred (300) days."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Faculty Members will accumulate sick leave at the rate of fifteen (15) days per calendar year pro-rated on a monthly basis while in active pay status up to a maximum of three-hundred (300) days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness) and non_birth_parent (family illness)",
+     "quote": "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular compensation from the member's own balance",
+     "quote": "Persons using accumulated sick leave shall receive their regular compensation during the period of leave"
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within c9: the paid status of an Extended Medical Leave is funded by accumulated sick leave",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c8",
+   "institution_label": "Sick Leave Bank",
+   "description": "A Sick Leave Bank of 300 days maintained by the University for members who have exhausted their own sick leave and vacation; up to 150 bank days in any 18-month period or for the same illness, on a certified written request acted on by the University Contract Administrator.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "The University maintains the bank; no member contributions are stated, so it is coded as an employer plan rather than a donated bank. It handles childbirth disability like any other illness (no childbirth period stated).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "personal illness; illness, injury or death in his or her Immediate Family",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Members must make a certified written request that is forwarded to the University Contract Administrator 'for action'; the bank is a shared pool of 300 days and the agreement does not say a qualifying request must be granted (V2).",
+   "duration": {
+    "value": 150,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "No more than 150 bank days in any 18-month period and/or for the same or related illness, unless approved by the University Contract Administrator and the AAUP; not granted for periods with no defined or foreseeable end.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "Certification of Health Care Provider form",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_cincinnati_c7"
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "V1",
+    "V6",
+    "U5",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days.",
+     "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    ],
+    "entitlement": [
+     "In order to draw upon the Bank, a Faculty Member must submit a Certification of Health Care Provider form to Central Human Resources and make a written request to the Academic Unit Head, who will forward the request to the University Contract Administrator for action.",
+     "Time from the Sick Leave Bank will not be granted for periods with no defined or foreseeable end dates, or for requests without sufficient documentation."
+    ],
+    "duration": [
+     "A Faculty Member may use no more than a total of one-hundred fifty (150) Sick Leave Bank days in any eighteen (18) month period and/or for the same or related illness, unless approved by the University Contract Administrator and the AAUP."
+    ],
+    "sequence": [
+     "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days."
+    ],
+    "mechanism": [
+     "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days.",
+     "The Sick Leave Bank will maintain 300 days for use by Faculty Members.",
+     "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employer",
+     "quote": "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent and non_birth_parent (uses of sick leave: own and family illness)",
+     "quote": "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "In order to draw upon the Bank, a Faculty Member must submit a Certification of Health Care Provider form to Central Human Resources and make a written request to the Academic Unit Head, who will forward the request to the University Contract Administrator for action."
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "150 days up_to (30 weeks)",
+     "quote": "A Faculty Member may use no more than a total of one-hundred fifty (150) Sick Leave Bank days in any eighteen (18) month period and/or for the same or related illness, unless approved by the University Contract Administrator and the AAUP."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c7: for members who have exhausted their own sick leave",
+     "quote": "The University shall maintain a Sick Leave Bank for the use of Faculty Members who have exhausted their accumulated sick leave days and any applicable vacation days."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c9",
+   "institution_label": "Extended Medical Leave of Absence with Pay",
+   "description": "Leave status for an absence of more than 14 calendar days for the member's own or an immediate family member's certified illness, during which base salary and benefits continue from accumulated sick leave and Sick Leave Bank time; no release for illness or disability while on it.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The leave of absence itself (U6); its pay comes from the member's sick leave (c7) and the Sick Leave Bank (c8).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "personal illness; Immediate Family Member’s medical provider",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration_note": "No length stated: the leave lasts while accumulated sick leave and Sick Leave Bank time pay it; an Extended Medical Leave of Absence without Pay may follow (c10).",
+   "medical_certification": true,
+   "medical_certification_note": "Certification of Health Care Provider form from the member's or the immediate family member's provider, citing the effective date and final date of medical certification",
+   "notice": "notify the Academic Unit Head within fifteen (15) calendar days of the first date of the absence",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "R9",
+    "U3"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family.",
+     "the University will require a Certification of Health Care Provider form from the Faculty Member’s or Immediate Family Member’s medical provider"
+    ],
+    "entitlement": [
+     "The Academic Unit Head shall forward this information to the Dean and the Provost for implementation of an Extended Medical Leave of Absence with Pay retroactive to the first day of absence."
+    ],
+    "description": [
+     "No action shall be taken by the University to release a Faculty Member because of illness or disability while using sick leave or while on an Extended Medical Leave of Absence with pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "open_ended_medical_leave",
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "The Academic Unit Head shall forward this information to the Dean and the Provost for implementation of an Extended Medical Leave of Absence with Pay retroactive to the first day of absence."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "While on Extended Medical Leave of Absence with Pay, the Faculty Member’s base salary and benefits will continue"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Accumulated sick leave is for use by a Faculty Member whenever he or she is unable to attend to his or her duties because of personal illness, injury, exposure to contagious disease which could be communicated to others, or because of illness, injury or death in his or her Immediate Family."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness) and non_birth_parent (family member's illness)",
+     "quote": "the University will require a Certification of Health Care Provider form from the Faculty Member’s or Immediate Family Member’s medical provider"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The Academic Unit Head shall forward this information to the Dean and the Provost for implementation of an Extended Medical Leave of Absence with Pay retroactive to the first day of absence."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved (inferred)",
+     "quote": "The Academic Unit Head shall forward this information to the Dean and the Provost for implementation of an Extended Medical Leave of Absence with Pay retroactive to the first day of absence."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c10",
+   "institution_label": "Extended Medical Leave of Absence without Pay",
+   "description": "After sick leave and Sick Leave Bank time are exhausted, a member not covered by STRS or OPERS may apply for up to one year of unpaid extended medical leave, renewable on approval, with the right to return to active status if the illness ends.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1). The leave is for members not covered by STRS or OPERS (recorded in service_requirement); STRS/OPERS members must use those systems' benefits.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "should the disability or illness end",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may apply for' with no grant language; renewal 'upon approval by the University' (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one year; renewable on approval, but no more than a total of one year in any three-year period for the same or related illness. Benefits continue on payment of the member's share.",
+   "must_exhaust_first": [
+    "sick"
+   ],
+   "service_requirement": "not covered by STRS or OPERS (Alternative Retirement Program electees)",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_cincinnati_c9",
+     "note": "Follows the exhaustion of accumulated sick leave and Sick Leave Bank time."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U5",
+    "U8",
+    "R15",
+    "U3"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor",
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    ],
+    "eligible_parent": [
+     "A Faculty Member on an Extended Medical Leave of Absence without Pay shall be entitled to return to active status to complete the term of his or her contract should the disability or illness end."
+    ],
+    "entitlement": [
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    ],
+    "duration": [
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay.",
+     "a Faculty Member may use no more than a total of one year of Extended Medical Leave without Pay in any three (3) year period for the same or related illness."
+    ],
+    "sequence": [
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    ],
+    "service_requirement": [
+     "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay.",
+     "Faculty Members covered by the STRS/OPERS systems must use the benefits available to them under those systems."
+    ],
+    "description": [
+     "A Faculty Member on an Extended Medical Leave of Absence without Pay shall be entitled to return to active status to complete the term of his or her contract should the disability or illness end."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member on an Extended Medical Leave of Absence without Pay shall be entitled to return to active status to complete the term of his or her contract should the disability or illness end."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability or illness)",
+     "quote": "A Faculty Member on an Extended Medical Leave of Absence without Pay shall be entitled to return to active status to complete the term of his or her contract should the disability or illness end."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "path for members outside STRS/OPERS (an election at hire); the more generous path is kept and the STRS/OPERS path noted",
+     "quote": "Faculty Members covered by the STRS/OPERS systems must use the benefits available to them under those systems."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c9",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved (inferred)",
+     "quote": "Subsequent to the exhaustion of accumulated sick leave and/or use of Sick Leave Bank time, the Faculty Member not covered by STRS or OPERS may apply for up to one year of Extended Medical Leave of Absence without Pay."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c11",
+   "institution_label": "",
+   "description": "A member on Extended Medical Leave of Absence with Pay for at least ten continuous weeks may request an extension of the current appointment term equal to the leave, up to one year, with approval of the unit head, dean and provost.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "personal illness; Immediate Family Member’s medical provider",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The request 'must be approved' by the Academic Unit Head, Dean and Provost (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Equal to the period of the leave, up to one year; requires at least ten continuous weeks of Extended Medical Leave of Absence with Pay.",
+   "rule_applied": [
+    "V2",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost.",
+     "the University will require a Certification of Health Care Provider form from the Faculty Member’s or Immediate Family Member’s medical provider"
+    ],
+    "entitlement": [
+     "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    ],
+    "duration": [
+     "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent and non_birth_parent (the medical leave serves own and family illness)",
+     "quote": "the University will require a Certification of Health Care Provider form from the Faculty Member’s or Immediate Family Member’s medical provider"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to",
+     "quote": "A Faculty Member on Extended Medical Leave of Absence with Pay for a continuous period of at least ten (10) weeks may request an extension of his/her current appointment term for a period equal to the period of the Leave, up to one year. The request must be approved by the Academic Unit Head, Dean and Provost."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c12",
+   "institution_label": "",
+   "description": "Disability or illness caused by pregnancy or childbirth and recovery (where not covered by Paid Parental Leave) is treated like any other illness or disability: equal treatment with no length of its own.",
+   "mechanism": "other",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Disability or illness caused or contributed to by pregnancy or childbirth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U4",
+    "R16"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    ],
+    "entitlement": [
+     "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "other",
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Disability or illness caused or contributed to by pregnancy or childbirth and recovery therefrom (not covered by Paid Parental Leave under Article 19) and disability or illness caused by miscarriage or abortion and recovery therefrom shall be treated as any other illness or disability."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c13",
+   "institution_label": "Long-term Disability Insurance (LTD)",
+   "description": "Optional long-term disability insurance that members buy with after-tax premiums: 65% of base salary after four months or 60% after six months, each up to $4,000 a month.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Faculty Members may purchase",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The plans are available for members to purchase (R1d: access is guaranteed).",
+   "time_window": "benefit after four (4) months (Option 1) or six (6) months (Option 2)",
+   "pay_cap": "up to a maximum monthly benefit of $4,000",
+   "rule_applied": [
+    "R1d",
+    "V6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    ],
+    "entitlement": [
+     "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    ],
+    "time_window": [
+     "Option 1 provides a benefit after four (4) months of 65% of base salary, up to a maximum monthly benefit of $4,000.",
+     "Option 2 provides a benefit after six (6) months of 60% of base salary, up to a maximum monthly benefit of $4,000"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed",
+     "quote": "Faculty Members may purchase on an after-tax basis either of two (2) Long-term Disability Insurance Plans"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c14",
+   "institution_label": "Personal Leave",
+   "description": "Unpaid personal leave of absence of up to one year (renewable to two) for reasons including public service or family needs, granted by the Provost; may be taken as reduced responsibilities with proportional pay.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one year; renewal requests up to a maximum of two years. The leave may instead be reduced responsibilities, paid in proportion.",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    ],
+    "entitlement": [
+     "approval of the Dean, a leave of absence without pay may be granted by the Provost."
+    ],
+    "duration": [
+     "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent (open list of reasons)",
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "approval of the Dean, a leave of absence without pay may be granted by the Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to",
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c15",
+   "institution_label": "",
+   "description": "A member on full-time personal leave of at least one year may agree in writing that the leave does not count toward the current appointment term, extending the term by the leave's length.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 2,
+    "units": "year"
+   },
+   "duration_note": "Equal to the period of a full-time personal leave of at least one year (renewable to two).",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    ],
+    "entitlement": [
+     "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    ],
+    "duration": [
+     "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term.",
+     "Such an agreement will act automatically to extend the term of the current appointment for a period of time equal to the period of leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Faculty Members may at any time submit a written request to their Academic Unit Head for a personal leave of absence without pay for up to one year for reasons including, but not limited to, public service or family needs"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "at least 1 year, max 2 years",
+     "quote": "A Faculty Member on a full-time personal leave for at least one year shall have the option of agreeing in writing that the period of leave will not be considered in counting toward the current appointment term."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c16",
+   "institution_label": "SPECIAL OR EMERGENCY LEAVES",
+   "description": "Special or emergency leaves for purposes and periods not covered elsewhere in the agreement, on terms agreed between the member and the administration; requests will not be unreasonably denied.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Pay is not stated; the terms and conditions, pay included, are set by agreement.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "negotiated",
+   "entitlement_note": "The terms and conditions are mutually approved by the member and the Administration, with no guaranteed minimum (R12); requests will not be unreasonably denied.",
+   "rule_applied": [
+    "U1",
+    "R12",
+    "V2d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    ],
+    "eligible_parent": [
+     "The University may grant special or emergency leaves for purposes, time periods, and under circumstances other than those described in other provisions of this Agreement."
+    ],
+    "entitlement": [
+     "The terms and conditions of such leaves shall be mutually approved by the Faculty Member and the Administration. Requests for such leaves will not be unreasonably denied."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: requests will not be unreasonably denied; granted if supported by the Academic Unit Head, Dean and Provost"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "The University may grant special or emergency leaves for purposes, time periods, and under circumstances other than those described in other provisions of this Agreement."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The terms and conditions of such leaves shall be mutually approved by the Faculty Member and the Administration. Requests for such leaves will not be unreasonably denied."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The University may grant special or emergency leaves for purposes, time periods, and under circumstances other than those described in other provisions of this Agreement."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "The University may grant special or emergency leaves for purposes, time periods, and under circumstances other than those described in other provisions of this Agreement."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "negotiated",
+     "quote": "The terms and conditions of such leaves shall be mutually approved by the Faculty Member and the Administration. Requests for such leaves will not be unreasonably denied."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c17",
+   "institution_label": "Vacation Leave for Faculty on 12-Month Appointments",
+   "description": "Paid vacation accrued by faculty on 12-month appointments at 1 5/6 days a month, carried over up to 66 days; usable for any purpose, including after a birth.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "Faculty Members on 12-Month appointments",
+   "faculty_group_note": "Faculty Members on 12-Month appointments (Two-Semester appointees accrue no vacation)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration_note": "1 5/6 days per month worked; up to 66 days may be accrued.",
+   "rule_applied": [
+    "R1",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    ],
+    "eligible_parent": [
+     "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    ],
+    "entitlement": [
+     "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Faculty Members on 12-Month appointments",
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Faculty Members on 12-Month appointments shall be granted paid vacation leave annually from July 1 to June 30 according to the following formula: one and five-sixths (1 and 5/6) days of earned vacation for each month worked during the year."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c18",
+   "institution_label": "Family and Medical Leave Act (FMLA)",
+   "description": "Federal FMLA leave of 12 workweeks in a 12-month period, which the agreement runs concurrently with Paid Parental Leave, child-rearing leave and paid sick time.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Members, that is members of the AAUP bargaining unit, which comprises 'All Faculty who hold the titles of Instructor, Assistant Professor, Associate Professor, Professor' (Art. 1.1.1). Where the member is eligible for leave under the FMLA.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.; Because of the placement of a son or daughter with the employee for adoption or foster care.",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "12 workweeks during any 12-month period; also usable for the employee's own serious health condition and to care for a spouse with one (29 U.S.C. 2612(a)(1)(C)-(D)). The agreement designates PPL, child-rearing time and paid sick time as FMLA time where applicable.",
+   "service_requirement": "12 months and 1,250 hours",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(D); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_cincinnati_c1",
+     "note": "PPL runs concurrently with FMLA leave (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_cincinnati_c4",
+     "note": "Child-rearing time is concurrently designated as FMLA time (S1)."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U7"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA."
+    ],
+    "eligible_parent": [
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Because of the placement of a son or daughter with the employee for adoption or foster care."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title; and",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "sequence": [
+     "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA.",
+     "Childrearing time will be concurrently designated as FMLA time, if appropriate and applicable."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_aaup_cba_2025_2028",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks from the statute",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1 and c4",
+     "quote": "PPL will run concurrently with leave under the Family and Medical Leave Act (FMLA), in cases where the Faculty Member is eligible for leave under the FMLA."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c19",
+   "institution_label": "Paid parental leave",
+   "description": "Board rule authorising a human resources paid parental leave policy of at most six weeks for the birth or adoption of an employee's child; it does not apply to employees covered by a collective bargaining agreement addressing the topic.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic",
+   "faculty_group_note": "Applies to all employees except those covered by a collective bargaining agreement or an individual employment agreement addressing this topic; the AAUP agreement (Art. 19.5) addresses paid parental leave for bargaining-unit faculty.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "the birth of an employee’s child; placement of an employee’s newly-adopted child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The rule authorises human resources to create a policy ('may create'); the policy that grants the leave is not saved.",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "rule_applied": [
+    "V2",
+    "V3d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following rule applies to all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic."
+    ],
+    "eligible_parent": [
+     "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    ],
+    "entitlement": [
+     "The human resources department may create a policy establishing employee eligibility and other requirements, limitations, and procedures for paid parental leave."
+    ],
+    "duration": [
+     "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_board_rule_30_31_09_paid_parental_leave"
+   ],
+   "flags": [
+    "excludes_main_faculty",
+    "cross_reference_not_saved: University of Cincinnati human resources paid parental leave policy (authorised by Board rule 3361:30-31-09(B))"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The human resources department may create a policy establishing employee eligibility and other requirements, limitations, and procedures for paid parental leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic",
+     "quote": "The following rule applies to all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The human resources department may create a policy establishing employee eligibility and other requirements, limitations, and procedures for paid parental leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks up_to (maximum)",
+     "quote": "Such paid parental leave may not exceed a maximum period of six weeks for the birth of an employee’s child, placement of an employee’s newly-adopted child who is seventeen years old or younger"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_cincinnati_c20",
+   "institution_label": "Leave for adoption and childrearing",
+   "description": "Board rule leave of absence of up to twelve months for adoption or childrearing, which may be paid from accrued vacation or compensatory time but not sick time; it does not apply to employees covered by a collective bargaining agreement addressing the topic.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic",
+   "faculty_group_note": "Applies to all employees except those covered by a collective bargaining agreement or an individual employment agreement addressing this topic; the AAUP agreement (Art. 19.2) provides child-rearing leave for bargaining-unit faculty.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "for the purpose of adoption or childrearing",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 12,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to twelve months; accrued vacation or compensatory time may keep the employee in paid status.",
+   "notice": "in writing to the supervisor/manager/director",
+   "rule_applied": [
+    "V2",
+    "V3d",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following rule applies to all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic."
+    ],
+    "eligible_parent": [
+     "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    ],
+    "entitlement": [
+     "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    ],
+    "duration": [
+     "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    ],
+    "payer": [
+     "The employee may use accrued vacation time and/or compensatory time to remain in paid status during a leave granted for adoption/childrearing. Sick time cannot be used for these purposes."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_board_rule_30_31_09_paid_parental_leave"
+   ],
+   "flags": [
+    "excludes_main_faculty"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "none",
+     "quote": "The employee may use accrued vacation time and/or compensatory time to remain in paid status during a leave granted for adoption/childrearing. Sick time cannot be used for these purposes."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic",
+     "quote": "The following rule applies to all employees except those employees covered by a collective bargaining agreement or an individual employment agreement addressing this topic."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 months up_to",
+     "quote": "An employee may be granted a leave of absence for a period of up to twelve months for the purpose of adoption or childrearing."
+    }
+   ]
+  }
+ ],
+ "passage_dispositions": {
+  "2026_01_aaup_cba_2025_2028#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_aaup_cba_2025_2028#002": {
+   "not_relevant": "table of contents"
+  },
+  "2026_01_aaup_cba_2025_2028#003": {
+   "not_relevant": "appointment review committees; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#004": {
+   "not_relevant": "appointment start dates and initial appointment letters; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#005": {
+   "not_relevant": "appointment letters and librarian appointments; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#006": {
+   "not_relevant": "librarian job descriptions and reappointment review levels; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#007": {
+   "not_relevant": "reappointment and promotion criteria; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#008": {
+   "not_relevant": "dossier preparation; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#009": {
+   "not_relevant": "reappointment reconsideration and review schedules; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#010": {
+   "not_relevant": "reappointment review deadlines; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#011": {
+   "not_relevant": "review deadlines and RPT committee composition; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#012": {
+   "not_relevant": "RPT committee composition; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#013": {
+   "not_relevant": "RPT committees and budget-restraint procedures; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#014": {
+   "not_relevant": "non-reappointment for budget restraint and grievance grounds; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#015": {
+   "not_relevant": "reappointment grievance procedure; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#016": {
+   "not_relevant": "grievance procedure; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#017": {
+   "not_relevant": "disciplinary procedure and dismissal standards; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#018": {
+   "not_relevant": "College of Medicine salary structure; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#019": {
+   "not_relevant": "health plan benefits; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#020": {
+   "not_relevant": "health savings account contributions; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#021": {
+   "not_relevant": "medical coverage for travel and dental insurance; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#022": {
+   "used_in": [
+    "university_of_cincinnati_c13"
+   ]
+  },
+  "2026_01_aaup_cba_2025_2028#023": {
+   "used_in": [
+    "university_of_cincinnati_c7",
+    "university_of_cincinnati_c8",
+    "university_of_cincinnati_c9",
+    "university_of_cincinnati_c10",
+    "university_of_cincinnati_c11",
+    "university_of_cincinnati_c12",
+    "university_of_cincinnati_c18"
+   ]
+  },
+  "2026_01_aaup_cba_2025_2028#024": {
+   "not_relevant": "fitness-for-duty, COBRA continuation, sick-leave payout at retirement and retirement notice; no parental provision"
+  },
+  "2026_01_aaup_cba_2025_2028#025": {
+   "not_relevant": "retirement plan contribution rates and emeritus status; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#026": {
+   "used_in": [
+    "university_of_cincinnati_c3",
+    "university_of_cincinnati_c4",
+    "university_of_cincinnati_c5",
+    "university_of_cincinnati_c6",
+    "university_of_cincinnati_c14",
+    "university_of_cincinnati_c15",
+    "university_of_cincinnati_c17"
+   ]
+  },
+  "2026_01_aaup_cba_2025_2028#027": {
+   "used_in": [
+    "university_of_cincinnati_c1",
+    "university_of_cincinnati_c2",
+    "university_of_cincinnati_c17",
+    "university_of_cincinnati_c18"
+   ]
+  },
+  "2026_01_aaup_cba_2025_2028#028": {
+   "used_in": [
+    "university_of_cincinnati_c1",
+    "university_of_cincinnati_c2",
+    "university_of_cincinnati_c3",
+    "university_of_cincinnati_c7",
+    "university_of_cincinnati_c16"
+   ]
+  },
+  "2026_01_aaup_cba_2025_2028#029": {
+   "not_relevant": "academic leave remuneration and return obligation; academic leave is not usable for a birth"
+  },
+  "2026_01_aaup_cba_2025_2028#030": {
+   "not_relevant": "academic leave benefits and professional leave requests; not usable for a birth"
+  },
+  "2026_01_aaup_cba_2025_2028#031": {
+   "not_relevant": "professional leave plan; not usable for a birth"
+  },
+  "2026_01_aaup_cba_2025_2028#032": {
+   "not_relevant": "professional leave and academic-leave eligibility; not usable for a birth"
+  },
+  "2026_01_aaup_cba_2025_2028#033": {
+   "not_relevant": "professional leave benefits and sponsored research; not usable for a birth"
+  },
+  "2026_01_aaup_cba_2025_2028#034": {
+   "not_relevant": "retrenchment recall; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#035": {
+   "not_relevant": "program discontinuation; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#036": {
+   "not_relevant": "library discontinuation and institutional responsibilities; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#037": {
+   "not_relevant": "institutional responsibilities and unit heads; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#038": {
+   "not_relevant": "unit head responsibilities and review; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#039": {
+   "not_relevant": "arbitration scope (lists Article 19 for procedural disputes only); no leave terms"
+  },
+  "2026_01_aaup_cba_2025_2028#040": {
+   "not_relevant": "arbitration limits; no leave provision"
+  },
+  "2026_01_aaup_cba_2025_2028#041": {
+   "used_in": [
+    "university_of_cincinnati_c1",
+    "university_of_cincinnati_c2",
+    "university_of_cincinnati_c3"
+   ]
+  },
+  "2026_02_board_rule_30_31_09_paid_parental_leave#001": {
+   "used_in": [
+    "university_of_cincinnati_c19",
+    "university_of_cincinnati_c20"
+   ]
+  }
+ },
+ "notes": [
+  "Governing document for tenure-stream faculty: the 2025-2028 collective bargaining agreement between the University and the AAUP chapter, effective July 1, 2025 through June 30, 2028 (Art. 38.1), in force on the reference date. The bargaining unit includes all faculty with the titles Instructor, Assistant Professor, Associate Professor and Professor (Art. 1.1.1); College of Medicine Geographic Faculty and some College of Nursing Geographic Faculty are excluded (Art. 1.2.5-1.2.6).",
+  "Board of Trustees rule 3361:30-31-09 (effective July 14, 2021) on paid parental leave and leave for adoption and childrearing applies to all employees except those covered by a collective bargaining agreement or individual employment agreement addressing the topic. The AAUP agreement addresses paid parental leave and child-rearing leave (Art. 19.2, 19.5), so the rule's provisions are recorded as excluding bargaining-unit faculty (c19, c20). The human resources paid parental leave policy the rule authorises is cited but not saved.",
+  "Paid Parental Leave (Art. 19.5): a primary caregiver after the birth of their child or an adoption receives up to six continuous weeks of full release from all duties at salary, not drawn from sick or vacation leave, plus release from assigned course teaching for the whole semester in which PPL is taken; other duties continue in that semester outside the PPL weeks, with agreed alternative assignments of up to an equivalent load. PPL runs concurrently with FMLA leave.",
+  "Path by retirement system (U8): members in STRS or OPERS 'must use the benefits available to them under those systems' during extended medical absence, whose terms are not in the saved documents; members who elected the Alternative Retirement Program at hire may apply for the agreement's Extended Medical Leave of Absence without Pay (c10). The record keeps that more generous path.",
+  "Birth parent chain: sick leave for the medical certification period (optional, own balance) -> PPL 6 weeks within the semester of course release (1 semester, containing the PPL) -> child-rearing leave up to 1 year (discretionary); FMLA 12 workweeks alongside from the start of PPL. Separately, for her own disability: Extended Medical Leave of Absence with Pay (paid from sick leave, then the Sick Leave Bank, up to 150 days) -> Extended Medical Leave of Absence without Pay up to 1 year (discretionary).",
+  "Non-birth parent chain: PPL 6 weeks (if primary caregiver) within the semester of course release -> child-rearing leave up to 1 year (discretionary); FMLA 12 workweeks alongside from the start of PPL.",
+  "Documents cited but not saved: the human resources paid parental leave policy (Board rule 3361:30-31-09(B)); the long-term disability insurance plan terms; the STRS and OPERS benefit rules; the Certification of Health Care Provider form; 'applicable University policies' on extending PPL with sick leave or vacation (Art. 19.5.4)."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

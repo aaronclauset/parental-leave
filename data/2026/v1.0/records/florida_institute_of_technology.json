@@ -1,0 +1,1836 @@
+{
+ "institution": "Florida Institute of Technology",
+ "slug": "florida_institute_of_technology",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "For example, an employee in a 9-month position that runs Fall through Spring semesters cannot use sick leave during summer, when they do not normally work."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_faculty_handbook_aug2025",
+   "url": "https://www.fit.edu/media/site-specific/wwwfitedu/faculty-senate/documents/Faculty-Handbook---Effective-August-2025---TOC-added.pdf",
+   "title": "Florida Tech Faculty Handbook",
+   "version_or_effective_date": "Revised August 2025 (table of contents added 2.11.2026)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_paid_parental_leave_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/attendance-and-time-off/paid-parental-leave-policy/",
+   "title": "Paid Parental Leave Policy",
+   "version_or_effective_date": "Original policy date 01/01/2024; last review August 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_fmla_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/attendance-and-time-off/family-and-medical-leave-act/",
+   "title": "Family and Medical Leave Act",
+   "version_or_effective_date": "January 3, 2011; September 2023; August 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_leave_of_absence_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/attendance-and-time-off/leave-of-absence/",
+   "title": "Leave of Absence",
+   "version_or_effective_date": "January 1, 2017; June 2, 2022; August 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_sick_leave_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/attendance-and-time-off/sick-leave/",
+   "title": "Sick Leave",
+   "version_or_effective_date": "Original policy date July 1, 2017; last review January 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_sick_leave_bank_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/employee-benefits/sick-leave-bank/",
+   "title": "Sick Leave Bank",
+   "version_or_effective_date": "Original policy date November 1, 2015; last review July 2022",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_title_ix_pregnancy_parental_status_policy",
+   "url": "https://www.fit.edu/policies/title-ix/title-ix-pregnancy--rel-cond--parental-status/",
+   "title": "Title IX Policy on Pregnancy or Related Conditions & Parental Status Policy",
+   "version_or_effective_date": "August 2024; August 1, 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_vacation_leave_policy",
+   "url": "https://www.fit.edu/policies/human-resources-policies/attendance-and-time-off/vacation-leave/",
+   "title": "Vacation Leave",
+   "version_or_effective_date": "Original policy date March 1, 2016; last review May 2025",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [
+  {
+   "weeks": 12,
+   "components": [
+    "florida_institute_of_technology_c1",
+    "florida_institute_of_technology_c2"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "Paid parental leave counts toward FMLA leave; total leave under the FMLA, paid or unpaid, may not exceed 12 weeks in the 12-month FMLA period.",
+   "evidence": [
+    "In no case will the total amount of leave—whether paid or unpaid—granted to the employee under the FMLA exceed 12 weeks during the 12-month FMLA period."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "12 weeks over the paid parental leave and FMLA leave, both roles",
+     "quote": "In no case will the total amount of leave—whether paid or unpaid—granted to the employee under the FMLA exceed 12 weeks during the 12-month FMLA period."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "florida_institute_of_technology_c1",
+   "institution_label": "Paid Parental Leave",
+   "description": "Up to four weeks of leave at full pay for an eligible employee (faculty or staff) after the birth of the employee's child or the placement of a child for adoption or foster care, to bond with and care for the child; for an employee who gave birth it starts when any short-term disability leave or benefit for her recovery ends.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Applies to 'Florida Tech Faculty & Staff'; 'This policy applies to staff and faculty.' Eligible: full or part-time regular employees; temporary employees, student workers and adjuncts are not eligible.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Parent: The eligible employee’s biological, adoptive, and foster parent; female employee who herself has given birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The policy states the benefit as one the institution will provide and eligible employees will receive; approval concerns notice and arrangements.",
+   "duration": {
+    "value": 4,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to 4 weeks'; 'a maximum of 4 weeks ... per bonding, adoption or legal permanent placement'; a multiple birth does not increase it; no more than 4 weeks in a rolling 12-month period; must be taken in one continuous period within 12 months of the birth or placement; unused leave forfeited.",
+   "pay_fraction": "100 percent of the employee’s regular, straight-time weekly pay",
+   "service_requirement": "at least 12 months of employment (not necessarily consecutive) and at least 1,250 hours worked in the 12 consecutive months before the leave",
+   "time_window": "within the 12-month period immediately following the birth, adoption or legal permanent placement; taken in one continuous period",
+   "notice": "at least 30 days before the proposed date of the leave (or as soon as possible if not foreseeable)",
+   "return_obligation": "faculty must return for at least one academic year; on separation within one year, repayment from sick time, then personal floating holiday, then vacation",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A leave of absence with pay; no relief from particular duties is stated.",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "florida_institute_of_technology_c6",
+     "roles": [
+      "birth"
+     ],
+     "note": "For an employee who gave birth, the 4 weeks commence at the conclusion of any short-term disability leave/benefit for her own medical recovery."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "rule_applied": [
+    "R9",
+    "R15",
+    "R5",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to staff and faculty."
+    ],
+    "eligible_parent": [
+     "Florida Tech will provide up to 4 weeks of paid parental leave to employees following the birth of an employee’s child or the legal permanent placement of a child with an employee in connection with adoption or foster care.",
+     "Parent: The eligible employee’s biological, adoptive, and foster parent."
+    ],
+    "entitlement": [
+     "Eligible employees will receive a maximum of 4 weeks of paid parental leave per bonding, adoption or legal permanent placement of a child/children."
+    ],
+    "duration": [
+     "Florida Tech will provide up to 4 weeks of paid parental leave to employees following the birth of an employee’s child or the legal permanent placement of a child with an employee in connection with adoption or foster care.",
+     "Eligible employees will receive a maximum of 4 weeks of paid parental leave per bonding, adoption or legal permanent placement of a child/children.",
+     "In addition, in no case will an employee receive more than 4 weeks of paid parental leave in a rolling 12-month period, regardless of whether more than one birth, adoption or foster care placement event occurs within that 12-month time frame."
+    ],
+    "pay_fraction": [
+     "Each week of paid parental leave is compensated at 100 percent of the employee’s regular, straight-time weekly pay."
+    ],
+    "service_requirement": [
+     "Have been employed with the company for at least 12 months (the 12 months do not need to be consecutive).",
+     "Have worked at least 1,250 hours during the 12 consecutive months immediately preceding the date the leave would begin."
+    ],
+    "sequence": [
+     "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth.",
+     "This policy will run concurrently with the Family and Medical Leave Act (FMLA) leave, as applicable."
+    ],
+    "time_window": [
+     "Approved paid parental leave may be taken at any time during the 12-month period immediately following the birth, adoption or legal permanent placement of a child with the employee."
+    ],
+    "return_obligation": [
+     "A faculty member must return to the University following a paid parental leave for at least one academic year."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_paid_parental_leave_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Each week of paid parental leave is compensated at 100 percent of the employee’s regular, straight-time weekly pay."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Florida Tech will provide up to 4 weeks of paid parental leave to employees following the birth of an employee’s child or the legal permanent placement of a child with an employee in connection with adoption or foster care."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to staff and faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster: the leave follows the birth of the employee's child, whichever parent; adoption and foster placement recorded",
+     "quote": "Parent: The eligible employee’s biological, adoptive, and foster parent."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Eligible employees will receive a maximum of 4 weeks of paid parental leave per bonding, adoption or legal permanent placement of a child/children."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Florida Tech will provide up to 4 weeks of paid parental leave to employees following the birth of an employee’s child or the legal permanent placement of a child with an employee in connection with adoption or foster care."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave; every duty relieved",
+     "quote": "Eligible employees will receive a maximum of 4 weeks of paid parental leave per bonding, adoption or legal permanent placement of a child/children."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the short-term disability benefit, for the birth parent only",
+     "quote": "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "4 weeks up_to ('up to', 'a maximum of')",
+     "quote": "Eligible employees will receive a maximum of 4 weeks of paid parental leave per bonding, adoption or legal permanent placement of a child/children."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100 percent of regular weekly pay",
+     "quote": "Each week of paid parental leave is compensated at 100 percent of the employee’s regular, straight-time weekly pay."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours; within two years, so the figures count it",
+     "quote": "Have worked at least 1,250 hours during the 12 consecutive months immediately preceding the date the leave would begin."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c2",
+   "institution_label": "Family and Medical Leave Act",
+   "description": "Up to 12 weeks of unpaid, job-protected leave in a 12-month period under the federal Family and Medical Leave Act, including for the birth of a child and bonding, adoption or foster placement; disability leave for the birth is designated as FMLA leave and runs with it, and paid parental leave counts toward the 12 weeks.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Applies to 'Full-time and Part-time Employees'; 'This policy applies to all eligible full and part time employees.'",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child and to bond with the newborn child within one year of birth; The placement of a child with the employee for adoption or foster care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to 12 weeks ... during any 12-month period' (rolling period measured backward); the statute: 'a total of 12 workweeks of leave during any 12-month period'. Paid parental leave and disability leave for the birth are designated as FMLA leave and count toward the 12 weeks. After paid parental leave and any short-term disability leave, the balance is paid from accrued sick, vacation and personal time, then unpaid. An employee who lacks the leave or service to qualify under another university policy may take a voluntary unpaid leave of reasonable length for pregnancy or related conditions with reinstatement (Title IX pregnancy policy); that path is for employees not eligible for this leave and is not coded as a component.",
+   "service_requirement": "12 months (52 weeks, not necessarily consecutive) and at least 1,250 hours in the 12 months before the leave",
+   "dual_employee_rule": "spouses both employed by the university: combined 12 work weeks for birth, adoption, foster care and care of a parent",
+   "time_window": "bonding within one year of birth or placement",
+   "notice": "at least 30 days when foreseeable; otherwise the same or next business day",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)(A)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "florida_institute_of_technology_c1",
+     "note": "Paid parental leave runs concurrently with FMLA leave and counts toward the 12 weeks; the unpaid remainder (or the part paid from own balances) follows within the 12 weeks."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "florida_institute_of_technology_c6",
+     "roles": [
+      "birth"
+     ],
+     "note": "Disability leave for the birth is designated as FMLA leave and runs concurrently with it."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U7",
+    "R9",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all eligible full and part time employees."
+    ],
+    "eligible_parent": [
+     "The birth of a child and to bond with the newborn child within one year of birth.",
+     "The placement of a child with the employee for adoption or foster care and to care for the newly placed child within one year of placement."
+    ],
+    "entitlement": [
+     "Florida Tech grants leave in accordance with the Family and Medical Leave Act.",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "An eligible employee can take up to 12 weeks for the FMLA circumstances (1) through (5) above under this policy during any 12-month period.",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "The employee must have worked for the university for 12 months or 52 weeks.",
+     "The employee must have worked at least 1,250 hours during the 12-month period immediately before the date when the leave is requested to commence.",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "sequence": [
+     "Paid parental leave taken under this policy will run concurrently with leave under the FMLA; thus, any leave taken under this policy that falls under the definition of circumstances qualifying for leave due to the birth or placement of a child due to adoption or foster care, the leave will be counted toward the 12 weeks of available FMLA leave per a 12-month period.",
+     "Disability leave for the birth of the child and for an employee's serious health condition, including workers' compensation leave (to the extent that it qualifies), will be designated as FMLA leave and will run concurrently with FMLA."
+    ],
+    "dual_employee_rule": [
+     "If spouses both work for the same employer, and are eligible for leave, they are only eligible for a combined 12 work weeks of leave taken for birth, adoption, foster care, and to care for a parent."
+    ],
+    "job_protected_weeks": [
+     "Generally, an employee who takes FMLA leave will be able to return to the same position or a position with equivalent status, pay, benefits and other employment terms."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_fmla_policy",
+    "2026_02_paid_parental_leave_policy",
+    "2026_07_title_ix_pregnancy_parental_status_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Florida Tech grants leave in accordance with the Family and Medical Leave Act."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA provides eligible employees of covered employers with unpaid, job-protected leave for specified family and medical reasons."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to all eligible full and part time employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "The birth of a child and to bond with the newborn child within one year of birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The birth of a child and to bond with the newborn child within one year of birth."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks up_to, checked against the saved statute",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave; every duty relieved",
+     "quote": "An eligible employee can take up to 12 weeks for the FMLA circumstances (1) through (5) above under this policy during any 12-month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave; concurrent_with the short-term disability benefit for the birth parent",
+     "quote": "Paid parental leave taken under this policy will run concurrently with leave under the FMLA; thus, any leave taken under this policy that falls under the definition of circumstances qualifying for leave due to the birth or placement of a child due to adoption or foster care, the leave will be counted toward the 12 weeks of available FMLA leave per a 12-month period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours",
+     "quote": "The employee must have worked at least 1,250 hours during the 12-month period immediately before the date when the leave is requested to commence."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "the pregnancy leave for employees not eligible under another policy is recorded in this component's note, not as a component",
+     "quote": "In the case of an employee with insufficient leave or accrued employment time to qualify for leave under such another university policy, the university must treat pregnancy or related conditions as a justification for a voluntary leave of absence without pay for a reasonable period of time, at the conclusion of which the employee shall be reinstated to the status held when the leave began or to a comparable position, without decrease in rate of compensation or loss of promotional opportunities, or any other right or privilege of employment."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c3",
+   "institution_label": "Sick Leave",
+   "description": "Paid sick leave accrued by the employee (9 days a year for 9-month and 12 days for 12-month employees, unlimited accumulation, no advance), usable for the employee's own illness or medical needs, including pregnancy, and for an immediate family member's illness; it may cover the short-term disability waiting period and supplement disability payments up to full pay.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Full-time and part-time faculty and staff (9- and 12-month), adjunct faculty not covered.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "recover from an illness, address their own medical needs; address the medical needs of a member of their immediate family",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "An accrued benefit the employee may take subject to supervisor approval of the absence.",
+   "duration_note": "Accrual: 9 days per year (9-month employees), 12 days (12-month employees); unlimited accumulation; not advanced; 9-month employees cannot use it in summer.",
+   "rule_applied": [
+    "R1",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time and part-time faculty and staff (9- and 12-month). Excludes adjunct faculty, temporary workers, and student workers."
+    ],
+    "eligible_parent": [
+     "Employees may use sick leave to recover from an illness, address their own medical needs, or address the medical needs of a member of their immediate family.",
+     "Sick leave benefits are payable in conjunction with pregnancy provided other requirements elsewhere in this policy are met."
+    ],
+    "entitlement": [
+     "Subject to approval by the supervisor, employees may take any part of their accrued sick leave as it accrues."
+    ],
+    "mechanism": [
+     "12-month employees earn 12 sick days per year and 9-month employees earn 9 sick days per year."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_sick_leave_policy"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "12-month employees earn 12 sick days per year and 9-month employees earn 9 sick days per year."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Sick leave may not be advanced beyond that which has been accrued."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time and part-time faculty and staff (9- and 12-month). Excludes adjunct faculty, temporary workers, and student workers."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness, pregnancy) and non_birth_parent (care of an ill family member)",
+     "quote": "The employee’s available sick leave may be used for absences due to the illness or injury of a member of the employee’s immediate family when the employee’s presence with the family member is necessary."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Subject to approval by the supervisor, employees may take any part of their accrued sick leave as it accrues."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Employees may use sick leave to recover from an illness, address their own medical needs, or address the medical needs of a member of their immediate family."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c4",
+   "institution_label": "Vacation Leave",
+   "description": "Paid vacation accrued by full-time 12-month faculty and staff (exempt employees including 12-month faculty: 15 days a year through the third year, 20 from the fourth), usable for any purpose with supervisor approval; academic-year (9-month) faculty do not earn it.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "Full-time 12-month Faculty and Staff",
+   "faculty_group_note": "'All full-time, 12-month faculty and staff'; academic-year (9-month) faculty, the standard tenure-stream appointment, are not covered.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Each use is subject to the supervisor's approval and operational needs.",
+   "duration_note": "Exempt employees including 12-month faculty: 15 days a year to the end of the third year, 20 days from the fourth year; carryover up to three times the annual accrual.",
+   "rule_applied": [
+    "R1",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All full-time, 12-month faculty and staff"
+    ],
+    "eligible_parent": [
+     "Subject to the operational needs of the university, employees are encouraged to utilize vacation leave for periodic rest and relaxation or to attend to personal affairs."
+    ],
+    "entitlement": [
+     "Requests for vacation leave are subject to review and approval by the immediate supervisor."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_vacation_leave_policy"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "15 days (120 hours) per year; 4.615 hours per pay period"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Vacation leave is accrued by eligible employees and may be used and/or carried over from one fiscal year to the next as outlined in this policy."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Full-time 12-month Faculty and Staff",
+     "quote": "All full-time, 12-month faculty and staff"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Subject to the operational needs of the university, employees are encouraged to utilize vacation leave for periodic rest and relaxation or to attend to personal affairs."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Requests for vacation leave are subject to review and approval by the immediate supervisor."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Subject to the operational needs of the university, employees are encouraged to utilize vacation leave for periodic rest and relaxation or to attend to personal affairs."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c5",
+   "institution_label": "Sick Leave Bank",
+   "description": "A voluntary bank of sick leave donated by member employees, from which a member who has used all sick and vacation leave may draw up to 150 hours in 12 months (300 in four years) while certified unable to work or caring for an incapacitated family member; pregnancy and childbirth qualify only for the certified period of incapacity, not for child care or bonding.",
+   "mechanism": "donated_leave",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Scope 'All benefit-eligible employees'; applies to full-time and part-time faculty and staff who are members of the Bank.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "Pregnancy and Childbirth shall be an eligible basis for withdrawing leave from the Bank; stipulating the incapacitation of the employee’s family member",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Applications are reviewed by a committee that recommends to the President's Office; benefits may be denied for other reasons the committee determines.",
+   "duration": {
+    "value": 150,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "No more than 150 hours in any twelve-month period and 300 hours in any four consecutive years of employment; at least five consecutive days of certified incapacity; coordinated with disability payments so that the total does not exceed base wages; no payments past the maximum FMLA leave.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "a physician's statement that the employee is unable to work or of the family member's incapacitation",
+   "service_requirement": "voluntary membership through an enrollment period with an initial contribution of 8 to 120 hours of sick leave, leaving at least 80 hours of unused sick leave",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All benefit-eligible employees"
+    ],
+    "eligible_parent": [
+     "Pregnancy and Childbirth shall be an eligible basis for withdrawing leave from the Bank, but only for such period of time that the employee is certified by a physician as physically unable to work.",
+     "Sick leave may not be withdrawn from the Bank for the purpose of childcare or bonding.",
+     "Withdrawal of leave from the Bank will require, in all cases, a physician's statement testifying that the employee is unable to work or stipulating the incapacitation of the employee’s family member."
+    ],
+    "entitlement": [
+     "Benefits may be denied for other reasons as determined by the Sick Leave Bank Committee."
+    ],
+    "duration": [
+     "No more than 150 hours may be withdrawn by a Member within any twelve-month period."
+    ],
+    "service_requirement": [
+     "Employee participation in the Sick Leave Bank is strictly voluntary.",
+     "The employee must have a minimum of 80 hours of unused sick leave remaining after making the initial contribution to the Bank."
+    ],
+    "must_exhaust_first": [
+     "A participating employee may withdraw sick leave from the Bank only after all of the employee’s accrued sick leave and vacation leave has been depleted."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_sick_leave_bank_policy"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "The Sick Leave Bank program is a voluntary, confidential program created to provide its members the opportunity to remain in full-pay status and to provide continued pay deductions for payment of benefit premiums when all accrued leave has been exhausted."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Contribution: Once a contribution is made to the Sick Leave Bank, it becomes the property of the Sick Leave Bank and is not refundable to the donor."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All benefit-eligible employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (certified incapacity from pregnancy and childbirth) and non_birth_parent (incapacitated family member)",
+     "quote": "Pregnancy and Childbirth shall be an eligible basis for withdrawing leave from the Bank, but only for such period of time that the employee is certified by a physician as physically unable to work."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Benefits may be denied for other reasons as determined by the Sick Leave Bank Committee."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave may not be withdrawn from the Bank for the purpose of childcare or bonding."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "150 hours up_to",
+     "quote": "No more than 150 hours may be withdrawn by a Member within any twelve-month period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "membership and contribution requirements; no service period over two years",
+     "quote": "The employee must have a minimum of 80 hours of unused sick leave remaining after making the initial contribution to the Bank."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c6",
+   "institution_label": "",
+   "description": "A university-provided short-term disability benefit that pays an employee during her own medical recovery after childbirth (and other disabilities); the documents name it, its waiting period and its coordination with sick leave, but its plan terms (length, pay level, eligibility) are not saved.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "No childbirth-specific period, length or pay level is stated in the saved documents (V1 not met): a generic disability plan.",
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Referred to in policies for all faculty and staff ('university-provided short-term disability benefit'); the plan's own eligibility terms are not saved.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "female employee who herself has given birth; the employee’s own medical recovery following childbirth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Described as a university-provided benefit for the employee's own recovery; the plan's terms are not saved.",
+   "time_window": "a waiting period required by the benefit (length not stated), which sick leave may cover",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "M1",
+    "V6",
+    "U6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees may use available sick leave to cover the waiting period required by the university-provided short-term disability benefit."
+    ],
+    "eligible_parent": [
+     "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    ],
+    "entitlement": [
+     "Employees may use available sick leave to cover the waiting period required by the university-provided short-term disability benefit."
+    ],
+    "mechanism": [
+     "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    ],
+    "time_window": [
+     "Employees may use available sick leave to cover the waiting period required by the university-provided short-term disability benefit."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_paid_parental_leave_policy",
+    "2026_05_sick_leave_policy",
+    "2026_03_fmla_policy",
+    "2026_06_sick_leave_bank_policy"
+   ],
+   "flags": [
+    "cross_reference_not_saved: university-provided short-term disability benefit (plan document)",
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "Sick Leave payments will be coordinated with any payment the employee may receive from a third-party vendor, such as Short or Long-term Disability, or Workers’ Compensation."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees may use available sick leave to cover the waiting period required by the university-provided short-term disability benefit."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Employees may use available sick leave to cover the waiting period required by the university-provided short-term disability benefit."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "In the event of a female employee who herself has given birth, the 4 weeks of paid parental leave will commence at the conclusion of any short-term disability leave/benefit provided to the employee for the employee’s own medical recovery following childbirth."
+    },
+    {
+     "field": "mechanism_note",
+     "rule": "U6",
+     "answer": "pay plan only; the saved documents state no leave of its own for it, so it adds no protected weeks",
+     "quote": "Disability leave for the birth of the child and for an employee's serious health condition, including workers' compensation leave (to the extent that it qualifies), will be designated as FMLA leave and will run concurrently with FMLA."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c7",
+   "institution_label": "",
+   "description": "Long-term disability payments, named in the sick leave, vacation and sick leave bank policies; the plan's terms are not saved.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: recorded without a length (schema §2).",
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Named in policies covering full-time and part-time faculty and staff; the plan's eligibility terms are not saved.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Named as a benefit employees may receive; the plan's terms are not saved.",
+   "rule_applied": [
+    "M1",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    ],
+    "eligible_parent": [
+     "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    ],
+    "entitlement": [
+     "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_sick_leave_policy",
+    "2026_08_vacation_leave_policy",
+    "2026_06_sick_leave_bank_policy"
+   ],
+   "flags": [
+    "cross_reference_not_saved: long-term disability plan (plan document)",
+    "own_illness_leave",
+    "ambiguous: entitlement and eligibility terms of the long-term disability plan not stated in the saved documents"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "Sick Leave payments will be coordinated with any payment the employee may receive from a third-party vendor, such as Short or Long-term Disability, or Workers’ Compensation."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Employees may use earned sick leave in conjunction with workers’ compensation, short-term disability, or long-term disability payments while the employee is receiving any of these benefits."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c8",
+   "institution_label": "Leave of Absence",
+   "description": "An unpaid leave of absence of up to 30 days that may be granted to a faculty member for medical or compelling personal reasons (unusual or unavoidable circumstances), after FMLA leave is exhausted, with no guarantee of reinstatement.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Handbook 2.13: 'faculty members'; HR policy: 'regular' full-time or part-time faculty and staff with at least one year of continuous service.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 30,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to 30 days' (plain days). Faculty Handbook 2.13 states no length; it incorporates the Human Resources Attendance and Time Off policies, of which this policy is one, so the HR length is read with it.",
+   "job_protected_weeks": 0,
+   "must_exhaust_first": [
+    "sick",
+    "vacation",
+    "personal"
+   ],
+   "service_requirement": "at least one year of continuous service",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "florida_institute_of_technology_c2",
+     "note": "An FMLA-eligible employee must exhaust FMLA leave before this leave is considered."
+    }
+   ],
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U3",
+    "R9",
+    "R11",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons.",
+     "This policy applies to faculty and staff classified as “regular” full-time or “regular” part-time who have completed at least one year of continuous service before the effective date of the requested leave of absence."
+    ],
+    "eligible_parent": [
+     "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons.",
+     "Employees may be granted a leave of absence to maintain continuity of service in instances where unusual or unavoidable circumstances may require their absence."
+    ],
+    "entitlement": [
+     "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons.",
+     "In no instances are leaves of absence granted automatically."
+    ],
+    "duration": [
+     "A leave of absence may be requested for a period of up to 30 days."
+    ],
+    "job_protected_weeks": [
+     "The university does not guarantee reinstatement to the former position or to a position with like status or pay when the employee returns from a leave of absence."
+    ],
+    "service_requirement": [
+     "This policy applies to faculty and staff classified as “regular” full-time or “regular” part-time who have completed at least one year of continuous service before the effective date of the requested leave of absence."
+    ],
+    "sequence": [
+     "If an employee is eligible for FMLA, they will be required to exhaust all applicable leave under FMLA before a leave of absence under this policy will be considered."
+    ],
+    "must_exhaust_first": [
+     "If the employee is taking a leave of absence for medical reasons, all accrued sick, vacation and personal leave must be used before the unpaid leave begins."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_aug2025",
+    "2026_04_leave_of_absence_policy"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent: open purpose",
+     "quote": "Employees may be granted a leave of absence to maintain continuity of service in instances where unusual or unavoidable circumstances may require their absence."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "In no instances are leaves of absence granted automatically."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "30 days up_to (plain days, 5 per week)",
+     "quote": "A leave of absence may be requested for a period of up to 30 days."
+    },
+    {
+     "field": "job_protected_weeks",
+     "rule": "U3",
+     "answer": "0: reinstatement not guaranteed",
+     "quote": "The university does not guarantee reinstatement to the former position or to a position with like status or pay when the employee returns from a leave of absence."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave; every duty relieved",
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after FMLA",
+     "quote": "If an employee is eligible for FMLA, they will be required to exhaust all applicable leave under FMLA before a leave of absence under this policy will be considered."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of continuous service",
+     "quote": "This policy applies to faculty and staff classified as “regular” full-time or “regular” part-time who have completed at least one year of continuous service before the effective date of the requested leave of absence."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c9",
+   "institution_label": "Changes in Family Status",
+   "description": "Pre-tenured faculty who become parents by birth or adoption before their tenure documentation is due automatically receive a one-year extension of the probationary period, on prior written notice; the extension does not raise tenure expectations and can be reversed at the faculty member's request.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Pre-tenured (tenure-track) faculty; Faculty Handbook FH 2.8.1.2.1.2.3.1.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "become parents; the birth or adoption of a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One-year extension; reversible on the faculty member's written request before the first day of the spring term preceding the requested tenure consideration date.",
+   "notice": "prior written notice of birth or adoption, submitted before tenure documentation is due",
+   "time_window": "the child's birth or adoption occurs before tenure documentation is due",
+   "rule_applied": [
+    "U1",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    ],
+    "eligible_parent": [
+     "Changes in family status are defined as the birth or adoption of a child.",
+     "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    ],
+    "entitlement": [
+     "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    ],
+    "duration": [
+     "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    ],
+    "notice": [
+     "Prior written notice of birth or adoption is required, which must be submitted before tenure documentation is due."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_aug2025"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive: any faculty member who becomes a parent",
+     "quote": "Changes in family status are defined as the birth or adoption of a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year exact",
+     "quote": "tenured faculty who become parents before their tenure documentation is due will automatically be granted a one-year extension to the pre-tenure probationary period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Changes in family status are defined as the birth or adoption of a child."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c10",
+   "institution_label": "Leave of Absence",
+   "description": "Pre-tenured faculty granted a leave of absence under the Human Resources leave of absence policy and Faculty Handbook 2.13 receive an extension of the probationary period of up to one year.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Pre-tenured (tenure-track) faculty; FH 2.8.1.2.1.2.3.2.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'will be granted' once a leave of absence has been granted; the leave itself is discretionary.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "rule_applied": [
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    ],
+    "eligible_parent": [
+     "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period.",
+     "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    ],
+    "entitlement": [
+     "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    ],
+    "duration": [
+     "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_aug2025"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: 'HR Policy 2.6' is read as the saved Human Resources Leave of Absence policy, which carries no number"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent: available for any granted leave of absence",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to",
+     "quote": "Pre-tenured faculty who are granted a leave of absence as defined in HR Policy 2.6 and FH Policy 2.13 in the Faculty Handbook will be granted up to a one-year extension of probationary period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Unpaid leaves of absence may be granted to faculty members for medical or compelling personal reasons."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c11",
+   "institution_label": "Extenuating Circumstances",
+   "description": "Pre-tenured faculty may request an extension of the probationary period for extraordinary and extenuating circumstances; the chief academic officer decides. No length is stated.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Pre-tenured (tenure-track) faculty; FH 2.8.1.2.1.2.3.4.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated; requests considered up to September 1 of the year of the tenure review.",
+   "time_window": "request by September 1 of the year of the tenure review",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    ],
+    "eligible_parent": [
+     "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    ],
+    "entitlement": [
+     "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period.",
+     "The chief academic officer will review the request and recommendations and make a determination."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_aug2025"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The chief academic officer will review the request and recommendations and make a determination."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "In cases of extraordinary and extenuating circumstances (for example, illness and care or death of extended family members), pre-tenured faculty may request an extension of the probationary period."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c12",
+   "institution_label": "Reasonable Modifications",
+   "description": "Reasonable modifications for conditions related to pregnancy and parenting, set through an interactive process with the Title IX Coordinator (for employees, through the Human Resources leave administrator), including lactation accommodations and a private lactation space; the university may refuse a requested accommodation for undue hardship. No relief from teaching or service or length of leave is stated.",
+   "mechanism": "other",
+   "mechanism_note": "A pregnancy and parenting accommodation with no stated relief from teaching or service and no length (R16).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Students, faculty, employees and visitors.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "conditions related to pregnancy and parenting; A biological parent; An adoptive parent; A foster parent",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The policy states a right to reasonable modifications, decided case by case; the university may refuse a requested accommodation for undue hardship, and there is no right to a specific accommodation.",
+   "rule_applied": [
+    "R16",
+    "U4",
+    "V2b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to any person (student, faculty, staff, third parties) participating or attempting to participate in University’s education programs or activities."
+    ],
+    "eligible_parent": [
+     "Students, faculty, and staff have a right to reasonable modifications for conditions related to pregnancy and parenting."
+    ],
+    "entitlement": [
+     "Students, faculty, and staff have a right to reasonable modifications for conditions related to pregnancy and parenting.",
+     "The university at its discretion may refuse to approve or implement a requested accommodation it the accommodation will cause the university an undue hardship.",
+     "While students and employees have a right to participate in a good-faith interactive process, they do not have a right to a specific accommodation or a preferred accommodation."
+    ]
+   },
+   "doc_ids": [
+    "2026_07_title_ix_pregnancy_parental_status_policy"
+   ],
+   "flags": [
+    "conditional_refusal: undue hardship"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Modifications may include but are not limited to, leaves of absence, excused absences, modified class schedules, lactation accommodations, and alternative testing options."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Students, faculty, and staff have a right to reasonable modifications for conditions related to pregnancy and parenting."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to any person (student, faculty, staff, third parties) participating or attempting to participate in University’s education programs or activities."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster (pregnancy and parental status)",
+     "quote": "Students, faculty, and staff have a right to reasonable modifications for conditions related to pregnancy and parenting."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "The university at its discretion may refuse to approve or implement a requested accommodation it the accommodation will cause the university an undue hardship."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Students, faculty, and staff have a right to reasonable modifications for conditions related to pregnancy and parenting."
+    }
+   ]
+  },
+  {
+   "component_id": "florida_institute_of_technology_c13",
+   "institution_label": "Intermittent Leave Or A Reduced Work Schedule",
+   "description": "FMLA leave for a birth, adoption or foster placement may be taken intermittently or as a reduced work schedule only if the university and the employee agree to the schedule; the reduced time counts against the 12 weeks of FMLA leave.",
+   "mechanism": "part_time_option",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All eligible full and part time employees.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "For the birth, adoption or foster care of a child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Requires the university's agreement to the schedule.",
+   "service_requirement": "FMLA eligibility: 12 months and 1,250 hours",
+   "duration_note": "Within the FMLA entitlement; not to exceed 480 hours in a 12-month period.",
+   "rule_applied": [
+    "R3",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all eligible full and part time employees."
+    ],
+    "eligible_parent": [
+     "For the birth, adoption or foster care of a child, the university and the employee must mutually agree to the schedule before the employee may take the leave intermittently or work a reduced hour schedule."
+    ],
+    "entitlement": [
+     "For the birth, adoption or foster care of a child, the university and the employee must mutually agree to the schedule before the employee may take the leave intermittently or work a reduced hour schedule."
+    ],
+    "service_requirement": [
+     "The employee must have worked at least 1,250 hours during the 12-month period immediately before the date when the leave is requested to commence."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_fmla_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "The employee may take FMLA leave in 12 consecutive weeks, may use the leave intermittently (take a day periodically when needed over the year) or, under certain circumstances, may use the leave to reduce the workweek or workday, resulting in a reduced hour schedule."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The employee may take FMLA leave in 12 consecutive weeks, may use the leave intermittently (take a day periodically when needed over the year) or, under certain circumstances, may use the leave to reduce the workweek or workday, resulting in a reduced hour schedule."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to all eligible full and part time employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "For the birth, adoption or foster care of a child, the university and the employee must mutually agree to the schedule before the employee may take the leave intermittently or work a reduced hour schedule."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "For the birth, adoption or foster care of a child, the university and the employee must mutually agree to the schedule before the employee may take the leave intermittently or work a reduced hour schedule."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For the birth, adoption or foster care of a child, the university and the employee must mutually agree to the schedule before the employee may take the leave intermittently or work a reduced hour schedule."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "FMLA eligibility",
+     "quote": "The employee must have worked at least 1,250 hours during the 12-month period immediately before the date when the leave is requested to commence."
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "florida_institute_of_technology_c1"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_aug2025",
+     "2026_02_paid_parental_leave_policy",
+     "2026_03_fmla_policy",
+     "2026_04_leave_of_absence_policy",
+     "2026_05_sick_leave_policy",
+     "2026_06_sick_leave_bank_policy",
+     "2026_07_title_ix_pregnancy_parental_status_policy",
+     "2026_08_vacation_leave_policy"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching load",
+     "course release",
+     "relief",
+     "reduction",
+     "workload"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "florida_institute_of_technology_c3",
+    "florida_institute_of_technology_c5",
+    "florida_institute_of_technology_c6",
+    "florida_institute_of_technology_c7"
+   ]
+  },
+  "C4": {
+   "components": [
+    "florida_institute_of_technology_c2"
+   ],
+   "not_components": [
+    {
+     "statute": "Fair Labor Standards Act (29 U.S.C. 203; lactation break time)",
+     "reason": "Named for counting hours worked and for lactation breaks; gives no leave, pay or job protection for a birth (U4)."
+    },
+    {
+     "statute": "Title IX of the Education Amendments of 1972",
+     "reason": "Non-discrimination statute; the institution's own pregnancy and parenting accommodations under it are coded as a component, the statute itself grants no stated leave length (U4)."
+    },
+    {
+     "statute": "Americans with Disabilities Act",
+     "reason": "Disability-accommodation statute (U4)."
+    },
+    {
+     "statute": "HIPAA (45 CFR Part 160 and Part 164)",
+     "reason": "Privacy rules; not related to becoming a parent (U4)."
+    },
+    {
+     "statute": "Family Educational Rights and Privacy Act (FERPA)",
+     "reason": "Student records; not related to becoming a parent (U4)."
+    },
+    {
+     "statute": "45 CFR 46 (protection of human subjects)",
+     "reason": "Research regulation; not related to becoming a parent (U4)."
+    },
+    {
+     "statute": "Workers' compensation",
+     "reason": "Named only for coordination with sick leave and FMLA; benefits for work injury, not for a birth (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "florida_institute_of_technology_c3",
+    "florida_institute_of_technology_c5"
+   ]
+  },
+  "C6": {
+   "components": [
+    "florida_institute_of_technology_c4",
+    "florida_institute_of_technology_c8"
+   ]
+  },
+  "C7": {
+   "components": [
+    "florida_institute_of_technology_c9",
+    "florida_institute_of_technology_c10",
+    "florida_institute_of_technology_c11"
+   ]
+  },
+  "C8": {
+   "components": [
+    "florida_institute_of_technology_c13"
+   ]
+  },
+  "C9": {
+   "components": [
+    "florida_institute_of_technology_c12"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_aug2025",
+     "2026_02_paid_parental_leave_policy",
+     "2026_03_fmla_policy",
+     "2026_04_leave_of_absence_policy",
+     "2026_05_sick_leave_policy",
+     "2026_06_sick_leave_bank_policy",
+     "2026_07_title_ix_pregnancy_parental_status_policy",
+     "2026_08_vacation_leave_policy"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_faculty_handbook_aug2025#001": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#002": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#003": {
+   "used_in": [
+    "florida_institute_of_technology_c9",
+    "florida_institute_of_technology_c10",
+    "florida_institute_of_technology_c11"
+   ]
+  },
+  "2026_01_faculty_handbook_aug2025#004": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#005": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#006": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#007": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#008": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#009": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#010": {
+   "used_in": [
+    "florida_institute_of_technology_c9",
+    "florida_institute_of_technology_c10",
+    "florida_institute_of_technology_c11"
+   ]
+  },
+  "2026_01_faculty_handbook_aug2025#011": {
+   "used_in": [
+    "florida_institute_of_technology_c11"
+   ]
+  },
+  "2026_01_faculty_handbook_aug2025#012": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#013": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#014": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#015": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#016": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#017": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#018": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#019": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#020": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#021": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#022": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#023": {
+   "used_in": [
+    "florida_institute_of_technology_c8"
+   ]
+  },
+  "2026_01_faculty_handbook_aug2025#024": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#025": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#026": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#027": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_01_faculty_handbook_aug2025#028": {
+   "not_relevant": "Faculty handbook passage on governance, appointments, promotion, tenure review, equal opportunity, sabbatical or other non-leave matters; no parental provision"
+  },
+  "2026_02_paid_parental_leave_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c1",
+    "florida_institute_of_technology_c2",
+    "florida_institute_of_technology_c6"
+   ]
+  },
+  "2026_03_fmla_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c2",
+    "florida_institute_of_technology_c13"
+   ]
+  },
+  "2026_03_fmla_policy#002": {
+   "used_in": [
+    "florida_institute_of_technology_c2",
+    "florida_institute_of_technology_c13"
+   ]
+  },
+  "2026_03_fmla_policy#003": {
+   "not_relevant": "FMLA certification for military family leave and second opinions; no parental term beyond those coded"
+  },
+  "2026_03_fmla_policy#004": {
+   "used_in": [
+    "florida_institute_of_technology_c2",
+    "florida_institute_of_technology_c13"
+   ]
+  },
+  "2026_04_leave_of_absence_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c8"
+   ]
+  },
+  "2026_05_sick_leave_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c3",
+    "florida_institute_of_technology_c6",
+    "florida_institute_of_technology_c7"
+   ]
+  },
+  "2026_06_sick_leave_bank_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c5",
+    "florida_institute_of_technology_c6",
+    "florida_institute_of_technology_c7"
+   ]
+  },
+  "2026_07_title_ix_pregnancy_parental_status_policy#001": {
+   "used_in": [
+    "florida_institute_of_technology_c12"
+   ]
+  },
+  "2026_07_title_ix_pregnancy_parental_status_policy#002": {
+   "used_in": [
+    "florida_institute_of_technology_c12"
+   ]
+  },
+  "2026_08_vacation_leave_policy#001": {
+   "not_relevant": "Site navigation and header table of the vacation leave page"
+  },
+  "2026_08_vacation_leave_policy#002": {
+   "used_in": [
+    "florida_institute_of_technology_c4",
+    "florida_institute_of_technology_c7"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "florida_institute_of_technology_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific employer benefit with a stated length and pay level in any saved document; searched all eight documents for maternity, childbirth, recovery, disability"
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "florida_institute_of_technology_c6",
+    "florida_institute_of_technology_c7"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "florida_institute_of_technology_c3",
+    "florida_institute_of_technology_c4"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "florida_institute_of_technology_c5"
+   ]
+  },
+  "government_benefit": {
+   "absent": "Florida has no state paid family or disability program and the documents name none; searched all documents for state, paid family leave, insurance"
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit; searched all documents for top-up, supplement, government benefit"
+  },
+  "modified_duties": {
+   "absent": "No modified duties or teaching relief for parents; searched all documents for modified duties, teaching load, course release, relief, workload"
+  },
+  "unpaid_leave": {
+   "components": [
+    "florida_institute_of_technology_c2",
+    "florida_institute_of_technology_c8"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "florida_institute_of_technology_c9",
+    "florida_institute_of_technology_c10",
+    "florida_institute_of_technology_c11"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "florida_institute_of_technology_c13"
+   ]
+  },
+  "other": {
+   "components": [
+    "florida_institute_of_technology_c12"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "florida_institute_of_technology_c2"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees only; the institution is a private university"
+  }
+ },
+ "notes": [
+  "Governing documents: the Faculty Handbook (revised August 2025), which covers tenured and tenure-track faculty and states that Human Resources policies apply to all employees including faculty, and that its attendance and time-off policy is identical to the Human Resources Attendance and Time Off policies; and the Human Resources Paid Parental Leave, Family and Medical Leave Act, Leave of Absence, Sick Leave, Sick Leave Bank and Vacation Leave policies, and the Title IX Policy on Pregnancy or Related Conditions and Parental Status. All are live pages or the edition linked as current, read as in force on the reference date.",
+  "The Faculty Handbook states that revisions approved in a year take effect at the start of the following academic year; the saved edition is dated August 2025 and nothing saved shows a later edition.",
+  "Paid leave: up to 4 weeks at full pay for either parent after a birth (and for adoption or foster placement), after 12 months and 1,250 hours of service; for the birth parent it starts when any short-term disability leave or benefit for her recovery ends. It runs concurrently with FMLA leave and counts toward the 12 weeks, so total leave under the FMLA is at most 12 weeks.",
+  "Short-term and long-term disability plans are named (with a waiting period that sick leave may cover, coordinated with sick leave up to full pay) but their plan documents are not saved; no childbirth period, length or pay level is stated, so the short-term plan is coded as a generic plan with no length.",
+  "Title IX pregnancy policy: an employee with insufficient leave or service to qualify under another university policy is entitled to a voluntary unpaid leave of reasonable length for pregnancy or related conditions, with reinstatement. It applies only to those not eligible for the other leaves and is recorded in the FMLA component's note, not as a component.",
+  "Not components: sabbatical leave (FH 2.12; for scholarly growth, after three years' service), and temporary assignment to a research faculty line with an optional one-year tenure-clock extension (FH 2.8.1.2.1.2.3.3; for externally funded research, not usable for a birth).",
+  "Documents cited but not saved: the short-term disability and long-term disability plan documents; 'HR Policy 2.6' (read as the saved Leave of Absence page, which carries no number); the Human Resources Termination of Employment, Affirmative Action/Equal Opportunity, Non Discrimination, Conflict of Interest and Title IX Sexual Harassment policies. None of the unsaved policies except the disability plans bears on parental leave.",
+  "Calendar: the documents name fall and spring semesters but state no term length in weeks.",
+  "Birth parent chain: short-term disability benefit for her own recovery (generic plan, length not stated) -> paid parental leave 4 weeks; FMLA 12 workweeks alongside from the start (disability leave and paid parental leave both designated FMLA leave); unpaid leave of absence of up to 30 days after FMLA, discretionary and without guaranteed reinstatement.",
+  "Non-birth parent chain: paid parental leave 4 weeks, with FMLA 12 workweeks alongside from its start; unpaid leave of absence of up to 30 days after FMLA, discretionary."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

@@ -1,0 +1,3048 @@
+{
+ "institution": "Tufts University",
+ "slug": "tufts_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "teaching relief occurs during either the fall or spring semester of the following academic year"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_00_ase_faculty_handbook_autumn_2026",
+   "url": "https://tufts.app.box.com/shared/static/v7p6s7i0bo6b8q3u0kb73irqxmrxuifi.pdf",
+   "title": "Tufts University Arts, Sciences, and Engineering Faculty Handbook",
+   "version_or_effective_date": "Updated Autumn 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_01_ase_leave_eligibility_chart",
+   "url": "https://tufts.app.box.com/shared/static/b4dkwm08og72zozk2ci1q5gg1hinrlrm.pdf",
+   "title": "Arts, Sciences and Engineering Faculty Non-Academic Leave Eligibility (chart)",
+   "version_or_effective_date": "1/5/2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_ase_nonacademic_leaves_page",
+   "url": "https://asefaculty.tufts.edu/faculty-work-life/non-academic-leaves",
+   "title": "Non-Academic Leaves, Office of the Secretary of the Faculty, Arts, Sciences, and Engineering",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_hr_pfml_policy",
+   "url": "https://access.tufts.edu/massachusetts-paid-family-medical-leave-pfml",
+   "title": "Massachusetts Paid Family & Medical Leave (PFML), Access Tufts",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr_sick_time_policy",
+   "url": "https://access.tufts.edu/sick-time",
+   "title": "Sick Time, Access Tufts",
+   "version_or_effective_date": "Amended date: 10/15/25",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_hr_taking_a_leave_staff_policy",
+   "url": "https://access.tufts.edu/taking-a-leave",
+   "title": "Taking a Leave, Access Tufts (staff policy)",
+   "version_or_effective_date": "Amended 10/15/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_provost_faculty_policies_index",
+   "url": "https://provost.tufts.edu/faculty-policies/",
+   "title": "Faculty Policies, Office of the Provost and Senior Vice President",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022",
+   "url": "https://tufts.app.box.com/shared/static/z82s9m7j4c47hai2clh71cke3fiud7fh.pdf",
+   "title": "Policy on Academic Freedom, Tenure and Retirement of the Board of Trustees of Tufts University",
+   "version_or_effective_date": "Board of Trustees, November 5, 2022",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_labor_relations_unions_at_a_glance",
+   "url": "https://laborrelations.tufts.edu/unions-at-a-glance/",
+   "title": "Unions at a Glance, Tufts Labor Relations",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_hr_pfml_private_plan_2026",
+   "url": "https://tufts.app.box.com/shared/static/arhhrdhrl0xpv6sr4bsksao61zb28ibn.pdf",
+   "title": "DPFML Proposed Private Plan Renewal (Exhibit 1), Tufts University",
+   "version_or_effective_date": "Oct 1, 2026 – Sept. 30, 2027",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "tufts_university_c1"
+   ]
+  },
+  "C2": {
+   "components": [
+    "tufts_university_c11",
+    "tufts_university_c12",
+    "tufts_university_c13"
+   ]
+  },
+  "C3": {
+   "components": [
+    "tufts_university_c6",
+    "tufts_university_c7",
+    "tufts_university_c9"
+   ]
+  },
+  "C4": {
+   "components": [
+    "tufts_university_c2",
+    "tufts_university_c3",
+    "tufts_university_c4",
+    "tufts_university_c5",
+    "tufts_university_c8"
+   ],
+   "not_components": [
+    {
+     "statute": "Americans with Disabilities Act (ADA)",
+     "reason": "disability accommodation statute, not a parental leave (U4)"
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA); FMLA and PFML military exigency and military caregiver leave",
+     "reason": "military leave, not related to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts Earned Sick Time Law",
+     "reason": "named as a basis of the sick-time policy and the 40-hour allowance for faculty without the sick-time allotment; gives no parental leave length; the faculty sick time is coded as c7"
+    },
+    {
+     "statute": "Massachusetts Small Necessities Leave Act",
+     "reason": "school-activity and routine-appointment leave, not related to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts domestic violence leave law (abusive behavior leave)",
+     "reason": "leave for domestic violence, which a parent could not take for a birth (checklist §1)"
+    },
+    {
+     "statute": "Family Educational Rights and Privacy Act (FERPA)",
+     "reason": "student records statute, unrelated to leave (U4)"
+    },
+    {
+     "statute": "Genetic Information Nondiscrimination Act (GINA)",
+     "reason": "non-discrimination statute named in the staff certification rules, unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts 'Grand Bargain' law",
+     "reason": "the enabling law of Massachusetts PFML, coded through c. 175M (c2, c3, c6, c8)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "tufts_university_c10",
+    "tufts_university_c17"
+   ]
+  },
+  "C6": {
+   "components": [
+    "tufts_university_c14"
+   ]
+  },
+  "C7": {
+   "components": [
+    "tufts_university_c15",
+    "tufts_university_c16",
+    "tufts_university_c17",
+    "tufts_university_c18"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_00_ase_faculty_handbook_autumn_2026",
+     "2026_01_ase_leave_eligibility_chart",
+     "2026_02_ase_nonacademic_leaves_page",
+     "2026_03_hr_pfml_policy",
+     "2026_04_hr_sick_time_policy",
+     "2026_05_hr_taking_a_leave_staff_policy",
+     "2026_06_provost_faculty_policies_index",
+     "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022",
+     "2026_08_labor_relations_unions_at_a_glance",
+     "2026_09_hr_pfml_private_plan_2026"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced schedule",
+     "half time",
+     "phased return",
+     "fractional"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_00_ase_faculty_handbook_autumn_2026",
+     "2026_01_ase_leave_eligibility_chart",
+     "2026_02_ase_nonacademic_leaves_page",
+     "2026_03_hr_pfml_policy",
+     "2026_04_hr_sick_time_policy",
+     "2026_05_hr_taking_a_leave_staff_policy",
+     "2026_06_provost_faculty_policies_index",
+     "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022",
+     "2026_08_labor_relations_unions_at_a_glance",
+     "2026_09_hr_pfml_private_plan_2026"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnancy",
+     "lactation",
+     "nursing",
+     "hazard",
+     "transfer"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_00_ase_faculty_handbook_autumn_2026",
+     "2026_01_ase_leave_eligibility_chart",
+     "2026_02_ase_nonacademic_leaves_page",
+     "2026_03_hr_pfml_policy",
+     "2026_04_hr_sick_time_policy",
+     "2026_05_hr_taking_a_leave_staff_policy",
+     "2026_06_provost_faculty_policies_index",
+     "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022",
+     "2026_08_labor_relations_unions_at_a_glance",
+     "2026_09_hr_pfml_private_plan_2026"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "salary continuation",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_00_ase_faculty_handbook_autumn_2026#001": {
+   "not_relevant": "title page and organization; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#002": {
+   "not_relevant": "academic ranks; defines the tenure-track ranks used for faculty_group, no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#003": {
+   "not_relevant": "research and teaching faculty appointments; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#004": {
+   "not_relevant": "engineering teaching faculty and lecturers; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#005": {
+   "not_relevant": "lecturer appointments; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#006": {
+   "not_relevant": "practice faculty and instructors; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#007": {
+   "not_relevant": "adjunct and joint appointments; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#008": {
+   "not_relevant": "second- and fourth-year review procedure; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#009": {
+   "not_relevant": "nontenure-track review procedure; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#010": {
+   "not_relevant": "engineering review procedure; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#011": {
+   "not_relevant": "engineering review procedure; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#012": {
+   "not_relevant": "engineering fourth-year review procedure; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#013": {
+   "not_relevant": "engineering review letters; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#014": {
+   "not_relevant": "engineering nontenure-track review; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#015": {
+   "not_relevant": "teaching responsibilities and class absences; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#016": {
+   "not_relevant": "conflict of interest and engineering workload policy; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#017": {
+   "not_relevant": "engineering course buyout; no leave provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#018": {
+   "used_in": [
+    "tufts_university_c15",
+    "tufts_university_c16",
+    "tufts_university_c17"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#019": {
+   "used_in": [
+    "tufts_university_c16",
+    "tufts_university_c17",
+    "tufts_university_c18"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#020": {
+   "not_relevant": "conflict of commitment and academic leave principles; academic leaves are for professional development, not a parental provision"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#021": {
+   "not_relevant": "junior faculty research leave; a research leave, not a parental provision, and it does not stop the tenure clock"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#022": {
+   "not_relevant": "salary-gap and multiyear academic leaves; professional-development leaves, not parental provisions"
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#023": {
+   "used_in": [
+    "tufts_university_c11",
+    "tufts_university_c12",
+    "tufts_university_c13"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#024": {
+   "used_in": [
+    "tufts_university_c9",
+    "tufts_university_c11",
+    "tufts_university_c13"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#025": {
+   "used_in": [
+    "tufts_university_c13"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#026": {
+   "used_in": [
+    "tufts_university_c4",
+    "tufts_university_c10"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#027": {
+   "used_in": [
+    "tufts_university_c2",
+    "tufts_university_c10"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#028": {
+   "used_in": [
+    "tufts_university_c5",
+    "tufts_university_c6",
+    "tufts_university_c7",
+    "tufts_university_c9",
+    "tufts_university_c11",
+    "tufts_university_c12",
+    "tufts_university_c14",
+    "tufts_university_c16",
+    "tufts_university_c17"
+   ]
+  },
+  "2026_00_ase_faculty_handbook_autumn_2026#029": {
+   "not_relevant": "death benefit and tuition remission; no leave provision"
+  },
+  "2026_01_ase_leave_eligibility_chart#001": {
+   "used_in": [
+    "tufts_university_c1",
+    "tufts_university_c3",
+    "tufts_university_c6",
+    "tufts_university_c7",
+    "tufts_university_c8",
+    "tufts_university_c9",
+    "tufts_university_c10"
+   ]
+  },
+  "2026_02_ase_nonacademic_leaves_page#001": {
+   "used_in": [
+    "tufts_university_c1",
+    "tufts_university_c5",
+    "tufts_university_c11"
+   ]
+  },
+  "2026_03_hr_pfml_policy#001": {
+   "used_in": [
+    "tufts_university_c2",
+    "tufts_university_c3",
+    "tufts_university_c6",
+    "tufts_university_c8"
+   ]
+  },
+  "2026_03_hr_pfml_policy#002": {
+   "used_in": [
+    "tufts_university_c3",
+    "tufts_university_c7",
+    "tufts_university_c8"
+   ]
+  },
+  "2026_04_hr_sick_time_policy#001": {
+   "not_relevant": "page header and coverage; the HR sick-time page refers faculty to their handbook (faculty sick time coded from the handbook, c7)"
+  },
+  "2026_04_hr_sick_time_policy#002": {
+   "used_in": [
+    "tufts_university_c7"
+   ]
+  },
+  "2026_04_hr_sick_time_policy#003": {
+   "not_relevant": "domestic violence and other uses of sick time; not a parental provision"
+  },
+  "2026_04_hr_sick_time_policy#004": {
+   "not_relevant": "anti-retaliation and statutory incorporation; no separate provision"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#001": {
+   "not_relevant": "staff leave policy header; covers staff, not faculty"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#002": {
+   "not_relevant": "staff leave pay options (Basic and Enhanced Leave Pay); the policy covers staff, and faculty are covered by their handbooks"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#003": {
+   "not_relevant": "staff top-off rules and leave-type summary; staff only"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#004": {
+   "not_relevant": "staff FMLA rules; the faculty FMLA terms are coded from the handbook and the statute (c4)"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#005": {
+   "not_relevant": "staff certification and compensation during FMLA; staff only"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#006": {
+   "not_relevant": "staff PFML pay options and staff Massachusetts Parental Leave terms; staff only"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#007": {
+   "not_relevant": "domestic violence leave definitions; not a parental provision"
+  },
+  "2026_05_hr_taking_a_leave_staff_policy#008": {
+   "not_relevant": "domestic violence leave record retention; not a parental provision"
+  },
+  "2026_06_provost_faculty_policies_index#001": {
+   "not_relevant": "index of provost faculty policies; navigation page with no policy text (the 'Parental Leave Policy for Faculty' entry is a link only)"
+  },
+  "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022#001": {
+   "used_in": [
+    "tufts_university_c15"
+   ]
+  },
+  "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022#002": {
+   "not_relevant": "eligibility for tenure; no leave provision"
+  },
+  "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022#003": {
+   "not_relevant": "dismissal hearings and nonreappointment notice; no leave provision"
+  },
+  "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022#004": {
+   "not_relevant": "term appointments and academic year; no leave provision"
+  },
+  "2026_09_hr_pfml_private_plan_2026#001": {
+   "used_in": [
+    "tufts_university_c3"
+   ]
+  },
+  "2026_09_hr_pfml_private_plan_2026#002": {
+   "not_relevant": "private plan military leave and sick leave sections; applicable to non-unionized staff; military leave is not a parental provision, and the sick leave terms match the faculty sick time coded from the handbook"
+  },
+  "2026_09_hr_pfml_private_plan_2026#003": {
+   "not_relevant": "definition of covered individual; no separate provision"
+  },
+  "2026_09_hr_pfml_private_plan_2026#004": {
+   "not_relevant": "definitions of covered service member and domestic partner; no separate provision"
+  },
+  "2026_09_hr_pfml_private_plan_2026#005": {
+   "not_relevant": "definitions of intermittent and medical leave; no separate provision"
+  },
+  "2026_09_hr_pfml_private_plan_2026#006": {
+   "not_relevant": "definitions; no separate provision"
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "tufts_university_c1",
+    "tufts_university_c10"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific paid period is stated: medical leave and sick time cover any serious health condition. Searched the handbook, chart, HR PFML and sick-time pages and the private plan for 'maternity', 'childbirth', 'recovery', 'disability'."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "tufts_university_c7",
+    "tufts_university_c8",
+    "tufts_university_c9"
+   ]
+  },
+  "own_accrual": {
+   "absent": "Faculty sick time is a fixed allotment restored one year after use (an employer plan, R1); faculty on academic-year contracts have no vacation. Searched handbook and HR pages for 'accrue', 'vacation', 'personal time'."
+  },
+  "donated_leave": {
+   "absent": "No donated or shared leave bank. Searched all documents for 'donat', 'shared leave', 'leave bank'."
+  },
+  "government_benefit": {
+   "components": [
+    "tufts_university_c3"
+   ]
+  },
+  "employer_topup": {
+   "absent": "No employer top-up for faculty; the staff 'top off' of Basic Leave Pay uses the employee's own paid time off and covers staff. Searched for 'top off', 'top-up', 'supplement'."
+  },
+  "modified_duties": {
+   "components": [
+    "tufts_university_c11",
+    "tufts_university_c12"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "tufts_university_c2",
+    "tufts_university_c4",
+    "tufts_university_c5",
+    "tufts_university_c6",
+    "tufts_university_c14"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "tufts_university_c15",
+    "tufts_university_c16",
+    "tufts_university_c17"
+   ]
+  },
+  "part_time_option": {
+   "absent": "No reduced or part-time appointment for parents. Searched for 'part-time', 'reduced', 'half time'; the half-time option in the handbook is a retirement arrangement."
+  },
+  "other": {
+   "components": [
+    "tufts_university_c13",
+    "tufts_university_c18"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "tufts_university_c4"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees; Tufts is a private university"
+  },
+  "Massachusetts Parental Leave Act": {
+   "components": [
+    "tufts_university_c5"
+   ]
+  },
+  "Paid Family and Medical Leave (PFML)": {
+   "components": [
+    "tufts_university_c2",
+    "tufts_university_c3",
+    "tufts_university_c6",
+    "tufts_university_c8"
+   ]
+  }
+ },
+ "leave_limits": [
+  {
+   "weeks": 26,
+   "components": [
+    "tufts_university_c1",
+    "tufts_university_c2",
+    "tufts_university_c6",
+    "tufts_university_c10"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "Massachusetts PFML: no more than 26 weeks of family and medical leave in the aggregate in a benefit year; the university's parental and family illness leaves are taken under PFML/FMLA.",
+   "evidence": [
+    "The maximum time available for any combination of leave types is 26 weeks in a benefit year.",
+    "A covered individual shall not take more than 26 weeks, in the aggregate, of family and medical leave under this chapter in the same benefit year."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "26 weeks in a benefit year over the PFML family and medical leaves and the university leaves taken under them (parental c1, family leave c2, medical leave c6, family illness c10)",
+     "quote": "A covered individual shall not take more than 26 weeks, in the aggregate, of family and medical leave under this chapter in the same benefit year."
+    }
+   ]
+  },
+  {
+   "weeks": 12,
+   "components": [
+    "tufts_university_c1",
+    "tufts_university_c2",
+    "tufts_university_c10"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "Massachusetts PFML: no more than 12 weeks of family leave in a benefit year, for bonding and care of a family member combined.",
+   "evidence": [
+    "Family Leave – pay and job protection up to a combined maximum of 12 weeks per benefit year for the following leave reasons:",
+    "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "12 weeks of family leave (bonding and family care combined) over c1, c2 and c10",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    }
+   ]
+  }
+ ],
+ "paid_caps": [
+  {
+   "weeks": 20,
+   "components": [
+    "tufts_university_c1",
+    "tufts_university_c7",
+    "tufts_university_c10"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "The 20-week paid sick-time allotment (restored one year after use) pays the parental, family illness and medical leaves together.",
+   "evidence": [
+    "Benefits eligible faculty members have up to twenty weeks of paid sick time available to them. Available paid sick time may be used toward approved parental, family illness, or medical leaves."
+   ]
+  }
+ ],
+ "components": [
+  {
+   "component_id": "tufts_university_c1",
+   "institution_label": "Parental Leave",
+   "description": "Paid parental leave for benefits-eligible tenured and tenure-track faculty in Arts, Sciences and Engineering: up to 12 weeks at full salary (8 weeks in the first year of service), paid through the faculty member's available paid sick time, taken within 12 months of the birth or placement.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "The chart grants a parental leave with pay at full salary, drawn from the faculty paid sick-time allotment. That allotment is a fixed 20-week amount the university grants and restores one year after use, an employer plan (R1), so the pay is the employer's; a dedicated parent leave funded from a sick bank stays employer-paid leave (V1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenured and tenure-track (assistant professor, instructor) faculty, full-time benefits eligible, Arts, Sciences and Engineering",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Parental Leave (Maternity, Paternity, Adoption, Foster Care; giving birth; preparing for or participating in the birth, adoption, or foster care of their child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The chart states that Tufts provides the paid leave; the chair and dean approve its timing and scheduling, which are arrangements (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "12 weeks for faculty with one year of service or more; with under one year of service, 8 weeks at full salary plus 4 weeks at the state's calculator rate (U8: the two-year member's band is coded). The allowance is per rolling calendar year.",
+   "pay_fraction": "full salary",
+   "pay_fraction_pct": 100,
+   "service_requirement": "1 Year + (12 weeks); under 1 year of service, 8 weeks paid at full salary",
+   "time_window": "within the first 12 months from the time of birth, adoption, or placement",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A non-academic leave of absence; no relief is stated, so every duty is relieved (R9).",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "tufts_university_c11",
+     "note": "Teaching relief normally covers the balance of the semester in which the leave falls, before or after the leave (R3b)."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA",
+    "Massachusetts Paid Family and Medical Leave",
+    "Massachusetts Parental Leave Act"
+   ],
+   "rule_applied": [
+    "V1",
+    "R1",
+    "V2",
+    "U8",
+    "R9",
+    "R3b",
+    "V3"
+   ],
+   "evidence": {
+    "mechanism": [
+     "up to twelve (12) weeks paid parental leave (per rolling calendar",
+     "year using available paid sick time) at the faculty member's full"
+    ],
+    "faculty_group": [
+     "Tenure- Assistant Full-time 1 Year +",
+     "Assistant",
+     "Full-time",
+     "(Benefits",
+     "The Faculty of Arts, Sciences, and Engineering (AS&E) is composed of the Faculty of the School of Arts and Sciences (A&S) and the Faculty of the School of Engineering (SoE)."
+    ],
+    "eligible_parent": [
+     "Parental Leave (Maternity, Paternity, Adoption, Foster Care",
+     "Leave taken by a faculty member for the purposes of giving birth; preparing for or participating in the birth, adoption, or foster care of their child; and/or caring for their newborn or newly adopted or foster child."
+    ],
+    "entitlement": [
+     "Leave: Up to 12 weeks under PFMLA/FMLA. Pay: Tufts provides",
+     "up to twelve (12) weeks paid parental leave (per rolling calendar",
+     "should be consulted about, and should approve, the timing and"
+    ],
+    "duration": [
+     "Leave: Up to 12 weeks under PFMLA/FMLA. Pay: Tufts provides",
+     "up to twelve (12) weeks paid parental leave (per rolling calendar"
+    ],
+    "pay_fraction": [
+     "year using available paid sick time) at the faculty member's full",
+     "salary. Faculty can also choose to use the state's calulator rate"
+    ],
+    "service_requirement": [
+     "1 Year +",
+     "eight (8) weeks paid parental leave (per rolling calendar year",
+     "as well as an additional four (4) weeks at the state's calculator"
+    ],
+    "relief": [
+     "Job protection allows a faculty member to be reinstated to their job at the conclusion of an approved nonacademic leave of absence."
+    ],
+    "sequence": [
+     "As a general rule, teaching relief takes place for the balance of the semester during which the parental, medical, or family illness leave occurs – either before or after the leave, depending on the timing."
+    ],
+    "time_window": [
+     "Parental leave may be taken intermittently or continuously",
+     "within the first 12 months from the time of birth, adoption, or"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ase_leave_eligibility_chart",
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_paid_leave",
+     "quote": "up to twelve (12) weeks paid parental leave (per rolling calendar"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leave taken by a faculty member for the purposes of giving birth; preparing for or participating in the birth, adoption, or foster care of their child; and/or caring for their newborn or newly adopted or foster child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure- Assistant Full-time 1 Year +"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The Faculty of Arts, Sciences, and Engineering (AS&E) is composed of the Faculty of the School of Arts and Sciences (A&S) and the Faculty of the School of Engineering (SoE)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Parental Leave (Maternity, Paternity, Adoption, Foster Care"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "should be consulted about, and should approve, the timing and"
+    },
+    {
+     "field": "duration",
+     "rule": "U8",
+     "answer": "12 weeks up_to (one year of service or more); the under-one-year band of 8 weeks in duration_note",
+     "quote": "up to twelve (12) weeks paid parental leave (per rolling calendar"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary",
+     "quote": "year using available paid sick time) at the faculty member's full"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "1 Year + for 12 weeks",
+     "quote": "1 Year +"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave with no relief stated: all duties relieved",
+     "quote": "Job protection allows a faculty member to be reinstated to their job at the conclusion of an approved nonacademic leave of absence."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the teaching relief for the balance of the semester",
+     "quote": "As a general rule, teaching relief takes place for the balance of the semester during which the parental, medical, or family illness leave occurs – either before or after the leave, depending on the timing."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c2",
+   "institution_label": "Family Leave",
+   "description": "Massachusetts Paid Family and Medical Leave: job-protected family leave of up to 12 weeks in a benefit year to bond with a child in the first 12 months after birth or placement (the same 12 weeks also cover care of a seriously ill family member).",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The statutory leave with job protection; its benefit is coded separately (c3), as for a state program that both pays and protects the job (U3).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all faculty who meet the eligibility requirements; the HR policy applies to staff and faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Bond with a newborn child; Bond with a child after adoption or foster placement",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 weeks of family leave per benefit year, shared between bonding and care of a family member; family and medical leave together at most 26 weeks per benefit year.",
+   "service_requirement": "minimum earnings requirement with any Massachusetts employer(s) in the last 12 months",
+   "time_window": "during the first 12 months after the child's birth or placement",
+   "statute_source": "M.G.L. c. 175M, s. 2(a)(1)(i), 2(c)(1), 2(e)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "tufts_university_c1",
+     "note": "Statutory leave alongside the university's paid parental leave (S1). The statute lets family leave immediately follow a medical leave during pregnancy or recovery from childbirth, but the medical leave here (c6) is any serious health condition, not a birth-only disability leave, so the family leave is not placed after it (S1a)."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA",
+    "Massachusetts Parental Leave Act"
+   ],
+   "rule_applied": [
+    "U4",
+    "U2",
+    "S1",
+    "S1a",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements.",
+     "This policy applies to all exempt, non-exempt staff and faculty and postdoctoral scholars eligible for military caregiver, military, family, and medical leave (“PFML”) pursuant to the definitions outlined in this policy."
+    ],
+    "eligible_parent": [
+     "Bond with a newborn child",
+     "Bond with a child after adoption or foster placement",
+     "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual"
+    ],
+    "entitlement": [
+     "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual",
+     "Family Leave – pay and job protection up to a combined maximum of 12 weeks per benefit year for the following leave reasons:"
+    ],
+    "duration": [
+     "Family Leave – pay and job protection up to a combined maximum of 12 weeks per benefit year for the following leave reasons:",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year",
+     "Faculty are eligible for a total of twelve (12) weeks of leave under Massachusetts Paid Family and Medical Leave (PFML)."
+    ],
+    "service_requirement": [
+     "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    ],
+    "sequence": [
+     "All leaves run concurrently as appropriate (e.g., PFML and FMLA).",
+     "Leave taken under this chapter shall run concurrently with leave taken under section 105D of chapter 149 or under the Family and Medical Leave Act of 1993"
+    ],
+    "relief": [
+     "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    ],
+    "statute_source": [
+     "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_pfml_policy",
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "While on family or medical leave, a covered individual shall receive a weekly benefit amount, as provided in section 3."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth or the first 12 months after the placement of the child for adoption or foster care with the covered individual"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks up_to",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "minimum earnings requirement",
+     "quote": "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "All leaves run concurrently as appropriate (e.g., PFML and FMLA)."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1a",
+     "answer": "not consecutive_after the medical leave: no birth-only disability leave component",
+     "quote": "Nothing in this section shall prevent a covered individual from taking a medical leave during pregnancy or recovery from childbirth if supported by documentation by a health care provider that is immediately followed by family leave, in which case the 7 day waiting period for family leave shall not be required."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c3",
+   "institution_label": "Basic Leave Pay",
+   "description": "Massachusetts Paid Family and Medical Leave family-leave benefit: partial wage replacement at the state's calculated rate for up to 12 weeks of bonding leave, paid by Tufts through its fully funded private plan after a one-week waiting period; faculty may take it instead of sick-time pay.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "A state family-leave benefit (programs table: Massachusetts Paid Family and Medical Leave, family and medical leave benefit); the family-leave part is coded as a government benefit (M1, R14).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all faculty who meet the eligibility requirements",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Bond with a newborn child; Bond with a child after adoption or foster placement",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "state's calculated benefit rate (partial income replacement)",
+   "pay_cap": "$1,230.39 per week for leaves beginning during 2026",
+   "service_requirement": "minimum earnings requirement with any Massachusetts employer(s) in the last 12 months",
+   "statute_source": "M.G.L. c. 175M, s. 2(d), 3(a)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "tufts_university_c2",
+     "start_offset_weeks": 1,
+     "note": "Seven-day unpaid waiting period (c. 175M s. 3(a); programs table: 1 week). The statute waives it for family leave immediately following a documented medical leave during pregnancy or recovery from childbirth (s. 2(c)(1)); no such sequence is coded here. The chart lets faculty take this rate instead of sick-time pay; coded overlapping the paid parental leave so their time counts once (M1, R19). Pay for the statutory leave is linked within it (S1): the waiting days count against the leave, so the benefit ends with it."
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "R14",
+    "R21",
+    "U2",
+    "R19"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements.",
+     "However, no University employee regardless of status, will receive any benefit lesser than that afforded by the Massachusetts Paid Family and Medical Leave Act."
+    ],
+    "eligible_parent": [
+     "Bond with a newborn child",
+     "Bond with a child after adoption or foster placement"
+    ],
+    "entitlement": [
+     "While on family or medical leave, a covered individual shall receive a weekly benefit amount, as provided in section 3.",
+     "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment"
+    ],
+    "duration": [
+     "Family Leave – pay and job protection up to a combined maximum of 12 weeks per benefit year for the following leave reasons:",
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    ],
+    "pay_fraction": [
+     "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment",
+     "A maximum weekly benefit up to $1,230.39 (for leaves beginning during 2026)*"
+    ],
+    "service_requirement": [
+     "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    ],
+    "sequence": [
+     "There is a one-week unpaid waiting period associated with state-mandated benefits—the basic leave pay option.",
+     "No family or medical leave benefits shall be payable during the first 7 calendar days of such leave",
+     "salary. Faculty can also choose to use the state's calulator rate",
+     "rather than use their sick time.",
+     "These 7 days will count against your total available leave for the benefit year."
+    ],
+    "payer": [
+     "Tufts will fully fund our private modified plan, no employee payroll deductions are required"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_pfml_policy",
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_01_ase_leave_eligibility_chart",
+    "2026_09_hr_pfml_private_plan_2026",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "Family Leave – pay and job protection up to a combined maximum of 12 weeks per benefit year for the following leave reasons:"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "Tufts will fully fund our private modified plan, no employee payroll deductions are required"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Bond with a newborn child"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Bond with a newborn child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "While on family or medical leave, a covered individual shall receive a weekly benefit amount, as provided in section 3."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks up_to",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "state's calculated rate; no percentage stated",
+     "quote": "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "minimum earnings requirement",
+     "quote": "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "within c2, start_offset_weeks 1 (seven-day waiting period)",
+     "quote": "These 7 days will count against your total available leave for the benefit year."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c4",
+   "institution_label": "Family and Medical Leave Act (FMLA)",
+   "description": "Federal FMLA: up to 12 workweeks of unpaid, job-protected leave in a 12-month period for the birth or placement of a child, the employee's own serious health condition (including incapacity due to pregnancy or childbirth) or care of a seriously ill family member.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members with at least twelve months and 1,250 hours of work",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "To care for the employee’s child after birth, or placement for adoption or foster care; For incapacity due to pregnancy, prenatal medical care, or child birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "A total of 12 workweeks in any 12-month period (29 U.S.C. 2612(a)(1)); the handbook says up to twelve weeks. Military caregiver leave up to 26 weeks is not a parental provision.",
+   "service_requirement": "12 months and 1,250 hours",
+   "statute_source": "29 U.S.C. 2612(a)(1)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "tufts_university_c1",
+     "note": "Runs alongside the university's parental leave (S1); 'All leaves run concurrently as appropriate (e.g., PFML and FMLA)'."
+    }
+   ],
+   "rule_applied": [
+    "U4",
+    "U2",
+    "S1",
+    "R13",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "To be eligible for FMLA leave, a faculty member must have worked for the university for at least twelve months, and for at least 1,250 hours in the year preceding a requested leave"
+    ],
+    "eligible_parent": [
+     "To care for the employee’s child after birth, or placement for adoption or foster care;",
+     "For incapacity due to pregnancy, prenatal medical care, or child birth;",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter"
+    ],
+    "entitlement": [
+     "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:",
+     "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    ],
+    "service_requirement": [
+     "To be eligible for FMLA leave, a faculty member must have worked for the university for at least twelve months, and for at least 1,250 hours in the year preceding a requested leave"
+    ],
+    "relief": [
+     "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    ],
+    "sequence": [
+     "All leaves run concurrently as appropriate (e.g., PFML and FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_00_us_fmla_29usc2612"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To care for the employee’s child after birth, or placement for adoption or foster care;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "To be eligible for FMLA leave, a faculty member must have worked for the university for at least twelve months, and for at least 1,250 hours in the year preceding a requested leave"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "To care for the employee’s child after birth, or placement for adoption or foster care;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 workweeks up_to (the handbook: up to twelve weeks; the statute: a total of 12 workweeks)",
+     "quote": "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "To be eligible for FMLA leave, a faculty member must have worked for the university for at least twelve months, and for at least 1,250 hours in the year preceding a requested leave"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "The FMLA requires covered employers to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for the following reasons:"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "All leaves run concurrently as appropriate (e.g., PFML and FMLA)."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c5",
+   "institution_label": "Massachusetts Parental Leave Act",
+   "description": "Massachusetts Parental Leave Act as the handbook states it: eight weeks of unpaid, job-protected leave for full-time employees, for giving birth or adopting a child.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "men and women who are employed full-time",
+   "eligible_parent": [
+    "birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "men and women; giving birth or adopting a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "service_requirement": "3 consecutive months as a full-time employee (M.G.L. c. 149 s. 105D(b))",
+   "statute_source": "Massachusetts Parental Leave Act (M.G.L. c. 149, s. 105D)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "tufts_university_c1",
+     "note": "PFML leave runs concurrently with leave under c. 149 s. 105D (c. 175M s. 2(i)); statute alongside the university's leave (S1)."
+    }
+   ],
+   "rule_applied": [
+    "U4",
+    "U2",
+    "S1",
+    "R9",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    ],
+    "eligible_parent": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child.",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    ],
+    "entitlement": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    ],
+    "duration": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child.",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    ],
+    "service_requirement": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child.",
+     "has been employed by the same employer for at least 3 consecutive months as a full-time employee"
+    ],
+    "relief": [
+     "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    ],
+    "sequence": [
+     "Leave taken under this chapter shall run concurrently with leave taken under section 105D of chapter 149 or under the Family and Medical Leave Act of 1993"
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_02_ase_nonacademic_leaves_page",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_180_ma_gl_149_s105d_parental_leave"
+   ],
+   "flags": [
+    "ambiguous: the handbook names 'men and women' but describes the leave as for giving birth or adopting; a non-birth parent's eligibility after a birth is read from 'men and women'"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "8 weeks exact, as the handbook states; statute not saved",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "For men and women who are employed full-time, the Massachusetts Parental Leave Act provides for eight weeks of unpaid, job-protected leave for the purpose of giving birth or adopting a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "Leave taken under this chapter shall run concurrently with leave taken under section 105D of chapter 149 or under the Family and Medical Leave Act of 1993"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, adoptive",
+     "quote": "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "3 consecutive months as a full-time employee (M.G.L. c. 149 s. 105D(b))",
+     "quote": "has been employed by the same employer for at least 3 consecutive months as a full-time employee"
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c6",
+   "institution_label": "Medical Leave",
+   "description": "Medical leave for the faculty member's own serious health condition (including pregnancy and recovery from childbirth): up to 20 weeks per benefit year under Massachusetts PFML (12 under FMLA), job-protected; paid through sick time (c7) or the state rate (c8).",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "mechanism_note": "The university grants a paid medical leave of absence; the leave is coded here and its pay separately within it (U6).",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenured and tenure-track faculty, full-time benefits eligible",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a serious health condition that renders the faculty member unable to perform their job",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 20 weeks under PFML in a benefit year (12 weeks under FMLA); medical and family leave together at most 26 weeks.",
+   "service_requirement": "minimum earnings requirement with any Massachusetts employer(s) in the last 12 months",
+   "statute_source": "M.G.L. c. 175M, s. 2(a)(2), 2(c)(1)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Teaching and service are covered by a plan agreed with the chair and dean for the duration of the leave.",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "U4",
+    "U2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure- Assistant Full-time 1 Year +",
+     "Assistant",
+     "Full-time"
+    ],
+    "eligible_parent": [
+     "Leave taken due to a serious health condition that renders the faculty member unable to perform their job.",
+     "For incapacity due to pregnancy, prenatal medical care, or child birth;"
+    ],
+    "entitlement": [
+     "Leave: Up to 20 weeks under PFMLA (12 weeks unde FMLA). Pay:",
+     "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position.",
+     "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    ],
+    "duration": [
+     "Leave: Up to 20 weeks under PFMLA (12 weeks unde FMLA). Pay:",
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year.",
+     "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    ],
+    "service_requirement": [
+     "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    ],
+    "relief": [
+     "The faculty member will be expected to work with the department chair and Dean of Academic Affairs to develop a plan for covering their teaching and service responsibilities for the duration of the medical leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_01_ase_leave_eligibility_chart",
+    "2026_03_hr_pfml_policy",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Tufts provides up to 20 weeks of paid medical leave (per rolling"
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Leave: Up to 20 weeks under PFMLA (12 weeks unde FMLA). Pay:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leave taken due to a serious health condition that renders the faculty member unable to perform their job."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure- Assistant Full-time 1 Year +"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness), flag own_illness_leave",
+     "quote": "Leave taken due to a serious health condition that renders the faculty member unable to perform their job."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks up_to",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "minimum earnings requirement",
+     "quote": "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "The faculty member will be expected to work with the department chair and Dean of Academic Affairs to develop a plan for covering their teaching and service responsibilities for the duration of the medical leave."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c7",
+   "institution_label": "Paid Sick Time",
+   "description": "Faculty paid sick time: up to 20 weeks, restored one year after use, paying the medical leave and also applied to parental and family illness leave.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A fixed 20-week allotment the university grants and restores one year after use (the same with under one year of service), so an employer plan, not an own accrual (R1). No childbirth-specific period is stated for it (V1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "benefits-eligible faculty members",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "temporary inability to perform duties because of sickness or disability",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Plan maximum 20 weeks per rolling year; the same 20 weeks also pay the parental leave (c1) and family illness leave (c10). Faculty ineligible for the allotment receive 40 hours per fiscal year.",
+   "pay_fraction": "full income replacement (up to 100% of base pay)",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "tufts_university_c6",
+     "note": "Pay for the medical leave of absence (U6)."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U6",
+    "V6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    ],
+    "eligible_parent": [
+     "An employment benefit in the form of paid time off to be used due to a faculty member’s temporary inability to perform duties because of sickness or disability."
+    ],
+    "entitlement": [
+     "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    ],
+    "duration": [
+     "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used.",
+     "Tufts provides up to 20 weeks of paid medical leave (per rolling"
+    ],
+    "pay_fraction": [
+     "Enhanced Leave Pay – employees with sick, vacation or personal time apply their accrued time to receive full income replacement (up to 100% of base pay)"
+    ],
+    "service_requirement": [
+     "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    ],
+    "sequence": [
+     "Tufts provides up to 20 weeks of paid medical leave (per rolling",
+     "calendar year using available paid sick time). Available paid sick"
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_01_ase_leave_eligibility_chart",
+    "2026_03_hr_pfml_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employment benefit in the form of paid time off to be used due to a faculty member’s temporary inability to perform duties because of sickness or disability."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own sickness or disability)",
+     "quote": "An employment benefit in the form of paid time off to be used due to a faculty member’s temporary inability to perform duties because of sickness or disability."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "20 weeks up_to, the plan's short-term entitlement",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full income replacement",
+     "quote": "Enhanced Leave Pay – employees with sick, vacation or personal time apply their accrued time to receive full income replacement (up to 100% of base pay)"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "A benefits-eligible faculty member has up to 20 weeks of paid sick time, which is replenished based upon a rolling calendar year, i.e., one year from time used."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within the medical leave",
+     "quote": "Tufts provides up to 20 weeks of paid medical leave (per rolling"
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c8",
+   "institution_label": "Basic Leave Pay",
+   "description": "Massachusetts PFML medical-leave benefit: partial wage replacement at the state's calculated rate for up to 20 weeks of medical leave, paid by Tufts through its private plan after a one-week waiting period, when sick time is exhausted or by the faculty member's choice.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "The medical-leave benefit of a state program for the employee's own serious health condition, with no childbirth-specific period stated: a generic plan (M1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all faculty who meet the eligibility requirements",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "unable to work due to a serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "state's calculated benefit rate (partial income replacement)",
+   "pay_cap": "$1,230.39 per week for leaves beginning during 2026",
+   "service_requirement": "minimum earnings requirement with any Massachusetts employer(s) in the last 12 months",
+   "statute_source": "M.G.L. c. 175M, s. 2(c)(1), 2(d), 3(a)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "tufts_university_c6",
+     "start_offset_weeks": 1,
+     "note": "Seven-day unpaid waiting period (c. 175M s. 3(a); programs table: 1 week). Pay for the statutory leave is linked within it (S1): the waiting days count against the leave, so the benefit ends with it."
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "R21",
+    "U2",
+    "V6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements.",
+     "However, no University employee regardless of status, will receive any benefit lesser than that afforded by the Massachusetts Paid Family and Medical Leave Act."
+    ],
+    "eligible_parent": [
+     "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    ],
+    "entitlement": [
+     "While on family or medical leave, a covered individual shall receive a weekly benefit amount, as provided in section 3.",
+     "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment"
+    ],
+    "duration": [
+     "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition.",
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    ],
+    "pay_fraction": [
+     "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment",
+     "be paid at the state's calculator rate (see"
+    ],
+    "service_requirement": [
+     "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    ],
+    "sequence": [
+     "There is a one-week unpaid waiting period associated with state-mandated benefits—the basic leave pay option.",
+     "No family or medical leave benefits shall be payable during the first 7 calendar days of such leave",
+     "These 7 days will count against your total available leave for the benefit year."
+    ],
+    "payer": [
+     "Tufts will fully fund our private modified plan, no employee payroll deductions are required"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_pfml_policy",
+    "2026_01_ase_leave_eligibility_chart",
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_09_hr_pfml_private_plan_2026",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "Tufts will fully fund our private modified plan, no employee payroll deductions are required"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "PFML leave and associated benefits will be available to all faculty provided they meet eligibility requirements."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition)",
+     "quote": "Medical Leave – pay and job protection up to 20 weeks per benefit year, when employees are unable to work due to a serious health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "While on family or medical leave, a covered individual shall receive a weekly benefit amount, as provided in section 3."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks up_to",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "state's calculated rate; no percentage stated",
+     "quote": "Basic Leave Pay – guaranteed partial income replacement based upon the state’s calculated benefit rate up to a maximum weekly payment"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "minimum earnings requirement",
+     "quote": "Must have met minimum earnings requirement with any Massachusetts employer(s) in the last 12 months"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "within c6, start_offset_weeks 1 (seven-day waiting period)",
+     "quote": "These 7 days will count against your total available leave for the benefit year."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c9",
+   "institution_label": "Long Term Disability (LTD)",
+   "description": "Long-term disability insurance administered by Unum, replacing 40% or 60% of basic monthly earnings, available after 20 weeks if the benefit was elected.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: recorded without a duration (schema §2).",
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members who elected the LTD benefit",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "unable to return to work",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Available if certain requirements are met and the benefit was elected; who pays the premium is not stated.",
+   "pay_fraction": "40% or 60% of your basic monthly earnings",
+   "time_window": "after 20 weeks",
+   "service_requirement": "LTD benefit elected prior to going on leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "tufts_university_c7",
+     "note": "LTD may be available after 20 weeks of paid medical leave."
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "V6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    ],
+    "eligible_parent": [
+     "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    ],
+    "entitlement": [
+     "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    ],
+    "pay_fraction": [
+     "This program, administered by UNUM (prior to January 1, 2021 it was Prudential Insurance Company of America), provides financial protection in an amount equal to 40% or 60% of your basic monthly earnings."
+    ],
+    "service_requirement": [
+     "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    ],
+    "sequence": [
+     "if paid leave exhausted. LTD may be available after 20 weeks."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_01_ase_leave_eligibility_chart"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "This program, administered by UNUM (prior to January 1, 2021 it was Prudential Insurance Company of America), provides financial protection in an amount equal to 40% or 60% of your basic monthly earnings."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "This program, administered by UNUM (prior to January 1, 2021 it was Prudential Insurance Company of America), provides financial protection in an amount equal to 40% or 60% of your basic monthly earnings."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "40% or 60%",
+     "quote": "This program, administered by UNUM (prior to January 1, 2021 it was Prudential Insurance Company of America), provides financial protection in an amount equal to 40% or 60% of your basic monthly earnings."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "benefit elected before the leave",
+     "quote": "may be eligible for Long Term Disability (LTD) if certain requirements are met and the LTD benefit was elected prior to going on leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the paid sick time",
+     "quote": "if paid leave exhausted. LTD may be available after 20 weeks."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c10",
+   "institution_label": "Family Illness Leave",
+   "description": "Family illness leave to care for a qualified family member with a serious health condition: up to 6 weeks paid at full salary through available sick time for benefits-eligible faculty, within the statutory family leave of up to 12 weeks.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "Pay drawn from the employer's sick-time allotment (R1), as for the parental leave.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "benefits-eligible faculty",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "the serious health condition of the faculty member’s qualified family member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Six paid weeks under university policy; the statutory family leave (FMLA, PFML) extends the leave to 12 weeks, the second six at the state's rate.",
+   "pay_fraction": "full salary",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U5",
+    "R1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    ],
+    "eligible_parent": [
+     "Leave taken due to the serious health condition of the faculty member’s qualified family member."
+    ],
+    "entitlement": [
+     "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    ],
+    "duration": [
+     "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    ],
+    "pay_fraction": [
+     "PFMLA. Pay: Tufts provides up to six (6) weeks of paid family",
+     "time) at the faculty member's full salary. Starting July 1, 2021,"
+    ],
+    "service_requirement": [
+     "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    ],
+    "relief": [
+     "When possible, the faculty member will be expected to work with the department chair to develop a plan for covering their teaching and service responsibilities for the duration of the family illness leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_01_ase_leave_eligibility_chart"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "employer_paid_leave",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leave taken due to the serious health condition of the faculty member’s qualified family member."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of a seriously ill family member), flag family_illness_leave",
+     "quote": "Leave taken due to the serious health condition of the faculty member’s qualified family member."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks up_to",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary",
+     "quote": "time) at the faculty member's full salary. Starting July 1, 2021,"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tufts provides up to six (6) weeks of paid family illness leave for benefits-eligible faculty. Available paid sick time may be applied toward the leave, otherwise the leave would be unpaid."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "When possible, the faculty member will be expected to work with the department chair to develop a plan for covering their teaching and service responsibilities for the duration of the family illness leave."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c11",
+   "institution_label": "Teaching Relief",
+   "description": "Teaching relief for tenure-stream faculty after a twelve-week parental leave: relief from teaching (course and lab instruction, advising) for the balance of the semester in which the leave falls, with scholarship and service continuing.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track/tenured faculty members only",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "parental leaves of twelve weeks",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one semester: the balance of the semester in which the leave occurs, before or after the leave; coded as the semester containing the leave (R3b). Where the leave spans two semesters, relief usually falls in the semester of greatest absence.",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "relieved",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Relief from regular teaching duties, which may include course instruction, lab instruction and advising; scholarship and service continue. Clinical duties are not named (continue, R4b). Timing and scope are approved by the chair and dean.",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "tufts_university_c12",
+     "note": "Which semester the relief falls in depends on the timing of the leave (R15b)."
+    }
+   ],
+   "rule_applied": [
+    "R3",
+    "R3b",
+    "R4",
+    "R4b",
+    "R15b",
+    "V3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only.",
+     "teaching relief (for all tenure-stream faculty)"
+    ],
+    "eligible_parent": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ],
+    "entitlement": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ],
+    "duration": [
+     "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only.",
+     "As a general rule, teaching relief takes place for the balance of the semester during which the parental, medical, or family illness leave occurs – either before or after the leave, depending on the timing."
+    ],
+    "relief": [
+     "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    ],
+    "sequence": [
+     "As a general rule, teaching relief takes place for the balance of the semester during which the parental, medical, or family illness leave occurs – either before or after the leave, depending on the timing.",
+     "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    ],
+    "service_requirement": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_02_ase_nonacademic_leaves_page"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: restriction: automatic only after a parental leave of twelve weeks (eight weeks in the first year of employment); for a shorter leave, relief is at the dean's discretion"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "modified_duties",
+     "quote": "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "parents taking a parental leave (birth, adoption, foster care)",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "1 semester up_to, the semester containing the leave",
+     "quote": "As a general rule, teaching relief takes place for the balance of the semester during which the parental, medical, or family illness leave occurs – either before or after the leave, depending on the timing."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching and advising relieved; research (scholarship) and service continue",
+     "quote": "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of the following-semester relief",
+     "quote": "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c12",
+   "institution_label": "Teaching Relief",
+   "description": "Teaching relief where most of the parental leave falls in June to August: up to one semester of teaching relief in the fall or spring of the following academic year (or divided between them), with scholarship and service continuing.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track/tenured faculty members only",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "parental leaves of twelve weeks",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one semester in the following academic year; may be divided between the fall and spring semesters.",
+   "service_requirement": "none stated",
+   "time_window": "fall or spring semester of the following academic year",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "relieved",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Relief from regular teaching duties, which may include course instruction, lab instruction and advising; scholarship and service continue. Clinical duties are not named (continue, R4b).",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "tufts_university_c1",
+     "note": "Relief after a mostly-summer leave falls in the following academic year (R3d)."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "tufts_university_c11",
+     "note": "Alternative to relief in the semester of the leave, by timing (R15b)."
+    }
+   ],
+   "rule_applied": [
+    "R3",
+    "R3d",
+    "R4",
+    "R15b",
+    "V3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    ],
+    "eligible_parent": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ],
+    "entitlement": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ],
+    "duration": [
+     "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only.",
+     "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    ],
+    "relief": [
+     "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    ],
+    "sequence": [
+     "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    ],
+    "service_requirement": [
+     "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: restriction: automatic only after a parental leave of twelve weeks (eight weeks in the first year of employment); for a shorter leave, relief is at the dean's discretion"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "modified_duties",
+     "quote": "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "parents taking a parental leave",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester up_to",
+     "quote": "Depending on the timing of the leave, up to one semester of teaching relief is available to tenure-track/tenured faculty members only."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching and advising relieved; research and service continue",
+     "quote": "Teaching relief provides relief from regular teaching duties, which may include: course instruction, lab instruction, and advising. During the period of teaching relief, the faculty member is expected to continue their scholarship and service responsibilities."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3d",
+     "answer": "consecutive_after the parental leave",
+     "quote": "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of the semester-of-leave relief",
+     "quote": "If the majority of a leave takes place during the summer months of June, July, and August, teaching relief occurs during either the fall or spring semester of the following academic year, or may be divided between the fall and spring semesters of the following academic year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Teaching relief is automatic for parental leaves of twelve weeks (eight weeks in the first year of employment), and for medical and family illness leaves of twelve weeks or longer."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c13",
+   "institution_label": "Adjustment of Faculty Duties for Full-Time Nontenure-Track Faculty",
+   "description": "For full-time nontenure-track faculty, an adjustment (rearrangement) of duties in the semester(s) of a parental leave, before or after the leave, to accommodate curricular and departmental needs; not a leave.",
+   "mechanism": "other",
+   "mechanism_note": "A rearrangement of duties around the leave; the text states no reduction in duties (R16).",
+   "payer": "none",
+   "faculty_group": "full-time nontenure-track faculty",
+   "faculty_group_note": "Full-Time Nontenure-Track Faculty",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "a parental, family illness, or medical leave",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Duties 'may be adjusted'; the chair and dean must approve the timing and scope.",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "R16",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    ],
+    "eligible_parent": [
+     "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    ],
+    "entitlement": [
+     "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    ],
+    "service_requirement": [
+     "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "This adjustment of duties is not a leave, and would take place before or after the dates of the leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "This adjustment of duties is not a leave, and would take place before or after the dates of the leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "full-time nontenure-track faculty",
+     "quote": "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Depending on the beginning and end dates of a parental, family illness, or medical leave, a nontenure- track faculty member’s duties may be adjusted to accommodate curricular and departmental needs during the semester(s) in which the leave occurs."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c14",
+   "institution_label": "Personal Leave",
+   "description": "Unpaid personal leave for compelling personal circumstances, at the school's discretion, normally not more than six months; the faculty member pays the full cost of benefits.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "a faculty member",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "compelling personal circumstance",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'normally does not exceed six months' (Q1)",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    ],
+    "eligible_parent": [
+     "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    ],
+    "entitlement": [
+     "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    ],
+    "duration": [
+     "Personal leave normally does not exceed six months."
+    ],
+    "service_requirement": [
+     "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    ],
+    "relief": [
+     "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "6 months up_to",
+     "quote": "Personal leave normally does not exceed six months."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Upon application by a faculty member and at the discretion of the school, an unpaid personal leave may be granted for reasons of compelling personal circumstance that make it impossible or difficult for a faculty member to be at work."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c15",
+   "institution_label": "",
+   "description": "Board of Trustees policy: extensions of the tenure probationary period shall be granted for faculty taking parental leave (length not stated).",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "probationary faculty of the Faculties of Arts and Sciences, Engineering (and other schools)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "faculty taking parental leave",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "V3c"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The probationary period is hereby defined as seven (7) years of full-time service for the Faculties of Arts and Sciences, Engineering"
+    ],
+    "eligible_parent": [
+     "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    ],
+    "entitlement": [
+     "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    ],
+    "service_requirement": [
+     "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    ]
+   },
+   "doc_ids": [
+    "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The probationary period is hereby defined as seven (7) years of full-time service for the Faculties of Arts and Sciences, Engineering"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c16",
+   "institution_label": "Policy on Automatic Tenure Review Deferral for Bonding/Parental Leave",
+   "description": "Tenure review for tenure-track faculty is automatically deferred one year for the birth, adoption or placement of a child, where the bonding leave begins before March 1; up to two automatic deferrals; the faculty member may opt out.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty members",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "the birth, adoption, or placement of a child (bonding leave)",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "service_requirement": "none stated",
+   "time_window": "bonding leave beginning before the start of the tenure and promotion cycle on March 1",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "up to two automatic tenure deferrals for bonding/parental, medical, and/or family illness leaves; additional deferrals at the dean's discretion",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "tufts_university_c15",
+     "note": "The AS&E deferral implements the trustees' extension; the same benefit, linked so neither adds to the other (V3c)."
+    }
+   ],
+   "rule_applied": [
+    "U9",
+    "V3c"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    ],
+    "eligible_parent": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    ],
+    "entitlement": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave).",
+     "A faculty member may opt out of this year of tenure review deferral, or may simply later decide to come up early for tenure review."
+    ],
+    "duration": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    ],
+    "service_requirement": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    ],
+    "use_limit": [
+     "Faculty members will receive up to two automatic tenure deferrals for bonding/parental, medical, and/or family illness leaves, and may request additional deferrals, to be granted at the discretion of the dean."
+    ],
+    "sequence": [
+     "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances.",
+     "See Chapter 4 for the policies on tenure review deferral (i.e., stopping the tenure clock):"
+    ],
+    "time_window": [
+     "This bonding leave would need to begin before the start of the tenure and promotion cycle on March 1."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026",
+    "2026_07_trustees_academic_freedom_tenure_retirement_policy_2022"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "See Chapter 4 for the policies on tenure review deferral (i.e., stopping the tenure clock):"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year exact",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to the birth, adoption, or placement of a child (bonding leave)."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 automatic deferrals per career",
+     "quote": "Faculty members will receive up to two automatic tenure deferrals for bonding/parental, medical, and/or family illness leaves, and may request additional deferrals, to be granted at the discretion of the dean."
+    },
+    {
+     "field": "sequence",
+     "rule": "V3c",
+     "answer": "concurrent_with the trustees' extension",
+     "quote": "Extensions shall also be granted for faculty taking parental leave and may be granted in extraordinary circumstances."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c17",
+   "institution_label": "Policy on Automatic Tenure Review Deferral for Family Illness Leave and Medical Leave",
+   "description": "Tenure review is automatically deferred one year for a family illness leave or medical leave of twelve weeks or longer; up to two automatic deferrals in all; shorter leaves at the dean's discretion.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty members",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "service_requirement": "none stated",
+   "notice": "application for family illness or medical leave by May 1 where the leave falls in the year preceding the tenure review",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "up to two automatic tenure deferrals for parental, medical, and/or family illness leaves; additional deferrals at the dean's discretion",
+   "rule_applied": [
+    "U5",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    ],
+    "eligible_parent": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    ],
+    "entitlement": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    ],
+    "duration": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    ],
+    "service_requirement": [
+     "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    ],
+    "use_limit": [
+     "Faculty members will receive up to two automatic tenure deferrals for parental, medical, and/or family illness and may request additional deferrals, to be granted at the discretion of the dean."
+    ],
+    "notice": [
+     "If the leave is to take place in the academic year preceding the tenure review, faculty members must submit the application for family illness or medical leave by May 1 of that year."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (medical leave) and non_birth_parent (family illness leave), both flags",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year exact",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure review for tenure-track faculty members will be automatically deferred for one year due to either a family illness leave of twelve weeks or longer, or a medical leave of twelve weeks or longer."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 automatic deferrals per career",
+     "quote": "Faculty members will receive up to two automatic tenure deferrals for parental, medical, and/or family illness and may request additional deferrals, to be granted at the discretion of the dean."
+    }
+   ]
+  },
+  {
+   "component_id": "tufts_university_c18",
+   "institution_label": "Policy on Second and Fourth Year Review Deferral for Family Illness Leave, Medical Leave, and Parental Leave",
+   "description": "A tenure-track faculty member may defer the second- or fourth-year contract review by one year after a bonding/parental leave of twelve weeks (automatic in Engineering).",
+   "mechanism": "other",
+   "mechanism_note": "Defers a pre-tenure contract review, not the probationary period; counted in no figure.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty (second- and fourth-year reviews)",
+   "faculty_scope": "Arts, Sciences and Engineering (School of Arts and Sciences and School of Engineering)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "a bonding/parental leave of twelve weeks",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The faculty member 'may choose to defer' (an election, V2); automatic in the School of Engineering.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "V2",
+    "U4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    ],
+    "eligible_parent": [
+     "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    ],
+    "entitlement": [
+     "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks.",
+     "In the School of Engineering, this deferral is automatic."
+    ],
+    "duration": [
+     "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    ],
+    "service_requirement": [
+     "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_ase_faculty_handbook_autumn_2026"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "other",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year exact",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "a faculty member may choose to defer the second and fourth year review for one year due to either a family illness leaves of twelve weeks or longer, or a medical leave of twelve weeks or longer, or a bonding/parental leave of twelve weeks."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: the Arts, Sciences, and Engineering Faculty Handbook (updated Autumn 2026), which covers tenure-stream faculty of the School of Arts and Sciences and the School of Engineering, and the Non-Academic Leave Eligibility chart it incorporates ('Please see the Leave Eligibility Chart for details'), which sets the parental, family illness and medical leave pay terms. The chart is dated 1/5/2021 and still speaks of changes 'starting July 1, 2021'; it is the chart the current handbook links, and nothing in its text marks it superseded, so it is read as in force. The Board of Trustees Policy on Academic Freedom, Tenure and Retirement (November 5, 2022) grants tenure extensions for parental leave.",
+  "Tenure-stream faculty are not in a bargaining unit: the labor relations page lists faculty units only for part-time lecturers, teaching professors and SMFA professors of the practice.",
+  "The HR 'Taking a Leave' policy, the HR sick-time page and the Massachusetts PFML private plan cover staff and refer faculty to their handbook; the plan and the PFML page state that no employee receives less than the Massachusetts PFML benefits, which is why the PFML components cover faculty. Staff parental pay comes from accrued paid time off and the PFML basic pay; staff components are not coded.",
+  "The private plan saved is headed 'DPFML Proposed Private Plan Renewal' for Oct 1, 2026 – Sept. 30, 2027; whether the renewal was approved is not stated. It is used only for the PFML waiting-period rules and the minimum-benefit statement, which the statute and the HR PFML page also state.",
+  "The provost's faculty policy index (a navigation page with no policy text) lists a 'Parental Leave Policy for Faculty', a 'Domestic Violence Leave for Faculty' policy, an 'Earned Sick Time Policy for Faculty' and a 'Faculty Sabbatical Leave & Leave of Absence' policy. The handbook cites the 'Tufts University Employee Handbook' FMLA and PFML sections, the Teaching Relief Form, the Massachusetts Parental Leave Act and the HR long-term disability page. None of these is saved apart from the PFML and sick-time HR pages.",
+  "Under one year of service the chart gives 8 weeks of parental leave at full salary plus 4 weeks at the state's calculator rate; FMLA does not apply in the first year. The record codes the member with two years of service (U8): 12 weeks at full salary.",
+  "Faculty may take the state's calculated rate instead of drawing sick time for the parental leave; the PFML benefit is coded overlapping the paid leave, so their time counts once.",
+  "Teaching relief is automatic for parental leaves of twelve weeks and is coded as two timing alternatives: the balance of the semester in which the leave falls (containing the leave), or, after a mostly-summer leave, a semester of the following academic year. No pay level is stated for teaching relief; full pay is inferred (R3) and flagged.",
+  "Birth parent's chain: paid parental leave 12 weeks (with PFML family leave, FMLA and the Massachusetts Parental Leave Act alongside, and the PFML family benefit from week 2) within the teaching relief for the semester of the leave; alternatively the leave followed by a semester of teaching relief after a mostly-summer leave. Separately, medical leave for her own serious health condition up to 20 weeks, paid by sick time (or the PFML medical benefit from week 2), then long-term disability.",
+  "Non-birth parent's chain: paid parental leave 12 weeks (with PFML family leave, FMLA and the Massachusetts Parental Leave Act alongside, and the PFML family benefit from week 2) within the teaching relief for the semester of the leave; alternatively the leave followed by a semester of teaching relief after a mostly-summer leave. Separately, family illness leave of up to 6 paid weeks to care for the birth parent.",
+  "The Massachusetts PFML statute lets family leave immediately follow a documented medical leave during pregnancy or recovery from childbirth, within a 26-week aggregate. The faculty medical leave covers any serious health condition, so the family leave is not placed after it (S1a); the 26-week aggregate is recorded as a leave limit."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 26.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv",
+  "fmla_weeks_birth": 12.0,
+  "fmla_weeks_nonbirth": 12.0,
+  "state_floor": [
+   {
+    "jurisdiction": "MA",
+    "statutes": "MA PFML (c.175M): medical leave up to 20 + family leave 12, 26 in the aggregate",
+    "source_docs": "2026_95_ma_gl_175m_s2_leave; 2026_101_ma_gl_151a_s1_definitions",
+    "weeks_birth": 26.0,
+    "weeks_nonbirth": 12.0,
+    "note": "The medical leave counts at its cap; the Commonwealth's institutions of higher education are included.",
+    "table": "state_floor.csv"
+   }
+  ]
+ }
+}

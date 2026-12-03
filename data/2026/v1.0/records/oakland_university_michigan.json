@@ -1,0 +1,2622 @@
+{
+ "institution": "Oakland University (Michigan)",
+ "slug": "oakland_university_michigan",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "term_weeks": 16,
+  "kind": "semester",
+  "note": "The regular academic year shall consist of two semesters, each of which shall be a maximum of 16 calendar weeks in duration."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_ou_aaup_faculty_agreement_2024-2029",
+   "url": "https://www.oakland.edu/media/Oakland/Assets/Provost/files/Complete_with_Docusign_2024-29_New_CBA.pdf",
+   "title": "Agreement between the Board of Trustees of Oakland University and the Oakland University Chapter of the AAUP, 2024-2029",
+   "version_or_effective_date": "effective on ratification by both parties to August 14, 2029 (para 219); signed 1/17/2025 and 1/18/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_provost_faculty_handbook_web_page",
+   "url": "https://www.oakland.edu/provost/faculty-affairs/facultyhandbook/",
+   "title": "Oakland University Faculty Handbook (Provost web page)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_policy_715_parental_family_pregnancy_status_employees",
+   "url": "https://www.oakland.edu/policies/human-resources/715/",
+   "title": "OU Administrative Policy 715: Parental, Family or Marital Status and Pregnancy or Related Conditions for Employees",
+   "version_or_effective_date": "issued August 2024; last update August 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr_work_life_resources_leaves_page",
+   "url": "https://www.oakland.edu/hr/work-life-resources/",
+   "title": "University Human Resources: Work-Life Resources",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_payroll_esta_earned_sick_time_faqs",
+   "url": "https://www.oakland.edu/payroll/esta-faqs/",
+   "title": "Payroll: ESTA FAQs",
+   "version_or_effective_date": "ESTA eligibility as of February 21, 2025",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "oakland_university_michigan_c1",
+   "institution_label": "Paid Parental Leave",
+   "description": "Up to 12 weeks of paid parental leave for the birth, adoption or foster placement of a child, measured from the birth or placement; only the part of the 12 weeks that falls in the Fall and Winter semesters is paid.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth of a child; placement of a child 17 years or younger with the faculty member by adoption or foster care",
+   "entitlement": "guaranteed_on_request",
+   "rule_applied": [
+    "V2",
+    "R9",
+    "R13",
+    "U8",
+    "R15b",
+    "S1"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "ambiguous: restriction: pay only for the part of the 12 weeks that falls in the Fall and Winter semesters"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    ],
+    "service_requirement": [
+     "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    ],
+    "eligible_parent": [
+     "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    ],
+    "entitlement": [
+     "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child.",
+     "Requests for leave must be made to Human Resources at least 30 days prior to its anticipated commencement."
+    ],
+    "duration": [
+     "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child.",
+     "The 12 week measurement shall commence the later of the date of the child’s birth or the date of the child’s adoption or foster placement"
+    ],
+    "pay_fraction": [
+     "but only the period during that 12 week period which occurs during the Fall and Winter semesters (including holidays and breaks occurring during those semesters) shall be with pay."
+    ],
+    "relief": [
+     "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    ],
+    "sequence": [
+     "The 12 week measurement shall commence the later of the date of the child’s birth or the date of the child’s adoption or foster placement",
+     "may include periods of disability arising prepartum and/or post-partum."
+    ],
+    "dual_employee_rule": [
+     "If both parents are employed by Oakland, only one paid parental leave may be allowed per child."
+    ],
+    "notice": [
+     "Requests for leave must be made to Human Resources at least 30 days prior to its anticipated commencement."
+    ],
+    "time_window": [
+     "The 12 week measurement shall commence the later of the date of the child’s birth or the date of the child’s adoption or foster placement",
+     "but only the period during that 12 week period which occurs during the Fall and Winter semesters (including holidays and breaks occurring during those semesters) shall be with pay.",
+     "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    ],
+    "mechanism": [
+     "Bereavement, short-term scholarship, and Paid Parental Leave (see paragraph 171)."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Bereavement, short-term scholarship, and Paid Parental Leave (see paragraph 171)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "but only the period during that 12 week period which occurs during the Fall and Winter semesters (including holidays and breaks occurring during those semesters) shall be with pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster: the text names birth, adoption and foster placement without regard to the parent's role",
+     "quote": "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "FMLA eligibility (12 months and 1,250 hours), within the two-year member's service",
+     "quote": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    },
+    {
+     "field": "duration",
+     "rule": "R15b",
+     "answer": "a birth during the Fall or Winter semester gets the whole 12 weeks paid; the longest timing counts",
+     "quote": "but only the period during that 12 week period which occurs during the Fall and Winter semesters (including holidays and breaks occurring during those semesters) shall be with pay."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "with pay (full salary)",
+     "quote": "but only the period during that 12 week period which occurs during the Fall and Winter semesters (including holidays and breaks occurring during those semesters) shall be with pay."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "A faculty member who has been employed by Oakland and who is eligible for leave as prescribed by the FMLA shall be eligible for up to 12 weeks of paid parental leave for purposes of care of a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with the birth parent's own-disability leave (c3), birth role only: both run from the birth",
+     "quote": "The 12 week measurement shall commence the later of the date of the child’s birth or the date of the child’s adoption or foster placement"
+    }
+   ],
+   "entitlement_note": "'Shall be eligible for up to 12 weeks' gives the leave; the request to Human Resources 30 days ahead settles the arrangements (V2).",
+   "service_requirement": "eligible for leave as prescribed by the FMLA (12 months of employment and 1,250 hours in the previous 12 months, 29 U.S.C. 2611(2))",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The 12 weeks are measured from the later of the birth or the placement. Only the part of them that falls in the Fall and Winter semesters (holidays and breaks within those semesters included) is paid; for a birth during the Fall or Winter semester the whole 12 weeks can be paid, for a summer birth part or none of it. The figures take a birth during the semesters (R15b: alternatives that depend on the timing of the birth, the longest counts).",
+   "pay_fraction": "with pay",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A leave of absence; no relief is stated, so every duty is relieved (R9).",
+   "time_window": "measured from the later of the birth or the placement; for a birth or placement during the preceding year; paid only for the part of the 12 weeks that falls in the Fall and Winter semesters",
+   "notice": "Requests to Human Resources at least 30 days before the anticipated start",
+   "dual_employee_rule": "If both parents are employed by Oakland, only one paid parental leave per child",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "oakland_university_michigan_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "The paid parental leave is measured from the birth; the birth parent's leave for her own disability (171c) covers prepartum and postpartum disability, so the two run together from the birth."
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c2",
+   "institution_label": "Family and Medical Leave Act (FMLA)",
+   "description": "Federal FMLA leave, which the agreement provides to faculty: 12 workweeks of unpaid, job-protected leave in a 12-month period for the birth and care of a child, adoption or foster placement, or a serious health condition; it runs concurrently with the paid parental leave and the disability leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members (all bargaining unit faculty eligible under the FMLA)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "the birth of and care of a child; placement of a child for adoption or foster; birth of a son or daughter of the employee",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U7",
+    "S1",
+    "U8"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029",
+    "2026_04_hr_work_life_resources_leaves_page"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Oakland will provide to faculty members all leave and medical benefits prescribed by the Family and Medical Leave Act of 1993 (FMLA)."
+    ],
+    "eligible_parent": [
+     "Typical qualifying events are for: the birth of and care of a child;",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter"
+    ],
+    "entitlement": [
+     "Oakland will provide to faculty members all leave and medical benefits prescribed by the Family and Medical Leave Act of 1993 (FMLA).",
+     "a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "duration": [
+     "a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "agreement_restatement": [
+     "Leaves that are counted under the FMLA will be granted for up to twelve (12) weeks in duration on a rolling calendar basis."
+    ],
+    "service_requirement": [
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title",
+     "at least 1,250 hours of service with such employer during the previous 12-month period"
+    ],
+    "sequence": [
+     "An FMLA leave shall run concurrently with any other leaves granted for the purposes covered by the FMLA.",
+     "Leaves under this subparagraph c and leaves under Article XXI shall run concurrently, that is neither will serve to extend the other."
+    ],
+    "dual_employee_rule": [
+     "Spouses, both of whom are employed by Oakland, are limited to a combined total of twelve (12) workweeks of unpaid leave granted by Oakland during any twelve (12) month period for the birth/care of their child,"
+    ],
+    "medical_certification": [
+     "All FMLA leaves and leave requests must be supported by the timely submission of forms required by Oakland, some of which must include medical certifications."
+    ],
+    "job_protection": [
+     "A faculty member normally has the right to return to work after completing an FMLA leave."
+    ],
+    "summary": [
+     "Up to 12 weeks of leave is available to eligible employees for qualified events such as a birth or adoption, personal illness or to care for a family member."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Oakland will provide to faculty members all leave and medical benefits prescribed by the Family and Medical Leave Act of 1993 (FMLA)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Spouses, both of whom are employed by Oakland, are limited to a combined total of twelve (12) workweeks of unpaid leave granted by Oakland during any twelve (12) month period for the birth/care of their child,"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Typical qualifying events are for: the birth of and care of a child;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Oakland will provide to faculty members all leave and medical benefits prescribed by the Family and Medical Leave Act of 1993 (FMLA)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, exact, from the statute",
+     "quote": "a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours, within two years",
+     "quote": "at least 1,250 hours of service with such employer during the previous 12-month period"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave (c1) and, for the birth parent, the disability leave (c3)",
+     "quote": "An FMLA leave shall run concurrently with any other leaves granted for the purposes covered by the FMLA."
+    }
+   ],
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B) (length); 29 U.S.C. 2611(2) (eligibility)",
+   "statute_verified": true,
+   "service_requirement": "12 months and 1,250 hours (29 U.S.C. 2611(2))",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "The statute grants 'a total of 12 workweeks' in any 12-month period; the agreement restates it as 'up to twelve (12) weeks ... on a rolling calendar basis'.",
+   "medical_certification": true,
+   "medical_certification_note": "forms required by Oakland, some of which must include medical certifications (for a serious health condition)",
+   "dual_employee_rule": "Spouses both employed by Oakland are limited to a combined total of 12 workweeks in any 12-month period for the birth or care of their child",
+   "runs_concurrently_with": [
+    "oakland_university_michigan_c1",
+    "oakland_university_michigan_c3"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "oakland_university_michigan_c1",
+     "note": "The agreement makes FMLA leave run concurrently with other leaves for FMLA purposes, and the paid parental leave and Article XXI leaves run concurrently; the unpaid remainder of FMLA after paid leave is nil for a 12-week paid leave (S1)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "oakland_university_michigan_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "FMLA runs concurrently with the birth parent's leave for her own disability (S1)."
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c3",
+   "institution_label": "",
+   "description": "A full-time leave of absence for a faculty member unable to work because of illness, injury or disability, pregnancy and childbirth disabilities (prepartum and postpartum) included; its pay is c4. The agreement states no length for the leave itself; it takes the length of the paid period it is paired with, up to six months for full-time non-visiting faculty.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members not on layoff status (pay period stated for full-time non-visiting faculty)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "disabilities relating to pregnancy; Disabilities relating to pregnancy and childbirth",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "R9",
+    "R13",
+    "U3"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029",
+    "2026_04_hr_work_life_resources_leaves_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: Oakland's disability leave policy"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    ],
+    "eligible_parent": [
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence.",
+     "Disabilities relating to pregnancy and childbirth are among the conditions covered by Oakland’s disability leave policy.",
+     "may include periods of disability arising prepartum and/or post-partum."
+    ],
+    "entitlement": [
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    ],
+    "duration": [
+     "Full-time non-visiting faculty: A period not to exceed six months."
+    ],
+    "relief": [
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    ],
+    "medical_certification": [
+     "As a condition of eligibility for the leave and as a condition of return from the leave, a faculty member shall provide Oakland with a statement from a licensed physician regarding the nature and severity of the faculty member’s condition"
+    ],
+    "summary": [
+     "Oakland provides compensation for full time non-visiting faculty who are unable to work due to illness, injury, pregnancy or disability for a period not to exceed six months, with provision of appropriate documentation."
+    ],
+    "return": [
+     "However, this assumption of voluntary resignation will not apply if the faculty member is unable to return to work because of illness, injury, or disability."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: leave for the employee's own illness or disability, flag own_illness_leave",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "duration",
+     "rule": "U6",
+     "answer": "6 months, up_to: the leave takes the length of its paid period",
+     "quote": "Full-time non-visiting faculty: A period not to exceed six months."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    }
+   ],
+   "mechanism_note": "The text grants an absence ('shall receive a full-time leave of absence'), so the leave is coded as a leave with its pay (c4) within it (U6).",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The leave has no length of its own; it takes the length of the paid period of 171c(2) for full-time non-visiting faculty, 'a period not to exceed six months' (U6). Visiting faculty: up to seven days per term. Once the paid leave is exhausted, the extended unpaid illness leaves of para 182 follow (c5). Policy 715 s. 2.6 gives an unpaid voluntary leave for pregnancy for an employee with insufficient leave or service to qualify under a leave policy; a full-time faculty member qualifies under 171c, so that path does not apply to the member described here.",
+   "medical_certification": true,
+   "medical_certification_note": "a statement from a licensed physician on the nature and severity of the condition and the expected return date, as a condition of eligibility and of return; Oakland may require its own examination",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave"
+  },
+  {
+   "component_id": "oakland_university_michigan_c4",
+   "institution_label": "",
+   "description": "Continued compensation for a full-time faculty member unable to work because of illness, injury, pregnancy or disability, up to six months for full-time non-visiting faculty; where disability insurance or workers' compensation pays, Oakland pays the difference up to regular compensation. Childbirth is handled like any other disability.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "any full-time faculty member unable to work; period stated for full-time non-visiting faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy; Disabilities relating to pregnancy and childbirth",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "U6",
+    "V6",
+    "R1"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029",
+    "2026_04_hr_work_life_resources_leaves_page"
+   ],
+   "flags": [],
+   "evidence": {
+    "mechanism": [
+     "Disabilities relating to pregnancy and childbirth are among the conditions covered by Oakland’s disability leave policy."
+    ],
+    "faculty_group": [
+     "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    ],
+    "eligible_parent": [
+     "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below",
+     "Disabilities relating to pregnancy and childbirth are among the conditions covered by Oakland’s disability leave policy."
+    ],
+    "entitlement": [
+     "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    ],
+    "duration": [
+     "Full-time non-visiting faculty: A period not to exceed six months."
+    ],
+    "pay_fraction": [
+     "Oakland shall pay the difference between any such benefits and the faculty member’s regular compensation.",
+     "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    ],
+    "sequence": [
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence.",
+     "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    ],
+    "summary": [
+     "Oakland provides compensation for full time non-visiting faculty who are unable to work due to illness, injury, pregnancy or disability for a period not to exceed six months, with provision of appropriate documentation."
+    ],
+    "visiting": [
+     "Visiting faculty: Up to seven days total during a fall or winter term, with a maximum accumulation of 56 days."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Disabilities relating to pregnancy and childbirth are among the conditions covered by Oakland’s disability leave policy."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: pay for the employee's own disability",
+     "quote": "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Oakland shall continue to provide compensation under this Agreement to any full-time faculty member unable to work due to illness, injury, pregnancy, or disability for periods as specified below"
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "6 months, up_to (plan maximum; no childbirth period stated)",
+     "quote": "Full-time non-visiting faculty: A period not to exceed six months."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular compensation, topped up over any disability or workers' compensation benefit: 100%",
+     "quote": "Oakland shall pay the difference between any such benefits and the faculty member’s regular compensation."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within the leave of absence c3",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    }
+   ],
+   "mechanism_note": "V1: the documents state no childbirth-specific period (pregnancy and childbirth are among the conditions the disability leave covers), so the pay is a generic disability plan. It is a fixed period the employer grants, not an accrued balance (R1).",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Plan maximum for full-time non-visiting faculty; no childbirth period is stated (V6). Visiting faculty: up to seven days per fall or winter term, accumulating to 56 days.",
+   "pay_fraction": "regular compensation",
+   "pay_fraction_pct": 100,
+   "medical_certification": true,
+   "medical_certification_note": "statement from a licensed physician (171c(3))",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "oakland_university_michigan_c3"
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c5",
+   "institution_label": "Long Term Disability",
+   "description": "After the paid leave for illness or disability under para 171 is exhausted, Oakland will approve up to three one-year unpaid leaves for extended illness, injury or disability, then a final six-month unpaid leave at the end of which the member has no right to return.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "a bargaining unit member",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "extended illness, injury, or disability",
+   "entitlement": "guaranteed_on_request",
+   "rule_applied": [
+    "U5",
+    "U3",
+    "R15",
+    "R13",
+    "V2"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    ],
+    "eligible_parent": [
+     "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    ],
+    "entitlement": [
+     "Oakland will approve up to three one-year unpaid leaves of absence."
+    ],
+    "duration": [
+     "Oakland will approve up to three one-year unpaid leaves of absence.",
+     "then Oakland will approve a final six-month unpaid leave of absence, with notice to the bargaining unit member that at the expiration of this final leave, the faculty member shall not be entitled to return to the faculty member’s previous employment"
+    ],
+    "job_protected_weeks": [
+     "then Oakland will approve a final six-month unpaid leave of absence, with notice to the bargaining unit member that at the expiration of this final leave, the faculty member shall not be entitled to return to the faculty member’s previous employment"
+    ],
+    "relief": [
+     "Oakland will approve up to three one-year unpaid leaves of absence."
+    ],
+    "sequence": [
+     "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Oakland will approve up to three one-year unpaid leaves of absence."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Oakland will approve up to three one-year unpaid leaves of absence."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: own illness or disability, flag own_illness_leave",
+     "quote": "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Oakland will approve up to three one-year unpaid leaves of absence."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "42 months up_to (three one-year leaves plus a final six-month leave)",
+     "quote": "Oakland will approve up to three one-year unpaid leaves of absence."
+    },
+    {
+     "field": "duration",
+     "rule": "U3",
+     "answer": "job_protected_weeks 156: return is guaranteed for the three one-year leaves, not for the final six-month leave",
+     "quote": "then Oakland will approve a final six-month unpaid leave of absence, with notice to the bargaining unit member that at the expiration of this final leave, the faculty member shall not be entitled to return to the faculty member’s previous employment"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Oakland will approve up to three one-year unpaid leaves of absence."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the paid illness or disability leave c3, once it is exhausted",
+     "quote": "In the event that a bargaining unit member has exhausted any paid leave of absence due to illness, injury, or disability under paragraph 171 and the bargaining unit member applies for an unpaid leave of absence due to extended illness, injury, or disability, pursuant to Article XXI, the parties agree as follows:"
+    }
+   ],
+   "entitlement_note": "The member applies and 'Oakland will approve' the leave; the approval settles the arrangements, not whether there is a leave (V2).",
+   "duration": {
+    "value": 42,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Three one-year leaves (36 months) with return rights, then a final six-month leave without them; leaves beyond four years by mutual agreement in extraordinary circumstances. Protected weeks count it to 52 weeks after the birth (U5).",
+   "job_protected_weeks": 156,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "oakland_university_michigan_c3"
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c6",
+   "institution_label": "Long-Term Disability Plan",
+   "description": "Employer-paid long-term disability insurance for full-time faculty: after 180 days of total disability, 60% of covered monthly salary up to $5,000 a month.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all full-time faculty members",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "total disability",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "V6",
+    "M1"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    ],
+    "eligible_parent": [
+     "Subject to policy conditions, after 180 days of total disability the benefit will be sixty percent (60%) of the faculty member’s covered monthly salary, but not to exceed $5,000 monthly"
+    ],
+    "entitlement": [
+     "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    ],
+    "pay_fraction": [
+     "Subject to policy conditions, after 180 days of total disability the benefit will be sixty percent (60%) of the faculty member’s covered monthly salary, but not to exceed $5,000 monthly"
+    ],
+    "payer": [
+     "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company.",
+     "Oakland shall pay the full cost of such coverage."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Subject to policy conditions, after 180 days of total disability the benefit will be sixty percent (60%) of the faculty member’s covered monthly salary, but not to exceed $5,000 monthly"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: own disability",
+     "quote": "Subject to policy conditions, after 180 days of total disability the benefit will be sixty percent (60%) of the faculty member’s covered monthly salary, but not to exceed $5,000 monthly"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Oakland shall provide long-term disability insurance to all full-time faculty members through UNUM Insurance or equivalent coverage underwritten by any other company."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60% of covered monthly salary",
+     "quote": "Subject to policy conditions, after 180 days of total disability the benefit will be sixty percent (60%) of the faculty member’s covered monthly salary, but not to exceed $5,000 monthly"
+    }
+   ],
+   "mechanism_note": "Long-term disability: recorded without a length (schema §2).",
+   "payer_note": "Insurance through UNUM or an equivalent carrier; Oakland pays the full premium.",
+   "pay_fraction": "sixty percent (60%) of the faculty member's covered monthly salary",
+   "pay_cap": "not to exceed $5,000 monthly",
+   "time_window": "after 180 days of total disability"
+  },
+  {
+   "component_id": "oakland_university_michigan_c7",
+   "institution_label": "",
+   "description": "A faculty member who has used FMLA leave for the member's own serious health condition will be granted unpaid leave of up to 12 weeks (any unused FMLA leave included) to care for a spouse, child or parent with a serious health condition.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "a faculty member",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "spouse, child, or parent with a serious health condition",
+   "entitlement": "guaranteed_on_request",
+   "rule_applied": [
+    "U5",
+    "V2",
+    "R13",
+    "U3"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "family_illness_leave",
+    "ambiguous: restriction: available only after the member has used FMLA leave for the member's own serious health condition"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    ],
+    "eligible_parent": [
+     "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    ],
+    "entitlement": [
+     "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    ],
+    "duration": [
+     "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    ],
+    "relief": [
+     "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent: care of a seriously ill family member (spouse), flag family_illness_leave",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "if a faculty member has used FMLA leave due to the member’s serious health condition, an unpaid leave of up to twelve (12) weeks (including any unused FMLA leave) will be granted by Oakland to care for the faculty member’s spouse, child, or parent with a serious health condition."
+    }
+   ],
+   "entitlement_note": "'Will be granted by Oakland': the institution must grant it once the conditions are met (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Includes any unused FMLA leave. Available only after the member has used FMLA leave for the member's own serious health condition.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave"
+  },
+  {
+   "component_id": "oakland_university_michigan_c8",
+   "institution_label": "Non-FMLA Unpaid Leaves",
+   "description": "Unpaid leave of absence for a semester or a twelve-month period starting August 15, for purposes that include child care, care of a spouse or parent, and professional development; granted on the chair's recommendation and Oakland's approval.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "any full-time non-visiting faculty member",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "child care",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "U1",
+    "source_precedence",
+    "V2",
+    "R13b",
+    "R9"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Except as otherwise required by the FMLA, a leave of absence shall be granted to any full-time non-visiting faculty member upon the recommendation of the member’s department chairperson, if any, and upon approval by Oakland."
+    ],
+    "eligible_parent": [
+     "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    ],
+    "entitlement": [
+     "Except as otherwise required by the FMLA, a leave of absence shall be granted to any full-time non-visiting faculty member upon the recommendation of the member’s department chairperson, if any, and upon approval by Oakland.",
+     "Non-FMLA unpaid leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester.",
+     "If an application is rejected, the faculty member shall receive written notification from the applicable dean or director of the reasons for rejection."
+    ],
+    "duration": [
+     "Non-FMLA unpaid leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester.",
+     "Unpaid leave of absence for either an academic year or for the fall or winter semester."
+    ],
+    "relief": [
+     "Unpaid leave of absence for either an academic year or for the fall or winter semester."
+    ],
+    "payer": [
+     "A faculty member shall receive no compensation from Oakland during the period of an unpaid leave;"
+    ],
+    "notice": [
+     "at least eight months before the beginning of the proposed leave."
+    ],
+    "return_obligation": [
+     "A faculty member must return to the paid employ of Oakland for a period of one academic year following a leave of absence before being entitled to any further leave,"
+    ],
+    "job_protection": [
+     "shall be entitled to return to their previous employment upon expiration of their leave except as modified by the Layoff and Recall provisions of Article VIII."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Unpaid leave of absence for either an academic year or for the fall or winter semester."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A faculty member shall receive no compensation from Oakland during the period of an unpaid leave;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Except as otherwise required by the FMLA, a leave of absence shall be granted to any full-time non-visiting faculty member upon the recommendation of the member’s department chairperson, if any, and upon approval by Oakland."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: role-neutral purposes",
+     "quote": "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "discretionary",
+     "quote": "Non-FMLA unpaid leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "1 semester at_least, 12 months max (either-or)",
+     "quote": "Non-FMLA unpaid leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Unpaid leave of absence for either an academic year or for the fall or winter semester."
+    }
+   ],
+   "entitlement_note": "Para 173's 'shall be granted ... upon approval by Oakland' read with para 175a's 'may be granted' and para 177d's reasons for rejection: discretionary (source precedence: a specific provision governs a general statement).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 12,
+    "units": "month"
+   },
+   "duration_note": "Either the fall or winter semester or a twelve-month period from August 15; special leaves longer than 12 months or shorter than a semester may be requested where exceptional circumstances require. A faculty member on a one-semester leave receives half the yearly salary (for the semester worked).",
+   "notice": "Written request normally at least eight months before the leave",
+   "return_obligation": "Return to paid employment for one academic year before any further leave",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave"
+  },
+  {
+   "component_id": "oakland_university_michigan_c9",
+   "institution_label": "Partial leave of absence",
+   "description": "A partial leave with a reduction in teaching load of up to 50% released time, for a semester or a twelve-month period, with salary reduced by the same percentage; for any of the purposes of Article XXI.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time non-visiting faculty member",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "child care",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2",
+    "R13b",
+    "R4b"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Except as otherwise required by the FMLA, a leave of absence shall be granted to any full-time non-visiting faculty member upon the recommendation of the member’s department chairperson, if any, and upon approval by Oakland."
+    ],
+    "eligible_parent": [
+     "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    ],
+    "entitlement": [
+     "Partial leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    ],
+    "duration": [
+     "Partial leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    ],
+    "pay_fraction": [
+     "The salary of a faculty member who takes a partial leave shall be reduced by the same percentage as the percent released time involved."
+    ],
+    "relief": [
+     "Partial leave of absence during which time a faculty member will receive a reduction in teaching load.",
+     "A leave shall involve no more than fifty percent (50%) released time.",
+     "Before approving a partial leave, Oakland shall specify in writing the duties to be performed during the leave period and the percent of released time agreed to."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "The salary of a faculty member who takes a partial leave shall be reduced by the same percentage as the percent released time involved."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The salary of a faculty member who takes a partial leave shall be reduced by the same percentage as the percent released time involved."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Except as otherwise required by the FMLA, a leave of absence shall be granted to any full-time non-visiting faculty member upon the recommendation of the member’s department chairperson, if any, and upon approval by Oakland."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: role-neutral purposes",
+     "quote": "Such leaves may be used for a variety of purposes, including, but not limited to, such things as child care, care of a spouse or parent,"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Partial leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "1 semester at_least, 12 months max (either-or)",
+     "quote": "Partial leaves of absence may be granted for either a twelve-month period commencing on August 15, or the fall or winter semester."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "salary reduced in proportion to released time",
+     "quote": "The salary of a faculty member who takes a partial leave shall be reduced by the same percentage as the percent released time involved."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching partially relieved; unnamed duties continue",
+     "quote": "Partial leave of absence during which time a faculty member will receive a reduction in teaching load."
+    }
+   ],
+   "mechanism_note": "Pay falls in proportion to the released time: a reduced appointment (R3).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 12,
+    "units": "month"
+   },
+   "pay_fraction": "salary reduced by the same percentage as the percent released time",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "No more than 50% released time; Oakland specifies in writing the duties to be performed."
+  },
+  {
+   "component_id": "oakland_university_michigan_c10",
+   "institution_label": "Permanent Reduction in Workload",
+   "description": "A tenured or job-secure faculty member may request a permanent reduction in workload with a prorated reduction in salary; Oakland may grant it. Available for any reason.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "A faculty member with tenure or job security",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "A faculty member with tenure or job security",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    ],
+    "eligible_parent": [
+     "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    ],
+    "entitlement": [
+     "Oakland may grant such a request."
+    ],
+    "pay_fraction": [
+     "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: no purpose or role stated",
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Oakland may grant such a request."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "prorated salary",
+     "quote": "A faculty member with tenure or job security may request a permanent reduction in workload, with a prorated reduction in salary."
+    }
+   ],
+   "pay_fraction": "prorated reduction in salary"
+  },
+  {
+   "component_id": "oakland_university_michigan_c11",
+   "institution_label": "Short-Term Leave",
+   "description": "Faculty may be excused from teaching for short periods for professional meetings or any other reason the chair recommends and Oakland approves, with classes covered by a colleague.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "any other reasons recommended by their chairperson",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R4b",
+    "R3"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029",
+    "2026_04_hr_work_life_resources_leaves_page"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: pay level not stated; full pay inferred (R3)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    ],
+    "eligible_parent": [
+     "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    ],
+    "entitlement": [
+     "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    ],
+    "relief": [
+     "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland.",
+     "In such a case the faculty member’s teaching responsibilities shall be covered by another faculty member or by an appropriate assignment to the class."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: open purposes",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; unnamed duties continue",
+     "quote": "Faculty members may be excused from teaching responsibilities for short periods of time in order to attend professional or scholarly meetings, or for any other reasons recommended by their chairperson, if any, and approved by Oakland."
+    }
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Excused from teaching for 'short periods of time'; no length or pay level stated."
+  },
+  {
+   "component_id": "oakland_university_michigan_c12",
+   "institution_label": "",
+   "description": "A paid parental leave of six consecutive weeks or longer extends the review and probationary periods by one year unless the faculty member asks in writing to waive it; the probationary period may be extended under this provision and para 179 only once in all.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members subject to the Tenure Review Process (review and probationary periods)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Parental leaves granted under this subparagraph",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U9",
+    "U1"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension.",
+     "A faculty member subject to the Tenure Review Process may be employed and/or re-employed by Oakland in rank according to the following schedule:"
+    ],
+    "eligible_parent": [
+     "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension.",
+     "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    ],
+    "entitlement": [
+     "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    ],
+    "duration": [
+     "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    ],
+    "use_limit": [
+     "A faculty member may only extend the member’s probationary period under this provision, as well as paragraph 179, a total of one time."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "the roles of the paid parental leave",
+     "quote": "Circumstances under which this leave may be taken are birth of a child or placement of a child 17 years or younger with the faculty member by adoption or foster care during the year immediately following the birth or placement."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "Parental leaves granted under this subparagraph of six (6) consecutive weeks or longer shall extend the review and probationary periods by one (1) year unless, at least one month prior to the commencement of the previously scheduled review, the faculty member provides Oakland with a written request to waive the extension."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once per career, shared with para 179",
+     "quote": "A faculty member may only extend the member’s probationary period under this provision, as well as paragraph 179, a total of one time."
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "parental leaves of six (6) consecutive weeks or longer under 171d",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "A faculty member may only extend the member's probationary period under this provision, as well as paragraph 179, a total of one time."
+  },
+  {
+   "component_id": "oakland_university_michigan_c13",
+   "institution_label": "",
+   "description": "A 171c leave for illness or disability of six consecutive weeks or longer, due to the faculty member's medical condition and/or childcare, extends the review and probationary periods by one year unless the faculty member asks in writing to waive it.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members subject to the Tenure Review Process (review and probationary periods)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "medical condition and/or reasons of childcare/childrearing",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U9",
+    "U1",
+    "U5"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless",
+     "A faculty member subject to the Tenure Review Process may be employed and/or re-employed by Oakland in rank according to the following schedule:"
+    ],
+    "eligible_parent": [
+     "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless",
+     "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    ],
+    "entitlement": [
+     "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    ],
+    "duration": [
+     "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: follows a leave for the member's own illness or disability",
+     "quote": "Faculty members not on layoff status who are unable to work because of illness, injury, or disability (including but not limited to disabilities relating to pregnancy) shall receive a full-time leave of absence."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "Leaves granted under this subparagraph 171c of six consecutive weeks or longer due to the faculty member’s medical condition and/or reasons of childcare/childrearing shall extend the review and probationary periods by one year unless"
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "leaves under 171c of six consecutive weeks or longer"
+  },
+  {
+   "component_id": "oakland_university_michigan_c14",
+   "institution_label": "",
+   "description": "An Article XXI leave (unpaid, partial or FMLA) of six consecutive weeks or longer for the faculty member's medical condition and/or childcare extends the probationary period by one year unless waived in writing; only once.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members subject to the Tenure Review Process (review and probationary periods)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "medical condition and/or for reasons of childcare",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U9",
+    "U1"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,",
+     "A faculty member subject to the Tenure Review Process may be employed and/or re-employed by Oakland in rank according to the following schedule:"
+    ],
+    "eligible_parent": [
+     "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    ],
+    "entitlement": [
+     "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    ],
+    "duration": [
+     "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    ],
+    "use_limit": [
+     "A faculty member’s probationary period may be so extended under this provision only once.",
+     "A faculty member may only extend the member’s probationary period under this provision, as well as paragraph 179, a total of one time."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: childcare, role-neutral",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "Notwithstanding the above subparagraph, leaves under this Article of six (6) consecutive weeks or longer due to the faculty member’s medical condition and/or for reasons of childcare shall extend the probationary period for review purposes by one (1) year unless,"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once per career",
+     "quote": "A faculty member’s probationary period may be so extended under this provision only once."
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "Article XXI leaves of six (6) consecutive weeks or longer",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "A faculty member's probationary period may be so extended under this provision only once (and, with para 171d, a total of one time)."
+  },
+  {
+   "component_id": "oakland_university_michigan_c15",
+   "institution_label": "Leaves During Probationary Period",
+   "description": "A full-year leave of absence for any purpose does not count toward the probationary period unless the faculty member elects in writing beforehand to have it count.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members subject to the Tenure Review Process (review and probationary periods)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "a full-year leave",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U1",
+    "U9"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:",
+     "A faculty member subject to the Tenure Review Process may be employed and/or re-employed by Oakland in rank according to the following schedule:"
+    ],
+    "eligible_parent": [
+     "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    ],
+    "entitlement": [
+     "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:",
+     "a faculty member taking a full-year leave elects to have the year count as part of the probationary period by notifying Oakland in writing prior to taking the leave;"
+    ],
+    "duration": [
+     "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: any full-year leave",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "A leave of absence for less than one year shall count as part of the probationary period for review purposes, while a full-year leave shall not count, unless:"
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "full-year leaves of absence"
+  },
+  {
+   "component_id": "oakland_university_michigan_c16",
+   "institution_label": "Provision for Change in Review Schedule",
+   "description": "A faculty member may ask the dean to postpone or advance the review schedule by one year in circumstances such as extended absence for illness or disability (pregnancy complications included) or any partial leave; an extension granted also extends the probationary period.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members subject to the Tenure Review Process (review and probationary periods)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "complications related to surgery or pregnancy",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "doc_ids": [
+    "2026_01_ou_aaup_faculty_agreement_2024-2029"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Circumstances may make it desirable to postpone or advance the review schedule for a faculty member. Examples of such circumstances might include extended absence due to illness, injury, or disability (including complications related to surgery or pregnancy);",
+     "A faculty member subject to the Tenure Review Process may be employed and/or re-employed by Oakland in rank according to the following schedule:"
+    ],
+    "eligible_parent": [
+     "Circumstances may make it desirable to postpone or advance the review schedule for a faculty member. Examples of such circumstances might include extended absence due to illness, injury, or disability (including complications related to surgery or pregnancy);"
+    ],
+    "entitlement": [
+     "the faculty member may submit a written request to the dean to postpone or advance the review schedule by one year.",
+     "Any extension granted under this provision shall also serve to extend the faculty member’s probationary period by a period equivalent to the extension.",
+     "If the faculty member chooses to grieve a denial of the request,"
+    ],
+    "duration": [
+     "the faculty member may submit a written request to the dean to postpone or advance the review schedule by one year."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Any extension granted under this provision shall also serve to extend the faculty member’s probationary period by a period equivalent to the extension."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Any extension granted under this provision shall also serve to extend the faculty member’s probationary period by a period equivalent to the extension."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Circumstances may make it desirable to postpone or advance the review schedule for a faculty member. Examples of such circumstances might include extended absence due to illness, injury, or disability (including complications related to surgery or pregnancy);"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Circumstances may make it desirable to postpone or advance the review schedule for a faculty member. Examples of such circumstances might include extended absence due to illness, injury, or disability (including complications related to surgery or pregnancy);"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R6",
+     "answer": "any_parent: open list of circumstances",
+     "quote": "Circumstances may make it desirable to postpone or advance the review schedule for a faculty member. Examples of such circumstances might include extended absence due to illness, injury, or disability (including complications related to surgery or pregnancy);"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Any extension granted under this provision shall also serve to extend the faculty member’s probationary period by a period equivalent to the extension."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "the faculty member may submit a written request to the dean to postpone or advance the review schedule by one year."
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   }
+  },
+  {
+   "component_id": "oakland_university_michigan_c17",
+   "institution_label": "Pregnancy Accommodations",
+   "description": "OU accommodates an employee's known limitations arising from pregnancy, childbirth or related conditions, absent undue hardship, and provides reasonable accommodations for a pregnancy-related disability; it will not require leave where another accommodation lets the employee keep working.",
+   "mechanism": "other",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy, childbirth, or related medical conditions",
+   "entitlement": "guaranteed_on_request",
+   "rule_applied": [
+    "R16",
+    "V2b"
+   ],
+   "doc_ids": [
+    "2026_03_policy_715_parental_family_pregnancy_status_employees"
+   ],
+   "flags": [
+    "conditional_refusal: undue hardship",
+    "cross_reference_not_saved: Title IX and Compliance accommodations page (oakland.edu/title-ix-and-compliance/accommodations/)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    ],
+    "eligible_parent": [
+     "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    ],
+    "entitlement": [
+     "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship.",
+     "will not require an employee to take leave if there is another accommodation that does not cause an undue hardship that will allow the employee to stay on the job.",
+     "OU will provide that worker with any needed reasonable accommodations for the pregnancy-related disability."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "OU will accommodate an employee’s known limitation(s) related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, absent undue hardship."
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c18",
+   "institution_label": "Comparable Treatment to Employees with Other Temporary Medical Conditions",
+   "description": "OU treats pregnancy and related conditions like any other temporary medical condition for leave (start, length, extension), disability pay, seniority, reinstatement and benefits. Equal treatment with no length of its own.",
+   "mechanism": "other",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy or related conditions",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U4"
+   ],
+   "doc_ids": [
+    "2026_03_policy_715_parental_family_pregnancy_status_employees"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    ],
+    "eligible_parent": [
+     "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    ],
+    "entitlement": [
+     "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:",
+     "Commencement, duration and extensions of leave;",
+     "Reinstatement; and"
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "other",
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "OU will treat pregnancy or related conditions as any other temporary medical conditions for all job-related purposes, including:"
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c19",
+   "institution_label": "Lactation Time and Space",
+   "description": "Reasonable break time to express breast milk or breastfeed, and access to a lactation space other than a bathroom; three lactation rooms on campus.",
+   "mechanism": "other",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "express breast milk or breastfeed",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "R16"
+   ],
+   "doc_ids": [
+    "2026_03_policy_715_parental_family_pregnancy_status_employees",
+    "2026_04_hr_work_life_resources_leaves_page"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    ],
+    "eligible_parent": [
+     "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    ],
+    "entitlement": [
+     "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed.",
+     "OU will ensure that an employee can access a lactation space,"
+    ],
+    "summary": [
+     "Three private lactation rooms are available to provide a clean, secure and comfortable environment for nursing mothers."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent: lactation",
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "OU will provide reasonable break time for an employee to express breast milk or breastfeed as needed."
+    }
+   ]
+  },
+  {
+   "component_id": "oakland_university_michigan_c20",
+   "institution_label": "Earned Sick Time Act",
+   "description": "Michigan Earned Sick Time Act paid sick time, up to 72 hours a calendar year (front-loaded for salaried classes, accrued at one hour per 30 worked for others), for the employee's or a family member's illness, injury or health condition. It excludes employees whose sick time is addressed under a collective bargaining agreement until that agreement expires, so tenure-stream faculty under the 2024-2029 faculty agreement are not covered on the reference date.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "faculty_group": "employees whose sick time is not addressed under a collective bargaining agreement",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "The employee’s or the employee’s family member’s mental or physical illness, injury, or health condition",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "U4",
+    "U2",
+    "R1",
+    "U5"
+   ],
+   "doc_ids": [
+    "2026_05_payroll_esta_earned_sick_time_faqs"
+   ],
+   "flags": [
+    "excludes_main_faculty",
+    "own_illness_leave",
+    "family_illness_leave",
+    "cross_reference_not_saved: Michigan Earned Sick Time Act"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "As of February 21, 2025, all employees of Oakland University, except for employees for whom sick time is addressed under a Collective Bargaining Agreement (CBA), will be eligible for earned sick time (ESTA).",
+     "Employees for whom sick time is addressed under a CBA will become eligible at the expiration of their current contract."
+    ],
+    "eligible_parent": [
+     "The employee’s or the employee’s family member’s mental or physical illness, injury, or health condition;"
+    ],
+    "entitlement": [
+     "As of February 21, 2025, all employees of Oakland University, except for employees for whom sick time is addressed under a Collective Bargaining Agreement (CBA), will be eligible for earned sick time (ESTA)."
+    ],
+    "duration": [
+     "ESTA sick time usage is limited to a maximum of 72 hours of use each calendar year.",
+     "Employees in the following employment classes will receive a front-loaded accrual bank of 72 ESTA sick hours that will be refreshed each January 1st."
+    ],
+    "mechanism": [
+     "Employees in the following employment classes will receive a front-loaded accrual bank of 72 ESTA sick hours that will be refreshed each January 1st.",
+     "One (1) hour of ESTA sick time will be accrued for every 30 hours worked."
+    ]
+   },
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Employees in the following employment classes will receive a front-loaded accrual bank of 72 ESTA sick hours that will be refreshed each January 1st."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Employees in the following employment classes will receive a front-loaded accrual bank of 72 ESTA sick hours that will be refreshed each January 1st."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The employee’s or the employee’s family member’s mental or physical illness, injury, or health condition;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "employees whose sick time is not addressed under a collective bargaining agreement",
+     "quote": "As of February 21, 2025, all employees of Oakland University, except for employees for whom sick time is addressed under a Collective Bargaining Agreement (CBA), will be eligible for earned sick time (ESTA)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness) and non_birth_parent (family member's illness)",
+     "quote": "The employee’s or the employee’s family member’s mental or physical illness, injury, or health condition;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "As of February 21, 2025, all employees of Oakland University, except for employees for whom sick time is addressed under a Collective Bargaining Agreement (CBA), will be eligible for earned sick time (ESTA)."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "72 hours a calendar year, up_to",
+     "quote": "ESTA sick time usage is limited to a maximum of 72 hours of use each calendar year."
+    }
+   ],
+   "mechanism_note": "For the front-loaded classes, a fixed 72 hours granted and refreshed each January 1 is an employer plan (R1); the hourly classes accrue it (own_accrual). Neither covers faculty under the faculty agreement.",
+   "statute_source": "Michigan Earned Sick Time Act",
+   "statute_verified": false,
+   "duration": {
+    "value": 72,
+    "units": "hour",
+    "qualifier": "up_to"
+   }
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "oakland_university_michigan_c1"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_ou_aaup_faculty_agreement_2024-2029",
+     "2026_02_provost_faculty_handbook_web_page",
+     "2026_03_policy_715_parental_family_pregnancy_status_employees",
+     "2026_04_hr_work_life_resources_leaves_page",
+     "2026_05_payroll_esta_earned_sick_time_faqs"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching relief",
+     "course release",
+     "reduced teaching",
+     "workload",
+     "released time",
+     "parental",
+     "childcare",
+     "child rearing"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "oakland_university_michigan_c3",
+    "oakland_university_michigan_c4",
+    "oakland_university_michigan_c5",
+    "oakland_university_michigan_c6",
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "C4": {
+   "components": [
+    "oakland_university_michigan_c2",
+    "oakland_university_michigan_c20"
+   ],
+   "not_components": [
+    {
+     "statute": "Michigan Acts 176 and 336 of the Public Acts of 1939 and 1947 (public employment relations)",
+     "reason": "recognition of the bargaining unit and the no-strike clause; no leave, pay or job protection for a parent"
+    },
+    {
+     "statute": "Bullard-Plawecki Employee Right to Know Act",
+     "reason": "access to personnel records; unrelated to becoming a parent"
+    },
+    {
+     "statute": "Affordable Care Act",
+     "reason": "health-plan rules (out-of-pocket maximum, 'Cadillac' plans); no leave"
+    },
+    {
+     "statute": "Internal Revenue Code (section 125; Treas. Reg. 1.125-4)",
+     "reason": "tax treatment of premiums and mid-year enrolment events; no leave"
+    },
+    {
+     "statute": "Family Educational Rights and Privacy Act of 1974 (20 U.S.C. 1232g)",
+     "reason": "student records; unrelated to becoming a parent"
+    },
+    {
+     "statute": "Americans with Disabilities Act (ADA)",
+     "reason": "disability accommodation statute (U4); the institution's own pregnancy accommodations are coded under C9"
+    },
+    {
+     "statute": "Workers' compensation and Social Security disability",
+     "reason": "named only as offsets against 171c pay and long-term disability benefits; no leave for a parent"
+    },
+    {
+     "statute": "Unemployment Compensation and Social Security (FICA)",
+     "reason": "coverage the employer provides; no leave for a parent"
+    },
+    {
+     "statute": "federal law on military leave",
+     "reason": "military leave; unrelated to becoming a parent"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "oakland_university_michigan_c7"
+   ]
+  },
+  "C6": {
+   "components": [
+    "oakland_university_michigan_c8",
+    "oakland_university_michigan_c11"
+   ]
+  },
+  "C7": {
+   "components": [
+    "oakland_university_michigan_c12",
+    "oakland_university_michigan_c13",
+    "oakland_university_michigan_c14",
+    "oakland_university_michigan_c15",
+    "oakland_university_michigan_c16"
+   ]
+  },
+  "C8": {
+   "components": [
+    "oakland_university_michigan_c9",
+    "oakland_university_michigan_c10"
+   ]
+  },
+  "C9": {
+   "components": [
+    "oakland_university_michigan_c17",
+    "oakland_university_michigan_c18",
+    "oakland_university_michigan_c19"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_ou_aaup_faculty_agreement_2024-2029",
+     "2026_02_provost_faculty_handbook_web_page",
+     "2026_03_policy_715_parental_family_pregnancy_status_employees",
+     "2026_04_hr_work_life_resources_leaves_page",
+     "2026_05_payroll_esta_earned_sick_time_faqs"
+    ],
+    "terms": [
+     "first days of FMLA",
+     "FMLA leave paid",
+     "qualifying event",
+     "regular work time",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "oakland_university_michigan_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "no saved document provides it; searched all five documents for: maternity, childbirth, birth recovery, pregnancy disability period, weeks after delivery (pregnancy and childbirth are handled by the general 171c disability provision, c4)"
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "oakland_university_michigan_c4",
+    "oakland_university_michigan_c6",
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "own_accrual": {
+   "absent": "no saved document provides it; searched all five documents for: sick bank, accrued sick leave, vacation, compensatory time (faculty have no accrued balance; ESTA accrual covers other classes only and is in c20)"
+  },
+  "donated_leave": {
+   "absent": "no saved document provides it; searched all five documents for: donated, shared, sick leave bank, catastrophic leave"
+  },
+  "government_benefit": {
+   "absent": "no saved document provides it; searched all five documents for: state paid family leave, disability insurance program, government benefit (Michigan has no state program in the program table)"
+  },
+  "employer_topup": {
+   "absent": "no saved document provides it; searched all five documents for: top-up, supplement, difference (the only 'difference' payment tops up disability insurance or workers' compensation within c4)"
+  },
+  "modified_duties": {
+   "components": [
+    "oakland_university_michigan_c11"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "oakland_university_michigan_c2",
+    "oakland_university_michigan_c3",
+    "oakland_university_michigan_c5",
+    "oakland_university_michigan_c7",
+    "oakland_university_michigan_c8"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "oakland_university_michigan_c12",
+    "oakland_university_michigan_c13",
+    "oakland_university_michigan_c14",
+    "oakland_university_michigan_c15",
+    "oakland_university_michigan_c16"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "oakland_university_michigan_c9",
+    "oakland_university_michigan_c10"
+   ]
+  },
+  "other": {
+   "components": [
+    "oakland_university_michigan_c17",
+    "oakland_university_michigan_c18",
+    "oakland_university_michigan_c19"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "oakland_university_michigan_c2"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only; Oakland University is a state institution"
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#001": {
+   "not_relevant": "academic titles for part-time and honorary appointments; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#002": {
+   "not_relevant": "primary and joint appointments; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#003": {
+   "not_relevant": "transfer of primary appointment and joint-appointment review; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#004": {
+   "used_in": [
+    "oakland_university_michigan_c16"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#005": {
+   "not_relevant": "CAP and FRPC composition; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#006": {
+   "not_relevant": "layoff procedures; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#007": {
+   "not_relevant": "salary rules for faculty on leave and merit pay groups; no leave entitlement"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#008": {
+   "not_relevant": "salary pools and adjustment for full-year unpaid leave; no leave entitlement"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#009": {
+   "not_relevant": "online instruction and intellectual property; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#010": {
+   "not_relevant": "HMO health plans; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#011": {
+   "not_relevant": "medical waiver and dental insurance; adoption is named only as a qualifying event for enrolment"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#012": {
+   "used_in": [
+    "oakland_university_michigan_c6"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#013": {
+   "not_relevant": "tuition benefits; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#014": {
+   "not_relevant": "tuition waiver; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#015": {
+   "not_relevant": "supplemental retirement plans and pre-retirement reduced schedule (age 58 and 15 years of service); not a provision a parent could use for a birth"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#016": {
+   "used_in": [
+    "oakland_university_michigan_c1"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#017": {
+   "not_relevant": "sabbatical leave; professional purposes only, not usable for a birth"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#018": {
+   "used_in": [
+    "oakland_university_michigan_c11",
+    "oakland_university_michigan_c3",
+    "oakland_university_michigan_c4",
+    "oakland_university_michigan_c13"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#019": {
+   "used_in": [
+    "oakland_university_michigan_c1",
+    "oakland_university_michigan_c12",
+    "oakland_university_michigan_c3"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#020": {
+   "used_in": [
+    "oakland_university_michigan_c2",
+    "oakland_university_michigan_c7",
+    "oakland_university_michigan_c8",
+    "oakland_university_michigan_c9",
+    "oakland_university_michigan_c1"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#021": {
+   "used_in": [
+    "oakland_university_michigan_c9",
+    "oakland_university_michigan_c2",
+    "oakland_university_michigan_c8"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#022": {
+   "used_in": [
+    "oakland_university_michigan_c8",
+    "oakland_university_michigan_c14",
+    "oakland_university_michigan_c15",
+    "oakland_university_michigan_c5",
+    "oakland_university_michigan_c10"
+   ]
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#023": {
+   "not_relevant": "chairperson duties and appointment dates; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#024": {
+   "not_relevant": "student-faculty ratio computation; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#025": {
+   "not_relevant": "location of personnel records; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#026": {
+   "not_relevant": "personnel records and the School of Medicine exclusion from the bargaining unit; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#027": {
+   "not_relevant": "fall semester calendars and the definition of Other Qualified Adults; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#028": {
+   "not_relevant": "Other Qualified Adults and medical examinations; no leave provision"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#029": {
+   "not_relevant": "index of the agreement; no policy"
+  },
+  "2026_01_ou_aaup_faculty_agreement_2024-2029#030": {
+   "not_relevant": "index of the agreement; no policy"
+  },
+  "2026_02_provost_faculty_handbook_web_page#001": {
+   "not_relevant": "the handbook's description of the faculty agreement and union; no leave terms of its own"
+  },
+  "2026_03_policy_715_parental_family_pregnancy_status_employees#001": {
+   "used_in": [
+    "oakland_university_michigan_c17",
+    "oakland_university_michigan_c18",
+    "oakland_university_michigan_c19"
+   ]
+  },
+  "2026_04_hr_work_life_resources_leaves_page#001": {
+   "used_in": [
+    "oakland_university_michigan_c2",
+    "oakland_university_michigan_c11"
+   ]
+  },
+  "2026_04_hr_work_life_resources_leaves_page#002": {
+   "used_in": [
+    "oakland_university_michigan_c3",
+    "oakland_university_michigan_c4"
+   ]
+  },
+  "2026_04_hr_work_life_resources_leaves_page#003": {
+   "used_in": [
+    "oakland_university_michigan_c19"
+   ]
+  },
+  "2026_05_payroll_esta_earned_sick_time_faqs#001": {
+   "used_in": [
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "2026_05_payroll_esta_earned_sick_time_faqs#002": {
+   "used_in": [
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "2026_05_payroll_esta_earned_sick_time_faqs#003": {
+   "used_in": [
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "2026_05_payroll_esta_earned_sick_time_faqs#004": {
+   "used_in": [
+    "oakland_university_michigan_c20"
+   ]
+  },
+  "2026_05_payroll_esta_earned_sick_time_faqs#005": {
+   "used_in": [
+    "oakland_university_michigan_c20"
+   ]
+  }
+ },
+ "notes": [
+  "Governing document: the 2024-2029 agreement between the Board of Trustees and the Oakland University Chapter of the AAUP, which represents full-time and regular part-time faculty with the titles professor, associate professor, assistant professor and instructor (the tenure stream) and excludes the School of Medicine. It is effective from ratification to August 14, 2029, and was signed in January 2025, so it is in force on the reference date. Its Articles XX (leaves with pay) and XXI (unpaid and partial leave) hold the leave provisions.",
+  "The Provost's faculty handbook page states that 'The Faculty Agreement is currently being renegotiated.' The saved 2024-2029 agreement is signed and runs to 2029, and no successor text is saved; an agreement stays in force until a successor takes effect, so the 2024-2029 agreement governs. The handbook page holds no leave terms of its own and points to Articles XX and XXI.",
+  "Policy 715 (August 2024) applies to all employees and supplies pregnancy accommodations, equal treatment and lactation time. Its s. 2.6 unpaid voluntary leave for an employee without enough leave or service to qualify under a leave policy does not reach a full-time faculty member, who qualifies for 171c leave; it is recorded in the note of c3 (U8). The HR Work-Life page restates the agreement's FMLA, short-term and sick-leave provisions. The Payroll ESTA FAQ states that employees whose sick time is addressed under a collective bargaining agreement become eligible for Michigan earned sick time only when their contract expires.",
+  "Paid parental leave (171d): up to 12 weeks for a birth, adoption or foster placement, for faculty eligible for FMLA leave, measured from the birth; only the part that falls in the Fall and Winter semesters is paid. The figures describe a birth during the semesters. The sentence on concurrency reads 'Leaves under this subparagraph c and leaves under Article XXI shall run concurrently'; it sits in subparagraph 171d, and para 174 independently makes FMLA leave run concurrently with any leave for an FMLA purpose, so the paid parental leave and FMLA are coded concurrent.",
+  "The birth parent's own disability (171c): a full-time leave of absence with continued compensation for up to six months, pregnancy and childbirth disability included, prepartum and postpartum; no childbirth-specific period is stated, so its pay is a generic disability plan (V1). Once it is exhausted, Oakland will approve up to three one-year unpaid leaves and a final six-month leave without return rights (para 182). Long-term disability insurance pays 60% after 180 days.",
+  "Tenure clock: a parental leave of six weeks or more, a 171c leave of six weeks or more, or an Article XXI leave of six weeks or more for the member's medical condition or childcare extends the probationary period by one year unless waived; extensions under 171d and para 179 together are limited to one. A full-year leave does not count toward probation unless the member elects otherwise; the review schedule may be postponed by one year on request (38f).",
+  "Documents cited but not saved: Oakland's disability leave policy and leave policies and procedures (171c(1), 173); Appendix K of the agreement (the FMLA rights notice, present only as a page with no text in the saved copy); the Title IX and Compliance accommodations page cited by Policy 715; the Unum brochure and Benefits pages cited by the HR page; the Michigan Earned Sick Time Act.",
+  "Birth parent's chain: 171c disability leave from before or at the birth (paid by c4, up to six months) with the 12-week paid parental leave alongside it from the birth and FMLA alongside both, then para 182 unpaid illness leaves after the 171c leave is exhausted.",
+  "Non-birth parent's chain: 12-week paid parental leave from the birth, with FMLA alongside it."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

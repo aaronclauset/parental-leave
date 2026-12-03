@@ -1,0 +1,2559 @@
+{
+ "institution": "Georgia State University",
+ "slug": "georgia_state_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "All institutions in the University System of Georgia shall be on the semester system. The academic year shall consist of two regular semesters, each not to be less than 15 calendar weeks in length (minimum of 75 class days per semester, excluding registration and final examination periods)."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_gsu_faculty_handbook_2026-10",
+   "url": "https://faculty.gsu.edu/faculty-handbook/",
+   "title": "Georgia State University Faculty Handbook",
+   "version_or_effective_date": "Updated 10/28/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_gsu_faculty_family_leave_guide_2025-02",
+   "url": "https://faculty.gsu.edu/files/2025/03/Family-Leave-Guide-FINAL-2.24.2025.pdf",
+   "title": "Family Leave at GSU: A Faculty Guide (Office of Faculty Affairs)",
+   "version_or_effective_date": "Last updated February 24, 2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_usg_maternal_birth_leave_faqs_2026-07",
+   "url": "https://usg.policystat.com/doc_attachment/view/73327960/",
+   "title": "USG Maternal Birth Leave Frequently Asked Questions (FAQ)",
+   "version_or_effective_date": "Last updated 7/23/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_gsu_hr_time_off_and_time_away_page",
+   "url": "https://hr.gsu.edu/benefits/time-off-and-time-away/",
+   "title": "Time Off and Time Away (Georgia State Human Resources)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_gsu_fmla_policy",
+   "url": "https://www.dropbox.com/scl/fi/gohqe5f35kmfbgo173w3w/FMLAPolicy.pdf",
+   "title": "Family and Medical Leave at Georgia State University",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_gsu_tenure_clock_guide",
+   "url": "https://www.dropbox.com/scl/fi/comri5exscioqbvaxe2y6/GSU-Tenure-Clock-Guide.pdf",
+   "title": "Georgia State University - Tenure Clock Guide",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_gsu_faculty_loa_guidelines_2024-10",
+   "url": "https://faculty.gsu.edu/files/2024/10/Faculty-LOA-Guidelines-and-Procedure_v1_10.04.24.pdf",
+   "title": "Faculty Leave of Absence Process and Guidelines",
+   "version_or_effective_date": "Rev. 10/04/2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_gsu_faculty_loa_form_2025-09",
+   "url": "https://www.dropbox.com/scl/fi/2cunaarkpav85uy2bc1g8/Leave-of-Absence-Form-UPDATE-9-25-2025.pdf",
+   "title": "Recommendation for Faculty Leave of Absence Form",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_gsu_employee_handbook_rev_2017-09",
+   "url": "https://www.dropbox.com/scl/fi/tje14swws12ni4mhom7gi/Updated_05092022_georgia-state-university-employee-hand-book.pdf",
+   "title": "Georgia State University Employee Handbook, Human Resources Policies and Procedures (Tenth Edition)",
+   "version_or_effective_date": "Revised September 2017",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_usg_fmla_policy_page",
+   "url": "https://benefits.usg.edu/work-life/fmla-university-system-of-georgia-policy/",
+   "title": "FMLA: University System of Georgia Policy",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_11_usg_hrap_06_10_maternal_birth_parental_leave",
+   "url": "https://usg.policystat.com/policy/21174178/latest/",
+   "title": "USG HRAP 06.10 Maternal Birth Leave and Parental Leave",
+   "version_or_effective_date": "Effective 07/2026; Last Revised 08/2026",
+   "retrieved": "2026-11-25"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c2",
+    "georgia_state_university_c3"
+   ]
+  },
+  "C2": {
+   "components": [
+    "georgia_state_university_c10",
+    "georgia_state_university_c11"
+   ]
+  },
+  "C3": {
+   "components": [
+    "georgia_state_university_c4",
+    "georgia_state_university_c5",
+    "georgia_state_university_c6",
+    "georgia_state_university_c7",
+    "georgia_state_university_c8"
+   ]
+  },
+  "C4": {
+   "components": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c2",
+    "georgia_state_university_c3",
+    "georgia_state_university_c14"
+   ],
+   "not_components": [
+    {
+     "statute": "Americans with Disabilities Act / ADA Amendments Act of 2008",
+     "reason": "disability-accommodation statute (U4); the guide's option of a leave of absence as an ADA accommodation is a disability accommodation, not a parental provision"
+    },
+    {
+     "statute": "Rehabilitation Act of 1973, sections 503 and 504",
+     "reason": "disability non-discrimination statute (U4)"
+    },
+    {
+     "statute": "Title VII of the Civil Rights Act of 1964",
+     "reason": "non-discrimination statute; gives no leave, pay or job protection for becoming a parent"
+    },
+    {
+     "statute": "Title IX of the Education Amendments of 1972",
+     "reason": "sex discrimination statute; the handbook's pregnancy adjustments under it are for students"
+    },
+    {
+     "statute": "Age Discrimination in Employment Act of 1967",
+     "reason": "unrelated to becoming a parent"
+    },
+    {
+     "statute": "Vietnam Era Veterans Readjustment Assistance Act of 1974 (38 U.S.C. 4212)",
+     "reason": "unrelated to becoming a parent"
+    },
+    {
+     "statute": "National Defense Authorization Act for FY 2008, section 585(a) (military family leave amendments to the FMLA)",
+     "reason": "military caregiver and qualifying-exigency leave; FMLA sections not relied on for parental leave (U4)"
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA)",
+     "reason": "military leave (U4)"
+    },
+    {
+     "statute": "O.C.G.A. 38-2-279 (military leave with pay)",
+     "reason": "military leave (U4)"
+    },
+    {
+     "statute": "O.C.G.A. 45-20-32 (education support leave)",
+     "reason": "leave for children's school activities, not for a birth or adoption (U4)"
+    },
+    {
+     "statute": "Georgia law on time off to vote",
+     "reason": "unrelated to becoming a parent"
+    },
+    {
+     "statute": "Family Educational Rights and Privacy Act (FERPA)",
+     "reason": "student records; unrelated"
+    },
+    {
+     "statute": "Fair Labor Standards Act (FLSA)",
+     "reason": "wage and hour law; unrelated"
+    },
+    {
+     "statute": "Affordable Care Act",
+     "reason": "health coverage hour tracking; unrelated"
+    },
+    {
+     "statute": "Consolidated Omnibus Budget Reconciliation Act (COBRA)",
+     "reason": "continuation of health coverage; unrelated"
+    },
+    {
+     "statute": "Social Security Act (Titles II and XVI)",
+     "reason": "retirement and disability status for COBRA; unrelated"
+    },
+    {
+     "statute": "Internal Revenue Code section 125, 403(b) and 457 plans",
+     "reason": "tax and retirement plans; unrelated"
+    },
+    {
+     "statute": "HIPAA and GINA",
+     "reason": "privacy statutes; unrelated"
+    },
+    {
+     "statute": "Georgia Workers' Compensation Law",
+     "reason": "work-related injury; unrelated to becoming a parent"
+    },
+    {
+     "statute": "Public Employee Hazardous Chemical Protection and Right to Know Act of 1988; OSHA hazard communication",
+     "reason": "workplace chemical safety; no pregnancy hazard program"
+    },
+    {
+     "statute": "Georgia Open Records Act",
+     "reason": "unrelated"
+    },
+    {
+     "statute": "Copyright Act",
+     "reason": "unrelated"
+    },
+    {
+     "statute": "O.C.G.A. 16-10-2, 21-5-70(6), 45-1-6(a)(5)b, 45-10-20 to 45-10-70 (gifts and conflicts of interest)",
+     "reason": "unrelated"
+    },
+    {
+     "statute": "Sedition and Subversive Activities Act of 1953 (O.C.G.A. 16-11-5)",
+     "reason": "unrelated"
+    },
+    {
+     "statute": "Georgia Defined Contribution Plan law (1992 Act 996); Teachers Retirement System",
+     "reason": "retirement; unrelated"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c4",
+    "georgia_state_university_c8"
+   ]
+  },
+  "C6": {
+   "components": [
+    "georgia_state_university_c9",
+    "georgia_state_university_c10"
+   ]
+  },
+  "C7": {
+   "components": [
+    "georgia_state_university_c12"
+   ]
+  },
+  "C8": {
+   "components": [
+    "georgia_state_university_c13"
+   ]
+  },
+  "C9": {
+   "components": [
+    "georgia_state_university_c14",
+    "georgia_state_university_c15"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_gsu_faculty_handbook_2026-10",
+     "2026_02_gsu_faculty_family_leave_guide_2025-02",
+     "2026_04_gsu_hr_time_off_and_time_away_page",
+     "2026_05_gsu_fmla_policy",
+     "2026_09_gsu_employee_handbook_rev_2017-09",
+     "2026_10_usg_fmla_policy_page"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid during FMLA",
+     "employer pays FMLA"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_gsu_faculty_handbook_2026-10#001": {
+   "not_relevant": "faculty categories and part-time instructors; no leave provision"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#002": {
+   "not_relevant": "teaching duties and student accommodations"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#003": {
+   "not_relevant": "evaluation of chairs and endowed positions"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#004": {
+   "not_relevant": "faculty attendance and office hours; pointer to Section 600"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#005": {
+   "not_relevant": "appointments and academic-year contracts; the semester statement is used only for the record's calendar"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#006": {
+   "used_in": [
+    "georgia_state_university_c12"
+   ]
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#007": {
+   "used_in": [
+    "georgia_state_university_c4",
+    "georgia_state_university_c7",
+    "georgia_state_university_c1",
+    "georgia_state_university_c8"
+   ]
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#008": {
+   "used_in": [
+    "georgia_state_university_c9"
+   ]
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#009": {
+   "not_relevant": "voting, mandated leave, university closing, non-renewal"
+  },
+  "2026_01_gsu_faculty_handbook_2026-10#010": {
+   "not_relevant": "equal opportunity statutes; listed under C4 as not components"
+  },
+  "2026_02_gsu_faculty_family_leave_guide_2025-02#001": {
+   "used_in": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c2",
+    "georgia_state_university_c4",
+    "georgia_state_university_c5",
+    "georgia_state_university_c11",
+    "georgia_state_university_c12",
+    "georgia_state_university_c14"
+   ]
+  },
+  "2026_03_usg_maternal_birth_leave_faqs_2026-07#001": {
+   "used_in": [
+    "georgia_state_university_c3",
+    "georgia_state_university_c1",
+    "georgia_state_university_c2"
+   ]
+  },
+  "2026_03_usg_maternal_birth_leave_faqs_2026-07#002": {
+   "used_in": [
+    "georgia_state_university_c3",
+    "georgia_state_university_c5"
+   ]
+  },
+  "2026_04_gsu_hr_time_off_and_time_away_page#001": {
+   "not_relevant": "holiday schedule and education support leave"
+  },
+  "2026_04_gsu_hr_time_off_and_time_away_page#002": {
+   "not_relevant": "education support leave for children's school activities"
+  },
+  "2026_04_gsu_hr_time_off_and_time_away_page#003": {
+   "used_in": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c8"
+   ]
+  },
+  "2026_04_gsu_hr_time_off_and_time_away_page#004": {
+   "used_in": [
+    "georgia_state_university_c8",
+    "georgia_state_university_c4",
+    "georgia_state_university_c15"
+   ]
+  },
+  "2026_05_gsu_fmla_policy#001": {
+   "used_in": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c4",
+    "georgia_state_university_c5"
+   ]
+  },
+  "2026_05_gsu_fmla_policy#002": {
+   "used_in": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c13"
+   ]
+  },
+  "2026_05_gsu_fmla_policy#003": {
+   "not_relevant": "military FMLA notice and certification"
+  },
+  "2026_05_gsu_fmla_policy#004": {
+   "not_relevant": "military FMLA certification"
+  },
+  "2026_05_gsu_fmla_policy#005": {
+   "used_in": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "2026_06_gsu_tenure_clock_guide#001": {
+   "used_in": [
+    "georgia_state_university_c12"
+   ]
+  },
+  "2026_07_gsu_faculty_loa_guidelines_2024-10#001": {
+   "used_in": [
+    "georgia_state_university_c12"
+   ]
+  },
+  "2026_07_gsu_faculty_loa_guidelines_2024-10#002": {
+   "not_relevant": "approval steps for professional and educational leave"
+  },
+  "2026_08_gsu_faculty_loa_form_2025-09#001": {
+   "not_relevant": "blank leave-of-absence request form; no provision"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#002": {
+   "not_relevant": "equal opportunity statement"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#003": {
+   "not_relevant": "equal opportunity and disability policy"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#004": {
+   "not_relevant": "conflict of interest and outside activities"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#005": {
+   "not_relevant": "political activities"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#006": {
+   "not_relevant": "ethics training; definition of actively employed"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#007": {
+   "not_relevant": "ethics training sanctions"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#008": {
+   "not_relevant": "variable employees and special employment situations"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#009": {
+   "not_relevant": "transfers and multiple positions"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#010": {
+   "not_relevant": "benefits eligibility definitions"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#011": {
+   "used_in": [
+    "georgia_state_university_c5",
+    "georgia_state_university_c6"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#012": {
+   "not_relevant": "retirement plans and holidays"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#013": {
+   "used_in": [
+    "georgia_state_university_c4",
+    "georgia_state_university_c8"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#014": {
+   "used_in": [
+    "georgia_state_university_c8",
+    "georgia_state_university_c7"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#015": {
+   "used_in": [
+    "georgia_state_university_c9",
+    "georgia_state_university_c1",
+    "georgia_state_university_c5"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#016": {
+   "used_in": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#017": {
+   "not_relevant": "military FMLA notice and certification"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#018": {
+   "not_relevant": "military FMLA certification"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#019": {
+   "used_in": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#020": {
+   "used_in": [
+    "georgia_state_university_c4",
+    "georgia_state_university_c15"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#021": {
+   "used_in": [
+    "georgia_state_university_c15"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#022": {
+   "not_relevant": "education support, organ donation, death in the family and court duty leave"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#023": {
+   "not_relevant": "voting, mandated leave and university closing"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#024": {
+   "not_relevant": "use of university services; children in the workplace"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#025": {
+   "not_relevant": "glossary"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#026": {
+   "used_in": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#027": {
+   "used_in": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#028": {
+   "not_relevant": "index"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#029": {
+   "not_relevant": "index"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#030": {
+   "not_relevant": "index"
+  },
+  "2026_09_gsu_employee_handbook_rev_2017-09#031": {
+   "not_relevant": "index"
+  },
+  "2026_10_usg_fmla_policy_page#001": {
+   "used_in": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c13"
+   ]
+  },
+  "2026_11_usg_hrap_06_10_maternal_birth_parental_leave#001": {
+   "used_in": [
+    "georgia_state_university_c2",
+    "georgia_state_university_c3"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "georgia_state_university_c2"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "georgia_state_university_c3"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "georgia_state_university_c5",
+    "georgia_state_university_c6"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "georgia_state_university_c4"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "georgia_state_university_c8"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid program is named; Georgia has no state paid family or disability program in the saved sources. Searched all ten sources for 'paid family', 'state program', 'disability insurance', 'benefit'."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit; searched all ten sources for 'top-up', 'supplement', 'difference'."
+  },
+  "modified_duties": {
+   "components": [
+    "georgia_state_university_c10"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c7",
+    "georgia_state_university_c9"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "georgia_state_university_c12"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "georgia_state_university_c13"
+   ]
+  },
+  "other": {
+   "components": [
+    "georgia_state_university_c11",
+    "georgia_state_university_c14",
+    "georgia_state_university_c15"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "georgia_state_university_c1"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only; the institution's employees are state (University System of Georgia) employees, and no saved document mentions it"
+  }
+ },
+ "leave_limits": [
+  {
+   "weeks": 12,
+   "components": [
+    "georgia_state_university_c1",
+    "georgia_state_university_c2",
+    "georgia_state_university_c3"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "Paid Parental Leave (and Maternal Birth Leave) count toward FMLA; the total leave granted under the FMLA does not exceed 12 weeks in the 12-month FMLA period.",
+   "evidence": [
+    "In no case will the total amount of leave—whether paid or unpaid—granted to the employee under the FMLA exceed 12 weeks during the 12-month FMLA period.",
+    "Maternal Birth Leave will run concurrently with FMLA leave and does not extend the leave period of either."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "12 weeks (stated in weeks); covers FMLA (c1), Paid Parental Leave (c2) and Maternal Birth Leave (c3), both roles",
+     "quote": "In no case will the total amount of leave—whether paid or unpaid—granted to the employee under the FMLA exceed 12 weeks during the 12-month FMLA period."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "georgia_state_university_c1",
+   "institution_label": "Traditional Family and Medical Leave",
+   "description": "Federal FMLA leave as administered by the university: up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for the birth or placement of a child, the employee's own serious health condition (including pregnancy and childbirth) or care of a seriously ill child, spouse or parent. Accrued sick leave and then vacation are applied concurrently before the leave becomes unpaid.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "eligible employees (university-wide FMLA policy; the Faculty Guide applies it to faculty: 'An eligible faculty member can contact GSU's Benefits Office to request up to 12 weeks of FMLA leave')",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Birth of employee’s child; Placement with employee of child for adoption or foster care; The employee’s own serious health condition, including pregnancy, childbirth and related medical conditions",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months of employment (need not be continuous) and 1,250 hours in the previous 12 months, at a location with 50 employees within 75 miles",
+   "dual_employee_rule": "a husband and wife who both work for the university: combined total of 12 weeks for the birth, adoption or foster placement of their child; USG spouses jointly entitled to a combined twelve work weeks",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Statutory entitlement (29 U.S.C. 2612(a)(1)); the university policy restates it.",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The university policy and HR page say 'up to 12 workweeks'; the statute states 'a total of 12 workweeks'. Rolling 12-month period beginning on the first day of FMLA leave. The 26-workweek total is for military caregiver leave, which is not a parental provision.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "Medical Certification Form required for leave for the employee's own serious health condition or that of a family member; the Faculty Guide states that the FMLA Certification of Health Care Provider form is required.",
+   "notice": "at least 30 days prior written notice where foreseeable; otherwise as soon as practicable",
+   "time_window": "leave for a birth or placement must be concluded within the 12-month period beginning on the date of the birth or placement",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B), 2612(a)(2), 2612(f); 29 U.S.C. 2611(2)(A)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "georgia_state_university_c3",
+     "note": "The Maternal Birth Leave FAQ: Maternal Birth Leave runs concurrently with FMLA leave and does not extend it (S1). Applies to the birth parent."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "georgia_state_university_c2",
+     "note": "USG Paid Parental Leave runs concurrently with FMLA leave (S1). For the non-birth parent FMLA starts with it; for the birth parent FMLA starts with the earlier Maternal Birth Leave. Unpaid remainder: about 3 weeks for the birth parent (12 - 3 - 6) and 6 weeks for the non-birth parent, which accrued sick leave may pay."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U7",
+    "S1",
+    "R9",
+    "R13",
+    "U3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "the university provides eligible employees with: (1) up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for certain family and medical reasons"
+    ],
+    "eligible_parent": [
+     "Birth of employee’s child;",
+     "Placement with employee of child for adoption or foster care;"
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:",
+     "up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period"
+    ],
+    "service_requirement": [
+     "To be eligible for FMLA leave, an employee must have been (1) employed by the university for at least 12 months (need not be continuous); (2) have worked at least 1,250 hours during the previous 12-monthy period (unless absent on military leave)",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "dual_employee_rule": [
+     "A husband and wife who both work for the university are entitle to a combined total of 12 weeks leave in a 12 month period for the birth, adoption or foster care placement of their child",
+     "Spouses employed by the University System of Georgia are jointly entitled to a combined total of twelve work weeks of family leave for the birth and care of a newborn child"
+    ],
+    "must_exhaust_first": [
+     "However, the University requires employees to use their accrued paid time off concurrently with FMLA leave before going into an unpaid FMLA leave status. Accrued sick leave will be applied first to FMLA leave and, if exhausted, accrued vacation time will then be applied."
+    ],
+    "medical_certification": [
+     "Employees who request FMLA leave because of their own serious health condition or that of a family member must submit a Medical Certification Form completed by the health care provider in support of the leave request."
+    ],
+    "time_window": [
+     "Entitlement to this feature of FMLA leave expires at the end of the 12-month period that began on the date of the birth or placement. Any such FMLA leave must be concluded within this one-year period."
+    ],
+    "notice": [
+     "If the need for FMLA leave is foreseeable, the employee must give the university at least 30 days prior written notice."
+    ],
+    "sequence": [
+     "Maternal Birth Leave will run concurrently with FMLA leave and does not extend the leave period of either.",
+     "Paid parental leave taken under this policy will run concurrently with unpaid leave under the Family and Medical Leave Act (FMLA)."
+    ],
+    "job_protected_weeks": [
+     "An employee returning to work from FMLA leave will be returned to the same or an equivalent position as was held prior to the leave unless the position has ceased to exist because of business necessity."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_gsu_fmla_policy",
+    "2026_09_gsu_employee_handbook_rev_2017-09",
+    "2026_10_usg_fmla_policy_page",
+    "2026_04_gsu_hr_time_off_and_time_away_page",
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_03_usg_maternal_birth_leave_faqs_2026-07",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "the university provides eligible employees with: (1) up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for certain family and medical reasons"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA leave is unpaid."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Birth of employee’s child;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "the university provides eligible employees with: (1) up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for certain family and medical reasons"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent (birth); adoptive, foster recorded",
+     "quote": "Placement with employee of child for adoption or foster care;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "U2",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, from the statute",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "up_to: the university policy says 'up to 12 workweeks'",
+     "quote": "up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "To be eligible for FMLA leave, an employee must have been (1) employed by the university for at least 12 months (need not be continuous); (2) have worked at least 1,250 hours during the previous 12-monthy period (unless absent on military leave)"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "the university provides eligible employees with: (1) up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for certain family and medical reasons"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c3 (Maternal Birth Leave) and c2 (Paid Parental Leave)",
+     "quote": "Paid parental leave taken under this policy will run concurrently with unpaid leave under the Family and Medical Leave Act (FMLA)."
+    },
+    {
+     "field": "statute_verified",
+     "rule": "U2",
+     "answer": "true: checked against the saved text of 29 U.S.C. 2612 and 2611",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c2",
+   "institution_label": "Paid Parental Leave",
+   "description": "USG Paid Parental Leave: up to 240 hours (about 6 weeks) of paid leave for the birth of a child, or the placement of a minor child for adoption or foster care, taken within 12 months of the event and concurrently with FMLA. Each parent who is a USG employee is eligible.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "Paid leave the employer grants for a birth or placement (state law, O.C.G.A. 45-20-17, as cited in the Maternal Birth Leave FAQ); not drawn from the employee's balances.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Eligible USG employees (stated in the Office of Faculty Affairs guide for faculty)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child of an eligible employee; The placement of a minor child for adoption with an eligible employee; The placement of a minor child for foster care with an eligible employee; each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit",
+   "caregiver_condition": "none",
+   "service_requirement": "not stated in the saved sources; the guide refers to the USG Paid Parental Leave Policy for eligibility requirements",
+   "dual_employee_rule": "each may take: if both parents are USG employees, each parent is eligible for up to 240 hours",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "O.C.G.A. 45-20-17(b) makes eligible employees 'eligible for paid parental leave', and (h) bars the employer from denying it provided that its use 'is not likely to unduly disrupt the employing entity's operations': a stated ground for refusal, so guaranteed_on_request with a conditional_refusal flag. The USG policy repeats the proviso in its both-parents sentence; state law sets no spousal limitation (DOAS PPL FAQs, Q9).",
+   "duration": {
+    "value": 240,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to a maximum of 240 hours (approximately 6 weeks)'; 240 hours = 6 weeks (R11).",
+   "pay_fraction": "paid leave",
+   "pay_fraction_pct": 100,
+   "time_window": "within 12 months of the qualifying life event",
+   "notice": "at least 30 days prior to the proposed leave start date (or, if not foreseeable, as soon as possible)",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "O.C.G.A. 45-20-17 (H.B. 146, 2021; amended by H.B. 1010, 2024)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "georgia_state_university_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "Maternal Birth Leave must precede any paid Parental Leave; for the birth parent Paid Parental Leave follows it. For the non-birth parent it starts with FMLA."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "V2b",
+    "R9",
+    "R11",
+    "R13",
+    "R15",
+    "S1",
+    "U4",
+    "U2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    ],
+    "eligible_parent": [
+     "The birth of a child of an eligible employee;",
+     "The placement of a minor child for adoption with an eligible employee;",
+     "If both parents are USG employees who meet the eligibility criteria, each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit within 12 months of the qualifying life event provided that the use of such leave does not unduly disrupt the institution’s operations"
+    ],
+    "entitlement": [
+     "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:",
+     "If both parents are USG employees who meet the eligibility criteria, each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit within 12 months of the qualifying life event provided that the use of such leave does not unduly disrupt the institution’s operations",
+     "Provided that the use of paid parental leave is not likely to unduly disrupt the"
+    ],
+    "duration": [
+     "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    ],
+    "pay_fraction": [
+     "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    ],
+    "service_requirement": [
+     "Eligibility Requirements: (refer to the USG Paid Parental Leave Policy in the Resources section)"
+    ],
+    "dual_employee_rule": [
+     "If both parents are USG employees who meet the eligibility criteria, each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit within 12 months of the qualifying life event provided that the use of such leave does not unduly disrupt the institution’s operations"
+    ],
+    "time_window": [
+     "If both parents are USG employees who meet the eligibility criteria, each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit within 12 months of the qualifying life event provided that the use of such leave does not unduly disrupt the institution’s operations"
+    ],
+    "notice": [
+     "The employee must provide their supervisor and the human resources department with notice of their paid parental leave request at least 30 days prior to the proposed leave start date (or if the leave was not foreseeable, as soon as possible)."
+    ],
+    "sequence": [
+     "The law specifically states that Maternal Birth Leave must “precede the taking of any paid Parental Leave authorized under Code Section 45-20-17” (which is the section of the Georgia Code that grants paid Parental Leave).",
+     "Paid parental leave taken under this policy will run concurrently with unpaid leave under the Family and Medical Leave Act (FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_03_usg_maternal_birth_leave_faqs_2026-07",
+    "2026_04_gsu_hr_time_off_and_time_away_page",
+    "2026_11_usg_hrap_06_10_maternal_birth_parental_leave",
+    "2026_210_ga_hb146_paid_parental_leave_2021_as_passed",
+    "2026_211_ga_hb1010_paid_parental_leave_2024_as_passed"
+   ],
+   "flags": [
+    "conditional_refusal: use of the leave not likely to unduly disrupt the employing entity's operations (O.C.G.A. 45-20-17(h))"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The birth of a child of an eligible employee;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent; adoptive and foster recorded",
+     "quote": "If both parents are USG employees who meet the eligibility criteria, each parent is eligible to receive up to the maximum 240 hours paid parental leave benefit within 12 months of the qualifying life event provided that the use of such leave does not unduly disrupt the institution’s operations"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "240 hours up_to",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid leave, no reduction stated: 100",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Eligible USG employees can request up to a maximum of 240 hours (approximately 6 weeks) of paid leave because of a qualifying life event:"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c3 for the birth parent",
+     "quote": "The law specifically states that Maternal Birth Leave must “precede the taking of any paid Parental Leave authorized under Code Section 45-20-17” (which is the section of the Georgia Code that grants paid Parental Leave)."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "FMLA (c1) runs concurrently with it",
+     "quote": "Paid parental leave taken under this policy will run concurrently with unpaid leave under the Family and Medical Leave Act (FMLA)."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "source_precedence",
+     "answer": "not stated; governing USG policy cited but not saved",
+     "quote": "Eligibility Requirements: (refer to the USG Paid Parental Leave Policy in the Resources section)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "Provided that the use of paid parental leave is not likely to unduly disrupt the"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c3",
+   "institution_label": "Maternal Birth Leave",
+   "description": "Georgia state-law Maternal Birth Leave for USG employees (effective July 1, 2026): up to 120 hours (3 weeks) of paid leave for the employee who gave birth, to be taken in the three weeks immediately after the birth, before any paid Parental Leave and concurrently with FMLA.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "A dedicated birth benefit for the birth parent, paid by the employer: coded employer_childbirth_benefit (schema `mechanism`: 'a dedicated maternity, childbearing or birth benefit'), whether or not it is paid through a sick or disability plan.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees classified as full-time (regular benefits-eligible employees, 30 hours or more per week); linked from the GSU HR page for all employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "the employee having given birth to one or more children; Only the employee who has given birth is eligible",
+   "caregiver_condition": "none",
+   "service_requirement": "full-time (30 hours or more per week), at least 6 months of continuous USG service",
+   "entitlement": "guaranteed",
+   "entitlement_note": "A statutory entitlement: O.C.G.A. 45-20-23(b) (H.B. 1118) 'All eligible employees of an employing entity shall be eligible for 120 hours of paid maternal birth leave', and (h) lets no employing entity deny it; the request covers the documentation of the birth. A statutory entitlement stays guaranteed.",
+   "duration": {
+    "value": 120,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "120 hours = 3 weeks (R11), to be used in the three weeks immediately after the birth; unused hours expire and holidays do not extend it. Available for births on or after July 1, 2026.",
+   "pay_fraction": "paid leave",
+   "pay_fraction_pct": 100,
+   "time_window": "during the three-week period immediately following the birth",
+   "medical_certification": false,
+   "medical_certification_note": "a written attestation (USG Maternal Birth Attestation Form) or medical documentation confirming the birth",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "Georgia Maternal Birth Leave law, effective July 1, 2026 (section not stated in the saved sources)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "rule_applied": [
+    "V1",
+    "R5",
+    "R9",
+    "R11",
+    "R13",
+    "R15",
+    "S1",
+    "U4"
+   ],
+   "evidence": {
+    "mechanism": [
+     "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    ],
+    "faculty_group": [
+     "Employees classified as full-time are eligible for Maternal Birth Leave. This includes regular benefits eligible employees (30 hours or more per week) who have been employed with the USG for at least 6 months of continuous service."
+    ],
+    "eligible_parent": [
+     "Only the employee who has given birth is eligible."
+    ],
+    "entitlement": [
+     "How much leave is granted under the Maternal Birth Leave law?",
+     "An eligible employee may receive the full Maternal Birth Leave entitlement for each qualifying life event.",
+     "shall be eligible for 120 hours of paid"
+    ],
+    "duration": [
+     "All eligible employees may use up to the maximum 120 hours of Maternal Birth Leave.",
+     "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    ],
+    "pay_fraction": [
+     "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    ],
+    "service_requirement": [
+     "Employees classified as full-time are eligible for Maternal Birth Leave. This includes regular benefits eligible employees (30 hours or more per week) who have been employed with the USG for at least 6 months of continuous service."
+    ],
+    "time_window": [
+     "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    ],
+    "medical_certification": [
+     "Employees must provide either a written attestation using the USG Maternal Birth Attestation Form or medical documentation from a healthcare provider confirming the birth."
+    ],
+    "effective_date": [
+     "The state law establishing paid Maternal Birth Leave for eligible employees became effective July 1, 2026."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_usg_maternal_birth_leave_faqs_2026-07",
+    "2026_04_gsu_hr_time_off_and_time_away_page",
+    "2026_206_ga_hb1118_maternal_birth_leave_as_passed",
+    "2026_197_ga_doas_maternal_birth_paid_parental_page",
+    "2026_11_usg_hrap_06_10_maternal_birth_parental_leave"
+   ],
+   "flags": [
+    "cross_reference_not_saved: O.C.G.A. 45-18-1(2) (definition of eligible employee); H.B. 1118 is saved"
+   ],
+   "decision_log": [
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Only the employee who has given birth is eligible."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees classified as full-time are eligible for Maternal Birth Leave. This includes regular benefits eligible employees (30 hours or more per week) who have been employed with the USG for at least 6 months of continuous service."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Only the employee who has given birth is eligible."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "120 hours up_to",
+     "quote": "All eligible employees may use up to the maximum 120 hours of Maternal Birth Leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid leave, no reduction stated: 100",
+     "quote": "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "The 120 hours of paid leave must be taken during the three-week period immediately following the qualifying life event and may not be carried forward beyond that period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "6 months of continuous service, within two years",
+     "quote": "Employees classified as full-time are eligible for Maternal Birth Leave. This includes regular benefits eligible employees (30 hours or more per week) who have been employed with the USG for at least 6 months of continuous service."
+    },
+    {
+     "field": "flags",
+     "rule": "V5",
+     "answer": "in force: effective July 1, 2026, before the reference date",
+     "quote": "The state law establishing paid Maternal Birth Leave for eligible employees became effective July 1, 2026."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_childbirth_benefit",
+     "quote": "shall be eligible for 120 hours of paid"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "shall be eligible for 120 hours of paid"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c4",
+   "institution_label": "Sick Leave with Pay",
+   "description": "Accrued paid sick leave (8 hours per month for academic-year and fiscal-year faculty, cumulative), usable at the institution's discretion for the employee's own illness or disability, including pregnancy-related disability, and for illness in the family; it is applied first to FMLA leave. The employee handbook's Maternity Leave section treats pregnancy disability like any other disability under the sick leave provisions.",
+   "mechanism": "own_accrual",
+   "mechanism_note": "The employee's own accrued balance; no childbirth-specific period is stated (pregnancy-related disability 'is not distinguished from other medical conditions'), so it is not a childbirth benefit (R2, V1).",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Both academic-year faculty and fiscal-year faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "temporary medical condition/disability of the employee (including pregnancy-related disability, which is not distinguished from other medical conditions); Illness, injury, or death in the employee's family requiring the employee's presence",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'Sick leave may be granted for an absence at the discretion of the institution' (V2).",
+   "pay_fraction": "full pay from the employee's accrued sick leave balance",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated (accrues from employment, 8 hours per month)",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "georgia_state_university_c1",
+     "note": "Accrued sick leave is applied first to FMLA leave, concurrently with it."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "R2",
+    "V1",
+    "V2",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    ],
+    "eligible_parent": [
+     "Injury, illness, or temporary medical condition/disability of the employee (including pregnancy-related disability, which is not distinguished from other medical conditions)",
+     "Illness, injury, or death in the employee's family requiring the employee's presence."
+    ],
+    "entitlement": [
+     "Sick leave may be granted for an absence at the discretion of the institution for any of the following reasons:"
+    ],
+    "mechanism": [
+     "Injury, illness, or temporary medical condition/disability of the employee (including pregnancy-related disability, which is not distinguished from other medical conditions)",
+     "Disability due to pregnancy is considered as any other disability and appropriate sick leave provisions of these policies apply."
+    ],
+    "pay_fraction": [
+     "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    ],
+    "service_requirement": [
+     "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    ],
+    "sequence": [
+     "To receive pay during this time, faculty will be required to use accrued sick leave concurrently with the FMLA leave.",
+     "Accrued sick leave will be applied first to FMLA leave and, if exhausted, accrued vacation time will then be applied."
+    ],
+    "restriction": [
+     "Employees, who work at least 30 hours a week are allowed to use five (5) days of accrued sick leave to care for an immediate family member."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_gsu_faculty_handbook_2026-10",
+    "2026_09_gsu_employee_handbook_rev_2017-09",
+    "2026_04_gsu_hr_time_off_and_time_away_page",
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_05_gsu_fmla_policy"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "ambiguous: restriction: the employee handbook (section 402.1) allows employees working 30 hours a week to use five days of accrued sick leave to care for an immediate family member; the faculty handbook states no such limit"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R2",
+     "answer": "own_accrual",
+     "quote": "Injury, illness, or temporary medical condition/disability of the employee (including pregnancy-related disability, which is not distinguished from other medical conditions)"
+    },
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "own_accrual",
+     "quote": "Disability due to pregnancy is considered as any other disability and appropriate sick leave provisions of these policies apply."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave may be granted for an absence at the discretion of the institution for any of the following reasons:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability) and non_birth_parent (illness in the family)",
+     "quote": "Illness, injury, or death in the employee's family requiring the employee's presence."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Sick leave may be granted for an absence at the discretion of the institution for any of the following reasons:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "full pay from the employee's own balance; counted in no paid figure",
+     "quote": "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Both academic-year faculty and fiscal-year faculty shall accrue sick leave at the rate of one day (8 hours) per calendar month worked."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the FMLA leave (c1)",
+     "quote": "To receive pay during this time, faculty will be required to use accrued sick leave concurrently with the FMLA leave."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c5",
+   "institution_label": "Short-term disability",
+   "description": "USG short-term disability insurance (MetLife) for enrolled employees whose absence is due to their own health condition, pregnancy included: after a 14-calendar-day elimination period, up to 60% of salary for a maximum of 11 weeks while on unpaid FMLA leave status. It cannot be received together with paid leave or Maternal Birth Leave pay.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A disability plan that handles pregnancy like any other health condition; no childbirth-specific period is stated (V1).",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "eligible faculty members enrolled in USG's short-term disability coverage",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "the faculty member who is pregnant or experiencing a health issue",
+   "caregiver_condition": "none",
+   "service_requirement": "enrollment in the USG short-term disability coverage; employee must be in an approved leave status (FMLA)",
+   "entitlement": "guaranteed",
+   "entitlement_note": "A benefit of an insurance plan the employee enrolls in, payable on certified disability; the guide frames it as an option the enrolled faculty member applies for.",
+   "duration": {
+    "value": 11,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'for a maximum of 11 weeks' after the 14-calendar-day elimination period; benefits are not paid beyond the period of certified disability.",
+   "pay_fraction": "up to 60% of their salary",
+   "pay_fraction_pct": 60,
+   "pay_cap": "up to the established plan maximum",
+   "medical_certification": true,
+   "medical_certification_note": "STD benefits will not be paid beyond the period for which the employee is medically certified as disabled",
+   "time_window": "after an elimination period of 14 calendar days",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "georgia_state_university_c1",
+     "start_offset_weeks": 2,
+     "note": "Used concurrently with FMLA after the 14-calendar-day elimination period (2 weeks, R11b); sick leave or Maternal Birth Leave may be used during the elimination period, but not simultaneously with STD benefits."
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V6",
+    "R1d",
+    "R11b",
+    "R15",
+    "U6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Short-term disability is only available if the absence from work is due to the employee’s health condition (e.g. the faculty member who is pregnant or experiencing a health issue).",
+     "Disability due to pregnancy is considered as any other disability and appropriate sick leave provisions of these policies apply."
+    ],
+    "faculty_group": [
+     "The faculty must be enrolled in USG’s short-term disability coverage (through MetLife) to request this option."
+    ],
+    "eligible_parent": [
+     "Short-term disability is only available if the absence from work is due to the employee’s health condition (e.g. the faculty member who is pregnant or experiencing a health issue)."
+    ],
+    "entitlement": [
+     "Option 5: Apply for short-term disability. (Used concurrently with FMLA to receive pay during leave).",
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "duration": [
+     "leave status at GSU and receive up to 60% of their salary from MetLife for a maximum of 11 weeks."
+    ],
+    "pay_fraction": [
+     "leave status at GSU and receive up to 60% of their salary from MetLife for a maximum of 11 weeks.",
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "service_requirement": [
+     "The faculty must be enrolled in USG’s short-term disability coverage (through MetLife) to request this option.",
+     "Employees must be in an approved leave status (i.e. FMLA) in order to apply for disability insurance."
+    ],
+    "sequence": [
+     "Option 5: Apply for short-term disability. (Used concurrently with FMLA to receive pay during leave).",
+     "There is a 14-calendar day waiting period/elimination period for short-term disability."
+    ],
+    "medical_certification": [
+     "STD benefits will not be paid beyond the period for which the employee is medically certified as disabled."
+    ],
+    "interaction": [
+     "However, an employee may not receive both STD benefits and Maternal Birth Leave pay simultaneously.",
+     "Maternal Birth Leave may be used during the elimination period before Short-Term Disability (STD) benefits begin."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_09_gsu_employee_handbook_rev_2017-09",
+    "2026_03_usg_maternal_birth_leave_faqs_2026-07",
+    "2026_05_gsu_fmla_policy"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Short-Term Disability info (USG benefits page)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Short-term disability is only available if the absence from work is due to the employee’s health condition (e.g. the faculty member who is pregnant or experiencing a health issue)."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "The faculty must be enrolled in USG’s short-term disability coverage (through MetLife) to request this option."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Short-term disability is only available if the absence from work is due to the employee’s health condition (e.g. the faculty member who is pregnant or experiencing a health issue)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The faculty must be enrolled in USG’s short-term disability coverage (through MetLife) to request this option."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: own health condition only",
+     "quote": "Short-term disability is only available if the absence from work is due to the employee’s health condition (e.g. the faculty member who is pregnant or experiencing a health issue)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "11 weeks up_to, the plan's short-term entitlement",
+     "quote": "leave status at GSU and receive up to 60% of their salary from MetLife for a maximum of 11 weeks."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "up to 60%",
+     "quote": "leave status at GSU and receive up to 60% of their salary from MetLife for a maximum of 11 weeks."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "enrollment and an approved leave status",
+     "quote": "The faculty must be enrolled in USG’s short-term disability coverage (through MetLife) to request this option."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c1, start_offset_weeks 2 (14 calendar days)",
+     "quote": "There is a 14-calendar day waiting period/elimination period for short-term disability."
+    }
+   ],
+   "payer_note": "Corroborated: USG Benefits 'Disability' page: premiums 'paid through payroll deduction', 'What if I choose not to have Disability insurance?'; '2026 Monthly Disability Costs': short-term disability $0.274/$10 of covered benefits, long-term disability $0.266/$100 of covered salary. Voluntary cover the employee buys: employee_paid, counted in no paid figure (R1d); as 2018 read the same USG plan."
+  },
+  {
+   "component_id": "georgia_state_university_c6",
+   "institution_label": "Disability Insurance",
+   "description": "Long-term disability insurance employees may enroll in, paying 60% of salary up to the plan maximum after a 14-calendar-day elimination period. Recorded without a length (schema: long-term disability).",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability insurance; no childbirth length can come from it (schema §2).",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Eligible employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "pay_fraction": "60% of their salary (up to the established plan maximum)",
+   "pay_fraction_pct": 60,
+   "time_window": "elimination period of 14 calendar days",
+   "service_requirement": "enrollment in the plan; an approved leave status",
+   "rule_applied": [
+    "V6",
+    "R1d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "eligible_parent": [
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "entitlement": [
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "pay_fraction": [
+     "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    ],
+    "service_requirement": [
+     "Employees must be in an approved leave status (i.e. FMLA) in order to apply for disability insurance."
+    ],
+    "enrollment": [
+     "If you are enrolled in the long-term disability plan, Employee Connect Services, your free and confidential Employee Assistance Program (EAP) can help you with the challenges of life, including work, family, money, relationships and more."
+    ]
+   },
+   "doc_ids": [
+    "2026_09_gsu_employee_handbook_rev_2017-09",
+    "2026_04_gsu_hr_time_off_and_time_away_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (own disability)",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60%",
+     "quote": "Eligible employees may participate in long-term and/or short-term disability insurance. These plans allow employees to receive 60% of their salary (up to the established plan maximum) after an elimination period of 14 calendar days."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "enrollment and an approved leave status",
+     "quote": "Employees must be in an approved leave status (i.e. FMLA) in order to apply for disability insurance."
+    }
+   ],
+   "payer_note": "Corroborated: USG Benefits 'Disability' page: premiums 'paid through payroll deduction', 'What if I choose not to have Disability insurance?'; '2026 Monthly Disability Costs': short-term disability $0.274/$10 of covered benefits, long-term disability $0.266/$100 of covered salary. Voluntary cover the employee buys: employee_paid, counted in no paid figure (R1d); as 2018 read the same USG plan."
+  },
+  {
+   "component_id": "georgia_state_university_c7",
+   "institution_label": "Sick Leave without Pay",
+   "description": "Unpaid sick leave of up to one year, which may be granted to an employee unable to return to work after exhausting accrued sick and vacation leave; group insurance may continue with the institution's share paid.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "any employee (Faculty Handbook, Leaves and Absences)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may be granted' (V2); the employee handbook adds 'at the discretion of the department'.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "georgia_state_university_c4",
+     "note": "Available after accumulated sick leave and accrued vacation leave are exhausted."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U5",
+    "R9",
+    "R13",
+    "R15",
+    "U3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    ],
+    "eligible_parent": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    ],
+    "entitlement": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year.",
+     "This additional sick leave without pay may be granted at the discretion of the department."
+    ],
+    "duration": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    ],
+    "must_exhaust_first": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    ],
+    "sequence": [
+     "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    ],
+    "job_protected_weeks": [
+     "Upon return from approved, unpaid sick leave, the employee will be restored to his or her original position, or to an equivalent job with equivalent pay, benefits, and other employment terms and conditions.",
+     "Georgia State University cannot guarantee that an employee will be returned to his or her original job."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_gsu_faculty_handbook_2026-10",
+    "2026_09_gsu_employee_handbook_rev_2017-09"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: Board of Regents Policy Manual 8.2.7.3"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U5",
+     "answer": "unpaid_leave",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness), flag own_illness_leave",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to ('not to exceed')",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the sick leave (c4)",
+     "quote": "As specified in the Board of Regents Policy Manual 8.2.7.3, any employee unable to return to work after exhausting all accumulated sick leave and accrued vacation leave may be granted sick leave without pay for a period not to exceed one (1) year."
+    },
+    {
+     "field": "job_protected_weeks",
+     "rule": "U3",
+     "answer": "absent: return to the original or an equivalent job is stated",
+     "quote": "Upon return from approved, unpaid sick leave, the employee will be restored to his or her original position, or to an equivalent job with equivalent pay, benefits, and other employment terms and conditions."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c8",
+   "institution_label": "Shared Sick Leave Program",
+   "description": "A pool of sick leave donated by employees, which members who have exhausted their own sick and annual leave may draw on for their own or an immediate family member's serious health condition: up to 160 hours per request and 480 hours per calendar year, on review by the Benefits Department.",
+   "mechanism": "donated_leave",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All employees of the University who earn or accrue annual and/or sick leave",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "experience a serious health condition or whose immediate family member experiences a serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Each request is reviewed and may be approved or denied by the program administrator (V2).",
+   "duration": {
+    "value": 480,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 160 hours per request and up to three requests for a total of 480 hours per calendar year.",
+   "service_requirement": "membership in the pool (minimum donation of 8 hours) and completion of the initial provisional period of employment",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "certification of a serious health condition from a licensed physician",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "georgia_state_university_c4",
+     "note": "Available once sick and annual leave are exhausted."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "V2",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All employees of the University who earn or accrue annual and/or sick leave are eligible to participate."
+    ],
+    "eligible_parent": [
+     "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    ],
+    "entitlement": [
+     "Each request will be reviewed by the program administrator in the Benefits Department.",
+     "the request has been denied; and"
+    ],
+    "duration": [
+     "A potential leave recipient may request up to 160 hours of shared leave at one time (pro-rated for part time employees), and may make up to two additional requests for shared leave within a calendar year, up to a maximum of three requests for a total of 480 hours per year."
+    ],
+    "service_requirement": [
+     "be a member of the leave program, and",
+     "have completed the initial provisional period of employment, and"
+    ],
+    "must_exhaust_first": [
+     "have exhausted all sick and annual leave (or provide credible medical evidence that he or she will have exhausted all sick and annual leave before the medical condition is resolved)."
+    ],
+    "medical_certification": [
+     "provide certification of a serious health condition from a licensed physician, and"
+    ],
+    "sequence": [
+     "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_gsu_hr_time_off_and_time_away_page",
+    "2026_01_gsu_faculty_handbook_2026-10",
+    "2026_09_gsu_employee_handbook_rev_2017-09"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "cross_reference_not_saved: USG Policy on Shared Sick Leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All employees of the University who earn or accrue annual and/or sick leave are eligible to participate."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own condition) and non_birth_parent (family member's condition)",
+     "quote": "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Each request will be reviewed by the program administrator in the Benefits Department."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "480 hours per year up_to",
+     "quote": "A potential leave recipient may request up to 160 hours of shared leave at one time (pro-rated for part time employees), and may make up to two additional requests for shared leave within a calendar year, up to a maximum of three requests for a total of 480 hours per year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "membership and the initial provisional period",
+     "quote": "have completed the initial provisional period of employment, and"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the sick leave (c4)",
+     "quote": "The Shared Sick Leave Program provides a means for University employees to donate paid sick leave to a shared leave pool to be used by fellow University employees who while on an approved leave of absence experience a serious health condition or whose immediate family member experiences a serious health condition (as defined by FMLA) that requires the employee’s absence from work for a period of time longer than the amount of sick and annual leave available to the employee."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c9",
+   "institution_label": "Personal Leaves of Absence",
+   "description": "Unpaid personal leave of absence of up to one year, at the President's discretion, with group insurance continued at the employee's full cost; no purposes are listed.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the institution's faculty or administrative staff",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may grant'; 'At the discretion of the President'; the University may refuse or defer where work cannot be covered (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The President of the University may grant personal leaves without pay to members of the institution’s faculty or administrative staff, which must then be reported to the chancellor."
+    ],
+    "eligible_parent": [
+     "The President of the University may grant personal leaves without pay to members of the institution’s faculty or administrative staff, which must then be reported to the chancellor."
+    ],
+    "entitlement": [
+     "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved.",
+     "if an individual’s work cannot be handled by other faculty members and/or if resources are not available for the employment of a substitute, the University is justified in refusing to recommend that the leave be granted or in deferring action upon the request for a leave."
+    ],
+    "duration": [
+     "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_gsu_faculty_handbook_2026-10",
+    "2026_09_gsu_employee_handbook_rev_2017-09"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The President of the University may grant personal leaves without pay to members of the institution’s faculty or administrative staff, which must then be reported to the chancellor."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The President of the University may grant personal leaves without pay to members of the institution’s faculty or administrative staff, which must then be reported to the chancellor."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (no role or purpose stated)",
+     "quote": "The President of the University may grant personal leaves without pay to members of the institution’s faculty or administrative staff, which must then be reported to the chancellor."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to ('not to exceed')",
+     "quote": "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "At the discretion of the President of an institution, personal leave of absence without pay for periods not to exceed one year may be approved."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c10",
+   "institution_label": "",
+   "description": "A semester free from one or more classroom teaching responsibilities, which the department chair and dean may approve at their discretion within college guidelines. No purpose is stated; it appears beside the professional leave provisions.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty (Faculty Handbook, Professional Leaves of Absence)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "'a semester free from one or more classroom teaching responsibilities'; the relief may cover part of the teaching load. A request for a semester free from teaching and other responsibilities follows the professional leave procedures.",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R3",
+    "R4",
+    "R4b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    ],
+    "eligible_parent": [
+     "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    ],
+    "entitlement": [
+     "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    ],
+    "duration": [
+     "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    ],
+    "relief": [
+     "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_gsu_faculty_handbook_2026-10"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: purpose of the released time not stated; it sits within the professional leave section"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4",
+     "answer": "modified_duties",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; unnamed duties continue",
+     "quote": "The policies for professional leaves do not apply to faculty requests for a semester free from one or more classroom teaching responsibilities. This released time must have the approval of the department chair and the dean of the academic unit and is done at their discretion within college guidelines."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c11",
+   "institution_label": "Request temporary adjustment of workload",
+   "description": "A temporary rearrangement of workload, arranged with the chair or dean, for a family event such as a birth or adoption: for example, extra service in place of teaching during the absence, or an extra class taught later. No tenure-clock stoppage under this option.",
+   "mechanism": "other",
+   "mechanism_note": "A rearrangement that moves duties rather than reducing them (R16).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty members (Office of Faculty Affairs guide)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "negotiated",
+   "entitlement_note": "The form is to be worked out with the chair and/or dean, with no guaranteed minimum (R12).",
+   "rule_applied": [
+    "R16",
+    "R12",
+    "V2c"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This option is useful when faculty members anticipate being able to complete part of their workload (e.g. research or service) but need release from other responsibilities (e.g. teaching) to take care of the family event."
+    ],
+    "eligible_parent": [
+     "This option is useful when faculty members anticipate being able to complete part of their workload (e.g. research or service) but need release from other responsibilities (e.g. teaching) to take care of the family event."
+    ],
+    "entitlement": [
+     "Request temporary adjustment of workload.",
+     "Faculty members should work with their chair and/or dean to rearrange workload on a temporary basis (e.g. taking on additional service work in lieu of teaching during the period of campus absence or teaching an additional class at a future time.)"
+    ],
+    "clock": [
+     "Tenure track faculty cannot request a tenure clock stoppage under this option."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_gsu_faculty_family_leave_guide_2025-02"
+   ],
+   "flags": [
+    "summary_only: 2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "ambiguous: the guide lists this option twice (Options 3 and 4) under the same heading"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Faculty members should work with their chair and/or dean to rearrange workload on a temporary basis (e.g. taking on additional service work in lieu of teaching during the period of campus absence or teaching an additional class at a future time.)"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Faculty members should work with their chair and/or dean to rearrange workload on a temporary basis (e.g. taking on additional service work in lieu of teaching during the period of campus absence or teaching an additional class at a future time.)"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "This option is useful when faculty members anticipate being able to complete part of their workload (e.g. research or service) but need release from other responsibilities (e.g. teaching) to take care of the family event."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This option is useful when faculty members anticipate being able to complete part of their workload (e.g. research or service) but need release from other responsibilities (e.g. teaching) to take care of the family event."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "This option is useful when faculty members anticipate being able to complete part of their workload (e.g. research or service) but need release from other responsibilities (e.g. teaching) to take care of the family event."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "negotiated",
+     "quote": "Faculty members should work with their chair and/or dean to rearrange workload on a temporary basis (e.g. taking on additional service work in lieu of teaching during the period of campus absence or teaching an additional class at a future time.)"
+    },
+    {
+     "field": "flags",
+     "rule": "source_precedence",
+     "answer": "summary_only: stated only in the faculty guide",
+     "quote": "Faculty members should work with their chair and/or dean to rearrange workload on a temporary basis (e.g. taking on additional service work in lieu of teaching during the period of campus absence or teaching an additional class at a future time.)"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c12",
+   "institution_label": "Tenure clock stoppage",
+   "description": "Extension (stoppage) of the tenure probationary clock because of a leave of absence for the birth or adoption of a child, or serious illness or disability of the employee or an immediate family member; requested through the chair and approved by the president before the terminal year; at most twice in the probationary period.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure track faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "based on birth or adoption of a",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may be extended'; 'can apply for'; approval by the president (V2). After an approved FMLA leave, no further justification is required, but approval still decides.",
+   "duration_note": "No length is stated in words; the guide's table moves the terminal year from the 7th year to the 8th with one extension and to the 9th with two (one year per extension).",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "The tenure clock may only be stopped/extended a maximum of two times during the probationary period",
+   "time_window": "requested and approved before the terminal year",
+   "rule_applied": [
+    "U1",
+    "U9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure track faculty can apply for a tenure clock stoppage after the FMLA is approved by the GSU Benefits office, by consulting with and making the request through their Department Head or Dean’s Office."
+    ],
+    "eligible_parent": [
+     "The tenure clock may be extended",
+     "because of a leave of absence",
+     "based on birth or adoption of a",
+     "child, or serious disability or",
+     "prolonged illness of the employee",
+     "or immediate family member. This"
+    ],
+    "entitlement": [
+     "The tenure clock may be extended",
+     "action must be requested through",
+     "the Chair or Unit Head and",
+     "approved by the president prior to",
+     "the terminal year."
+    ],
+    "use_limit": [
+     "The tenure clock may only be stopped/extended a maximum of two times during the probationary period;"
+    ],
+    "time_window": [
+     "action must be requested through",
+     "the Chair or Unit Head and",
+     "approved by the president prior to",
+     "the terminal year."
+    ],
+    "procedure": [
+     "If the faculty member is requesting a probationary clock stoppage as the result of an approved FMLA, they will follow these steps and attach the FMLA designation document received from the Bene�its Of�ice when the FMLA is approved to the LOA form with the clock stoppage information added. No additional justi�ication is needed in this instance."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_gsu_tenure_clock_guide",
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_07_gsu_faculty_loa_guidelines_2024-10",
+    "2026_01_gsu_faculty_handbook_2026-10"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Promotion and Tenure Manual (tenure clock stoppage)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "based on birth or adoption of a"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "based on birth or adoption of a"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "based on birth or adoption of a"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure track faculty can apply for a tenure clock stoppage after the FMLA is approved by the GSU Benefits office, by consulting with and making the request through their Department Head or Dean’s Office."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent; adoptive recorded",
+     "quote": "based on birth or adoption of a"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "approved by the president prior to"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 per probationary period",
+     "quote": "The tenure clock may only be stopped/extended a maximum of two times during the probationary period;"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c13",
+   "institution_label": "",
+   "description": "FMLA leave taken intermittently or as a reduced work schedule for well-child care after a birth or placement, at the institution's discretion.",
+   "mechanism": "part_time_option",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "USG employees under the USG FMLA policy",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "pay_fraction": "unpaid FMLA leave for the hours not worked",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "georgia_state_university_c1",
+     "note": "A way of taking the FMLA leave."
+    }
+   ],
+   "rule_applied": [
+    "R3",
+    "V2",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    ],
+    "eligible_parent": [
+     "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    ],
+    "entitlement": [
+     "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    ],
+    "pay_fraction": [
+     "FMLA leave is unpaid."
+    ],
+    "sequence": [
+     "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    ]
+   },
+   "doc_ids": [
+    "2026_10_usg_fmla_policy_page",
+    "2026_05_gsu_fmla_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA leave is unpaid."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "unpaid hours",
+     "quote": "FMLA leave is unpaid."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the FMLA leave (c1)",
+     "quote": "Intermittent leave or a reduced work schedule may be granted for well-child care after the birth, adoption, or placement of a child at the discretion of the institution."
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c14",
+   "institution_label": "Pregnant Workers Fairness Act (PWFA)",
+   "description": "Reasonable accommodation of known limitations related to pregnancy, childbirth or related medical conditions under the federal Pregnant Workers Fairness Act, unless it causes undue hardship; requested through the Benefits Office.",
+   "mechanism": "other",
+   "mechanism_note": "A pregnancy accommodation statute with no length of its own (R16, U4).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "a qualified employee (Office of Faculty Affairs guide for faculty)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "A statutory requirement ('requires a covered employer to provide'), subject to the statute's undue-hardship exception.",
+   "statute_source": "Pregnant Workers Fairness Act",
+   "statute_verified": true,
+   "rule_applied": [
+    "R16",
+    "U4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    ],
+    "eligible_parent": [
+     "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    ],
+    "entitlement": [
+     "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_gsu_faculty_family_leave_guide_2025-02",
+    "2026_203_us_usc_42_2000gg_1_pwfa"
+   ],
+   "flags": [
+    "statutory_detail_not_in_sources: Pregnant Workers Fairness Act"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The Pregnant Workers Fairness Act (PWFA) requires a covered employer to provide a “reasonable accommodation” to a qualified employee’s or applicant’s known limitations related to, affected by, or arising out of pregnancy, childbirth, or related medical conditions, unless the accommodation will cause the employer an “undue hardship.”"
+    }
+   ]
+  },
+  {
+   "component_id": "georgia_state_university_c15",
+   "institution_label": "Worksite Lactation",
+   "description": "Lactation rooms on each campus and flexible, reasonable break times for employees to express milk, with reasonable unpaid time or sick time where needed.",
+   "mechanism": "other",
+   "mechanism_note": "An accommodation of nursing mothers; no time off of its own (R16).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "breastfeeding employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Lactating mothers; breastfeeding employees",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "R16"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Georgia State University provides a supportive environment that enables breastfeeding employees to express their milk during business hours."
+    ],
+    "eligible_parent": [
+     "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    ],
+    "entitlement": [
+     "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    ],
+    "pay": [
+     "providing reasonable unpaid time or use of sick time if applicable."
+    ]
+   },
+   "doc_ids": [
+    "2026_09_gsu_employee_handbook_rev_2017-09",
+    "2026_04_gsu_hr_time_off_and_time_away_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "providing reasonable unpaid time or use of sick time if applicable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Georgia State University provides a supportive environment that enables breastfeeding employees to express their milk during business hours."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Lactating mothers shall be granted flexible and reasonable breaks, using their normal break periods and meal times, to accommodate milk expression."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: the Faculty Handbook (updated 10/28/2026; Section 600, Leaves and Absences: sick leave with pay, sick leave without pay under Board of Regents Policy 8.2.7.3, personal leave of absence, a pointer to the FMLA policy, shared sick leave); the university's FMLA policy 'Family and Medical Leave at Georgia State University' (undated; the same text is section 406 of the employee handbook); the employee handbook (revised September 2017, linked from the Faculty Handbook as the current employee handbook; disability insurance, maternity leave and lactation sections); the USG FMLA policy page. The Faculty Handbook states that Board of Regents policy takes precedence over university policy where they conflict.",
+  "Paid parental provisions: USG Paid Parental Leave (240 hours, either parent) is stated in the Office of Faculty Affairs guide 'Family Leave at GSU: A Faculty Guide' (February 24, 2025), which cites the USG Paid Parental Leave Policy; Maternal Birth Leave (120 hours, birth parent, effective July 1, 2026) is stated in the USG Maternal Birth Leave FAQ (last updated 7/23/2026). The governing USG policy ('USG Maternal Birth and Parental Leave' policy), the USG Paid Parental Leave Policy and the state statutes (O.C.G.A. 45-20-17 and the Maternal Birth Leave law) are cited but not saved, so both benefits are coded as the guide and FAQ state them and flagged cross_reference_not_saved, not summary_only.",
+  "The faculty guide predates Maternal Birth Leave and does not mention it; the FAQ confirms that paid Parental Leave under O.C.G.A. 45-20-17 continues and that Maternal Birth Leave must precede it, so the two are read together. The FAQ says Maternal Birth Leave runs concurrently with FMLA and does not extend it, and the guide says Paid Parental Leave counts toward FMLA ('In no case will the total amount of leave ... granted to the employee under the FMLA exceed 12 weeks'), recorded as a 12-week leave limit over FMLA, Paid Parental Leave and Maternal Birth Leave.",
+  "Both paid leaves are stated as paid leave with no reduction; coded at full pay (pay_fraction 'paid leave').",
+  "The Paid Parental Leave guide sentence on both parents adds 'provided that the use of such leave does not unduly disrupt the institution's operations'; recorded as a conditional_refusal flag. The service requirement for Paid Parental Leave is not stated in the saved sources.",
+  "Pregnancy disability: the Faculty Handbook treats pregnancy-related disability like any other medical condition under sick leave, and the employee handbook's 'Maternity Leave' section (408) says the same; no childbirth-specific paid period is stated, so sick leave is coded as the employee's own accrual and short-term disability as a generic plan (11 weeks at up to 60% after a 14-calendar-day elimination period). Who pays the disability premiums is not stated.",
+  "Sick leave for family care: the employee handbook (402.1) allows employees working at least 30 hours a week to use five days of accrued sick leave to care for an immediate family member; the Faculty Handbook lists illness in the family among the uses of sick leave without such a limit. Recorded as an ambiguous restriction on the sick leave component.",
+  "Sick leave without pay: the Faculty Handbook (citing Board of Regents Policy 8.2.7.3) says it 'may be granted' for up to one year; the employee handbook says the employee will be restored to the original or an equivalent position but that the university cannot guarantee return to the original job. Coded as job-protected (return to an equivalent job is stated).",
+  "Professional leaves of absence (Faculty Handbook; Faculty Leave of Absence Process and Guidelines, Rev. 10/04/2024) are granted only for scholarly and professional purposes and are not components. Education support leave, military leave, death in the family, court duty, voting, organ donation, administrative, educational and mandated leave cannot be used for a birth or adoption and are not components.",
+  "The Faculty Handbook's 'semester free from one or more classroom teaching responsibilities' (approved at the chair's and dean's discretion) states no purpose and is recorded as a general-purpose modified-duties component. The faculty guide's 'temporary adjustment of workload' is a rearrangement of duties (other), stated only in the guide.",
+  "Tenure clock: the Tenure Clock Guide (undated) allows extension for a leave based on birth or adoption, or serious illness or disability of the employee or an immediate family member, at most twice in the probationary period, approved by the president; the faculty guide and the Faculty Leave of Absence guidelines describe requesting it after an approved FMLA or parental leave. The Promotion and Tenure Manual it derives from is cited but not saved.",
+  "The Recommendation for Faculty Leave of Absence Form is a blank request form and holds no policy. Most of the HR Time Off page and the Faculty Handbook page is site navigation.",
+  "Calendar: the Faculty Handbook states that USG institutions are on the semester system with two regular semesters 'each not to be less than 15 calendar weeks in length'; this is a minimum, not the term's length, so only the kind of term is recorded.",
+  "Versions: every source is a live copy retrieved 2026-11-17 and read as in force on 2026-11-15 under the stated version rule; stated dates are recorded in documents. The employee handbook is labelled 'Revised September 2017' but is linked as the current handbook; Maternal Birth Leave took effect July 1, 2026, before the reference date.",
+  "Documents cited but not saved: USG Policy on Paid Parental Leave (HRAP manual); USG Maternal Birth and Parental Leave policy; O.C.G.A. 45-20-17 and the Maternal Birth Leave law; Board of Regents Policy Manual 8.2.7 (leave), including 8.2.7.3 and 8.2.7.4; USG Policy on Shared Sick Leave; Promotion and Tenure Manual (tenure clock stoppage); Faculty Workload Policy; GSU ADA Accommodation Policy and Procedures; USG short-term disability information page; USG Academic & Student Affairs Handbook 4.10.2; USG HRAP Policy on Education Leave without Pay; the Pregnant Workers Fairness Act.",
+  "Birth parent's chain: Maternal Birth Leave 3 weeks (120 hours) → Paid Parental Leave 6 weeks (240 hours), with FMLA 12 workweeks running alongside from the birth (sick leave applied to the unpaid FMLA remainder; short-term disability from week 2 as a generic plan); then, at the institution's discretion, sick leave without pay up to one year after sick and vacation leave are exhausted.",
+  "Non-birth parent's chain: Paid Parental Leave 6 weeks (240 hours), with FMLA 12 workweeks running alongside from its start (accrued sick leave applied to the unpaid remainder)."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

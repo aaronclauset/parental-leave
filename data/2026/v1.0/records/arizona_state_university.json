@@ -1,0 +1,2086 @@
+{
+ "institution": "Arizona State University",
+ "slug": "arizona_state_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_acd710_parental_leave_with_pay_rev2024",
+   "url": "https://public.powerdms.com/ASU/documents/1547133",
+   "title": "ACD 710: Parental Leave with Pay",
+   "version_or_effective_date": "Effective: 10/16/2006; Revised: 6/1/2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_acd506-03_faculty_probationary_appointments",
+   "url": "https://public.powerdms.com/ASU/documents/1542026",
+   "title": "ACD 506-03: Faculty Probationary Appointments",
+   "version_or_effective_date": "Effective: 7/1/1982; Revised: 7/1/2011",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_acd702-03_family_leave",
+   "url": "https://public.powerdms.com/ASU/documents/1547120",
+   "title": "ACD 702-03: Family Leave",
+   "version_or_effective_date": "Effective: 8/5/1993; Revised: 7/1/2011",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_acd702-02_health_related_leave_rev2026",
+   "url": "https://public.powerdms.com/ASU/documents/1547119",
+   "title": "ACD 702-02: Health-Related Leave",
+   "version_or_effective_date": "Effective: 7/1/1978; Revised: 7/1/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_acd707_leave_without_pay",
+   "url": "https://public.powerdms.com/ASU/documents/1547130",
+   "title": "ACD 707: Leave of Absence without Pay",
+   "version_or_effective_date": "Effective: 4/1/1974; Revised: 7/1/2011",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_acd704-01_vacation_leave",
+   "url": "https://public.powerdms.com/ASU/documents/1547124",
+   "title": "ACD 704-01: Vacation Leave",
+   "version_or_effective_date": "Effective: 7/1/1978; Revised: 7/1/2011",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_provost_parental_leave_page",
+   "url": "https://academicpersonnel.asu.edu/parental-leave",
+   "title": "ASU Parental Leave Policy (Academic Personnel information page)",
+   "version_or_effective_date": "Effective October 16, 2006; Amended July 1, 2019",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_short_term_disability_plan_comparison",
+   "url": "https://cfo.asu.edu/short-term-disability-plan-comparison",
+   "title": "Short-term disability plan comparison (ASU Business and Finance)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_abor_6-804_sick_leave",
+   "url": "https://public.powerdms.com/ABOR/documents/1499323",
+   "title": "Arizona Board of Regents Policy 6-804: Sick Leave",
+   "version_or_effective_date": "Effective: 11/20/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_abor_6-805_leave_without_pay",
+   "url": "https://public.powerdms.com/ABOR/documents/1499324",
+   "title": "Arizona Board of Regents Policy 6-805: Leave of Absence Without Pay",
+   "version_or_effective_date": "Revision Dates 2/19/1988, 3/12/1983",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "arizona_state_university_c1",
+   "institution_label": "Parental Leave with Pay",
+   "description": "Twelve weeks of paid parental leave at 100 percent of regular pay for faculty and academic professionals after a birth or adoption, used as a single block within twelve months; 18 weeks in total where both parents work at ASU, neither taking more than 12.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "ACD 710 applies to 'All faculty and academic professionals' (12 months and 1,250 hours, waived for tenured/tenure-eligible faculty).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "birth, biological, and adoptive parents and their spouses and domestic partners",
+   "caregiver_condition": "none",
+   "service_requirement": "none for tenured/tenure-eligible faculty (the 12 months and 1,250 hours required of others are waived)",
+   "dual_employee_rule": "If both parents work at ASU, 18 weeks in total, neither parent taking more than 12.",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The leave 'will be approved' on a written request made 60 days ahead where foreseeable; approval covers the arrangements, not whether the leave is given (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The Policy section grants twelve weeks; the Purpose states 'not to exceed twelve weeks' (R13: up_to). An academic-year appointee whose 12-week period falls partly outside the academic year receives a pro-rated amount (ACD 710 'pro-rated paid parental leave'; the provost page's FAQ). For a stillbirth, up to twelve weeks of benefits are paid within the first six weeks of delivery (ACD 710); the provost page's FAQ, which is older, says six weeks.",
+   "time_window": "a single twelve-week block within the twelve months following the birth or adoption",
+   "notice": "written request at least 60 days before the leave if foreseeable; otherwise as far in advance as possible",
+   "return_obligation": "reimburse the salary paid if the employee does not return after the leave, or returns but leaves within 30 days, except for a serious health condition of the employee or child or other circumstances beyond the employee's control",
+   "pay_fraction": "100 percent of the employee's regular rate of pay (based upon FTE)",
+   "pay_cap": "coordinates with any group disability income replacement benefit (e.g., short-term disability insurance), up to 100 percent of base salary",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A paid absence from work; ACD 710 states no relief by duty, so every duty is relieved (R9).",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "arizona_state_university_c2",
+     "note": "Where the paid leave ends during the semester, alternate duties run to the end of the semester in progress, so the leave lies within that semester of relief (R3b)."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R9",
+    "R3b",
+    "R15",
+    "U8",
+    "source_precedence"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All faculty and academic professionals who have been employed at ASU for at least 12 months in a benefits-eligible position and have worked at least 1,250 hours during the previous 12 months",
+     "The 12-month waiting period and 1,250 hours worked requirement is waived for tenured/tenure-eligible faculty and probationary/continuing academic professionals."
+    ],
+    "eligible_parent": [
+     "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners."
+    ],
+    "entitlement": [
+     "Paid parental leave will be approved if the eligible employee provides a written request to the academic unit head/chair/director requesting paid parental leave at least 60 days before the leave is to begin, if the leave is foreseeable."
+    ],
+    "duration": [
+     "Twelve weeks of paid parental leave is available to an eligible employee who is absent from work due to the birth of a child or the adoption of a child.",
+     "Paid parental leave is available to be used in a single twelve-week block of time within the twelve months following the birth of the child or the adoption of the child.",
+     "salary continuance for a period of absence from work for the birth or adoption of a child, not to exceed twelve weeks"
+    ],
+    "pay_fraction": [
+     "Paid parental leave is paid at 100 percent of the employee’s regular rate of pay (based upon FTE)."
+    ],
+    "service_requirement": [
+     "The 12-month waiting period and 1,250 hours worked requirement is waived for tenured/tenure-eligible faculty and probationary/continuing academic professionals."
+    ],
+    "dual_employee_rule": [
+     "If both parents, spouses, or domestic partners are employed by ASU, the paid leave will be increased from 12 to 18 weeks, as long as neither parent takes more than 12 weeks."
+    ],
+    "time_window": [
+     "Paid parental leave is available to be used in a single twelve-week block of time within the twelve months following the birth of the child or the adoption of the child."
+    ],
+    "return_obligation": [
+     "or returns to work but fails to remain for at least 30 days, the employee agrees to reimburse ASU the salary paid under this policy."
+    ],
+    "pay_cap": [
+     "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary."
+    ],
+    "sequence": [
+     "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    ],
+    "duration_note": [
+     "In such an event, a maximum of twelve weeks of paid parental leave benefits will be paid within the first six weeks of delivery.",
+     "If the employee wishes to take a leave of absence for a period of time beyond the twelve weeks or such lesser amount of pro-rated paid parental leave, he or she must note that request on the Request for Leave of Absence form."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_acd710_parental_leave_with_pay_rev2024",
+    "2026_07_provost_parental_leave_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Paid parental leave is paid at 100 percent of the employee’s regular rate of pay (based upon FTE)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Paid parental leave is paid at 100 percent of the employee’s regular rate of pay (based upon FTE)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All faculty and academic professionals who have been employed at ASU for at least 12 months in a benefits-eligible position and have worked at least 1,250 hours during the previous 12 months"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "service requirement waived for tenured/tenure-eligible faculty",
+     "quote": "The 12-month waiting period and 1,250 hours worked requirement is waived for tenured/tenure-eligible faculty and probationary/continuing academic professionals."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Paid parental leave will be approved if the eligible employee provides a written request to the academic unit head/chair/director requesting paid parental leave at least 60 days before the leave is to begin, if the leave is foreseeable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Twelve weeks of paid parental leave is available to an eligible employee who is absent from work due to the birth of a child or the adoption of a child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave, no relief stated)",
+     "quote": "Twelve weeks of paid parental leave is available to an eligible employee who is absent from work due to the birth of a child or the adoption of a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the alternate-duties semester (c2)",
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100 percent of regular pay",
+     "quote": "Paid parental leave is paid at 100 percent of the employee’s regular rate of pay (based upon FTE)."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks up_to ('not to exceed twelve weeks')",
+     "quote": "salary continuance for a period of absence from work for the birth or adoption of a child, not to exceed twelve weeks"
+    },
+    {
+     "field": "duration",
+     "rule": "source_precedence",
+     "answer": "the governing ACD 710 (rev. 6/1/2024) governs the provost page's older FAQ on timing and stillbirth",
+     "quote": "Paid parental leave is available to be used in a single twelve-week block of time within the twelve months following the birth of the child or the adoption of the child."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c2",
+   "institution_label": "Temporary Assignment of Alternate Duties",
+   "description": "For tenured and tenure-track faculty whose paid parental leave ends during a semester, chairs and deans are expected to accommodate a request for alternate duties (no teaching) to the end of that semester; for those who could use no part of the paid leave because of the timing of the birth or adoption, for the ensuing semester.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'for tenure-track/tenured faculty' (ACD 710).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "birth, biological, and adoptive parents and their spouses and domestic partners",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated beyond eligibility for paid parental leave (waived for tenured/tenure-eligible faculty)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'Expected to accommodate requests' is V2d (rules, V2d example: ASU ACD 710): granted by default on request; flagged conditional_refusal.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "Relief runs to the end of the semester in progress in which the paid leave ends, so the semester contains the leave (R3b). For a faculty member unable to use any part of the paid leave because of the timing of the birth or adoption (for an academic-year appointee, a birth between May 16 and August 15, per the provost page), the relief is the ensuing semester.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "The alternate duties listed (research, course development, curriculum development, program or accreditation reviews, mentoring graduate students) exclude teaching, and 'any reduction in teaching is not to be made up'; the other duties continue (R4b; rules R4b example: ASU ACD 710). No pay level is stated; the faculty member remains 'on full active employment'.",
+   "rule_applied": [
+    "V2d",
+    "R4b",
+    "R3b",
+    "R3",
+    "R3c"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    ],
+    "eligible_parent": [
+     "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners.",
+     "the birth/adoption"
+    ],
+    "entitlement": [
+     "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    ],
+    "duration": [
+     "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    ],
+    "relief": [
+     "Examples of alternate duty assignments include, but are not limited to, research, course development, curriculum development, working on program reviews or accreditation reviews and related documents, and the mentoring of graduate students.",
+     "Any reduction in teaching is not to be made up at a later date."
+    ],
+    "service_requirement": [
+     "The 12-month waiting period and 1,250 hours worked requirement is waived for tenured/tenure-eligible faculty and probationary/continuing academic professionals."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_acd710_parental_leave_with_pay_rev2024",
+    "2026_07_provost_parental_leave_page"
+   ],
+   "flags": [
+    "conditional_refusal: chairs/directors and deans are 'expected to accommodate requests' (not a stated entitlement)",
+    "ambiguous: pay level not stated; full pay inferred (R3)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Alternate duties should be designed to make it more feasible for the employee to remain on full active employment at the university"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (the parents eligible for paid parental leave)",
+     "quote": "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; research, service and advising continue",
+     "quote": "Examples of alternate duty assignments include, but are not limited to, research, course development, curriculum development, working on program reviews or accreditation reviews and related documents, and the mentoring of graduate students."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "1 semester, containing the paid leave",
+     "quote": "Should the period of paid parental leave end during the semester, academic unit chairs/directors and deans are expected to accommodate requests for temporary assignment of alternative duties to the end of the academic semester in progress for tenure-track/tenured faculty, or for the ensuing semester for those unable to take advantage of any part of the paid leave due to the timing of the birth/adoption."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "no service requirement for tenured/tenure-eligible faculty",
+     "quote": "The 12-month waiting period and 1,250 hours worked requirement is waived for tenured/tenure-eligible faculty and probationary/continuing academic professionals."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c3",
+   "institution_label": "Extension of the Probationary Period",
+   "description": "Use of paid parental leave is good cause for a one-year extension of the probationary (tenure) period, which the president or designee may grant on the faculty member's request.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "ACD 506-03 applies to 'Tenure-eligible faculty'; ACD 710 to faculty on probationary appointments.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "pregnancy, childbirth, adoption; birth, biological, and adoptive parents and their spouses and domestic partners",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "ACD 710 makes the use of parental leave 'good cause', but under ACD 506-03 the president or designee 'may extend' the period and the request may or may not be 'granted': the approval decides whether there is an extension (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "A one-year good-cause extension; 'Individuals may apply for more than one extension'. No cap on total time off the clock is stated.",
+   "notice": "request no later than the fall semester of the year before the scheduled tenure review",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-eligible faculty",
+     "use of parental leave under this policy shall be considered good cause for extending the probationary period under ACD 506–03, “Faculty Probationary Appointments”"
+    ],
+    "eligible_parent": [
+     "Good cause includes, but is not limited to, serious illness, or other disability and/or exceptional family care responsibilities such as pregnancy, childbirth, adoption, or being the primary caregiver of a minor child or other individual who requires extraordinary care and depends upon the employee for that care, or in case of extraordinary university-wide emergencies.",
+     "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners."
+    ],
+    "entitlement": [
+     "Under special circumstances, the president or the president’s designee may extend the probationary period.",
+     "If such a request is granted, the faculty member shall not be subject to additional requirements at the time of the tenure decision.",
+     "use of parental leave under this policy shall be considered good cause for extending the probationary period under ACD 506–03, “Faculty Probationary Appointments”"
+    ],
+    "duration": [
+     "a one-year, good-cause extension of the probationary period granted while continuing employment."
+    ],
+    "service_requirement": [
+     "Tenure-eligible faculty"
+    ],
+    "notice": [
+     "Faculty members may request, no later than the fall semester of the year prior to the year their tenure review is scheduled, an extension of the probationary period."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_acd506-03_faculty_probationary_appointments",
+    "2026_01_acd710_parental_leave_with_pay_rev2024",
+    "2026_07_provost_parental_leave_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "a one-year, good-cause extension of the probationary period granted while continuing employment."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "a one-year, good-cause extension of the probationary period granted while continuing employment."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure-eligible faculty"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Under special circumstances, the president or the president’s designee may extend the probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "This paid leave may be used by birth, biological, and adoptive parents and their spouses and domestic partners."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year",
+     "quote": "a one-year, good-cause extension of the probationary period granted while continuing employment."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-eligible faculty"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "use of parental leave under this policy shall be considered good cause for extending the probationary period under ACD 506–03, “Faculty Probationary Appointments”"
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c4",
+   "institution_label": "Family Leave",
+   "description": "ASU's Family and Medical Leave Act policy: up to 12 work weeks of unpaid, job-protected leave in a 12-month period, including child-care leave for a birth, adoption or foster placement within 12 months, a serious health condition of the employee (including incapacity due to pregnancy), or care of a family member.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'All ASU employees, including faculty, academic professionals, administrators, service professionals, and classified staff'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "the birth, adoption, or placement with an ASU employee for foster care of a child",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours in the previous 12 months",
+   "dual_employee_rule": "spouses both employed by the university: an aggregate of 12 weeks of child care leave",
+   "entitlement": "guaranteed",
+   "entitlement_note": "A statutory entitlement (FMLA) restated by ACD 702-03 without added length; 'entitled to apply' is the statute's leave (schema: a statute stays guaranteed).",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 work weeks in the 12-month period based on the hire anniversary, for all FMLA purposes together; unpaid unless the employee applies accrued sick or vacation leave. Child care leave must be taken in one continuous period, or on a reduced schedule with the supervisor's approval (c11).",
+   "time_window": "child care leave within the 12 months after the birth or placement",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "medical_certification": false,
+   "medical_certification_note": "Child care leave needs no certification; medical leave for a serious health condition is certified (ACD 702-03, Resolution of Certification Disputes).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "arizona_state_university_c1",
+     "note": "ACD 710: employees 'will not need to use FMLA to cover' the paid parental leave, and family leave (unpaid) is the leave for time 'beyond the twelve weeks' of paid parental leave; the institution's own text places it after the paid leave (S1 exception). The provost page says the paid leave 'may run concurrently with FMLA'; the governing ACD 710 decides (source precedence)."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8",
+    "R9",
+    "source_precedence"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All ASU employees, including faculty, academic professionals, administrators, service professionals, and classified staff"
+    ],
+    "eligible_parent": [
+     "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    ],
+    "entitlement": [
+     "An eligible employee is entitled to apply for up to a total of 12 work weeks for family leave during any 12-month period."
+    ],
+    "duration": [
+     "An eligible employee is entitled to apply for up to a total of 12 work weeks for family leave during any 12-month period.",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "who have been employed at ASU for at least 12 months and have worked at least 1,250 hours during the previous 12 months"
+    ],
+    "dual_employee_rule": [
+     "If spouses who are both employed by the university desire child care leave, they are entitled to an aggregate of 12 weeks within the first 12 months after birth, adoption, or placement of the child in their household."
+    ],
+    "time_window": [
+     "Child care family leave must be taken within the 12 months after the birth or placement of the child with the employee."
+    ],
+    "sequence": [
+     "Employees will not need to use FMLA to cover this time.",
+     "If the employee wishes to take a leave of absence for a period of time beyond the twelve weeks or such lesser amount of pro-rated paid parental leave, he or she must note that request on the Request for Leave of Absence form.",
+     "Family leave is unpaid, therefore, the employee must utilize accrued sick (ACD 702–02) or vacation (ACD 704–01) hours if he or she wishes to remain in pay status for any time taken beyond the paid parental leave period."
+    ],
+    "description": [
+     "On return from family leave, an employee will be restored to his or her position or to an equivalent position with equivalent benefits, grade, pay, and terms and conditions of employment",
+     "After accrued vacation time is exhausted, the remainder of the leave time is without pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_acd702-03_family_leave",
+    "2026_01_acd710_parental_leave_with_pay_rev2024",
+    "2026_04_acd702-02_health_related_leave_rev2026",
+    "2026_07_provost_parental_leave_page",
+    "2026_10_abor_6-805_leave_without_pay"
+   ],
+   "flags": [
+    "cross_reference_not_saved: P15, Family Leave Procedures"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "After accrued vacation time is exhausted, the remainder of the leave time is without pay."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "After accrued vacation time is exhausted, the remainder of the leave time is without pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All ASU employees, including faculty, academic professionals, administrators, service professionals, and classified staff"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "An eligible employee is entitled to apply for up to a total of 12 work weeks for family leave during any 12-month period."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, up_to, checked against 29 U.S.C. 2612(a)(1)",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours; met by the two-year member",
+     "quote": "who have been employed at ASU for at least 12 months and have worked at least 1,250 hours during the previous 12 months"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "consecutive_after c1: ACD 710 places family leave after the paid parental leave",
+     "quote": "Employees will not need to use FMLA to cover this time."
+    },
+    {
+     "field": "sequence",
+     "rule": "source_precedence",
+     "answer": "the provost page's 'may run concurrently with FMLA' yields to ACD 710",
+     "quote": "If the employee wishes to take a leave of absence for a period of time beyond the twelve weeks or such lesser amount of pro-rated paid parental leave, he or she must note that request on the Request for Leave of Absence form."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c5",
+   "institution_label": "Sick Leave",
+   "description": "Accrued sick leave (9 days a year on academic-year appointments, 12 on fiscal-year), accumulated without limit, usable when the employee cannot work because of pregnancy, childbirth or related medical conditions, or for illness in the immediate family or household; used concurrently with Family Leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Faculty and academic professionals who are employed to work 20 hours per week (50 percent FTE) or more for a continuous period of six or more months'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy, or childbirth or related medical conditions; illness or communicable disease within the employee’s immediate family or established household",
+   "caregiver_condition": "none",
+   "service_requirement": "employed at 50 percent FTE or more for a continuous period of six or more months; usable immediately upon accrual",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Accrued sick leave 'is available for use' on accrual for the stated purposes; the supervisor approves the request (V2).",
+   "duration_note": "No stated length: a balance accrued at 3.69 hours per pay period (9 days a year on academic-year appointments, 12 on fiscal-year), at most 12 days per calendar year, accumulated without limit. The president may approve additional sick leave in extraordinary cases. After sick leave is used, the employee may request vacation (if eligible) or leave without pay.",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "arizona_state_university_c4",
+     "note": "ACD 702-02: Family Leave 'is not an additional leave; rather, it is to be used concurrently with this policy'; ACD 710 directs accrued sick leave to time beyond the paid parental leave."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "U5",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and academic professionals who are employed to work 20 hours per week (50 percent FTE) or more for a continuous period of six or more months"
+    ],
+    "eligible_parent": [
+     "is unable to perform assigned duties because of illness, injury, pregnancy, or childbirth or related medical conditions",
+     "is absent due to illness or communicable disease within the employee’s immediate family or established household or in situations that place primary responsibility for care on the employee."
+    ],
+    "entitlement": [
+     "Sick leave is available for use by all eligible faculty and academic professionals immediately upon accrual.",
+     "All requests for use of sick leave must be approved by the person’s supervisor."
+    ],
+    "service_requirement": [
+     "Faculty and academic professionals who are employed to work 20 hours per week (50 percent FTE) or more for a continuous period of six or more months",
+     "Sick leave is available for use by all eligible faculty and academic professionals immediately upon accrual."
+    ],
+    "sequence": [
+     "is not an additional leave; rather, it is to be used concurrently with this policy.",
+     "Family leave is unpaid, therefore, the employee must utilize accrued sick (ACD 702–02) or vacation (ACD 704–01) hours if he or she wishes to remain in pay status for any time taken beyond the paid parental leave period."
+    ],
+    "duration_note": [
+     "Sick leave may be accumulated without limitation."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_acd702-02_health_related_leave_rev2026",
+    "2026_09_abor_6-804_sick_leave",
+    "2026_01_acd710_parental_leave_with_pay_rev2024"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Sick leave may be accumulated without limitation."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Sick leave is available for use by all eligible faculty and academic professionals immediately upon accrual."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and academic professionals who are employed to work 20 hours per week (50 percent FTE) or more for a continuous period of six or more months"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Sick leave is available for use by all eligible faculty and academic professionals immediately upon accrual."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own pregnancy and childbirth) and non_birth_parent (family illness)",
+     "quote": "is unable to perform assigned duties because of illness, injury, pregnancy, or childbirth or related medical conditions"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "is unable to perform assigned duties because of illness, injury, pregnancy, or childbirth or related medical conditions"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "50 percent FTE for six or more months; usable on accrual",
+     "quote": "Faculty and academic professionals who are employed to work 20 hours per week (50 percent FTE) or more for a continuous period of six or more months"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c4",
+     "quote": "is not an additional leave; rather, it is to be used concurrently with this policy."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c6",
+   "institution_label": "Vacation Leave",
+   "description": "Accrued vacation (22 days a year at 100 percent FTE) for faculty on fiscal-year appointments; academic-year faculty accrue none. ACD 710 lists it among balances that keep an employee in pay status beyond paid parental leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "fiscal-year faculty and academic professionals",
+   "faculty_group_note": "'Faculty and academic professionals on fiscal year appointments'; 'Faculty and academic professionals employed on an academic-year basis do not accrue vacation time.'",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "fiscal-year appointment at 50 percent FTE or more for a continuous period of six months or more",
+   "entitlement": "discretionary",
+   "entitlement_note": "Use of vacation needs the immediate supervisor's approval, with no grant language for any particular use (V2).",
+   "duration_note": "A balance: 22 days a year at 100 percent FTE, carry-over limited to 1 1/2 years' accrual.",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "schema"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and academic professionals on fiscal year appointments employed at 50 percent FTE or greater for a continuous period of six months or more accrue vacation time.",
+     "Faculty and academic professionals employed on an academic-year basis do not accrue vacation time."
+    ],
+    "eligible_parent": [
+     "are encouraged to use such leave on a regular basis for purposes of rest and renewal."
+    ],
+    "entitlement": [
+     "Before using paid vacation leave, a faculty member or academic professional on a fiscal-year appointment must receive approval from the immediate supervisor."
+    ],
+    "service_requirement": [
+     "Faculty and academic professionals on fiscal year appointments employed at 50 percent FTE or greater for a continuous period of six months or more accrue vacation time."
+    ],
+    "duration_note": [
+     "is accrued at a rate of 22 days per year from the date of appointment"
+    ]
+   },
+   "doc_ids": [
+    "2026_06_acd704-01_vacation_leave",
+    "2026_01_acd710_parental_leave_with_pay_rev2024"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "is accrued at a rate of 22 days per year from the date of appointment"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "is accrued at a rate of 22 days per year from the date of appointment"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "fiscal-year faculty and academic professionals",
+     "quote": "Faculty and academic professionals employed on an academic-year basis do not accrue vacation time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Before using paid vacation leave, a faculty member or academic professional on a fiscal-year appointment must receive approval from the immediate supervisor."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "are encouraged to use such leave on a regular basis for purposes of rest and renewal."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "fiscal-year appointment, 50 percent FTE, six months",
+     "quote": "Faculty and academic professionals on fiscal year appointments employed at 50 percent FTE or greater for a continuous period of six months or more accrue vacation time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: no role stated",
+     "quote": "Faculty and academic professionals on fiscal year appointments employed at 50 percent FTE or greater for a continuous period of six months or more accrue vacation time."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c7",
+   "institution_label": "Leave of Absence without Pay",
+   "description": "Unpaid leave of absence for faculty, granted at the provost's discretion, normally for a semester or an academic year; the text notes that leave to accommodate pregnancy or dependent care cannot always be anticipated. Also the route to extend leave after Family Leave ends.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'members of the faculty and academic professionals' (members of the Academic Assembly).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 1,
+    "units": "year"
+   },
+   "duration_note": "'Normally' a semester or an academic year (R13b: the lower value, the upper in duration_max); may be extended if it has no adverse effects upon academic planning. For faculty only a teaching appointment is ensured on return unless another assignment was approved in advance.",
+   "notice": "apply at the earliest possible date; notice of return by March 1 (academic- or fiscal-year leave) or one month before the end of a semester leave",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "arizona_state_university_c4",
+     "note": "ACD 702-03: leave may be extended after the 12-week family leave period under ACD 707."
+    }
+   ],
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13b",
+    "R9",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    ],
+    "eligible_parent": [
+     "However, it is recognized that the need to request a leave to accommodate pregnancy or dependent care cannot always be anticipated."
+    ],
+    "entitlement": [
+     "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    ],
+    "service_requirement": [
+     "Employees eligible for leaves of absence are those university personnel defined as members of the Academic Assembly under the Academic Constitution"
+    ],
+    "duration": [
+     "Normally, periods of leave will be for a semester or academic year for faculty or academic professionals employed on an academic-year basis"
+    ],
+    "sequence": [
+     "An employee who desires to extend leave after the 12-week family leave period has expired may request an extended leave of absence under ACD 707, “Leave of Absence Without Pay,” or ACD 702–02, “Health-Related Leave.”"
+    ],
+    "description": [
+     "A leave of absence without pay assures the faculty member or academic professional that following the expiration of the leave period, he or she may return to the university in the position he or she left as stated in the approval granted for the leave of absence."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_acd707_leave_without_pay",
+    "2026_03_acd702-03_family_leave",
+    "2026_04_acd702-02_health_related_leave_rev2026",
+    "2026_10_abor_6-805_leave_without_pay"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "However, it is recognized that the need to request a leave to accommodate pregnancy or dependent care cannot always be anticipated."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated (members of the Academic Assembly)",
+     "quote": "Employees eligible for leaves of absence are those university personnel defined as members of the Academic Assembly under the Academic Constitution"
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "1 semester at_least, max 1 year",
+     "quote": "Normally, periods of leave will be for a semester or academic year for faculty or academic professionals employed on an academic-year basis"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Leaves of absence without pay may be granted to members of the faculty and academic professionals upon approval by the provost of the university or designee."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c4",
+     "quote": "An employee who desires to extend leave after the 12-week family leave period has expired may request an extended leave of absence under ACD 707, “Leave of Absence Without Pay,” or ACD 702–02, “Health-Related Leave.”"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: no role stated",
+     "quote": "However, it is recognized that the need to request a leave to accommodate pregnancy or dependent care cannot always be anticipated."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c8",
+   "institution_label": "",
+   "description": "A one-semester or one-year unpaid leave granted for personal reasons may, on request and with the provost's approval, be exempted from the probationary period (ACD 506-03 circumstance 1; ACD 707).",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Tenure-eligible faculty' (ACD 506-03).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 1,
+    "units": "year"
+   },
+   "duration_note": "The exemption equals the leave: one semester or one year (R13b). Under ACD 707 'Any additional leaves during the probationary period may be exempted' by written agreement.",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "arizona_state_university_c7",
+     "note": "The exemption covers the unpaid leave it is granted with."
+    }
+   ],
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-eligible faculty"
+    ],
+    "eligible_parent": [
+     "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    ],
+    "entitlement": [
+     "A one-semester or one-year leave of absence granted for purely personal reasons having no significant relationship to the professional activity of the employee may be exempted from the probationary period, if requested by the employee and deemed appropriate by the provost of the university or designee."
+    ],
+    "service_requirement": [
+     "Tenure-eligible faculty"
+    ],
+    "duration": [
+     "A one-semester or one-year leave of absence granted for purely personal reasons having no significant relationship to the professional activity of the employee may be exempted from the probationary period, if requested by the employee and deemed appropriate by the provost of the university or designee."
+    ],
+    "sequence": [
+     "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_acd506-03_faculty_probationary_appointments",
+    "2026_05_acd707_leave_without_pay"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure-eligible faculty"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A one-semester or one-year leave of absence granted for purely personal reasons having no significant relationship to the professional activity of the employee may be exempted from the probationary period, if requested by the employee and deemed appropriate by the provost of the university or designee."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-eligible faculty"
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "1 semester at_least, max 1 year",
+     "quote": "A one-semester or one-year leave of absence granted for purely personal reasons having no significant relationship to the professional activity of the employee may be exempted from the probationary period, if requested by the employee and deemed appropriate by the provost of the university or designee."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c7",
+     "quote": "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: no role stated",
+     "quote": "a one-year or one-semester unpaid leave of absence granted for personal reasons and having no significant relationship to the professional activity of the faculty member may be exempted from the probationary period"
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c9",
+   "institution_label": "The Hartford: Arizona state plan",
+   "description": "Arizona state short-term disability plan (The Hartford, from January 1, 2026), bought by the employee through payroll deduction: 66 2/3 percent of base pay, up to six weeks for a normal birth or eight for a C-section, starting on day 16, reduced by any paid leave from ASU payroll.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: a childbirth-specific period (normal birth up to six weeks, C-section up to eight) with a pay level (66 2/3 percent). The premium is a pay-period deduction, so payer employee_paid (R1d: Arizona employee-purchased STD); counted in no paid figure. Insurance pay, not leave.",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "The page names no covered group; ACD 710 (faculty and academic professionals) refers to 'any group disability income replacement benefit policy (e.g., short-term disability insurance)' and the HR Benefits site.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Normal birth; C-section",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; if coverage is elected after the initial enrollment period and disability begins in the first 12 months of coverage, benefits start on day 31",
+   "entitlement": "guaranteed",
+   "entitlement_note": "An insurance benefit payable on a covered disability once the employee has elected the plan; payment follows the plan's terms, not an approval (R1d).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_max": {
+    "value": 8,
+    "units": "week"
+   },
+   "duration_variants": {
+    "normal_birth": "up to 6 weeks",
+    "c_section": "up to 8 weeks"
+   },
+   "duration_note": "R13b: normal birth up to six weeks, C-section up to eight. Disability due to illness is paid up to 18 weeks (benefits from day 16). The benefit is reduced by 100 percent of any paid leave benefit after the elimination period, so during paid parental leave only the $67.31 minimum is paid.",
+   "time_window": "benefits begin on day 16 for childbirth (day 31 if coverage was elected late and disability begins in the first 12 months)",
+   "pay_fraction": "66⅔% of base pay",
+   "pay_fraction_pct": 66.7,
+   "pay_cap": "up to a maximum of $897.43 a week; reduced by any paid leave benefit from ASU Payroll",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "arizona_state_university_c1",
+     "start_offset_weeks": 2.14,
+     "note": "ACD 710: paid parental leave coordinates with group disability benefits; benefits begin day 16 (15 calendar days = 2.14 weeks, R11b)."
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "R1d",
+    "R13b",
+    "R11b",
+    "R15"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks.",
+     "Pays 66⅔% of base pay, up to a maximum of $897.43."
+    ],
+    "faculty_group": [
+     "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary."
+    ],
+    "eligible_parent": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks."
+    ],
+    "entitlement": [
+     "The Hartford: Arizona state plan effective Jan. 1, 2026"
+    ],
+    "duration": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks."
+    ],
+    "pay_fraction": [
+     "Pays 66⅔% of base pay, up to a maximum of $897.43."
+    ],
+    "sequence": [
+     "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary.",
+     "Begins day 16 if due to illness or childbirth."
+    ],
+    "service_requirement": [
+     "If coverage is elected after the initial new hire or eligibility enrollment period and disability begins during the first 12 months of coverage, benefits start on day 31 if a disability is due to illness or pregnancy."
+    ],
+    "payer": [
+     "Annual salary or the maximum covered salary divided by $100 multiplied by $0.2502, then divided by 26 equals your pay period deduction."
+    ],
+    "pay_cap": [
+     "Reduced by the amount of any paid leave benefit received from ASU Payroll while you are collecting short-term disability benefits."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_short_term_disability_plan_comparison",
+    "2026_01_acd710_parental_leave_with_pay_rev2024"
+   ],
+   "flags": [
+    "cross_reference_not_saved: The Hartford Arizona state short-term disability plan (plan document)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "Annual salary or the maximum covered salary divided by $100 multiplied by $0.2502, then divided by 26 equals your pay period deduction."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed",
+     "quote": "The Hartford: Arizona state plan effective Jan. 1, 2026"
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "6 weeks up_to, max 8 (C-section)",
+     "quote": "C-section pays up to eight weeks."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (childbirth disability)",
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "66 2/3 percent of base pay",
+     "quote": "Pays 66⅔% of base pay, up to a maximum of $897.43."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c1, start_offset_weeks 2.14 (benefits begin day 16)",
+     "quote": "Begins day 16 if due to illness or childbirth."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "late-enrollment delay recorded",
+     "quote": "If coverage is elected after the initial new hire or eligibility enrollment period and disability begins during the first 12 months of coverage, benefits start on day 31 if a disability is due to illness or pregnancy."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c10",
+   "institution_label": "Unum: ASU plan",
+   "description": "Optional ASU short-term disability plan (Unum, effective September 1, 2014), bought by the employee through payroll deduction: 70 percent of salary up to the chosen option's maximum, up to six weeks for a normal birth or eight for a C-section; paid in addition to ASU paid leave.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: a childbirth-specific period (normal birth up to six weeks, C-section up to eight) with a pay level (70 percent). Premiums are a pay-period deduction, so payer employee_paid (R1d); counted in no paid figure. Insurance pay, not leave.",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "The page names no covered group ('ASU plan'); ACD 710 (faculty and academic professionals) refers to group short-term disability insurance.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Normal birth; C-section",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; pregnancy is not a pre-existing condition, but pregnancy complications are",
+   "entitlement": "guaranteed",
+   "entitlement_note": "An insurance benefit payable on a covered disability once elected (R1d).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_max": {
+    "value": 8,
+    "units": "week"
+   },
+   "duration_variants": {
+    "normal_birth": "up to 6 weeks",
+    "c_section": "up to 8 weeks"
+   },
+   "duration_note": "R13b: normal birth up to six weeks, C-section up to eight; the plan's maximum is 26 weeks. Benefits begin on the first day if hospitalized for 24 hours or more, otherwise on the 31st day.",
+   "time_window": "benefits begin on the first day if hospitalized for 24 hours or more, otherwise on the 31st day",
+   "pay_fraction": "70% of your actual salary or the maximum covered salary of your chosen option, whichever is less",
+   "pay_fraction_pct": 70,
+   "pay_cap": "Option A up to $750, Option B up to $1500, Option C up to $2000 a week",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "arizona_state_university_c1",
+     "start_offset_weeks": 4.29,
+     "note": "Benefits begin on the 31st day if not hospitalized (30 calendar days = 4.29 weeks, R11b); from the first day after a hospital stay of 24 hours or more. Paid in addition to ASU paid leave."
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "R1d",
+    "R13b",
+    "R11b",
+    "R15"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks.",
+     "Pays 70% of your actual salary or the maximum covered salary of your chosen option, whichever is less"
+    ],
+    "faculty_group": [
+     "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary."
+    ],
+    "eligible_parent": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks."
+    ],
+    "entitlement": [
+     "Unum: ASU plan effective Sept.1, 2014"
+    ],
+    "duration": [
+     "Normal birth pays up to six weeks.",
+     "C-section pays up to eight weeks."
+    ],
+    "pay_fraction": [
+     "Pays 70% of your actual salary or the maximum covered salary of your chosen option, whichever is less"
+    ],
+    "sequence": [
+     "You can receive both Unum short-term disability benefit and ASU paid leave benefit.",
+     "31st day if not hospitalized."
+    ],
+    "service_requirement": [
+     "Pregnancy is not considered a pre-existing condition."
+    ],
+    "payer": [
+     "Annual salary or the maximum covered salary divided by $100 multiplied by $0.695 then divided by 26 equals your pay period deduction in 2026."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_short_term_disability_plan_comparison",
+    "2026_01_acd710_parental_leave_with_pay_rev2024"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Unum ASU short-term disability plan (plan document)",
+    "cross_reference_not_saved: Compassionate Transfer of Leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "Annual salary or the maximum covered salary divided by $100 multiplied by $0.695 then divided by 26 equals your pay period deduction in 2026."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Paid parental leave will coordinate benefits with any group disability income replacement benefit policy (e.g., short- term disability insurance), up to 100 percent of the recipient’s base salary."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed",
+     "quote": "Unum: ASU plan effective Sept.1, 2014"
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "6 weeks up_to, max 8 (C-section)",
+     "quote": "C-section pays up to eight weeks."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (childbirth disability)",
+     "quote": "Normal birth pays up to six weeks."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "70 percent of salary",
+     "quote": "Pays 70% of your actual salary or the maximum covered salary of your chosen option, whichever is less"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c1, start_offset_weeks 4.29 (benefits begin day 31 if not hospitalized)",
+     "quote": "31st day if not hospitalized."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Pregnancy is not considered a pre-existing condition."
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c11",
+   "institution_label": "",
+   "description": "Child care family leave may be taken, with the supervisor's approval, on a reduced work schedule not exceeding the equivalent of 12 work weeks (60 work days at 100 percent FTE), instead of one continuous block.",
+   "mechanism": "part_time_option",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Family Leave applies to 'All ASU employees, including faculty'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "the birth, adoption, or placement with an ASU employee for foster care of a child",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours in the previous 12 months",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Hours reduced per day or week; the reduction may not exceed the equivalent of 12 work weeks (60 work days at 100 percent FTE). Unpaid for the hours not worked.",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "arizona_state_university_c4",
+     "note": "An alternative way of taking the child care family leave."
+    }
+   ],
+   "rule_applied": [
+    "R3",
+    "V2",
+    "R15b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All ASU employees, including faculty, academic professionals, administrators, service professionals, and classified staff"
+    ],
+    "eligible_parent": [
+     "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    ],
+    "entitlement": [
+     "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    ],
+    "duration": [
+     "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    ],
+    "service_requirement": [
+     "who have been employed at ASU for at least 12 months and have worked at least 1,250 hours during the previous 12 months"
+    ],
+    "sequence": [
+     "Child care leave must be taken during one continuous time period.",
+     "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_acd702-03_family_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "After accrued vacation time is exhausted, the remainder of the leave time is without pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All ASU employees, including faculty, academic professionals, administrators, service professionals, and classified staff"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of c4",
+     "quote": "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 workweeks up_to ('not to exceed the equivalent of 12 work weeks')",
+     "quote": "With the supervisor’s approval, leave may be taken on a reduced work schedule, meaning a schedule that reduces the number of hours worked per day or week but not to exceed the equivalent of 12 work weeks, e.g., 60 work days for 100 percent FTE employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "A leave of absence may be used for the birth, adoption, or placement with an ASU employee for foster care of a child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours",
+     "quote": "who have been employed at ASU for at least 12 months and have worked at least 1,250 hours during the previous 12 months"
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c12",
+   "institution_label": "",
+   "description": "A tenure-eligible faculty member may, with approval and a signed agreement, work at less than 100 percent FTE, with the probationary period extended and contributions expected in proportion to FTE. Available for any reason.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Tenure-eligible faculty' (ACD 506-03).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated ('for one or more years'); pay in proportion to FTE.",
+   "pay_fraction": "in proportion to FTE",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-eligible faculty"
+    ],
+    "eligible_parent": [
+     "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    ],
+    "entitlement": [
+     "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended.",
+     "At the time that approval for less than a 100 percent FTE appointment is given, an agreement must be prepared and signed by the faculty member, chair/director of the academic unit, and the supervising dean"
+    ],
+    "pay_fraction": [
+     "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    ],
+    "service_requirement": [
+     "Tenure-eligible faculty"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_acd506-03_faculty_probationary_appointments"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure-eligible faculty"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "At the time that approval for less than a 100 percent FTE appointment is given, an agreement must be prepared and signed by the faculty member, chair/director of the academic unit, and the supervising dean"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: no role stated",
+     "quote": "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay in proportion to FTE",
+     "quote": "An individual working in a tenure- eligible position at less than 100 percent FTE for one or more years may have the probationary period extended."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-eligible faculty"
+    }
+   ]
+  },
+  {
+   "component_id": "arizona_state_university_c13",
+   "institution_label": "",
+   "description": "Postdoctoral scholars and graduate students with a .50 FTE RA/TA appointment and one academic year of service may receive up to twelve weeks of paid parental leave, keeping stipend and benefits, funded by the department.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "postdoctoral scholars and graduate students with a .50 FTE RA/TA appointment",
+   "faculty_group_note": "Not faculty.",
+   "eligible_parent": [
+    "any_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "for the birth or adoption of a child",
+   "caregiver_condition": "none",
+   "service_requirement": "at least one academic year's service",
+   "dual_employee_rule": "both parents postdocs or RA/TAs: may split the leave between them",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "continue to receive their stipend and associated benefits",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    ],
+    "eligible_parent": [
+     "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    ],
+    "entitlement": [
+     "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    ],
+    "duration": [
+     "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    ],
+    "pay_fraction": [
+     "will continue to receive their stipend and associated benefits (health insurance and tuition remission) during this twelve‐week period."
+    ],
+    "service_requirement": [
+     "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    ],
+    "dual_employee_rule": [
+     "they may choose to split the leave between them."
+    ],
+    "payer": [
+     "The department is responsible for funding these costs."
+    ]
+   },
+   "doc_ids": [
+    "2026_07_provost_parental_leave_page"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Postdoctoral Guidelines"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "will continue to receive their stipend and associated benefits (health insurance and tuition remission) during this twelve‐week period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The department is responsible for funding these costs."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "postdoctoral scholars and graduate students with a .50 FTE RA/TA appointment",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent, adoptive",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks up_to",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "stipend continues (100)",
+     "quote": "will continue to receive their stipend and associated benefits (health insurance and tuition remission) during this twelve‐week period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "one academic year of service",
+     "quote": "Postdoctoral scholars and graduate students with a .50 FTE research or teaching assistantship (RA/TA) appointment who have completed at least one academic year's service are eligible for up to twelve weeks of paid parental leave for the birth or adoption of a child"
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "arizona_state_university_c1",
+    "arizona_state_university_c13"
+   ]
+  },
+  "C2": {
+   "components": [
+    "arizona_state_university_c2"
+   ]
+  },
+  "C3": {
+   "components": [
+    "arizona_state_university_c5",
+    "arizona_state_university_c9",
+    "arizona_state_university_c10"
+   ]
+  },
+  "C4": {
+   "components": [
+    "arizona_state_university_c4"
+   ],
+   "not_components": [
+    {
+     "statute": "Family and Medical Leave Act, qualifying exigency and military caregiver leave (29 U.S.C. 2612(a)(1)(E), 2612(a)(3); ACD 702-03 item 7; ACD 702-02)",
+     "reason": "Sections of the Act for military family situations, unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "National Defense Authorization Act 2008 (source of ACD 702-02)",
+     "reason": "Military family leave provisions, unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Arizona Revised Statutes 38-615 (cited in ACD 702-02 and ABOR 6-804; ACD 702-02 also lists § 35-615 among its sources)",
+     "reason": "Payment for accumulated sick leave at retirement; gives no leave, pay or protection for a birth (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c5"
+   ]
+  },
+  "C6": {
+   "components": [
+    "arizona_state_university_c6",
+    "arizona_state_university_c7"
+   ]
+  },
+  "C7": {
+   "components": [
+    "arizona_state_university_c3",
+    "arizona_state_university_c8"
+   ]
+  },
+  "C8": {
+   "components": [
+    "arizona_state_university_c11",
+    "arizona_state_university_c12"
+   ]
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_acd710_parental_leave_with_pay_rev2024",
+     "2026_03_acd702-03_family_leave",
+     "2026_04_acd702-02_health_related_leave_rev2026",
+     "2026_05_acd707_leave_without_pay",
+     "2026_07_provost_parental_leave_page",
+     "2026_08_short_term_disability_plan_comparison",
+     "2026_09_abor_6-804_sick_leave",
+     "2026_10_abor_6-805_leave_without_pay",
+     "2026_02_acd506-03_faculty_probationary_appointments",
+     "2026_06_acd704-01_vacation_leave"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnan",
+     "transfer",
+     "light duty",
+     "hazard",
+     "lactation",
+     "discrimination"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_03_acd702-03_family_leave",
+     "2026_04_acd702-02_health_related_leave_rev2026",
+     "2026_01_acd710_parental_leave_with_pay_rev2024",
+     "2026_09_abor_6-804_sick_leave"
+    ],
+    "terms": [
+     "FMLA",
+     "first days",
+     "regular work time",
+     "paid family leave"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_acd710_parental_leave_with_pay_rev2024#001": {
+   "used_in": [
+    "arizona_state_university_c1",
+    "arizona_state_university_c2",
+    "arizona_state_university_c3",
+    "arizona_state_university_c4",
+    "arizona_state_university_c9"
+   ]
+  },
+  "2026_02_acd506-03_faculty_probationary_appointments#001": {
+   "used_in": [
+    "arizona_state_university_c3",
+    "arizona_state_university_c8",
+    "arizona_state_university_c12"
+   ]
+  },
+  "2026_02_acd506-03_faculty_probationary_appointments#002": {
+   "used_in": [
+    "arizona_state_university_c3",
+    "arizona_state_university_c8",
+    "arizona_state_university_c12"
+   ]
+  },
+  "2026_02_acd506-03_faculty_probationary_appointments#003": {
+   "not_relevant": "Annual feedback and probationary review procedure; no leave or tenure-clock provision."
+  },
+  "2026_02_acd506-03_faculty_probationary_appointments#004": {
+   "not_relevant": "Conditional retention and notice of termination; no leave or tenure-clock provision."
+  },
+  "2026_03_acd702-03_family_leave#001": {
+   "used_in": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c11",
+    "arizona_state_university_c7"
+   ]
+  },
+  "2026_03_acd702-03_family_leave#002": {
+   "used_in": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c11",
+    "arizona_state_university_c7"
+   ]
+  },
+  "2026_03_acd702-03_family_leave#003": {
+   "used_in": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c11",
+    "arizona_state_university_c7"
+   ]
+  },
+  "2026_03_acd702-03_family_leave#004": {
+   "used_in": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c11",
+    "arizona_state_university_c7"
+   ]
+  },
+  "2026_04_acd702-02_health_related_leave_rev2026#001": {
+   "used_in": [
+    "arizona_state_university_c5"
+   ]
+  },
+  "2026_05_acd707_leave_without_pay#001": {
+   "used_in": [
+    "arizona_state_university_c7",
+    "arizona_state_university_c8"
+   ]
+  },
+  "2026_06_acd704-01_vacation_leave#001": {
+   "used_in": [
+    "arizona_state_university_c6"
+   ]
+  },
+  "2026_07_provost_parental_leave_page#001": {
+   "used_in": [
+    "arizona_state_university_c1",
+    "arizona_state_university_c2",
+    "arizona_state_university_c13"
+   ]
+  },
+  "2026_08_short_term_disability_plan_comparison#001": {
+   "used_in": [
+    "arizona_state_university_c9",
+    "arizona_state_university_c10"
+   ]
+  },
+  "2026_09_abor_6-804_sick_leave#001": {
+   "used_in": [
+    "arizona_state_university_c5"
+   ]
+  },
+  "2026_10_abor_6-805_leave_without_pay#001": {
+   "used_in": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c7"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "arizona_state_university_c1",
+    "arizona_state_university_c13"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "arizona_state_university_c9",
+    "arizona_state_university_c10"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "absent": "No employer sick or disability plan beyond the employee-paid short-term disability plans (c9, c10, coded as childbirth benefits by V1) and accrued sick leave (c5); searched all ten documents for 'disability', 'salary continuation', 'long-term'."
+  },
+  "own_accrual": {
+   "components": [
+    "arizona_state_university_c5",
+    "arizona_state_university_c6"
+   ]
+  },
+  "donated_leave": {
+   "absent": "The short-term disability page names 'Compassionate Transfer of Leave' (flagged cross_reference_not_saved on c10) but no saved document states its terms; searched all documents for 'donat', 'transfer of leave', 'shared leave', 'bank'."
+  },
+  "government_benefit": {
+   "absent": "Arizona has no state paid family or disability program in the saved documents or the program table; searched all documents for 'state program', 'paid family', 'disability insurance'."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit; searched all documents for 'top-up', 'supplement', 'difference'."
+  },
+  "modified_duties": {
+   "components": [
+    "arizona_state_university_c2"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "arizona_state_university_c4",
+    "arizona_state_university_c7"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "arizona_state_university_c3",
+    "arizona_state_university_c8"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "arizona_state_university_c11",
+    "arizona_state_university_c12"
+   ]
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, hazard program or equal-treatment provision for employees; searched all documents for 'accommodat', 'transfer', 'hazard', 'discriminat'."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "arizona_state_university_c4"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees only; ASU is a state university."
+  }
+ },
+ "notes": [
+  "Governing documents: ACD 710 'Parental Leave with Pay' (revised 6/1/2024), ACD 702-03 'Family Leave' (the university's FMLA policy), ACD 702-02 'Health-Related Leave' (revised 7/1/2026), ACD 707 'Leave of Absence without Pay', ACD 704-01 'Vacation Leave' and ACD 506-03 'Faculty Probationary Appointments', all from the Academic Affairs Manual, with Arizona Board of Regents policies 6-804 (sick leave) and 6-805 (leave without pay), which leave faculty sick-leave and unpaid-leave rules to each university. All are live copies retrieved in November 2026, each read as the version in force on its stated revision date.",
+  "The Academic Personnel parental-leave page is an information page ('for informational purposes only'), last amended July 1, 2019, which defers to ACD 710. Where it differs from ACD 710 (revised 2024), ACD 710 governs (source precedence): the page says the leave commences upon the birth and is available for the 12 weeks immediately following it, where ACD 710 allows a single block within twelve months; it says a stillbirth allows a maximum of six weeks, where ACD 710 says twelve weeks paid within the first six weeks of delivery; it says the leave 'may run concurrently with FMLA' and is 'limited to a total of twelve-weeks per birth or adoption per family', where ACD 710 says employees 'will not need to use FMLA to cover this time' and gives 18 weeks where both parents work at ASU, neither taking more than 12.",
+  "Paid parental leave (c1) and Family Leave (c4): ACD 710 says employees will not need to use FMLA for the paid leave and that leave 'beyond the twelve weeks' is taken as unpaid family leave, kept in pay status with accrued sick or vacation hours; the family leave is therefore placed after the paid leave (S1 exception).",
+  "The short-term disability page compares three plans: the optional Unum ASU plan (effective September 1, 2014), the MetLife Arizona state plan (effective until December 31, 2025, so not in force on the reference date and not coded) and The Hartford Arizona state plan (effective January 1, 2026). Both plans in force are paid for by employee payroll deduction and are coded employee_paid. The page does not say which employees may enroll.",
+  "The provost page also states paid parental leave for staff (under SPP 708, not saved; the same benefit as ACD 710) and an academic accommodation period of one semester for graduate students recovering from childbirth; neither covers faculty, and the staff benefit is not coded separately.",
+  "Documents cited but not saved: SPP 708 (staff parental leave); the Postdoctoral Guidelines; P15 'Family Leave Procedures'; ACD 702-04 'Bereavement Leave'; ACD 705 'Sabbatical Leave'; ACD 507-05 and ACD 507-02 (academic professional probationary appointments); ACD 505-04, 506-04, 506-05, 506-10, 508-01, 509-02, 112-01, ACD 601-06; P2 and P3 (probationary review guides); the 'Extended Leave of Absence' policy (staff); the Compassionate Transfer of Leave program; the short-term disability plan documents; the HR Benefits web site.",
+  "No document states the term's length; ACD 710 and ACD 506-03 refer to semesters, so the calendar kind is recorded as semester.",
+  "Birth parent chain: paid parental leave 12 weeks (within the semester of alternate duties to the end of the semester in progress) -> Family Leave (FMLA) up to 12 work weeks, with accrued sick leave concurrent -> leave of absence without pay (general purpose, discretionary); employee-paid short-term disability concurrent with the paid leave from day 16 (Hartford) or day 31 (Unum).",
+  "Non-birth parent chain: paid parental leave 12 weeks (within the semester of alternate duties to the end of the semester in progress) -> Family Leave (FMLA) up to 12 work weeks -> leave of absence without pay (general purpose, discretionary)."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

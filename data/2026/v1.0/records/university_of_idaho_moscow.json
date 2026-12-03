@@ -1,0 +1,1749 @@
+{
+ "institution": "University of Idaho, Moscow",
+ "slug": "university_of_idaho_moscow",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The unit administrator shall provide to the candidate items a-d below, in the format prescribed by the provost’s administrative guidance (B-2 herein), at least five business days prior to the beginning of the semester in which the promotion or tenure review is scheduled to begin."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_fsh3710_leave_policies",
+   "url": "https://www.uidaho.edu/policies/fsh/3/3710",
+   "title": "FSH 3710 - Leave Policies for All Employees (University of Idaho Faculty Staff Handbook)",
+   "version_or_effective_date": "Amended January 2023 (page header: Last updated: January 1, 2022)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_fsh3500_promotion_tenure",
+   "url": "https://www.uidaho.edu/policies/fsh/3/3500",
+   "title": "FSH 3500 - Promotion and Tenure (University of Idaho Faculty Staff Handbook)",
+   "version_or_effective_date": "Last updated: July 1, 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_apm5509_leave_procedures",
+   "url": "https://www.uidaho.edu/policies/apm/55/09",
+   "title": "APM 55.09 - Employee Leave Benefits (University of Idaho Administrative Procedures Manual)",
+   "version_or_effective_date": "Last updated: January 1, 2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_sboe_policy_IIG_faculty",
+   "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/iig_faculty_institution_only_1212.pdf",
+   "title": "Idaho State Board of Education Governing Policies and Procedures II.G, Policies Regarding Faculty (Institutional Faculty Only)",
+   "version_or_effective_date": "December 2025",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [
+  {
+   "weeks": 12,
+   "components": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "All family medical leave, parenting leave included, is limited to 12 weeks or 480 hours (full-time) in a rolling 12-month period.",
+   "evidence": [
+    "A maximum of up to 12 weeks or a total of 480 hours of family medical leave may be granted to eligible full-time employees during a rolling 12 month period.",
+    "Employees are eligible for paid Parenting Leave if they meet the criteria under L-3. Parenting Leave used under Section E provides some compensation for Parenting Leave under Family Medical Leave and is Family Medical Leave."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "12 weeks over the paid parenting leave and FMLA leave for birth and for a serious health condition, both roles",
+     "quote": "A maximum of up to 12 weeks or a total of 480 hours of family medical leave may be granted to eligible full-time employees during a rolling 12 month period."
+    }
+   ]
+  },
+  {
+   "weeks": 12,
+   "components": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c2"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "No more than 12 weeks of parenting leave, paid or unpaid, in a rolling 12-month period; multiple births or adoptions within 12 months do not increase it.",
+   "evidence": [
+    "An employee may not receive more than 12 weeks of (paid or unpaid) parenting leave in a rolling 12-month period."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "12 weeks over paid parenting leave and the FMLA parenting leave, both roles",
+     "quote": "An employee may not receive more than 12 weeks of (paid or unpaid) parenting leave in a rolling 12-month period."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_idaho_moscow_c1",
+   "institution_label": "paid Parenting Leave",
+   "description": "Up to 432 hours (full-time; 10.8 weeks at 40 hours per week) of paid parenting leave to bond with a child after a birth, adoption or foster placement, used continuously or as a predefined reduced schedule within 12 weeks of the event; it is Family and Medical Leave and runs concurrently with the FMLA.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "A dedicated paid leave for parenting that the university provides; not a sick or disability plan.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Available to UI employees listed in A-6 (a): benefit-eligible employees holding a board-appointed position at least half time; academic-year faculty are named as benefit-eligible in K-2.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth, adoption, or foster placement of a child; both parents; Adoptive or foster parents",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months of employment and at least 1250 hours in the previous 12 months (FMLA eligibility, L-3)",
+   "dual_employee_rule": "if both parents are university employees eligible for FMLA, the leave is shared and may not exceed 480 hours (12 weeks) of total leave, paid or unpaid",
+   "entitlement": "guaranteed",
+   "entitlement_note": "E-2.a: eligible employees 'will receive' the paid leave; the specific grant governs the general statement in A-2 that all leaves are subject to approval (source precedence). The application through Benefit Services (E-5) is the FMLA application, an arrangement.",
+   "duration": {
+    "value": 432,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "432 hours for a full-time employee = 10.8 weeks (R11, 40 hours = 1 week); pro-rated for less than full-time employees. To be used within the 12 weeks immediately after the birth, adoption or foster placement; no more than 12 weeks of parenting leave (paid or unpaid) in a rolling 12-month period, and multiple births or adoptions within 12 months do not increase it.",
+   "pay_fraction": "paid parenting leave",
+   "time_window": "must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child; continuously or as a predefined reduced work schedule, not intermittently",
+   "notice": "request an application at least 30 days in advance when the need is foreseeable; otherwise as much notice as possible",
+   "return_obligation": "an employee who fails to return to work for at least 30 days after family medical leave may be obligated to repay health-coverage costs and any portion of paid parenting leave",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_idaho_moscow_c2",
+     "note": "E-2.d: paid parenting leave runs concurrently with FMLA leave and is counted toward its 12 weeks; the paid hours compensate part of the FMLA parenting leave, so they lie within the statutory leave from its start (S1)."
+    }
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "R11",
+    "R13",
+    "R5",
+    "V2",
+    "S1",
+    "R9",
+    "U8",
+    "U1",
+    "source_precedence"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Parenting leave is available to UI employees listed in A-6 (a) who also meet the specific eligibility criteria as described in Section L.",
+     "Benefit-eligible employees are those who hold a board-appointed position [FSH 3080] and are employed at least half time or greater.",
+     "Benefit-eligible employees, including academic year faculty who do not accrue annual leave, are eligible to receive shared leave."
+    ],
+    "eligible_parent": [
+     "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child.",
+     "If both parents are employees of the university and eligible for FMLA leave under Section L, the leave must be shared between parents and not exceed 480 hours (12 weeks) of total leave (paid or unpaid)."
+    ],
+    "entitlement": [
+     "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    ],
+    "duration": [
+     "Eligible University of Idaho employees may use up to 432 hours (prorated for less than full time employees) of Family and Medical Leave as paid parenting leave due to the birth, adoption, or foster placement of the child.",
+     "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    ],
+    "pay_fraction": [
+     "Paid parenting leave is compensated using up to the maximum allotted paid parenting leave balance (432 hours for full time) in the first 12 weeks following the birth, adoption, or foster placement of a child. Paid parenting leave will be paid on regularly scheduled pay dates."
+    ],
+    "sequence": [
+     "Paid parenting leave shall run concurrently with leave under the FMLA."
+    ],
+    "service_requirement": [
+     "Employees are eligible for paid Parenting Leave if they meet the criteria under L-3. Parenting Leave used under Section E provides some compensation for Parenting Leave under Family Medical Leave and is Family Medical Leave.",
+     "If the employee has been employed by the university for a minimum of 12 months and has worked at least 1250 hours during the previous 12 month period prior to the requested leave, the employee is eligible for family medical leave. This eligibility requirement applies to eligibility for Parenting Leave under Section E."
+    ],
+    "time_window": [
+     "Employees may use paid parenting leave continuously for up to 12 weeks or as a predefined reduced work schedule as long as it is used within 12 weeks of the birth or adoption of the child. Employees may not use paid parenting leave intermittently."
+    ],
+    "dual_employee_rule": [
+     "If both parents are employees of the university and eligible for FMLA leave under Section L, the leave must be shared between parents and not exceed 480 hours (12 weeks) of total leave (paid or unpaid)."
+    ],
+    "notice": [
+     "When the need for Parenting Leave is foreseeable, an employee must request an application at least 30 days in advance of the need for leave."
+    ],
+    "return_obligation": [
+     "An employee who applies for and is granted family medical leave and fails to return to work for at least 30 days upon the expiration of their family medical leave period may be obligated to repay the costs of health coverage and any portion of paid parenting leave provided by the university during any portion of family medical leave."
+    ],
+    "job_protection": [
+     "Upon return from Parenting Leave, employees will be assigned to their same or similar position with equivalent pay and status."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies"
+   ],
+   "flags": [
+    "cross_reference_not_saved: FSH 3710 R-1 (exceptions to university leave policies; the saved FSH 3710 has no Section R)",
+    "cross_reference_not_saved: FSH 3710 L-13.b (alternate or reduced work schedules; the saved FSH 3710 L-13 has no subsection b)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "An employee who applies for and is granted family medical leave and fails to return to work for at least 30 days upon the expiration of their family medical leave period may be obligated to repay the costs of health coverage and any portion of paid parenting leave provided by the university during any portion of family medical leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid parenting leave, paid on regular pay dates; no percentage stated",
+     "quote": "Paid parenting leave is compensated using up to the maximum allotted paid parenting leave balance (432 hours for full time) in the first 12 weeks following the birth, adoption, or foster placement of a child. Paid parenting leave will be paid on regularly scheduled pay dates."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Benefit-eligible employees, including academic year faculty who do not accrue annual leave, are eligible to receive shared leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster: any employee parent after a birth, and adoptive and foster parents",
+     "quote": "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "guaranteed",
+     "quote": "All leaves are subject to approval."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "432 hours = 10.8 weeks at 40 hours per week",
+     "quote": "Eligible University of Idaho employees may use up to 432 hours (prorated for less than full time employees) of Family and Medical Leave as paid parenting leave due to the birth, adoption, or foster placement of the child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "up_to ('up to', 'maximum of')",
+     "quote": "Eligible employees will receive a maximum of 432 hours (full-time employees) of paid parenting leave for the birth, adoption, or foster placement of a child that must be used within 12 weeks immediately after the birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "within the FMLA leave (c2), from its start",
+     "quote": "Paid parenting leave shall run concurrently with leave under the FMLA."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "Employees may use paid parenting leave continuously for up to 12 weeks or as a predefined reduced work schedule as long as it is used within 12 weeks of the birth or adoption of the child. Employees may not use paid parenting leave intermittently."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1250 hours (within two years); counted",
+     "quote": "If the employee has been employed by the university for a minimum of 12 months and has worked at least 1250 hours during the previous 12 month period prior to the requested leave, the employee is eligible for family medical leave. This eligibility requirement applies to eligibility for Parenting Leave under Section E."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c2",
+   "institution_label": "Family Medical Leave",
+   "description": "Federal FMLA leave as administered under FSH 3710 L for the birth of a child and care of the newborn, or placement for adoption or foster care: 12 workweeks of job-protected leave in a rolling 12-month period, generally unpaid, encompassing the paid parenting leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Available to all UI employees subject to the eligibility criteria of Section L (12 months and 1250 hours).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "the birth of a child of the employee and/or in order to care for such child; the placement of a child with the employee for adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "dual_employee_rule": "if both parents are university employees eligible for FMLA, parenting leave is shared and may not exceed 480 hours (12 weeks) of total leave",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Statutory entitlement (29 U.S.C. 2612(a)(1)); FSH 3710 L states that the federal Act will be followed.",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "12 workweeks (480 hours full-time) in a rolling 12-month period, shared with all other family medical leave (own or family serious health condition, c3); the paid parenting leave (c1) counts toward it. The paid parenting leave pays part of it; accrued leave may cover the remainder (E-4). FSH 3710 L-4 states the same length as a maximum of up to 12 weeks or 480 hours.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation",
+    "compensatory"
+   ],
+   "medical_certification": false,
+   "time_window": "completed within 12 months of the birth, adoption, or foster care placement of a child",
+   "notice": "at least 30 days in advance when foreseeable",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)(A)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U7",
+    "S1",
+    "R13",
+    "R9",
+    "R5",
+    "U8",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "(Available to all UI employees subject to specific eligibility criteria described in Section L)",
+     "Federal Family and Medical Leave Act 29 U.S.C 2601 and amendments will be followed when administering FMLA."
+    ],
+    "eligible_parent": [
+     "the birth of a child of the employee and/or in order to care for such child",
+     "the placement of a child with the employee for adoption or foster care",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Because of the placement of a son or daughter with the employee for adoption or foster care."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "If the employee has been employed by the university for a minimum of 12 months and has worked at least 1250 hours during the previous 12 month period prior to the requested leave, the employee is eligible for family medical leave. This eligibility requirement applies to eligibility for Parenting Leave under Section E.",
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title; and",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "time_window": [
+     "Family medical leave requests for parenting must be approved in advance and completed within 12 months of the birth, adoption, or foster care placement of a child.",
+     "The entitlement to leave under subparagraphs (A) and (B) of paragraph (1) for a birth or placement of a son or daughter shall expire at the end of the 12-month period beginning on the date of such birth or placement."
+    ],
+    "must_exhaust_first": [
+     "Employees can use parenting leave as outlined or choose to use a combination of accrued paid leave or unpaid leave if all other leave is exhausted (See Section N regarding use of unpaid leave)."
+    ],
+    "dual_employee_rule": [
+     "If both parents are employees of the university and eligible for FMLA leave under Section L, the leave must be shared between parents and not exceed 480 hours (12 weeks) of total leave (paid or unpaid).",
+     "In any case in which a husband and wife entitled to leave under subsection (a) are employed by the same employer, the aggregate number of workweeks of leave to which both may be entitled may be limited to 12 workweeks during any 12-month period, if such leave is taken—"
+    ],
+    "job_protection": [
+     "Upon return from Parenting Leave, employees will be assigned to their same or similar position with equivalent pay and status.",
+     "Upon return from family medical leave, employees will be assigned to their same or similar position with equivalent pay and status with or without reasonable accommodation, as appropriate, in accordance with the Americans with Disabilities Act."
+    ],
+    "encompassed": [
+     "The entitlement to leave under subparagraphs (a) and (b) of this section L-1 for a birth or placement of a child is encompassed in the Parenting Leave described in Section E, of this policy."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Federal Family and Medical Leave Act 29 U.S.C 2601 and amendments will be followed when administering FMLA."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Family medical leave and/or service member family medical leave is generally leave without pay. However, when the absence also qualifies for the use of sick leave, if available, employees must first use accrued sick leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "the birth of a child of the employee and/or in order to care for such child"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "(Available to all UI employees subject to specific eligibility criteria described in Section L)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "entitlement",
+     "rule": "U2",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks from the statute",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "exact: 'a total of 12 workweeks', no qualifying word",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours (29 U.S.C. 2611(2)); within two years, counted (U8)",
+     "quote": "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "the birth of a child of the employee and/or in order to care for such child"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c3",
+   "institution_label": "Family Medical Leave",
+   "description": "FMLA leave for the employee's own serious health condition (pregnancy and prenatal care included) or to care for an immediate family member with a serious health condition; part of the same 12 workweeks in a rolling 12-month period as all family medical leave; generally unpaid, with accrued sick leave used first.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Available to all UI employees subject to the eligibility criteria of Section L (12 months and 1250 hours).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "because of the employee’s own serious health condition [L-5]; to care for an immediate family member as defined in [A-3] of this policy with a serious health condition",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "dual_employee_rule": "each may take: a maximum 12 weeks of leave for each employee to care for a family member",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Statutory entitlement (29 U.S.C. 2612(a)(1)(C)-(D)).",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "12 workweeks in a rolling 12-month period, the same allowance as all other family medical leave, including parenting leave (c1, c2). Parenting leave is separate and distinct from the birth mother's medical leave for pregnancy and childbirth (E-1.b), but both are family medical leave within the one 12-week allowance (L-4). On exhaustion of FMLA, continued leave for the employee's own serious health condition follows 'federal and state guidance', with no stated length.",
+   "must_exhaust_first": [
+    "sick"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "certification from the healthcare provider documenting medical necessity; a return-to-work release for the employee's own serious health condition",
+   "statute_source": "29 U.S.C. 2612(a)(1)(C)-(D); eligibility 29 U.S.C. 2611(2)(A)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U5",
+    "R13",
+    "R9",
+    "U8",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "(Available to all UI employees subject to specific eligibility criteria described in Section L)"
+    ],
+    "eligible_parent": [
+     "because of the employee’s own serious health condition [L-5]",
+     "to care for an immediate family member as defined in [A-3] of this policy with a serious health condition as defined in [L-5] of this policy",
+     "pregnancy or prenatal care.",
+     "In order to care for the spouse, or a son, daughter, or parent, of the employee, if such spouse, son, daughter, or parent has a serious health condition.",
+     "Because of a serious health condition that makes the employee unable to perform the functions of the position of such employee."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "If the employee has been employed by the university for a minimum of 12 months and has worked at least 1250 hours during the previous 12 month period prior to the requested leave, the employee is eligible for family medical leave. This eligibility requirement applies to eligibility for Parenting Leave under Section E.",
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title; and",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "must_exhaust_first": [
+     "Family medical leave and/or service member family medical leave is generally leave without pay. However, when the absence also qualifies for the use of sick leave, if available, employees must first use accrued sick leave."
+    ],
+    "medical_certification": [
+     "Family medical leave requests for medical treatment or care giving requires certification from the healthcare provider documenting medical necessity."
+    ],
+    "dual_employee_rule": [
+     "Family medical leave taken by two university employees to care for a family member who has a serious health condition consists of a maximum 12 weeks of leave for each employee."
+    ],
+    "job_protection": [
+     "Upon return from family medical leave, employees will be assigned to their same or similar position with equivalent pay and status with or without reasonable accommodation, as appropriate, in accordance with the Americans with Disabilities Act."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Federal Family and Medical Leave Act 29 U.S.C 2601 and amendments will be followed when administering FMLA."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Family medical leave and/or service member family medical leave is generally leave without pay. However, when the absence also qualifies for the use of sick leave, if available, employees must first use accrued sick leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "because of the employee’s own serious health condition [L-5]"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "(Available to all UI employees subject to specific eligibility criteria described in Section L)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition, pregnancy included) and non_birth_parent (care of a family member); flags own_illness_leave and family_illness_leave",
+     "quote": "because of the employee’s own serious health condition [L-5]"
+    },
+    {
+     "field": "entitlement",
+     "rule": "U2",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks from the statute",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "exact: 'a total of 12 workweeks'",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours; counted (U8)",
+     "quote": "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "because of the employee’s own serious health condition [L-5]"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c4",
+   "institution_label": "Sick Leave",
+   "description": "The employee's own accrued sick leave (about 3.7 hours per bi-weekly period full-time, accumulated without limit), usable for the employee's own childbirth, for an immediate family member's childbirth that requires the employee's attendance, and for parenting, adoption and fostering; FMLA leave is applied concurrently.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Available to UI employees listed in A-6 (a) and A-6 (b): benefit-eligible employees, which include academic-year faculty, and eligible temporary help.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "own illness, injury, or childbirth; the illness, injury, or childbirth of an immediate family member; parenting, adoption, and fostering",
+   "caregiver_condition": "none",
+   "service_requirement": "accrues for employees working at least 40 hours per bi-weekly pay period for at least five consecutive months; cannot be taken in advance of accrual",
+   "entitlement": "guaranteed",
+   "duration_note": "No fixed length: the employee's accrued balance (about 3.7 hours bi-weekly full-time, no limit on accumulation). Counts 0 paid weeks (R1).",
+   "pay_fraction": "the employee's own accrued sick leave",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_idaho_moscow_c2",
+     "note": "C-9: the university applies FML concurrently with sick leave when the absence is covered by FML."
+    }
+   ],
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U1",
+    "U6",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "C. SICK LEAVE. (Available to UI employees listed in A-6 (a) and A-6 (b) as described in Section C)",
+     "Benefit-eligible employees, including academic year faculty who do not accrue annual leave, are eligible to receive shared leave."
+    ],
+    "mechanism": [
+     "An employee’s own illness, injury, or childbirth that prevents the employee from performing their assigned duties",
+     "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service.",
+     "Sick-leave may be accumulated without limit."
+    ],
+    "eligible_parent": [
+     "An employee’s own illness, injury, or childbirth that prevents the employee from performing their assigned duties",
+     "When the illness, injury, or childbirth of an immediate family member as defined in A-3 of this policy requires the attendance of another, the employee may use their own available sick leave.",
+     "All eligible employees are entitled to use sick leave for parenting, adoption, and fostering as provided in E. Parenting Leave."
+    ],
+    "entitlement": [
+     "All eligible employees are entitled to use sick leave for parenting, adoption, and fostering as provided in E. Parenting Leave."
+    ],
+    "service_requirement": [
+     "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service.",
+     "Sick leave cannot be taken in advance of accrual."
+    ],
+    "pay_fraction": [
+     "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service.",
+     "Sick-leave may be accumulated without limit."
+    ],
+    "sequence": [
+     "The university may initiate family medical leave (FML) and will apply FML concurrently with sick leave when the employee’s own illness, work-related injuries, or an illness of a family member is covered by FML."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service."
+    },
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "own_accrual",
+     "quote": "An employee’s own illness, injury, or childbirth that prevents the employee from performing their assigned duties"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Sick leave cannot be taken in advance of accrual."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "the employee's own accrued sick leave",
+     "quote": "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave may be taken only as follows:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "C. SICK LEAVE. (Available to UI employees listed in A-6 (a) and A-6 (b) as described in Section C)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent (own childbirth), non_birth_parent (family member's childbirth; parenting), adoptive and foster (C-7.f)",
+     "quote": "All eligible employees are entitled to use sick leave for parenting, adoption, and fostering as provided in E. Parenting Leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "All eligible employees are entitled to use sick leave for parenting, adoption, and fostering as provided in E. Parenting Leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "accrual after five consecutive months of at least half-time work; counted",
+     "quote": "Employees that work at least 40 hours in a bi-weekly pay period for at least five consecutive months accrue sick leave. Accrual is approximately 3.7 hours bi-weekly for full-time service."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the FMLA leave (c2)",
+     "quote": "The university may initiate family medical leave (FML) and will apply FML concurrently with sick leave when the employee’s own illness, work-related injuries, or an illness of a family member is covered by FML."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c5",
+   "institution_label": "Shared Leave",
+   "description": "Annual leave donated by other employees, granted by Benefit Services to a benefit-eligible employee who has exhausted all other leave and has, or has an immediate family member with, a certified serious health condition; usable for the disability period related to childbirth; at most four working weeks in a rolling 12-month period.",
+   "mechanism": "donated_leave",
+   "mechanism_note": "A colleague-funded pool presented as its own program (Section K).",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit-eligible employees, including academic year faculty who do not accrue annual leave.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "the disability period related to childbirth; has an immediate family member [A-3] who has such a condition",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (need not meet the FMLA service requirements)",
+   "entitlement": "discretionary",
+   "entitlement_note": "The employee 'may apply'; requests are reviewed and granted by Benefit Services, and shared leave is usable for childbirth 'if granted'; the pool must not fall below zero.",
+   "duration": {
+    "value": 4,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum four working weeks within a rolling 12-month period, pro-rated by FTE; subject to funds in the pool or direct donations.",
+   "pay_fraction": "pay from shared leave donations",
+   "must_exhaust_first": [
+    "sick",
+    "vacation",
+    "compensatory"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "the health condition must be certified by a competent healthcare provider and qualify as a serious health condition under family medical leave",
+   "return_obligation": "a recipient in the first year of employment who does not return to active service for at least thirty days may be expected to repay the compensation received, unless waived",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "V2",
+    "U5",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Benefit-eligible employees, including academic year faculty who do not accrue annual leave, are eligible to receive shared leave."
+    ],
+    "eligible_parent": [
+     "Shared leave (if granted) may be used for the disability period related to childbirth.",
+     "If any benefit-eligible employee [A-6.a.] has a health condition [L-2.a.1] or has an immediate family member [A-3] who has such a condition and the employee is required to take time away from work, and has exhausted all leave, the employee may apply for shared leave."
+    ],
+    "entitlement": [
+     "If any benefit-eligible employee [A-6.a.] has a health condition [L-2.a.1] or has an immediate family member [A-3] who has such a condition and the employee is required to take time away from work, and has exhausted all leave, the employee may apply for shared leave.",
+     "Shared leave requests are reviewed and granted by Benefit Services in accordance with this policy.",
+     "Shared leave (if granted) may be used for the disability period related to childbirth."
+    ],
+    "duration": [
+     "The maximum shared leave benefit is limited to four (4) working weeks of leave within a rolling 12-month period."
+    ],
+    "service_requirement": [
+     "An employee need not meet the service and other requirements of family medical leave to be considered as an absence eligible for shared leave."
+    ],
+    "must_exhaust_first": [
+     "An employee must use all other available leave such as sick leave, annual leave, and compensatory time to qualify for shared leave."
+    ],
+    "medical_certification": [
+     "The health condition of the affected individual must be certified by a competent healthcare provider to be considered as acceptable evidence by the university, and qualify as a serious health condition as defined by family medical leave [L] to include a need resulting from human organ or bone marrow donation."
+    ],
+    "pay_fraction": [
+     "Consequently, the department of the employee who will receive shared leave is responsible for funding the employee’s pay during leave from shared leave donations."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "cross_reference_not_saved: APM 55.07 (conversion of donated leave to shared leave)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "University employees who earn annual leave may donate annual leave hours to shared leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Consequently, the department of the employee who will receive shared leave is responsible for funding the employee’s pay during leave from shared leave donations."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1d",
+     "answer": "pay from colleagues' donations",
+     "quote": "Consequently, the department of the employee who will receive shared leave is responsible for funding the employee’s pay during leave from shared leave donations."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If any benefit-eligible employee [A-6.a.] has a health condition [L-2.a.1] or has an immediate family member [A-3] who has such a condition and the employee is required to take time away from work, and has exhausted all leave, the employee may apply for shared leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Benefit-eligible employees, including academic year faculty who do not accrue annual leave, are eligible to receive shared leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own condition, childbirth disability) and non_birth_parent (family member's condition)",
+     "quote": "Shared leave (if granted) may be used for the disability period related to childbirth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Shared leave requests are reviewed and granted by Benefit Services in accordance with this policy."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "4 workweeks, up_to ('limited to')",
+     "quote": "The maximum shared leave benefit is limited to four (4) working weeks of leave within a rolling 12-month period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "An employee need not meet the service and other requirements of family medical leave to be considered as an absence eligible for shared leave."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c6",
+   "institution_label": "Childbirth or Adoption",
+   "description": "A faculty member who becomes a parent by birth or adoption may request an automatic one-year extension of the promotion or tenure timeline (and the third-year review is delayed a year if the extension precedes it); no additional productivity is expected.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Any member of the university faculty holding the rank of instructor, senior instructor, assistant professor, associate professor or professor; tenurable ranks are assistant, associate and full professor.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "becomes the parent of a child by birth or adoption",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The extension is 'automatic' once requested in writing with documentation by March 15; the request sets the arrangement, not whether the extension is given (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year; longer extensions may be granted on a showing of need; multiple extension requests may be granted. The faculty member may still be considered on the original timeline.",
+   "notice": "written request to the provost by March 15 of the calendar year in which the review process begins, with documentation of the childbirth or adoption",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "U9",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "“Faculty member” means any member of the university faculty who holds one of the following ranks: instructor, senior instructor, assistant professor, associate professor, or professor."
+    ],
+    "eligible_parent": [
+     "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    ],
+    "entitlement": [
+     "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both.",
+     "The faculty member must request the extension from the provost in writing by March 15 of the calendar year in which the review process begins, as set forth in the provost’s administrative guidance (B-2 herein)."
+    ],
+    "duration": [
+     "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both.",
+     "In most cases, extension of the time to tenure or promotion shall be for one year; however, longer extensions may be granted upon a showing of need by the faculty member. Multiple extension requests may be granted."
+    ],
+    "notice": [
+     "The faculty member must request the extension from the provost in writing by March 15 of the calendar year in which the review process begins, as set forth in the provost’s administrative guidance (B-2 herein)."
+    ],
+    "third_year_review": [
+     "In the event that an extension is requested and granted before the third-year review, the review is also automatically delayed for one year."
+    ],
+    "productivity": [
+     "No additional productivity is expected when a faculty member extends the timeline for promotion or tenure."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_fsh3500_promotion_tenure"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "“Faculty member” means any member of the university faculty who holds one of the following ranks: instructor, senior instructor, assistant professor, associate professor, or professor."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (a parent by birth or adoption; foster placement not named)",
+     "quote": "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact ('one-year extension')",
+     "quote": "A faculty member who becomes the parent of a child by birth or adoption, may request an automatic one-year extension of the timeline for promotion or tenure or both."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "no limit stated: multiple extension requests may be granted",
+     "quote": "In most cases, extension of the time to tenure or promotion shall be for one year; however, longer extensions may be granted upon a showing of need by the faculty member. Multiple extension requests may be granted."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c7",
+   "institution_label": "Other Circumstances",
+   "description": "An extension of the promotion or tenure timeline that the provost may grant in other exceptional circumstances that may impede progress, including child care, dependent care, custody and disability; normally one year.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Any member of the university faculty holding the rank of instructor through professor.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "child care",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "normally"
+   },
+   "duration_note": "'In most cases' one year; longer extensions may be granted upon a showing of need.",
+   "notice": "written request to the provost by March 15 of the calendar year in which the review process begins",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_idaho_moscow_c8",
+     "note": "The campus provision implements the Board's permission to extend the tenure review period in exceptional cases (V3c); the same benefit, counted once. FSH 3500 cites the Board policy as RGP II.G.6.d.iv.2; in the saved December 2025 Board text the provision is in section 9 ('Exceptional Cases')."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U1",
+    "V3c",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "“Faculty member” means any member of the university faculty who holds one of the following ranks: instructor, senior instructor, assistant professor, associate professor, or professor."
+    ],
+    "eligible_parent": [
+     "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    ],
+    "entitlement": [
+     "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    ],
+    "duration": [
+     "In most cases, extension of the time to tenure or promotion shall be for one year; however, longer extensions may be granted upon a showing of need by the faculty member. Multiple extension requests may be granted."
+    ],
+    "notice": [
+     "The faculty member must request the extension from the provost in writing by March 15 of the calendar year in which the review process begins, as set forth in the provost’s administrative guidance (B-2 herein)."
+    ],
+    "sequence": [
+     "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress.",
+     "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_fsh3500_promotion_tenure",
+    "2026_04_sboe_policy_IIG_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "“Faculty member” means any member of the university faculty who holds one of the following ranks: instructor, senior instructor, assistant professor, associate professor, or professor."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent (role-neutral; child care named among open-ended circumstances)",
+     "quote": "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "An extension of the timeline for promotion or tenure or both may be granted in other exceptional circumstances (RGP II.G.6.d.iv.2) that may impede a faculty member’s progress toward achieving promotion or tenure, including but not limited to significant responsibilities with respect to elder or dependent care, child care, custody, disability or chronic illness, problems beyond the faculty member’s control relating to their research or scholarly activities, or such other reasons deemed by the provost to be exceptional and likely to impede the faculty member’s progress."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, normally ('In most cases')",
+     "quote": "In most cases, extension of the time to tenure or promotion shall be for one year; however, longer extensions may be granted upon a showing of need by the faculty member. Multiple extension requests may be granted."
+    },
+    {
+     "field": "sequence",
+     "rule": "V3c",
+     "answer": "concurrent_with the Board provision (c8)",
+     "quote": "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c8",
+   "institution_label": "Exceptional Cases",
+   "description": "State Board of Education (Board of Regents) policy permitting an extension of the tenure review period in exceptional cases on the faculty member's formal request, with the procedure and modified timeline set by the institution's policies.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All institutional faculty, including tenure-eligible faculty.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "exceptional cases",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated; the institution's policies set the basis for the modified timeline (FSH 3500 C-4).",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "V3c"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "It applies to all faculty, including tenure-eligible and non-tenure-eligible, unless otherwise noted."
+    ],
+    "eligible_parent": [
+     "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    ],
+    "entitlement": [
+     "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    ],
+    "procedure": [
+     "An institution that permits an extension of the tenure review period must include in its policies the procedure a faculty member must follow to request such an extension, and the basis for determining the modified timeline for review."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_sboe_policy_IIG_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "It applies to all faculty, including tenure-eligible and non-tenure-eligible, unless otherwise noted."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent (no parental condition stated)",
+     "quote": "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Extension of the tenure review period may be granted in certain exceptional cases. In such cases, the faculty member must formally request such an extension and indicate the reason for the request."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c9",
+   "institution_label": "Personal Leave",
+   "description": "Leave without pay and without benefits, for any reason (religious, personal, educational, or to extend any leave once all other leaves are exhausted), granted case by case by the president or designee for up to one calendar year, extendable to three successive years.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Available to UI employees listed in A-6.a and A-6.b (benefit-eligible employees, which include academic-year faculty).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Any employee not covered by another university leave type within this policy",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one calendar year, with extensions not to exceed a total of three successive calendar years. Reinstatement to a position of similar status and pay is assured unless such a position ceases to exist (a narrow exception, U3); return to the same job is not promised.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13",
+    "R9",
+    "U3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "N. PERSONAL LEAVE. (Available to UI employees listed in A-6.a and A-6.b as described in Section N.)"
+    ],
+    "eligible_parent": [
+     "Any employee not covered by another university leave type within this policy may request a personal leave of absence."
+    ],
+    "entitlement": [
+     "Personal leave is not guaranteed and is granted on a case-by-case basis, with the approval of the supervisor and the unit administrator, based on the business needs of the university.",
+     "The president or designee (i.e. provost) may grant personal leave without pay with or without benefits for a period of up to one calendar year, with extensions not to exceed a total of three successive calendar years [RGP II.I.5.]."
+    ],
+    "duration": [
+     "The president or designee (i.e. provost) may grant personal leave without pay with or without benefits for a period of up to one calendar year, with extensions not to exceed a total of three successive calendar years [RGP II.I.5.]."
+    ],
+    "pay_fraction": [
+     "Personal leave is leave without pay and without benefits."
+    ],
+    "purpose": [
+     "Reasons for requesting a personal leave may include, but are not limited to, religious, personal, and educational matters or for extension of any leave when all other leaves have been exhausted."
+    ],
+    "job_protection": [
+     "When a personal leave of absence is granted, the university assures reinstatement of the individual to a position of similar status and pay, but only to the extent that such position continues to exist and would have continued to exist had no leave been taken."
+    ],
+    "accrued_leave": [
+     "However, the university may require the use of sick, annual or any other type of accrued leave if the absence qualifies and leave is available."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies",
+    "2026_03_apm5509_leave_procedures"
+   ],
+   "flags": [
+    "general_purpose",
+    "cross_reference_not_saved: APM 55.38 (personal leave and its effect on benefits)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Personal leave is leave without pay and without benefits."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Personal leave is leave without pay and without benefits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Reasons for requesting a personal leave may include, but are not limited to, religious, personal, and educational matters or for extension of any leave when all other leaves have been exhausted."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "N. PERSONAL LEAVE. (Available to UI employees listed in A-6.a and A-6.b as described in Section N.)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Any employee not covered by another university leave type within this policy may request a personal leave of absence."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Personal leave is not guaranteed and is granted on a case-by-case basis, with the approval of the supervisor and the unit administrator, based on the business needs of the university."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, up_to ('up to one calendar year')",
+     "quote": "The president or designee (i.e. provost) may grant personal leave without pay with or without benefits for a period of up to one calendar year, with extensions not to exceed a total of three successive calendar years [RGP II.I.5.]."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: every duty relieved",
+     "quote": "Personal leave is leave without pay and without benefits."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_idaho_moscow_c10",
+   "institution_label": "Annual Leave",
+   "description": "Accrued annual (vacation) leave, earned only by faculty on fiscal-year appointments and exempt employees (7.4 hours bi-weekly, maximum 240 hours); faculty on academic-year appointments do not accrue it. It may be used during any approved leave that could otherwise be taken as sick leave, and with parenting leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "Faculty on full-time fiscal-year appointments and exempt employees",
+   "faculty_group_note": "Faculty who hold academic-year appointments, the standard teaching appointment, do not accrue annual leave.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "At the employee’s option",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Used at the employee's option during approved leave that could be sick leave; ordinary annual leave needs the supervisor's approval, 'not to be unreasonably withheld' (APM 55.09 the no-policy coding (`missing`)).",
+   "duration_note": "The employee's accrued balance: 7.4 hours bi-weekly, maximum 240 hours. Counts 0 paid weeks (R1).",
+   "pay_fraction": "the employee's own accrued annual leave",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "V2d",
+    "schema"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty on full-time fiscal-year appointments and exempt employees, including postdoctoral fellows, accrue annual leave at the rate of 7.4 hours bi-weekly and may accumulate a maximum of 240 hours.",
+     "Faculty who hold academic-year appointments do not accrue annual leave."
+    ],
+    "eligible_parent": [
+     "At the employee’s option, accrued annual leave may be used during any approved leave that could otherwise be taken as sick leave."
+    ],
+    "entitlement": [
+     "At the employee’s option, accrued annual leave may be used during any approved leave that could otherwise be taken as sick leave.",
+     "Annual leave is subject to the approval of the supervisor, such approval not to be unreasonably withheld."
+    ],
+    "pay_fraction": [
+     "Faculty on full-time fiscal-year appointments and exempt employees, including postdoctoral fellows, accrue annual leave at the rate of 7.4 hours bi-weekly and may accumulate a maximum of 240 hours."
+    ],
+    "approval": [
+     "Annual leave may not be taken without the supervisor’s written approval."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_fsh3710_leave_policies",
+    "2026_03_apm5509_leave_procedures"
+   ],
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: supervisor's approval, not to be unreasonably withheld"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Faculty on full-time fiscal-year appointments and exempt employees, including postdoctoral fellows, accrue annual leave at the rate of 7.4 hours bi-weekly and may accumulate a maximum of 240 hours."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Faculty on full-time fiscal-year appointments and exempt employees, including postdoctoral fellows, accrue annual leave at the rate of 7.4 hours bi-weekly and may accumulate a maximum of 240 hours."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "the employee's own accrued annual leave",
+     "quote": "Faculty on full-time fiscal-year appointments and exempt employees, including postdoctoral fellows, accrue annual leave at the rate of 7.4 hours bi-weekly and may accumulate a maximum of 240 hours."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "At the employee’s option, accrued annual leave may be used during any approved leave that could otherwise be taken as sick leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Faculty on full-time fiscal-year appointments and exempt employees",
+     "quote": "Faculty who hold academic-year appointments do not accrue annual leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "At the employee’s option, accrued annual leave may be used during any approved leave that could otherwise be taken as sick leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Annual leave is subject to the approval of the supervisor, such approval not to be unreasonably withheld."
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c2"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_fsh3710_leave_policies",
+     "2026_02_fsh3500_promotion_tenure",
+     "2026_03_apm5509_leave_procedures",
+     "2026_04_sboe_policy_IIG_faculty"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching relief",
+     "course release",
+     "workload",
+     "reduced teaching",
+     "active service"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "university_of_idaho_moscow_c3",
+    "university_of_idaho_moscow_c4",
+    "university_of_idaho_moscow_c5",
+    "university_of_idaho_moscow_c10"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3"
+   ],
+   "not_components": [
+    {
+     "statute": "Family and Medical Leave Act, servicemember family and medical leave (29 U.S.C. 2612(a)(1)(E), (a)(3); FSH 3710 M)",
+     "reason": "Leave for a qualifying exigency or to care for a covered servicemember or veteran; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA), 38 U.S.C. 4301-4333",
+     "reason": "Military leave and reemployment; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Americans with Disabilities Act",
+     "reason": "Named for reasonable accommodation on return from family medical leave; a disability-accommodation statute is not a component (U4)."
+    },
+    {
+     "statute": "Fair Labor Standards Act (FLSA)",
+     "reason": "Named only to define exempt employees; no leave, pay or protection for a new parent."
+    },
+    {
+     "statute": "Patient Protection and Affordable Care Act (PPACA)",
+     "reason": "Named only to exclude employees eligible for benefits solely under it from shared leave."
+    },
+    {
+     "statute": "Consolidated Omnibus Budget Reconciliation Act (COBRA)",
+     "reason": "Continuation of health coverage after separation; no leave or pay for a new parent."
+    },
+    {
+     "statute": "Idaho Code 67-5334",
+     "reason": "Payment of annual leave balances on separation; no parental leave."
+    },
+    {
+     "statute": "Idaho Code 59-1608 and 67-5343",
+     "reason": "Named in the version history of FSH 3710 as the basis of 2020 amendments; no parental leave provision is relied on."
+    },
+    {
+     "statute": "Idaho Code 59-1606(3)",
+     "reason": "Payment of accrued annual leave when a faculty member moves to an academic-year appointment; no parental leave."
+    },
+    {
+     "statute": "Idaho Constitution, 2006 marriage amendment",
+     "reason": "Named only as the reason domestic partners are not included in the definition of immediate family member; no leave."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_idaho_moscow_c3",
+    "university_of_idaho_moscow_c5"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_idaho_moscow_c9"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_idaho_moscow_c6",
+    "university_of_idaho_moscow_c7",
+    "university_of_idaho_moscow_c8"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_01_fsh3710_leave_policies",
+     "2026_02_fsh3500_promotion_tenure",
+     "2026_03_apm5509_leave_procedures",
+     "2026_04_sboe_policy_IIG_faculty"
+    ],
+    "terms": [
+     "part-time",
+     "part time",
+     "reduced appointment",
+     "reduced work schedule",
+     "reduction in appointment",
+     "phased"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_fsh3710_leave_policies",
+     "2026_02_fsh3500_promotion_tenure",
+     "2026_03_apm5509_leave_procedures",
+     "2026_04_sboe_policy_IIG_faculty"
+    ],
+    "terms": [
+     "pregnan",
+     "accommodat",
+     "lactation",
+     "hazard",
+     "alternative position",
+     "discrimination"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_fsh3710_leave_policies",
+     "2026_03_apm5509_leave_procedures"
+    ],
+    "terms": [
+     "first",
+     "work days",
+     "FML",
+     "regular work time",
+     "paid as"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_fsh3710_leave_policies#001": {
+   "used_in": [
+    "university_of_idaho_moscow_c1"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#002": {
+   "used_in": [
+    "university_of_idaho_moscow_c1"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#003": {
+   "used_in": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c4",
+    "university_of_idaho_moscow_c9"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#004": {
+   "not_relevant": "Leave recording, exempt-employee day rules, accrual of credits during paid leave and attendance; no leave entitlement."
+  },
+  "2026_01_fsh3710_leave_policies#005": {
+   "used_in": [
+    "university_of_idaho_moscow_c10"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#006": {
+   "used_in": [
+    "university_of_idaho_moscow_c4",
+    "university_of_idaho_moscow_c3"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#007": {
+   "used_in": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c2"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#008": {
+   "used_in": [
+    "university_of_idaho_moscow_c1"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#009": {
+   "not_relevant": "Military leave; not usable for a birth or adoption."
+  },
+  "2026_01_fsh3710_leave_policies#010": {
+   "not_relevant": "Jury, witness and voting leave; not usable for a birth or adoption."
+  },
+  "2026_01_fsh3710_leave_policies#011": {
+   "not_relevant": "Voting, public-office and administrative leave (granted when the state or university benefits); not a leave a parent could take for a birth."
+  },
+  "2026_01_fsh3710_leave_policies#012": {
+   "used_in": [
+    "university_of_idaho_moscow_c5"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#013": {
+   "used_in": [
+    "university_of_idaho_moscow_c5",
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#014": {
+   "used_in": [
+    "university_of_idaho_moscow_c3"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#015": {
+   "used_in": [
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3",
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c5"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#016": {
+   "used_in": [
+    "university_of_idaho_moscow_c9"
+   ]
+  },
+  "2026_01_fsh3710_leave_policies#017": {
+   "used_in": [
+    "university_of_idaho_moscow_c1"
+   ]
+  },
+  "2026_02_fsh3500_promotion_tenure#001": {
+   "not_relevant": "Purpose and general provisions of tenure; no extension provision."
+  },
+  "2026_02_fsh3500_promotion_tenure#002": {
+   "not_relevant": "Committee recusal and promotion schedule; no extension provision."
+  },
+  "2026_02_fsh3500_promotion_tenure#003": {
+   "not_relevant": "Timing of tenure review (sixth year) and special circumstances of appointment; context for the extensions only."
+  },
+  "2026_02_fsh3500_promotion_tenure#004": {
+   "used_in": [
+    "university_of_idaho_moscow_c6",
+    "university_of_idaho_moscow_c7"
+   ]
+  },
+  "2026_02_fsh3500_promotion_tenure#005": {
+   "used_in": [
+    "university_of_idaho_moscow_c6",
+    "university_of_idaho_moscow_c7"
+   ]
+  },
+  "2026_02_fsh3500_promotion_tenure#006": {
+   "used_in": [
+    "university_of_idaho_moscow_c6"
+   ]
+  },
+  "2026_03_apm5509_leave_procedures#001": {
+   "used_in": [
+    "university_of_idaho_moscow_c1",
+    "university_of_idaho_moscow_c9",
+    "university_of_idaho_moscow_c10"
+   ]
+  },
+  "2026_04_sboe_policy_IIG_faculty#001": {
+   "not_relevant": "Faculty contract terms; no leave or tenure-clock provision."
+  },
+  "2026_04_sboe_policy_IIG_faculty#002": {
+   "not_relevant": "Annual evaluation and non-renewal notice; no leave or tenure-clock provision."
+  },
+  "2026_04_sboe_policy_IIG_faculty#003": {
+   "not_relevant": "Purpose and acquisition of tenure; the extension provision is in passage #005."
+  },
+  "2026_04_sboe_policy_IIG_faculty#004": {
+   "not_relevant": "Prior service, lapse in service and tenure of administrators; no extension provision."
+  },
+  "2026_04_sboe_policy_IIG_faculty#005": {
+   "used_in": [
+    "university_of_idaho_moscow_c8",
+    "university_of_idaho_moscow_c7"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_idaho_moscow_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific paid period with a length and pay level in FSH 3710, FSH 3500, APM 55.09 or Board policy II.G; searched 'childbirth', 'maternity', 'disability period', 'recovery'. Childbirth is a use of the employee's own sick leave (c4)."
+  },
+  "generic_sick_or_disability_plan": {
+   "absent": "No employer sick-pay plan or disability plan is described: sick leave is an accrued balance (c4); FSH 3710 K-2.c refers only in passing to wage replacement 'that may be available through disability coverage', with no plan document saved. Searched 'disability', 'salary continuation', 'wage replacement', 'short-term'."
+  },
+  "own_accrual": {
+   "components": [
+    "university_of_idaho_moscow_c4",
+    "university_of_idaho_moscow_c10"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "university_of_idaho_moscow_c5"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid-leave program is named; searched 'state program', 'paid family', 'insurance', 'benefit' in all four documents."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit; searched 'top-up', 'supplement', 'difference' (the only 'difference' is military pay)."
+  },
+  "modified_duties": {
+   "absent": "No modified duties or teaching relief; searched 'modified duties', 'teaching relief', 'course release', 'workload' in all four documents."
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3",
+    "university_of_idaho_moscow_c9"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_idaho_moscow_c6",
+    "university_of_idaho_moscow_c7",
+    "university_of_idaho_moscow_c8"
+   ]
+  },
+  "part_time_option": {
+   "absent": "No reduced or part-time appointment for parents; paid parenting leave may be taken as a predefined reduced work schedule, which is a way of using the leave, not a reduced appointment. Searched 'part-time', 'reduced', 'appointment percentage'."
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, hazard program or equal-treatment provision; searched 'pregnan', 'accommodat', 'hazard', 'lactation'."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "university_of_idaho_moscow_c2",
+    "university_of_idaho_moscow_c3"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees; university faculty are not federal employees, and no saved document mentions it."
+  }
+ },
+ "notes": [
+  "Governing documents: the University of Idaho Faculty Staff Handbook FSH 3710 (Leave Policies for All Employees; version history: 'Amended January 2023', when Sections E and L were revised to provide the paid parenting leave, though the page header still reads 'Last updated: January 1, 2022'), FSH 3500 (Promotion and Tenure, last updated July 1, 2024) and the State Board of Education / Board of Regents Governing Policies II.G (December 2025). APM 55.09 (Employee Leave Benefits, January 1, 2023) is a procedural page that refers to FSH 3710 for every leave type. All are live pages read as in force on the reference date. Faculty are not covered by a collective agreement in these documents.",
+  "The paid parenting leave (c1) is up to 432 hours for a full-time employee (10.8 weeks at 40 hours per week), within the 12 weeks after a birth, adoption or foster placement. It is Family and Medical Leave and runs concurrently with the FMLA (c2); the documents cap all parenting leave, paid or unpaid, at 12 weeks in a rolling 12-month period, and all family medical leave at 12 weeks or 480 hours. Both parents qualify in the same way; where both are university employees eligible for FMLA, they share 480 hours (12 weeks) in total.",
+  "Eligibility for the paid parenting leave and the FMLA leave is 12 months of employment and 1,250 hours in the previous 12 months (FSH 3710 L-3).",
+  "The birth parent's medical leave for pregnancy and childbirth is separate from parenting leave (FSH 3710 E-1.b) but falls within the same 12-week family medical leave allowance (c3); it is paid only from the employee's own sick leave (c4) and, if granted, shared leave (c5). FSH 3710 L states that after FMLA is exhausted, continued leave for the employee's own serious health condition follows 'federal and state guidance', with no stated length; the version history records that a former Section P, Extended Medical Leave, was eliminated in January 2023.",
+  "Annual leave (c10) accrues only to faculty on fiscal-year appointments and exempt employees; faculty on academic-year appointments do not accrue it. Personal leave without pay (c9) is a general-purpose leave. Professional improvement leave, sabbatical leave (Board policy II.G and FSH 3720, not saved), administrative and emergency leave, military, jury and voting leave are not usable for a birth or adoption and are not components.",
+  "Tenure clock: FSH 3500 C-4.a gives a parent by birth or adoption an automatic one-year extension on request (c6); C-4.b allows extensions in other exceptional circumstances, child care among them (c7). FSH 3500 cites the Board policy as RGP II.G.6.d.iv.2; the saved December 2025 Board policy II.G has no section with that number and states the permission in section 9 ('Exceptional Cases', c8), with no parental provision. The FSH text is consistent with it, as the Board leaves the procedure and the modified timeline to the institution.",
+  "Documents cited but not saved: FSH 3710 Section R / R-1 (exceptions; the saved page has no Section R and its version history records Section R removed in July 2011; exceptions are in Section P), FSH 3710 L-13.b (alternate or reduced work schedules; the saved L-13 has no subsection b), APM 55.07 (shared leave), APM 55.38 (personal leave and benefits), APM 55.39, APM 95.21, FSH 3080, 3090, 3120 (periods of obligation of academic-year faculty), 3460, 3470, 3720 (sabbatical), 3730, 3910, 3920, 3930, 6230, 1565, 1590, the provost's administrative guidance for promotion and tenure, and Regents' Governing Policies II.E.3, II.F.3, II.I.5 and II.G.6.",
+  "Calendar: FSH 3500 refers to the semester as the term; no document states its length in weeks. No component is stated in semesters.",
+  "Birth parent's chain: FMLA family medical leave 12 workweeks from the birth (c2), with the paid parenting leave of 432 hours (10.8 weeks) within it from its start (c1) and the own sick-leave balance concurrent (c4); medical leave for pregnancy or childbirth (c3) falls within the same 12-week allowance (leave limit 12 weeks).",
+  "Non-birth parent's chain: FMLA family medical leave 12 workweeks from the birth (c2), with the paid parenting leave of 432 hours (10.8 weeks) within it from its start (c1) and the own sick-leave balance concurrent (c4)."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

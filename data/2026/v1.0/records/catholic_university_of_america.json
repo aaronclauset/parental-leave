@@ -1,0 +1,2472 @@
+{
+ "institution": "Catholic University of America",
+ "slug": "catholic_university_of_america",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The normal teaching load is three 3-credit courses per semester"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_faculty_handbook_part_iii",
+   "url": "https://docs.google.com/document/d/12UjH58LuQevpLGZB9EQPcvsyUgWSPK-c2WagKPC5aiY/export?format=pdf",
+   "title": "Faculty Handbook, Part III: Policies, Procedures, and Services",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_faculty_handbook_part_ii",
+   "url": "https://docs.google.com/document/d/1DVVK9BR61WLLja577Safq-QWlF5yXoGZ0xrMuKuw4zU/export?format=pdf",
+   "title": "Faculty Handbook, Part II: Appointments and Promotions",
+   "version_or_effective_date": "Approved by the Academic Senate November 20, 2025; by the Board of Trustees December 16, 2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_family_medical_leave_policy",
+   "url": "https://policies.catholic.edu/faculty-staff/employment/compensation/familymedicalfull.html",
+   "title": "Family and Medical Leave Policy",
+   "version_or_effective_date": "Revised January 25, 2019",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_parental_leave_policy_staff",
+   "url": "https://policies.catholic.edu/faculty-staff/employment/compensation/parental-leave-policy.html",
+   "title": "Parental Leave Policy (staff)",
+   "version_or_effective_date": "Revised December 1, 2022",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_parental_leave_faq_staff",
+   "url": "https://humanresources.catholic.edu/programs/parental-leave/faq.html",
+   "title": "Parental Leave Policy FAQ (Human Resources)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_leave_policy_staff",
+   "url": "https://policies.catholic.edu/faculty-staff/employment/compensation/index.html",
+   "title": "Leave Policy (staff)",
+   "version_or_effective_date": "Revised July 21, 2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_sick_and_safe_leave_policy",
+   "url": "https://policies.catholic.edu/faculty-staff/employment/compensation/sick.html",
+   "title": "Sick and Safe Leave Policy",
+   "version_or_effective_date": "Revised August 19, 2015",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_policies_relevant_to_faculty_index",
+   "url": "https://policies.catholic.edu/faculty-staff/faculty/index.html",
+   "title": "Policies Relevant to Faculty (index page)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "components": [
+  {
+   "component_id": "catholic_university_of_america_c1",
+   "institution_label": "Parental Leave",
+   "description": "Twelve weeks of paid leave (base salary) for a faculty parent to care for a newborn, newly adopted, new foster or newly placed child, taken continuously within a fall or spring semester, in the semester of the child's arrival or the next.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "benefits-eligible tenure-track and contract faculty (II-A-1.006); the cross-reference II-A-1.006 is the Part II definition of Senior Faculty (Ordinary and Associate Professors) and Junior Faculty (Assistant Professors and Instructors).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "a parent to care for a newborn child; newly adopted child; new foster child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (benefits-eligible faculty)",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The University 'will provide' the leave; the application to the Provost is a procedure, with no approval of whether the leave is granted.",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "duration_note": "Twelve weeks, taken continuously during a fall or spring semester; the rest of that semester is relief from teaching (component c2).",
+   "pay_fraction": "paid; base salary only",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "continues",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Teaching relief is stated; the twelve weeks are 'dedicated to parental leave', so the other duties are read as relieved (R9), except the direction of theses and dissertations, which the text says continues 'in all instances' unless alternate arrangements are made.",
+   "time_window": "in the semester in which the child arrives or in the semester after the child's arrival; taken continuously during a fall or spring semester",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Faculty are only eligible to take parental leave once in any 12-month period; multiple children arriving within the leave period count as a single child.",
+   "return_obligation": "must return to the University and to the assigned duties after the end of the leave period",
+   "notice": "Parental Leave Application to the Office of the Provost at least 30 days in advance if possible",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "catholic_university_of_america_c2",
+     "note": "The twelve weeks fall within the semester whose teaching is relieved; the remainder of that semester is relief (R3b)."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "rule_applied": [
+    "R9",
+    "R3b",
+    "R15",
+    "U9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "eligible_parent": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "entitlement": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "duration": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child",
+     "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave."
+    ],
+    "pay_fraction": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child",
+     "Consisting of the base salary only."
+    ],
+    "relief": [
+     "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development.",
+     "Some service obligations may also be required during this later period, and in all instances the faculty member must continue directing theses and dissertations or make alternate arrangements so that student progress is not impeded."
+    ],
+    "sequence": [
+     "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    ],
+    "use_limit": [
+     "Faculty are only eligible to take parental leave once in any 12-month period.",
+     "Multiple births, adoptions, foster children, or multiple children newly placed in a parent’s legal custody within the leave period count as a “single child” for the purposes of this policy."
+    ],
+    "service_requirement": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "time_window": [
+     "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave."
+    ],
+    "return_obligation": [
+     "The faculty member must return to the University and to the duties assigned in the faculty member’s school and/or department after the end of the leave period."
+    ],
+    "notice": [
+     "To request parental leave, an eligible faculty member must submit a Parental Leave Application to the Office of the Provost at least 30 days in advance if possible of the requested dates of such leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii"
+   ],
+   "flags": [
+    "ambiguous: whether 'tenure-track' in the eligibility clause includes tenured faculty; the clause cites II-A-1.006, which defines Senior and Junior Faculty by rank, and the leave is coded as covering the tenure stream"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster: 'a parent' caring for a newborn, adopted or foster child",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, exact",
+     "quote": "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid at base salary (100)",
+     "quote": "Consisting of the base salary only."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: duties not named are relieved; advising continues as stated",
+     "quote": "Some service obligations may also be required during this later period, and in all instances the faculty member must continue directing theses and dissertations or make alternate arrangements so that student progress is not impeded."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within c2: the twelve weeks lie inside the semester of teaching relief",
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once in any 12-month period",
+     "quote": "Faculty are only eligible to take parental leave once in any 12-month period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c2",
+   "institution_label": "",
+   "description": "Relief from all teaching for the whole semester in which the parental leave falls; after the twelve weeks of leave, the rest of the semester is for research or pedagogical development, with some service possible and supervision of theses continuing.",
+   "mechanism": "modified_duties",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "benefits-eligible tenure-track and contract faculty (II-A-1.006)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "a parent to care for a newborn child; newly adopted child; new foster child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (benefits-eligible faculty)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "The semester in which the parental leave occurs: twelve weeks of leave (c1) and the remainder of the semester.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "partially_relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "All teaching relieved for the semester; the remainder after the leave is dedicated to research or pedagogical development; some service obligations may be required; direction of theses and dissertations continues or is arranged. Clinical duties are not named (R4b).",
+   "time_window": "the fall or spring semester in which the parental leave is taken",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Tied to the parental leave, which faculty may take once in any 12-month period.",
+   "rule_applied": [
+    "R3",
+    "R3b",
+    "R4",
+    "R4b",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "eligible_parent": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ],
+    "entitlement": [
+     "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    ],
+    "duration": [
+     "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    ],
+    "relief": [
+     "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development.",
+     "Some service obligations may also be required during this later period, and in all instances the faculty member must continue directing theses and dissertations or make alternate arrangements so that student progress is not impeded."
+    ],
+    "use_limit": [
+     "Faculty are only eligible to take parental leave once in any 12-month period."
+    ],
+    "service_requirement": [
+     "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: whether 'tenure-track' in the eligibility clause includes tenured faculty; coded as covering the tenure stream"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3b",
+     "answer": "modified_duties",
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "the parents eligible for the parental leave",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "1 semester, containing the twelve-week leave",
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching relieved; research continues; service partially relieved; advising continues",
+     "quote": "Some service obligations may also be required during this later period, and in all instances the faculty member must continue directing theses and dissertations or make alternate arrangements so that student progress is not impeded."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "clinical not named: continues",
+     "quote": "Faculty will be relieved of all teaching duties during the semester in which the leave occurs: twelve weeks of that semester will be dedicated to parental leave and the remainder of the semester to research or pedagogical development."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once in any 12-month period, as for the leave",
+     "quote": "Faculty are only eligible to take parental leave once in any 12-month period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "The University will provide benefits-eligible tenure-track and contract faculty (II-A-1.006) with twelve weeks of paid1 leave for a parent to care for a newborn child"
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c3",
+   "institution_label": "Temporary Disability Leave",
+   "description": "Sick leave granted to regular faculty on medical certification of disability; for the professorial ranks it is paid at full salary for up to one year (pay coded as c4), after which termination for medical reasons may be invoked.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "U6: the text grants leave status ('Sick leave ... is granted'; 'the leave under this policy'), so the leave is coded here and its pay as a generic plan within it (c4). Childbirth is not named, so the pay is not a childbirth benefit (V1).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "regular faculty members as defined in II-1-A.006",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "regular faculty members",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Granted upon receipt of medical certification of disability: the certification, not an approval, decides it.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "No length is stated for the leave itself; the paid period for the professorial ranks is one year, and if the disability extends beyond one year termination for medical reasons may be invoked (II-G-4), so the leave is coded at one year.",
+   "medical_certification": true,
+   "medical_certification_note": "medical certification of disability",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "V1",
+    "R9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "eligible_parent": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "entitlement": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "duration": [
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year.",
+     "If the disability extends beyond one year, the provisions of the Faculty Handbook for termination of an appointment for medical reasons may be invoked."
+    ],
+    "service_requirement": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "medical_certification": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii",
+    "2026_03_family_medical_leave_policy"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "duration",
+     "rule": "U6",
+     "answer": "1 year, the stated maximum before termination may be invoked",
+     "quote": "If the disability extends beyond one year, the provisions of the Faculty Handbook for termination of an appointment for medical reasons may be invoked."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c4",
+   "institution_label": "Temporary Disability Leave",
+   "description": "Full salary for up to one year during certified disability for Assistant, Associate and full Professors (an Instructor: full salary for the first semester, half salary for the second). Childbirth is handled like any other disability.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "V1: no childbirth-specific period is stated; the plan covers any certified disability.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "regular faculty members as defined in II-1-A.006; Assistant Professor, Associate Professor, and Professor",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "regular faculty members",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may receive full salary' gives the member the pay once disability is certified (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "Professorial ranks: full salary for one year. Instructors: full salary for the first semester, one-half salary for the second.",
+   "pay_fraction": "full salary",
+   "medical_certification": true,
+   "medical_certification_note": "medical certification of disability",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "catholic_university_of_america_c3",
+     "note": "Pay for the temporary disability leave (U6)."
+    }
+   ],
+   "rule_applied": [
+    "U6",
+    "V1",
+    "V6",
+    "U5",
+    "V2",
+    "R15"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability.",
+     "If the disability extends beyond one year, the provisions of the Faculty Handbook for termination of an appointment for medical reasons may be invoked."
+    ],
+    "faculty_group": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability.",
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    ],
+    "eligible_parent": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "entitlement": [
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    ],
+    "duration": [
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    ],
+    "pay_fraction": [
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    ],
+    "sequence": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability.",
+     "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    ],
+    "service_requirement": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ],
+    "medical_certification": [
+     "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii",
+    "2026_03_family_medical_leave_policy"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "1 year at full salary for the professorial ranks",
+     "quote": "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary",
+     "quote": "Those in the ranks of Assistant Professor, Associate Professor, and Professor may receive full salary for one year."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within c3, the leave it pays",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Sick leave for regular faculty members as defined in II-1-A.006 is granted upon receipt of medical certification of disability."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c5",
+   "institution_label": "Leave of Absence",
+   "description": "Unpaid leave of absence a faculty member may apply for at any time, for any reason; granted only if the absence will not seriously impair the department or school; ordinarily up to one year, never more than two.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "A member or associate of the Faculty",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "A member or associate of the Faculty",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "The application decides whether there is a leave: it 'will be granted only if' the absence will not seriously impair the unit.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_max": {
+    "value": 2,
+    "units": "year"
+   },
+   "duration_note": "Ordinarily not more than one year (Q1: up_to, 'ordinarily' kept here); in no case more than two years.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    ],
+    "eligible_parent": [
+     "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    ],
+    "entitlement": [
+     "The request will be granted only if the absence will not seriously impair the functioning of the Department or School."
+    ],
+    "duration": [
+     "Ordinarily a leave of absence will not be granted for more than one year and, in no case, for more than two."
+    ],
+    "service_requirement": [
+     "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (no stated purpose)",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The request will be granted only if the absence will not seriously impair the functioning of the Department or School."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year up_to, at most 2 years",
+     "quote": "Ordinarily a leave of absence will not be granted for more than one year and, in no case, for more than two."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "A member or associate of the Faculty may make application for a leave of absence without salary at any time."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c6",
+   "institution_label": "Part-Time Employment",
+   "description": "Regular faculty may request to go part-time for child-bearing or caregiving; the conditions are in a separate policy that is not saved, as is the tenure accounting of part-time service.",
+   "mechanism": "part_time_option",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Regular faculty members as defined in II-A-1.006",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "child-bearing; caregiving for children",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request' with no grant language; the conditions are in a policy not saved.",
+   "duration_note": "No length, pay level or tenure accounting is stated in the saved documents.",
+   "rule_applied": [
+    "R3",
+    "V2",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    ],
+    "eligible_parent": [
+     "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    ],
+    "entitlement": [
+     "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents.",
+     "The conditions and procedures are specified in the applicable Policy."
+    ],
+    "service_requirement": [
+     "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_part_iii",
+    "2026_02_faculty_handbook_part_ii"
+   ],
+   "flags": [
+    "cross_reference_not_saved: the applicable Policy (conditions and procedures for part-time employment)",
+    "cross_reference_not_saved: the Policy of the University on tenure extension for part-time service (II-B-3.028)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "child-bearing (birth parent) or caregiving for children (any parent)",
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Regular faculty members as defined in II-A-1.006 may request to go part-time for reasons of child-bearing or caregiving for children, parents, siblings, spouses, grandchildren, or grandparents."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c7",
+   "institution_label": "",
+   "description": "The maximum probationary period for tenure (seven years) is extended by one year for each new child.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "appointments probationary for tenure",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "for each new child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year for each new child; no cap on the number of extensions is stated.",
+   "rule_applied": [
+    "U9",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ],
+    "eligible_parent": [
+     "Maximum duration is extended by one year for each new child."
+    ],
+    "entitlement": [
+     "Maximum duration is extended by one year for each new child."
+    ],
+    "duration": [
+     "extended by one year for each new child."
+    ],
+    "service_requirement": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_faculty_handbook_part_ii"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Maximum duration is extended by one year for each new child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Maximum duration is extended by one year for each new child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: any new child",
+     "quote": "Maximum duration is extended by one year for each new child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Maximum duration is extended by one year for each new child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year exact, per child",
+     "quote": "extended by one year for each new child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c8",
+   "institution_label": "",
+   "description": "Time spent on parental leave is excluded from the maximum probationary period for tenure.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "appointments probationary for tenure",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "parental leave",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration_note": "The time spent on parental leave (twelve weeks under III-B-8).",
+   "rule_applied": [
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ],
+    "eligible_parent": [
+     "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    ],
+    "entitlement": [
+     "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    ],
+    "service_requirement": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_faculty_handbook_part_ii"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "the parents eligible for parental leave",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c9",
+   "institution_label": "",
+   "description": "Time spent on a non-research leave of absence (any purpose) is excluded from the maximum probationary period for tenure.",
+   "mechanism": "tenure_clock",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "appointments probationary for tenure",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "non-research Leave of Absence",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration_note": "The time spent on the leave of absence.",
+   "rule_applied": [
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ],
+    "eligible_parent": [
+     "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    ],
+    "entitlement": [
+     "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    ],
+    "service_requirement": [
+     "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_faculty_handbook_part_ii"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Time spent on a non-research Leave of Absence and parental leave is excluded;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "An appointment probationary for tenure is an appointment to a Faculty for a term of one or two years, and is subject to renewal up to a maximum of seven years of service"
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c10",
+   "institution_label": "Federal FMLA",
+   "description": "Federal FMLA: up to 12 workweeks of unpaid, job-protected leave in 12 months, including for the birth or placement of a child, for faculty and staff with 12 months of service and 1,250 hours.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All University faculty and staff employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child of an employee and to care for the child; The placement with an employee of a child for adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "The policy states 'up to a total of 12 work weeks'; the statute states 'a total of 12 workweeks'. The 12 weeks also cover the employee's own serious health condition and family care.",
+   "time_window": "only during the first 12 months after the birth or placement",
+   "dual_employee_rule": "the University may limit FMLA Leave to the extent permitted by law where two family members work in the same unit with the same or interrelated duties",
+   "statute_source": "29 U.S.C. 2612(a)(1); 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "catholic_university_of_america_c1",
+     "note": "S1: the faculty parental leave is recommended to be taken concurrent with FMLA leave; the unpaid remainder after the paid leave runs on."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "catholic_university_of_america_c3",
+     "note": "S1: FMLA runs concurrently with University paid leave; faculty may be paid during FMLA leave under the Temporary Disability policy."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    ],
+    "eligible_parent": [
+     "The birth of a child of an employee and to care for the child, but only during the first 12 months after the birth;",
+     "The placement with an employee of a child for adoption or foster care and to care for the newly placed child, but only during the first 12 months after the placement;"
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "Worked for the University for at least 12 months.",
+     "Under federal FMLA, work at least 1,250 hours during the 12 months immediately preceding the request for leave.",
+     "1,250 hours of service with such employer during the previous 12-month period"
+    ],
+    "sequence": [
+     "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave.",
+     "FMLA Leave \"runs concurrently\" with University paid sick or annual leave, which means that employees who are on FMLA Leave may, at the same time, be on University paid leave in accordance with University policies.",
+     "However, faculty may in some cases be eligible for paid leave during a period of FMLA Leave per the faculty Temporary Disability (Sick Leave) Policy."
+    ],
+    "time_window": [
+     "The birth of a child of an employee and to care for the child, but only during the first 12 months after the birth;"
+    ],
+    "dual_employee_rule": [
+     "If two family members are employees of the University in the same school, department or office, in which both employees have the same or interrelated duties and the absence of both employees would disrupt unduly the conduct of University business, the University may limit FMLA Leave to the extent permitted by law."
+    ],
+    "job_protection": [
+     "FMLA Leave is unpaid but provides the employee with employment protection.",
+     "Upon return from FMLA Leave, the employee is restored to the position of employment previously held or to an equivalent position"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_family_medical_leave_policy",
+    "2026_01_faculty_handbook_part_iii",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Under the Federal Family and Medical Leave Act eligible employees are permitted up to a total of 12 work weeks of family and medical leave during a 12 month period for the following reasons:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth and placement for adoption or foster care; either parent",
+     "quote": "The birth of a child of an employee and to care for the child, but only during the first 12 months after the birth;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1 and c3",
+     "quote": "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours (within two years)",
+     "quote": "Under federal FMLA, work at least 1,250 hours during the 12 months immediately preceding the request for leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c11",
+   "institution_label": "DC FMLA",
+   "description": "DC FMLA family leave: 16 workweeks of unpaid, job-protected leave in 24 months, including for the birth or placement of a child within 12 months, for faculty and staff with 12 months of service and 1,000 hours.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All University faculty and staff employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child of the employee; The placement of a child with an employee for adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,000 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 16,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "16 workweeks of family leave in a 24-month period, in addition to 16 workweeks of medical leave (c12). Family leave also covers care of a family member with a serious health condition.",
+   "time_window": "only during the first 12 months after the birth or placement",
+   "dual_employee_rule": "the University may limit FMLA Leave to the extent permitted by law where two family members work in the same unit with the same or interrelated duties",
+   "statute_source": "D.C. Family and Medical Leave Act of 1990 (D.C. Code 32-501 et seq.), as stated in the University policy",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "catholic_university_of_america_c12",
+     "note": "S1a: the policy states separate entitlements of 16 work weeks of Family Leave and 16 work weeks of Medical Leave, so for the birth parent bonding leave follows the medical leave for the birth parent's own condition. Ignored for the other parent (c12 is birth-parent only)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "catholic_university_of_america_c1",
+     "note": "S1: runs with the faculty parental leave; both Acts run concurrently where both apply."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "S1a",
+    "U8",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    ],
+    "eligible_parent": [
+     "The birth of a child of the employee, but only during the first 12 months after the birth;",
+     "The placement of a child with an employee for adoption or foster care, but only during the first 12 months after the placement;"
+    ],
+    "entitlement": [
+     "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    ],
+    "duration": [
+     "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period.",
+     "An employee shall be entitled to a total of 16 workweeks of family leave during any 24-month period for:"
+    ],
+    "service_requirement": [
+     "Worked for the University for at least 12 months.",
+     "Under DC FMLA, work at least 1,000 hours without a break in service during the 12 months immediately preceding the request for leave"
+    ],
+    "sequence": [
+     "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period.",
+     "If leave is covered under both the DC Family and Medical Leave Act and the federal Family and Medical Leave Act, FMLA Leave will be granted under both Acts and will run concurrently.",
+     "These twelve weeks, which must be taken continuously during a fall or spring semester, can be taken either in the semester in which the child arrives or in the semester after the child’s arrival, and it is recommended it be taken concurrent with FMLA leave."
+    ],
+    "time_window": [
+     "The birth of a child of the employee, but only during the first 12 months after the birth;"
+    ],
+    "dual_employee_rule": [
+     "If two family members are employees of the University in the same school, department or office, in which both employees have the same or interrelated duties and the absence of both employees would disrupt unduly the conduct of University business, the University may limit FMLA Leave to the extent permitted by law."
+    ],
+    "job_protection": [
+     "FMLA Leave is unpaid but provides the employee with employment protection.",
+     "Upon return from FMLA Leave, the employee is restored to the position of employment previously held or to an equivalent position"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_family_medical_leave_policy",
+    "2026_01_faculty_handbook_part_iii",
+    "2026_184_dc_code_32_502_family_leave"
+   ],
+   "flags": [
+    "cross_reference_not_saved: D.C. Code § 32-501 (definitions, eligibility) and § 32-505 (restoration); §§ 32-502 and 32-503 are saved"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The birth of a child of the employee, but only during the first 12 months after the birth;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth and placement; either parent",
+     "quote": "The birth of a child of the employee, but only during the first 12 months after the birth;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "16 workweeks, as the policy states (statute not saved)",
+     "quote": "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1a",
+     "answer": "consecutive_after c12 for the birth parent: separate 16-week family and medical entitlements",
+     "quote": "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1",
+     "quote": "If leave is covered under both the DC Family and Medical Leave Act and the federal Family and Medical Leave Act, FMLA Leave will be granted under both Acts and will run concurrently."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,000 hours (within two years)",
+     "quote": "Under DC FMLA, work at least 1,000 hours without a break in service during the 12 months immediately preceding the request for leave"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c12",
+   "institution_label": "DC FMLA",
+   "description": "DC FMLA medical leave: 16 workweeks of unpaid, job-protected leave in 24 months for the employee's own serious health condition (including recovery from childbirth), separate from the 16 weeks of family leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All University faculty and staff employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "an employee's Serious Health Condition",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,000 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 16,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "16 workweeks of medical leave in a 24-month period.",
+   "medical_certification": true,
+   "medical_certification_note": "appropriate medical certification of the employee's own Serious Health Condition",
+   "statute_source": "D.C. Family and Medical Leave Act of 1990 (D.C. Code 32-501 et seq.), as stated in the University policy",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "catholic_university_of_america_c3",
+     "note": "S1: statutory medical leave runs with the faculty temporary disability leave."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U5",
+    "S1",
+    "U8",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    ],
+    "eligible_parent": [
+     "Medical Leave can be taken for an employee's Serious Health Condition that makes the employee unable to perform the essential functions of his or her position."
+    ],
+    "entitlement": [
+     "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    ],
+    "duration": [
+     "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period.",
+     "shall be entitled to medical leave for as long as the employee is unable to perform the functions"
+    ],
+    "service_requirement": [
+     "Worked for the University for at least 12 months.",
+     "Under DC FMLA, work at least 1,000 hours without a break in service during the 12 months immediately preceding the request for leave"
+    ],
+    "sequence": [
+     "FMLA Leave \"runs concurrently\" with University paid sick or annual leave, which means that employees who are on FMLA Leave may, at the same time, be on University paid leave in accordance with University policies.",
+     "However, faculty may in some cases be eligible for paid leave during a period of FMLA Leave per the faculty Temporary Disability (Sick Leave) Policy."
+    ],
+    "medical_certification": [
+     "When an employee requests FMLA Leave because of the employee's own Serious Health Condition, or the Serious Health Condition of a covered family member, the employee must provide appropriate medical certification to the Office of Human Resources."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_family_medical_leave_policy",
+    "2026_185_dc_code_32_503_medical_leave"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: D.C. Code § 32-501 (definitions, eligibility) and § 32-505 (restoration); §§ 32-502 and 32-503 are saved"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Medical Leave can be taken for an employee's Serious Health Condition that makes the employee unable to perform the essential functions of his or her position."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All University faculty and staff employees are eligible for FMLA Leave if they have:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition)",
+     "quote": "Medical Leave can be taken for an employee's Serious Health Condition that makes the employee unable to perform the essential functions of his or her position."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "16 workweeks, as the policy states (statute not saved)",
+     "quote": "Under the DC FMLA, an eligible employee is entitled to 16 work weeks of Family Leave and 16 work weeks of Medical Leave during a 24 month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c3",
+     "quote": "FMLA Leave \"runs concurrently\" with University paid sick or annual leave, which means that employees who are on FMLA Leave may, at the same time, be on University paid leave in accordance with University policies."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,000 hours (within two years)",
+     "quote": "Under DC FMLA, work at least 1,000 hours without a break in service during the 12 months immediately preceding the request for leave"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "FMLA Leave is unpaid but provides the employee with employment protection."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c13",
+   "institution_label": "Parental Leave Policy",
+   "description": "Staff parental leave: up to 12 weeks at 100% pay within 4 months of a birth or placement, for regular full-time staff; the policy states it does not cover faculty.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "regular, full-time exempt and non-exempt employees (staff; faculty appointments excluded)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "to care for her or his newborn child, newly adopted child, new foster care child",
+   "caregiver_condition": "none",
+   "service_requirement": "none (immediately upon hire, with no waiting period)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may take' (V2): the employee chooses to take it; timing is worked out with the supervisor.",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "100 percent of the employee's current, straight-time weekly pay",
+   "time_window": "within 4 months following the birth or placement",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "only one 12-week parental leave in a 12-month period",
+   "dual_employee_rule": "each may take; concurrently or at separate times",
+   "notice": "Parental Leave Application at least 30 days in advance",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "catholic_university_of_america_c14",
+     "roles": [
+      "birth"
+     ],
+     "note": "For a birth parent, parental leave starts no earlier than the end of paid sick leave for recovery from childbirth."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA",
+    "D.C. FMLA"
+   ],
+   "rule_applied": [
+    "V2",
+    "U9",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy covers all regular, full-time exempt and non-exempt employees.",
+     "This policy does not cover faculty appointments; individual faculty members should consult with the Provost’s Office or refer to the Faculty Handbook for any applicable policies.",
+     "No. Please see the Faculty Handbook for leave policies and benefits as they apply to faculty members."
+    ],
+    "eligible_parent": [
+     "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    ],
+    "entitlement": [
+     "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    ],
+    "duration": [
+     "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    ],
+    "pay_fraction": [
+     "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    ],
+    "use_limit": [
+     "An eligible employee may take only one (1) 12-week parental leave in a 12-month period and the employee forfeits any such leave not used in that period."
+    ],
+    "service_requirement": [
+     "An employee who is covered under this policy pursuant to Section III(A) may take parental leave immediately upon hire, with no waiting period."
+    ],
+    "sequence": [
+     "parental leave will commence no earlier than after the conclusion of any paid Sick and Safe leave provided to the eligible employee for the employee’s own medical recovery following childbirth."
+    ],
+    "time_window": [
+     "An eligible employee must take parental leave within 4 months following the birth of their newborn child, or within 4 months of when a child is placed in their adoptive care, foster care, or legal custody."
+    ],
+    "dual_employee_rule": [
+     "Where two eligible employees are parents of the same child, they may take the parental leave concurrently or at separate times."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_parental_leave_policy_staff",
+    "2026_05_parental_leave_faq_staff"
+   ],
+   "flags": [
+    "excludes_main_faculty"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "regular, full-time exempt and non-exempt employees (staff; faculty appointments excluded)",
+     "quote": "This policy does not cover faculty appointments; individual faculty members should consult with the Provost’s Office or refer to the Faculty Handbook for any applicable policies."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "parents of a newborn, adopted, foster or placed child",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks up_to",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100 percent",
+     "quote": "an eligible employee may take up to twelve (12) weeks of paid parental leave once in a 12-month period, at 100 percent of the employee’s current, straight-time weekly pay, to care for her or his newborn child, newly adopted child, new foster care child, or with a child newly placed in his or her legal custody."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once in a 12-month period",
+     "quote": "An eligible employee may take only one (1) 12-week parental leave in a 12-month period and the employee forfeits any such leave not used in that period."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c14 for the birth parent",
+     "quote": "parental leave will commence no earlier than after the conclusion of any paid Sick and Safe leave provided to the eligible employee for the employee’s own medical recovery following childbirth."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none",
+     "quote": "An employee who is covered under this policy pursuant to Section III(A) may take parental leave immediately upon hire, with no waiting period."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c14",
+   "institution_label": "Sick and Safe Leave",
+   "description": "Accrued paid sick leave for staff: one day per month worked, up to 90 days, usable for own illness or a family member's care, and for recovery from childbirth. Regular faculty do not accrue sick leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "staff employees (regular faculty do not accrue sick leave)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "medical care for yourself or a family member",
+   "caregiver_condition": "none",
+   "service_requirement": "none (usable as earned)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 90,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Accrual of one day per calendar month worked, up to a maximum accumulation of 90 days; the University does not advance sick leave.",
+   "rule_applied": [
+    "R1",
+    "U5",
+    "V3d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all University employees except those covered by a collective bargaining agreement.",
+     "That policy describes specific provisions that staff employees may utilize for taking care of their health needs and those of their families, and provisions for safe leave for all employees (staff and faculty) per the District of Columbia Accrued Sick and Safe Leave Act.",
+     "Regular Faculty Members do not accrue sick leave or annual leave."
+    ],
+    "eligible_parent": [
+     "Sick and Safe Leave may be used for absences due to illness, medical treatment, or medical care for yourself or a family member.",
+     "Sick and Safe Leave should be used for the time needed to recover from childbirth."
+    ],
+    "entitlement": [
+     "Sick and Safe Leave may be used for absences due to illness, medical treatment, or medical care for yourself or a family member."
+    ],
+    "duration": [
+     "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    ],
+    "service_requirement": [
+     "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    ]
+   },
+   "doc_ids": [
+    "2026_07_sick_and_safe_leave_policy",
+    "2026_06_leave_policy_staff",
+    "2026_03_family_medical_leave_policy",
+    "2026_05_parental_leave_faq_staff"
+   ],
+   "flags": [
+    "excludes_main_faculty"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick and Safe Leave may be used for absences due to illness, medical treatment, or medical care for yourself or a family member."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3d",
+     "answer": "staff employees (regular faculty do not accrue sick leave)",
+     "quote": "Regular Faculty Members do not accrue sick leave or annual leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "own illness (birth parent) or family care (other parent)",
+     "quote": "Sick and Safe Leave may be used for absences due to illness, medical treatment, or medical care for yourself or a family member."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Sick and Safe Leave may be used for absences due to illness, medical treatment, or medical care for yourself or a family member."
+    },
+    {
+     "field": "duration",
+     "rule": "R1",
+     "answer": "balance up to 90 days",
+     "quote": "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none: accrues from employment",
+     "quote": "Regular, full-time employees accrue one day of sick leave for each calendar month worked, up to a maximum accumulation of 90 days."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c15",
+   "institution_label": "Annual Leave",
+   "description": "Accrued paid vacation for benefits-eligible staff (21 days a year for exempt staff; 12 to 21 days for non-exempt staff by service). Regular faculty do not accrue annual leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "benefits eligible staff employees (regular faculty do not accrue annual leave)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Benefits eligible staff employees",
+   "caregiver_condition": "none",
+   "service_requirement": "usable after the initial review (probationary) period",
+   "entitlement": "discretionary",
+   "entitlement_note": "Use is approved by the manager, who is expected to approve requests that do not interfere with the department's workload.",
+   "duration": {
+    "value": 21,
+    "units": "day",
+    "qualifier": "exact"
+   },
+   "duration_note": "Exempt staff earn 21 days a year; non-exempt staff 12 to 21 days by length of service.",
+   "rule_applied": [
+    "R1",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service.",
+     "Regular Faculty Members do not accrue sick leave or annual leave."
+    ],
+    "eligible_parent": [
+     "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service."
+    ],
+    "entitlement": [
+     "Managers are expected to approve requests for vacation provided that it does not interfere with the workload of the department."
+    ],
+    "duration": [
+     "Exempt employees earn 21 days of annual leave (vacation) each leave year."
+    ],
+    "service_requirement": [
+     "Employees are not eligible to use annual leave until the successful completion of the initial review (probationary) period."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_leave_policy_staff",
+    "2026_03_family_medical_leave_policy"
+   ],
+   "flags": [
+    "excludes_main_faculty",
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "benefits eligible staff employees (regular faculty do not accrue annual leave)",
+     "quote": "Regular Faculty Members do not accrue sick leave or annual leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Benefits eligible staff employees (“employees”) are granted paid annual leave (vacation), which accrues at various rates depending on employment category and/or length of service."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Managers are expected to approve requests for vacation provided that it does not interfere with the workload of the department."
+    },
+    {
+     "field": "duration",
+     "rule": "R1",
+     "answer": "21 days a year (exempt)",
+     "quote": "Exempt employees earn 21 days of annual leave (vacation) each leave year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "after the initial review period",
+     "quote": "Employees are not eligible to use annual leave until the successful completion of the initial review (probationary) period."
+    }
+   ]
+  },
+  {
+   "component_id": "catholic_university_of_america_c16",
+   "institution_label": "Leave of Absence Without Pay",
+   "description": "Unpaid leave of absence for staff, for any purpose, authorized by the dean or director (one month) or the vice president (longer).",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "regular full-time or part-time staff employees",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "a regular full-time or part-time employee",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration_note": "One month on the dean's or director's authorization; longer with a vice president's approval; no maximum stated.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A leave of absence without pay may be granted to a regular full-time or part-time employee.",
+     "This policy sets forth the various types of leave granted by the University to staff employees and the requirements for each."
+    ],
+    "eligible_parent": [
+     "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    ],
+    "entitlement": [
+     "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    ],
+    "service_requirement": [
+     "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_leave_policy_staff"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "regular full-time or part-time staff employees",
+     "quote": "This policy sets forth the various types of leave granted by the University to staff employees and the requirements for each."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "A leave of absence without pay may be granted to a regular full-time or part-time employee."
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "catholic_university_of_america_c1",
+    "catholic_university_of_america_c13"
+   ]
+  },
+  "C2": {
+   "components": [
+    "catholic_university_of_america_c2"
+   ]
+  },
+  "C3": {
+   "components": [
+    "catholic_university_of_america_c3",
+    "catholic_university_of_america_c4",
+    "catholic_university_of_america_c14",
+    "catholic_university_of_america_c15"
+   ]
+  },
+  "C4": {
+   "components": [
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c11",
+    "catholic_university_of_america_c12"
+   ],
+   "not_components": [
+    {
+     "statute": "D.C. Universal Paid Leave Act (DC Paid Family Leave, D.C. Code 32-541.01 et seq.)",
+     "reason": "Named only in the staff parental-leave FAQ, which states that the University, as a religious institution, is exempt from participation in the D.C. program; the statute's covered employer is one required to pay D.C. unemployment insurance under D.C. Code 51-103, which is not saved. No document relies on it for a benefit."
+    },
+    {
+     "statute": "D.C. Parental Leave Act of 1994 (D.C. Code 36-1601)",
+     "reason": "Up to 24 hours a year of unpaid leave for a child's school-related events (U4: not related to becoming a parent)."
+    },
+    {
+     "statute": "District of Columbia Accrued Sick and Safe Leave Act",
+     "reason": "Relied on for the staff sick-leave accrual (coded as c14, which excludes faculty) and for safe leave for domestic violence or sexual abuse, which a parent cannot use for a birth."
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act of 1994 (USERRA)",
+     "reason": "Military leave (U4)."
+    },
+    {
+     "statute": "D.C. Workers' Compensation law",
+     "reason": "Work-related injury or illness (U4)."
+    },
+    {
+     "statute": "Internal Revenue Code 1954, Section 107; Social Security Act; Self-Employment Contributions Act (SECA); Federal Insurance Contribution Act (FICA)",
+     "reason": "Tax and social-security treatment of clergy compensation (U4)."
+    },
+    {
+     "statute": "29 CFR Part 825; 4 DCMR Chapter 16",
+     "reason": "Regulations cited only for definitions of family member under the federal and D.C. FMLA; part of c10 and c11, not separate provisions."
+    },
+    {
+     "statute": "Federal FMLA military caregiver and qualifying exigency leave (26 and 12 workweeks)",
+     "reason": "Military family leave, not related to becoming a parent (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c11"
+   ]
+  },
+  "C6": {
+   "components": [
+    "catholic_university_of_america_c5",
+    "catholic_university_of_america_c16"
+   ]
+  },
+  "C7": {
+   "components": [
+    "catholic_university_of_america_c7",
+    "catholic_university_of_america_c8",
+    "catholic_university_of_america_c9"
+   ]
+  },
+  "C8": {
+   "components": [
+    "catholic_university_of_america_c6"
+   ]
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_part_iii",
+     "2026_02_faculty_handbook_part_ii",
+     "2026_03_family_medical_leave_policy",
+     "2026_04_parental_leave_policy_staff",
+     "2026_05_parental_leave_faq_staff",
+     "2026_06_leave_policy_staff",
+     "2026_07_sick_and_safe_leave_policy",
+     "2026_08_policies_relevant_to_faculty_index"
+    ],
+    "terms": [
+     "pregnancy",
+     "accommodation",
+     "transfer",
+     "light duty",
+     "hazard",
+     "lactation"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_part_iii",
+     "2026_02_faculty_handbook_part_ii",
+     "2026_03_family_medical_leave_policy",
+     "2026_04_parental_leave_policy_staff",
+     "2026_05_parental_leave_faq_staff",
+     "2026_06_leave_policy_staff",
+     "2026_07_sick_and_safe_leave_policy",
+     "2026_08_policies_relevant_to_faculty_index"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "paid during FMLA",
+     "regular work time"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "catholic_university_of_america_c1",
+    "catholic_university_of_america_c13"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific period with length and pay in any saved document (searched all; terms: childbirth, maternity, pregnancy, recovery, disability)."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "catholic_university_of_america_c4"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "catholic_university_of_america_c14",
+    "catholic_university_of_america_c15"
+   ]
+  },
+  "donated_leave": {
+   "absent": "No leave bank or donation program in any saved document (terms: donat, bank, pool, shared leave)."
+  },
+  "government_benefit": {
+   "absent": "No government benefit applies: the staff FAQ states the University is exempt from the D.C. paid-leave program (terms: Universal Paid Leave, paid family leave, disability insurance)."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit in any saved document (terms: top-up, supplement, difference)."
+  },
+  "modified_duties": {
+   "components": [
+    "catholic_university_of_america_c2"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "catholic_university_of_america_c3",
+    "catholic_university_of_america_c5",
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c11",
+    "catholic_university_of_america_c12",
+    "catholic_university_of_america_c16"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "catholic_university_of_america_c7",
+    "catholic_university_of_america_c8",
+    "catholic_university_of_america_c9"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "catholic_university_of_america_c6"
+   ]
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, rearrangement of duties or hazard program in any saved document (terms: accommodation, transfer, reassign, hazard)."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "catholic_university_of_america_c10"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Applies to federal civilian employees; the University is a private employer."
+  },
+  "DC Paid Family Leave": {
+   "not_applicable": "The staff parental-leave FAQ states that the University, as a religious institution, is exempt from participation in the D.C. paid-leave program; no saved document relies on it for faculty."
+  },
+  "DC Family and Medical Leave Act (DC FMLA)": {
+   "components": [
+    "catholic_university_of_america_c11",
+    "catholic_university_of_america_c12"
+   ]
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_faculty_handbook_part_iii#001": {
+   "used_in": [
+    "catholic_university_of_america_c1",
+    "catholic_university_of_america_c2",
+    "catholic_university_of_america_c3",
+    "catholic_university_of_america_c4",
+    "catholic_university_of_america_c5",
+    "catholic_university_of_america_c6"
+   ]
+  },
+  "2026_01_faculty_handbook_part_iii#002": {
+   "not_relevant": "Clergy compensation and retirement contributions; no leave provision."
+  },
+  "2026_01_faculty_handbook_part_iii#003": {
+   "not_relevant": "List of policy titles in Section E; the Family and Medical Leave policy it names is saved separately."
+  },
+  "2026_02_faculty_handbook_part_ii#001": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#002": {
+   "used_in": [
+    "catholic_university_of_america_c6",
+    "catholic_university_of_america_c7",
+    "catholic_university_of_america_c8",
+    "catholic_university_of_america_c9"
+   ]
+  },
+  "2026_02_faculty_handbook_part_ii#003": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#004": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#005": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#006": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#007": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#008": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#009": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#010": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#011": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#012": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#013": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#014": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#015": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#016": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#017": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#018": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#019": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#020": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_02_faculty_handbook_part_ii#021": {
+   "not_relevant": "Appointment, review, appeal, dean and chair, or termination procedures; no leave or tenure-clock provision."
+  },
+  "2026_03_family_medical_leave_policy#001": {
+   "used_in": [
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c11",
+    "catholic_university_of_america_c12"
+   ]
+  },
+  "2026_03_family_medical_leave_policy#002": {
+   "used_in": [
+    "catholic_university_of_america_c3",
+    "catholic_university_of_america_c4",
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c11",
+    "catholic_university_of_america_c12",
+    "catholic_university_of_america_c14"
+   ]
+  },
+  "2026_03_family_medical_leave_policy#003": {
+   "used_in": [
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c12"
+   ]
+  },
+  "2026_04_parental_leave_policy_staff#001": {
+   "used_in": [
+    "catholic_university_of_america_c13"
+   ]
+  },
+  "2026_05_parental_leave_faq_staff#001": {
+   "used_in": [
+    "catholic_university_of_america_c13",
+    "catholic_university_of_america_c14"
+   ]
+  },
+  "2026_06_leave_policy_staff#001": {
+   "used_in": [
+    "catholic_university_of_america_c15",
+    "catholic_university_of_america_c16"
+   ]
+  },
+  "2026_06_leave_policy_staff#002": {
+   "used_in": [
+    "catholic_university_of_america_c15"
+   ]
+  },
+  "2026_06_leave_policy_staff#003": {
+   "used_in": [
+    "catholic_university_of_america_c15"
+   ]
+  },
+  "2026_06_leave_policy_staff#004": {
+   "used_in": [
+    "catholic_university_of_america_c10",
+    "catholic_university_of_america_c16"
+   ]
+  },
+  "2026_06_leave_policy_staff#005": {
+   "used_in": [
+    "catholic_university_of_america_c14"
+   ]
+  },
+  "2026_07_sick_and_safe_leave_policy#001": {
+   "used_in": [
+    "catholic_university_of_america_c14"
+   ]
+  },
+  "2026_07_sick_and_safe_leave_policy#002": {
+   "used_in": [
+    "catholic_university_of_america_c14"
+   ]
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [],
+ "notes": [
+  "Governing documents for faculty leave: Faculty Handbook Part III (III-B-4 Temporary Disability Leave, III-B-5 Leave of Absence, III-B-6 Part-Time Employment, III-B-8 Parental Leave), Faculty Handbook Part II (II-B-3 probationary period, approved by the Board of Trustees December 16, 2025) and the University Family and Medical Leave Policy (revised January 25, 2019). The faculty policies index page states that the most current version of the Faculty Handbook is the one on the University's site; Part III states no version date and is read as in force on its retrieval date.",
+  "Faculty parental leave (III-B-8): twelve weeks of paid leave at base salary, taken continuously within a fall or spring semester in the semester of the child's arrival or the next; faculty are relieved of all teaching for that whole semester, the remainder after the leave being for research or pedagogical development. Coded as the leave (c1) within one semester of teaching relief (c2, R3b).",
+  "Eligibility for parental leave is stated for 'benefits-eligible tenure-track and contract faculty (II-A-1.006)'. Part II's II-A-1.006 defines Senior Faculty (Ordinary and Associate Professors) and Junior Faculty (Assistant Professors and Instructors); the record codes the leave as covering the tenure stream and flags the wording as ambiguous for tenured faculty.",
+  "The staff Parental Leave Policy (12 weeks at 100% pay) and its FAQ state that they do not cover faculty; recorded as c13 with excludes_main_faculty. The FAQ also states that the University, as a religious institution, is exempt from the D.C. Universal Paid Leave program, so no D.C. paid-leave benefit is coded.",
+  "The Family and Medical Leave Policy states that regular faculty do not accrue sick or annual leave and may be paid during FMLA leave under the faculty Temporary Disability (Sick Leave) policy, which is Part III's III-B-4. The staff sick, annual and unpaid-leave provisions (c14 to c16) are recorded for completeness.",
+  "Temporary disability (III-B-4) is coded as a leave granted on medical certification (c3, own illness, up to one year) and its pay (c4, full salary for one year for the professorial ranks; an Instructor receives full salary for one semester and half salary for the second). Childbirth is not named, so the pay is a generic plan (V1).",
+  "DC FMLA (16 workweeks of family leave and 16 of medical leave in 24 months) is coded from the University policy; the D.C. statute is not saved (statute_verified false). The policy's separate family and medical entitlements are read as additive for the birth parent (S1a: family leave after medical leave).",
+  "Tenure clock (II-B-3): the seven-year maximum is extended by one year for each new child (c7); time on parental leave is excluded (c8); time on a non-research leave of absence is excluded (c9, general purpose).",
+  "Sabbatical leave (III-B-3) is a research leave and cannot be combined with parental leave; not a component. Bereavement leave for a miscarriage or stillbirth, wedding, court, military and school-event leave are not components (a parent cannot use them for a birth).",
+  "The policies index page (2026_08) holds no policy; it lists the Faculty Handbook parts and other faculty policies.",
+  "Documents cited but not saved: the 'applicable Policy' for part-time employment (III-B-6) and the University 'Policy' on tenure extension for part-time service (II-B-3.028); the D.C. Family and Medical Leave Act of 1990 and 4 DCMR Chapter 16; Faculty Handbook Parts I and IV; the Categories of Employment Policy, Definition of Employment Status policy, Reasonable Accommodations for Employees with Disabilities Policy and Workers' Compensation Policy; the FMLA forms and the Office of General Counsel summary of federal law.",
+  "Birth parent chain: temporary disability leave (c3, with pay c4 within it), alongside federal FMLA (c10) and DC FMLA medical leave (c12), then DC FMLA family leave (c11) after the DC medical leave; separately, the twelve-week parental leave (c1) within a semester of teaching relief (c2), with federal FMLA and DC family leave alongside it.",
+  "Non-birth parent chain: twelve-week parental leave (c1) within a semester of teaching relief (c2), with federal FMLA (c10) and DC FMLA family leave (c11) alongside it."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 16.0,
+  "weeks_nonbirth": 16.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv",
+  "fmla_weeks_birth": 12.0,
+  "fmla_weeks_nonbirth": 12.0,
+  "state_floor": [
+   {
+    "jurisdiction": "DC",
+    "statutes": "DC FMLA (32-502)",
+    "source_docs": "2026_214_dc_code32_502_2026; 2026_215_dc_code32_516_2026",
+    "weeks_birth": 16.0,
+    "weeks_nonbirth": 16.0,
+    "note": "Employers of 20 or more; medical leave for pregnancy is left out (pregnancy as a serious health condition is not stated).",
+    "table": "state_floor.csv"
+   }
+  ]
+ }
+}

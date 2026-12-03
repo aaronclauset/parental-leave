@@ -2,16 +2,26 @@
 const PL = (() => {
   // the site's root, from this script's own address (assets/common.js), so pages in subfolders load the same files
   const BASE = new URL("..", document.currentScript.src).href;
-  const VERSION = "data/2018/v2.0/";  // the current release's folder
+  // each page names the data release it shows on its script tag: <script src="assets/common.js" data-release="2026-v1.0">
+  const RELEASES = {
+    "2018-v2.0": { label: "2018 v2.0", diffs: "v1_v2_differences.csv", viewer: null },
+    "2018-v2.1": { label: "2018 v2.1", diffs: "v1_v2.1_differences.csv", viewer: "2018_v2.1" },
+    "2026-v1.0": { label: "2026 v1.0", diffs: null, viewer: "2026_v1.0" },  // no differences file for 2026
+  };
+  const RELEASE = document.currentScript.dataset.release;
+  if (!RELEASES[RELEASE]) throw new Error(`common.js: unknown or missing data-release "${RELEASE}"`);
+  const [SAMPLE, VER] = RELEASE.split("-");
+  const VERSION = `data/${SAMPLE}/${VER}/`;  // this page's release folder
   const FILES = {
-    csv: VERSION + "parental_leave_2018_v2.0.csv",
-    diffs: VERSION + "v1_v2_differences.csv",
+    csv: VERSION + `parental_leave_${SAMPLE}_${VER}.csv`,
     timelines: VERSION + "timelines.json",
     provenance: VERSION + "provenance/index.csv",
     manifest: VERSION + "files.json",
     tiers: VERSION + "reference/component_tiers.csv",
   };
-  const NUM = /(_weeks|_weeks_max|_equiv_weeks|_total|_plan_weeks|_protected_weeks_max|_floor_.*_weeks)(_disc)?$|^term_weeks$|^n_|^prestige_rank$|^aau_member_2018$/;
+  if (RELEASES[RELEASE].diffs) FILES.diffs = VERSION + RELEASES[RELEASE].diffs;
+  const RELEASE_LABEL = RELEASES[RELEASE].label, VIEWER_DATA = RELEASES[RELEASE].viewer;
+  const NUM = /(_weeks|_weeks_max|_equiv_weeks|_total|_plan_weeks|_protected_weeks_max|_floor_.*_weeks)(_disc)?$|^term_weeks$|^n_|^prestige_rank$|^aau_member_20(18|26)$/;
   const num = v => (v === "" || v == null ? null : +v);
   const fmt = v => (v == null ? "–" : (Math.round(v * 10) / 10).toLocaleString("en-US", { maximumFractionDigits: 1 }));
   const median = a => { const b = a.filter(x => x != null).sort((x, y) => x - y); const n = b.length;
@@ -45,11 +55,29 @@ const PL = (() => {
     main.prepend(p);
   }
 
+  // The AAUP recommendations (2001), measured for a page: institutions with values whose two parents get the same positive
+  // guaranteed primary value (the CSV); those where each parent has a guaranteed tenure-clock stop (timelines.json: a
+  // tertiary-tier tenure_clock component, guaranteed or on request, in each parent's components); both; and the share doing
+  // both among AAU members and among other institutions.
+  async function aaup(avail) {
+    const { timelines } = await load("timelines");
+    const clock = (id, role) => (((timelines[id] || {})[role] || {}).components || []).some(c => c.mechanism === "tenure_clock"
+      && c.tier === "tertiary" && (c.entitlement === "guaranteed" || c.entitlement === "guaranteed_on_request"));
+    const equal = d => d.birth_weeks > 0 && d.birth_weeks === d.nonbirth_weeks;
+    const clocks = d => clock(d.institution_id, "birth") && clock(d.institution_id, "nonbirth");
+    const both = d => equal(d) && clocks(d);
+    const members = avail.filter(d => aau(d)), others = avail.filter(d => !aau(d));
+    return { equal: avail.filter(equal).length, available: avail.length, clock: avail.filter(clocks).length,
+      both: avail.filter(both).length, aauPct: pct(members.filter(both).length, members.length),
+      otherPct: pct(others.filter(both).length, others.length) };
+  }
+
   let cache = {};
   async function load(...which) {
     const out = {};
     try {
       await Promise.all(which.map(async k => {
+        if (!FILES[k]) throw new Error(`release ${RELEASE} has no "${k}" file`);
         if (!cache[k]) {
           if (k === "timelines" || k === "manifest") cache[k] = d3.json(BASE + FILES[k]);
           else cache[k] = d3.csv(BASE + FILES[k], r => {
@@ -104,19 +132,43 @@ const PL = (() => {
     return text => { p.textContent = text; };
   }
 
+  // a link to a section (#datasets) lands before the charts above it are drawn, which then push the section down:
+  // settleAnchor() scrolls to it again, unless the reader has started scrolling. Links to a policy view are left to the viewer.
+  let readerScrolled = false;
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach(ev => window.addEventListener(ev, () => { readerScrolled = true; }, { once: true, passive: true }));
+  function settleAnchor() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (readerScrolled || !id || id.includes("=")) return;
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ block: "start" });
+  }
   // values available, with the column name for a parent and variant
   const col = (parent, disc, what = "weeks") => `${parent}_${what}${disc ? "_disc" : ""}`;
   const parentName = p => (p === "birth" ? "birth parent" : "non-birth parent");
+  // institution names: releases from 2018 v2.1 and 2026 v1.0 carry a full and a short name; 2018 v2.0 one name
+  const shortName = d => d.institution_short || d.institution;
+  const fullName = d => d.institution_full || d.institution;
+  const nameTip = d => `<b>${shortName(d)}</b>${fullName(d) !== shortName(d) ? `<br>${fullName(d)}` : ""}`;
+  // AAU membership: each release names the column for its own year
+  const aau = d => d.aau_member_2026 ?? d.aau_member_2018;
+  const nameMatches = (d, q) => [d.institution_full, d.institution_short, d.institution].some(n => n && n.toLowerCase().includes(q));
   const regionOrder = ["Northeast", "Midwest", "South", "West", "Canada"];
   function sideNav() {
     const links = [...document.querySelectorAll("#toc a[href^='#']")];
+    const mark = href => links.forEach(a => {
+      const on = a.getAttribute("href") === href;
+      a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+    // a clicked link stays highlighted while the page scrolls to it: a short section (the highlights) ends above the
+    // band the observer watches, which would otherwise light up the next section
+    let held = false, holdTimer = null;
+    const release = () => { clearTimeout(holdTimer); holdTimer = setTimeout(() => { held = false; }, 200); };
+    links.forEach(a => a.addEventListener("click", () => { mark(a.getAttribute("href")); held = true; release(); }));
+    window.addEventListener("scroll", () => { if (held) release(); }, { passive: true });
     const io = new IntersectionObserver(es => es.forEach(e => {
-      if (!e.isIntersecting) return;
-      links.forEach(a => {
-        const on = a.getAttribute("href") === "#" + e.target.id;
-        a.classList.toggle("on", on);
-        if (on) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
-      });
+      if (!e.isIntersecting || held) return;
+      mark("#" + e.target.id);
     }), { rootMargin: "-35% 0px -60% 0px" });
     document.querySelectorAll("main section[id]").forEach(s => io.observe(s));
     const btn = document.querySelector(".menu-btn"), toc = document.getElementById("toc");
@@ -152,6 +204,6 @@ const PL = (() => {
     refresh();
     return refresh;
   }
-  return { BASE, VERSION, FILES, load, num, fmt, median, pct, col, parentName, regionOrder, sideNav, tipper, seg,
+  return { BASE, RELEASE, RELEASE_LABEL, VIEWER_DATA, VERSION, FILES, load, num, fmt, median, pct, col, parentName, shortName, fullName, nameTip, nameMatches, aau, aaup, regionOrder, sideNav, settleAnchor, tipper, seg,
     dur, scrollBehavior, narrow, chartWidth, onResize, announce, describe };
 })();

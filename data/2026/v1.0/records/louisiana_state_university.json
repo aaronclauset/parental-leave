@@ -1,0 +1,2225 @@
+{
+ "institution": "Louisiana State University",
+ "slug": "louisiana_state_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "Semester: A regular fall or spring semester; not a summer term or intersession."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_ps12_employee_leave",
+   "url": "https://www.lsu.edu/policies/ps/ps-12.pdf",
+   "title": "Policy Statement 12: Employee Leave",
+   "version_or_effective_date": "Last Revised: December 15, 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_pm20_employee_leave_system",
+   "url": "https://www.lsu.edu/administration/policies/pmfiles/pm-20.pdf",
+   "title": "Permanent Memorandum 20: Employee Leave",
+   "version_or_effective_date": "Last Revised: March 19, 2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_ps36t_tenure_track_faculty",
+   "url": "https://www.lsu.edu/policies/ps/ps_36t.pdf",
+   "title": "PS 36T.09 Tenure-Track and Tenured Faculty: Appointments, Reappointments, Promotions, Tenure, Annual Reviews, and Enhancement of Job Performance",
+   "version_or_effective_date": "Last Revised: 02/10/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_tenure_clock_extension_procedures",
+   "url": "https://www.lsu.edu/academicaffairs/promotion-tenure/stopping-the-clock.php",
+   "title": "Office of Academic Affairs: Tenure Clock Extension",
+   "version_or_effective_date": "Revised March 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_hrm_parental_leave_page",
+   "url": "https://www.lsu.edu/hrm/benefits/parental_leave.php",
+   "title": "Human Resource Management: Parental Leave",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_hrm_leave_guidelines_for_faculty",
+   "url": "https://www.lsu.edu/hrm/files/leave_guidelines_for_faculty.pdf",
+   "title": "Leave Guidelines for Faculty",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_faculty_handbook_senate_jun2023",
+   "url": "https://www.lsu.edu/senate/about/docs/facultyhandbook_june2023.pdf",
+   "title": "LSU Faculty Handbook, Faculty Senate Edition",
+   "version_or_effective_date": "Revised: June 2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_new_parent_resource_guide_2022",
+   "url": "https://www.lsu.edu/pregnancy-parenting/resourceguide.pdf",
+   "title": "Expecting and New Parent Resource Guide for Employees",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_bos_rules_regulations_sep2025",
+   "url": "https://www.lsu.edu/bos/docs/2025-rules-regulations.pdf",
+   "title": "LSU Board of Supervisors Rules and Regulations",
+   "version_or_effective_date": "Effective September 5, 2025",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "louisiana_state_university_c1",
+   "institution_label": "Parental Leave",
+   "description": "Paid parental leave of up to 240 hours (six weeks) at 100% of base pay, without charge to the employee's leave balances, usable within the 12 weeks after a birth or a placement for adoption or foster care, for each eligible legal, adoptive or foster parent.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in leave-earning positions on the date of the qualifying event (PS-12 VII.A.1; PM-20 V.K.1.a). The policy applies to all LSU campuses; faculty are academic staff of the rank of Instructor or above. Academic-year faculty do not accrue annual leave but do accrue sick leave, so they hold leave-earning positions. Part-time unclassified employees and appointees receive a prorated allotment for up to six weeks.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "legal parents; adoptive parents; foster parents; a legal parent is a person having a genetic relationship to the child or filiated to the child through legal presumption or assisted reproductive technology",
+   "caregiver_condition": "none",
+   "service_requirement": "employed by the State for at least 12 months and actually worked at least 1250 hours in the 12 months preceding the request",
+   "dual_employee_rule": "each parent employed in the state service is entitled to a full 240-hour parental leave period",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The policy gives the leave to eligible employees ('may receive'), states that LSU 'shall not reduce the parental leave period authorized herein nor interfere' with its use, and that each parent 'is entitled to utilize a full 240-hour' period; approval covers the customary arrangements (request form, advance notice, approval before use). Read under V2 as granted on request.",
+   "duration": {
+    "value": 240,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "240 hours = 6 weeks at the 40-hour work week the policy sets for faculty leave. Part-time unclassified employees and appointees: base pay for their average weekly hours for up to six weeks. The leave may be taken continuously or intermittently within the 12-week window, only while the employee is engaged in a qualifying purpose (bonding, or post-placement court proceedings or mandatory meetings).",
+   "pay_fraction": "100% of the employee’s base pay",
+   "pay_fraction_pct": 100,
+   "time_window": "only during the 12 weeks (84 calendar days) immediately following the commencement of the qualifying event",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "At least 12 months shall elapse from the beginning of one parental leave period until an employee is eligible for another parental leave period; unused leave is not carried to a later event or paid out.",
+   "notice": "as practicable, advance notice of leave needs shall be provided and leave approved prior to use; the Parental Leave request form and proof of relationship (such as a birth certificate) are required before the leave is granted",
+   "medical_certification": false,
+   "medical_certification_note": "Proof of relationship to the child (e.g. birth certificate or insurance certificate) is required; LSU will not require medical records or scientific evidence to prove paternity.",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A leave of absence with no relief stated; all duties relieved (R9).",
+   "rule_applied": [
+    "V2",
+    "R9",
+    "R11",
+    "U9",
+    "U1",
+    "S1",
+    "source_precedence"
+   ],
+   "evidence": {
+    "mechanism": [
+     "an eligible employee may receive paid parental leave up to 240 hours without deduction from the employee’s annual, sick or compensatory leave balances"
+    ],
+    "faculty_group": [
+     "Parental leave is only available to employees in leave-earning positions on the date of the qualifying event on or after January 1, 2024.",
+     "Employees on an academic year basis do not accrue annual leave but do accrue sick leave."
+    ],
+    "eligible_parent": [
+     "Parental leave is only available to the legal parents, adoptive parents or foster parents of the child for whom parental leave is taken"
+    ],
+    "entitlement": [
+     "LSU shall not reduce the parental leave period authorized herein nor interfere with an eligible employee’s use of parental leave as set forth herein.",
+     "advance notice of leave needs shall be provided and leave approved prior to use."
+    ],
+    "duration": [
+     "an eligible employee may receive paid parental leave up to 240 hours without deduction from the employee’s annual, sick or compensatory leave balances",
+     "An eligible employee may be granted up to six weeks (240 hours) of parental leave"
+    ],
+    "pay_fraction": [
+     "Full-time employees shall be compensated at the rate of 100% of the employee’s base pay for a period not to exceed 240 hours during the available 12-week period;"
+    ],
+    "service_requirement": [
+     "Parental leave is only available to employees who, on the date of the qualifying event, have been employed by the State for at least 12 months and who have actually worked at least 1250 hours in the 12 months preceding the parental leave request."
+    ],
+    "time_window": [
+     "Parental leave is available for use only during the 12 weeks (84 calendar days) immediately following the commencement of the qualifying event."
+    ],
+    "use_limit": [
+     "At least 12 months shall elapse from the beginning of one parental leave period until an employee is eligible for another parental leave period."
+    ],
+    "dual_employee_rule": [
+     "When both parents to the child for whom parental leave is taken are employed in the state service, each is entitled to utilize a full 240-hour"
+    ],
+    "medical_certification": [
+     "LSU will not require that an employee produce medical records or scientific evidence to prove paternity."
+    ],
+    "runs_concurrently_with": [
+     "Eligible employees utilizing parental leave for occurrences also qualifying under the Family and Medical Leave Act (“FMLA”) must use FMLA leave concurrently with parental leave."
+    ],
+    "payer": [
+     "Full-time employees shall be compensated at the rate of 100% of the employee’s base pay for a period not to exceed 240 hours during the available 12-week period;"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_05_hrm_parental_leave_page"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Civil Service Rule 11.36",
+    "conflicting_sources: 2026_08_new_parent_resource_guide_2022, 2026_01_ps12_employee_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "an eligible employee may receive paid parental leave up to 240 hours without deduction from the employee’s annual, sick or compensatory leave balances"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Full-time employees shall be compensated at the rate of 100% of the employee’s base pay for a period not to exceed 240 hours during the available 12-week period;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Parental leave is only available to employees in leave-earning positions on the date of the qualifying event on or after January 1, 2024."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees on an academic year basis do not accrue annual leave but do accrue sick leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Parental leave is only available to the legal parents, adoptive parents or foster parents of the child for whom parental leave is taken"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "LSU shall not reduce the parental leave period authorized herein nor interfere with an eligible employee’s use of parental leave as set forth herein."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "240 hours up_to (6 weeks)",
+     "quote": "an eligible employee may receive paid parental leave up to 240 hours without deduction from the employee’s annual, sick or compensatory leave balances"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "an eligible employee may receive paid parental leave up to 240 hours without deduction from the employee’s annual, sick or compensatory leave balances"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of base pay",
+     "quote": "Full-time employees shall be compensated at the rate of 100% of the employee’s base pay for a period not to exceed 240 hours during the available 12-week period;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months of state employment and 1250 hours (within two years)",
+     "quote": "Parental leave is only available to employees who, on the date of the qualifying event, have been employed by the State for at least 12 months and who have actually worked at least 1250 hours in the 12 months preceding the parental leave request."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once in any 12 months",
+     "quote": "At least 12 months shall elapse from the beginning of one parental leave period until an employee is eligible for another parental leave period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "for the following qualifying events: the birth of a child or placement of a child under the age of 18 with the employee for adoption or for foster care."
+    },
+    {
+     "field": "flags",
+     "rule": "source_precedence",
+     "answer": "the resource guide's statement that a non-birth parent can only use annual leave predates and conflicts with PS-12 VII; PS-12 governs",
+     "quote": "When an employee does not give birth to a child but is caring for a child, the employee can only use accrued annual leave."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c2",
+   "institution_label": "Family and Medical Leave (FMLA)",
+   "description": "Federal Family and Medical Leave Act leave of up to 12 workweeks in a 12-month period for the birth of a child and care of the child, or placement for adoption or foster care, with restoration to the same or an equivalent position; unpaid except where paid leave is used.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "FAMILY AND MEDICAL LEAVE (FMLA) - all categories of employees (PS-12 XVII).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "For the birth of a child and/or to care for the child; For placement of a child through adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 workweeks in a 12-month period measured from first use (PS-12 XVII.C). The statute: a total of 12 workweeks during any 12-month period (29 U.S.C. 2612(a)(1)). Intermittent or reduced-schedule leave for a birth or placement requires mutual agreement or medical necessity.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "Physician certification on FMLA Form 1 within 15 calendar days of notice to use leave.",
+   "notice": "thirty (30) days advance notice unless the qualifying event is unforeseeable or a medical emergency",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "louisiana_state_university_c1",
+     "note": "PS-12 VII.C.11 and PM-20 V.K.3.k: FMLA leave must be used concurrently with parental leave (S1); the FMLA balance beyond the six paid weeks is unpaid unless accrued leave is used."
+    }
+   ],
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "R13",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "FAMILY AND MEDICAL LEAVE (FMLA) - all categories of employees"
+    ],
+    "eligible_parent": [
+     "For the birth of a child and/or to care for the child,",
+     "For placement of a child through adoption or foster care,"
+    ],
+    "entitlement": [
+     "Eligible employees are entitled to up to twelve (12) work weeks of leave, in any year, for one or more of the following qualifying events:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "duration": [
+     "Eligible employees are entitled to up to twelve (12) work weeks of leave, in any year, for one or more of the following qualifying events:"
+    ],
+    "service_requirement": [
+     "Employees who have worked for a Louisiana state agency for twelve (12) months and who have worked 1,250 hours in the preceding twelve (12) month period from the time the leave is to begin are considered eligible employees"
+    ],
+    "sequence": [
+     "Eligible employees utilizing parental leave for occurrences also qualifying under the Family and Medical Leave Act (“FMLA”) must use FMLA leave concurrently with parental leave."
+    ],
+    "must_exhaust_first": [
+     "The appropriate type of leave must be exhausted before approval will be granted to use leave without pay for Family and Medical Leave."
+    ],
+    "payer": [
+     "FMLA-covered leave is leave-without-pay unless the employee has accrued paid leave (e.g., annual or sick) which is approved to be used to cover all or part of the absence"
+    ],
+    "medical_certification": [
+     "Employees invoking Family and Medical Leave are required to have their physician or the physician of record complete the FMLA Form 1 form (medical certification)."
+    ],
+    "statute_source": [
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "at least 1,250 hours of service with such employer during the previous 12-month period"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_08_new_parent_resource_guide_2022",
+    "2026_03_ps36t_tenure_track_faculty"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "FMLA-covered leave is leave-without-pay unless the employee has accrued paid leave (e.g., annual or sick) which is approved to be used to cover all or part of the absence"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FMLA-covered leave is leave-without-pay unless the employee has accrued paid leave (e.g., annual or sick) which is approved to be used to cover all or part of the absence"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "FAMILY AND MEDICAL LEAVE (FMLA) - all categories of employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "For the birth of a child and/or to care for the child,"
+    },
+    {
+     "field": "entitlement",
+     "rule": "U2",
+     "answer": "guaranteed",
+     "quote": "Eligible employees are entitled to up to twelve (12) work weeks of leave, in any year, for one or more of the following qualifying events:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 workweeks up_to",
+     "quote": "Eligible employees are entitled to up to twelve (12) work weeks of leave, in any year, for one or more of the following qualifying events:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours (within two years)",
+     "quote": "Employees who have worked for a Louisiana state agency for twelve (12) months and who have worked 1,250 hours in the preceding twelve (12) month period from the time the leave is to begin are considered eligible employees"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the paid parental leave",
+     "quote": "Eligible employees utilizing parental leave for occurrences also qualifying under the Family and Medical Leave Act (“FMLA”) must use FMLA leave concurrently with parental leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Eligible employees are entitled to up to twelve (12) work weeks of leave, in any year, for one or more of the following qualifying events:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For the birth of a child and/or to care for the child,"
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c3",
+   "institution_label": "Sick Leave",
+   "description": "Accrued sick leave (8 hours a month in the first three years of service, rising with service; no maximum accumulation) usable for the employee's own illness or disability, including disability from childbearing, and for care of an ill spouse, parent or child; not usable for child rearing; no advance of leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Academic and unclassified employees, including faculty on academic-year appointments, who are appointed at more than 50% effort beyond 180 days.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "childbearing",
+   "caregiver_condition": "none",
+   "service_requirement": "accrual begins with an appointment at greater than 50% effort that extends employment beyond 180 days",
+   "entitlement": "guaranteed",
+   "duration_note": "No fixed length: the employee's accrued balance (8 hours per month with less than 3 years of service, 10 hours from 3 years; academic-year faculty are credited 4 1/2 months of accrual per semester worked). No maximum accrual. A doctor's certificate is required for absences exceeding five consecutive working days. Academic-year faculty may not use sick leave in the summer except on days of a summer appointment.",
+   "medical_certification": true,
+   "medical_certification_note": "Unclassified and academic employees provide a doctor's certificate for absences exceeding five consecutive working days.",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U5",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees on an academic year basis do not accrue annual leave but do accrue sick leave.",
+     "Regular full-time and part-time members of the academic staff on fiscal- or academic-year appointment and regular unclassified employees are entitled to sick leave."
+    ],
+    "eligible_parent": [
+     "Sick leave is leave with pay granted employees",
+     "accident, illness, or childbearing that prevents"
+    ],
+    "entitlement": [
+     "Regular full-time and part-time members of the academic staff on fiscal- or academic-year appointment and regular unclassified employees are entitled to sick leave."
+    ],
+    "service_requirement": [
+     "Academic and unclassified employees begin to accrue sick leave with the paid appointment or continuation at greater than 50% effort that extends employment beyond 180 days."
+    ],
+    "payer": [
+     "No advance of sick leave can be granted."
+    ],
+    "medical_certification": [
+     "Unclassified and academic employees are required to provide a doctor's certificate for periods of absence exceeding five consecutive working days."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_09_bos_rules_regulations_sep2025",
+    "2026_06_hrm_leave_guidelines_for_faculty"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Employees on an academic year basis do not accrue annual leave but do accrue sick leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "No advance of sick leave can be granted."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Regular full-time and part-time members of the academic staff on fiscal- or academic-year appointment and regular unclassified employees are entitled to sick leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability from childbearing)",
+     "quote": "accident, illness, or childbearing that prevents"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Regular full-time and part-time members of the academic staff on fiscal- or academic-year appointment and regular unclassified employees are entitled to sick leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "accrual from an appointment over 50% effort beyond 180 days",
+     "quote": "Academic and unclassified employees begin to accrue sick leave with the paid appointment or continuation at greater than 50% effort that extends employment beyond 180 days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "accident, illness, or childbearing that prevents"
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c4",
+   "institution_label": "",
+   "description": "The new-parent resource guide states that an employee who gives birth may use accrued leave for a childbirth period: six weeks of sick leave and six weeks of annual leave after a natural delivery, eight weeks of sick leave and four weeks of annual leave after a cesarean delivery. Paid only from the employee's own balances.",
+   "mechanism": "own_accrual",
+   "mechanism_note": "A childbirth-specific period paid only from the employee's own sick and annual balances; coded as the employee's accrual (R1, R1b), counted in no paid figure.",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees (resource guide for LSU employees). Faculty on academic-year appointments accrue no annual leave, so only the sick-leave part applies to them.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "When an employee gives birth to a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'employees are eligible to use' the stated weeks of their own leave (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 8,
+    "units": "week"
+   },
+   "duration_variants": {
+    "natural delivery": "6 weeks sick leave + 6 weeks annual leave",
+    "cesarean delivery": "8 weeks sick leave + 4 weeks annual leave"
+   },
+   "duration_note": "Sick-leave portion coded (6 weeks natural delivery, 8 weeks cesarean; R13b). Annual leave adds 6 or 4 weeks for employees who accrue it (12 weeks in all in both cases). Paid only while the balances last.",
+   "must_exhaust_first": [],
+   "rule_applied": [
+    "R1",
+    "R1b",
+    "R13b",
+    "V2",
+    "source_precedence"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    ],
+    "eligible_parent": [
+     "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    ],
+    "entitlement": [
+     "For natural delivery, employees are eligible to use six (6) weeks of sick leave and six (6) weeks of annual leave."
+    ],
+    "duration": [
+     "For natural delivery, employees are eligible to use six (6) weeks of sick leave and six (6) weeks of annual leave.",
+     "For cesarean (C–section) delivery, employees are eligible to use eight (8) weeks of sick leave and four (4) weeks of"
+    ],
+    "payer": [
+     "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_new_parent_resource_guide_2022"
+   ],
+   "flags": [
+    "summary_only: 2026_08_new_parent_resource_guide_2022"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1b",
+     "answer": "own_accrual",
+     "quote": "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "For natural delivery, employees are eligible to use six (6) weeks of sick leave and six (6) weeks of annual leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "6 weeks at_least, max 8 (natural or cesarean delivery)",
+     "quote": "For cesarean (C–section) delivery, employees are eligible to use eight (8) weeks of sick leave and four (4) weeks of"
+    },
+    {
+     "field": "flags",
+     "rule": "source_precedence",
+     "answer": "summary_only: the childbirth period appears only in the resource guide; PS-12 sets sick and annual leave without a childbirth period",
+     "quote": "For natural delivery, employees are eligible to use six (6) weeks of sick leave and six (6) weeks of annual leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "When an employee gives birth to a child, the employee may use accrued sick and annual leave."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c5",
+   "institution_label": "Annual Leave",
+   "description": "Accrued annual leave for academic and unclassified employees on fiscal-year appointments, usable for any personal purpose with departmental approval; faculty on academic-year appointments do not accrue it.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "academic and unclassified employees on fiscal year appointments",
+   "faculty_group_note": "Faculty appointed on an academic-year basis do not accrue annual leave; fiscal-year (12-month) faculty do.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "Accrued balance; e.g. 8 hours per month (Schedule I) or 14 hours per month (Schedule II, capped at 176 hours) with less than three years of service. No advance of annual leave.",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "V3b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Full-time Faculty appointed on an academic year basis, Part-time Faculty on an academic year basis, transient, contingent, W.A.E. employees and students do not accrue annual leave."
+    ],
+    "eligible_parent": [
+     "Annual leave may be used for any personal purpose (including care of a family member)"
+    ],
+    "entitlement": [
+     "The granting of annual leave is not automatic and may be denied or restricted based on business necessity."
+    ],
+    "payer": [
+     "No advance of annual leave may be granted."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_06_hrm_leave_guidelines_for_faculty",
+    "2026_09_bos_rules_regulations_sep2025"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "No advance of annual leave may be granted."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "No advance of annual leave may be granted."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "academic and unclassified employees on fiscal year appointments",
+     "quote": "Full-time Faculty appointed on an academic year basis, Part-time Faculty on an academic year basis, transient, contingent, W.A.E. employees and students do not accrue annual leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The granting of annual leave is not automatic and may be denied or restricted based on business necessity."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (role-neutral)",
+     "quote": "Annual leave may be used for any personal purpose (including care of a family member)"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Annual leave may be used for any personal purpose (including care of a family member)"
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c6",
+   "institution_label": "Personal Leave",
+   "description": "Up to two days of personal leave a year for faculty who do not receive annual leave, for any purpose, charged to the employee's sick leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Each faculty member, except those employees who receive annual leave (academic-year faculty).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 2,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Per academic year; not accumulated; 24 hours' notice to the supervisor (PM-20).",
+   "notice": "at least twenty four (24) hour notice prior to taking the leave",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "R11"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    ],
+    "eligible_parent": [
+     "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    ],
+    "entitlement": [
+     "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    ],
+    "duration": [
+     "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    ],
+    "payer": [
+     "Personal leave shall be charged to and deducted from the employee’s accrued sick leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_06_hrm_leave_guidelines_for_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Personal leave shall be charged to and deducted from the employee’s accrued sick leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Personal leave shall be charged to and deducted from the employee’s accrued sick leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (role-neutral)",
+     "quote": "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "2 days up_to (0.4 week)",
+     "quote": "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Each faculty member, except those employees who receive annual leave, shall be entitled to and shall be allowed to use up to two days personal leave during each academic year, to be used for such purposes as may be determined by the individual employee without loss of pay."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c7",
+   "institution_label": "Leave of Absence Without Pay",
+   "description": "Unpaid leave of absence that may be granted for good cause, including extended illness, family care, adoption, education or outside employment in the public interest; the employee is expected to return on the next work day after the approved period.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees; the approval table names tenured and tenure-track faculty (PS-12 X.H); Board Regulations Art. III s. 6.A for academic staff.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No stated length; the term may not extend beyond the period for which support is committed to the position or contract. Approval level depends on length (tenure-track faculty: dean for 30 days or less, Provost for 31 days to less than a year). Employees may be required to use accrued annual leave first.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenure-Track Faculty            31 days or more but              Provost or Designee"
+    ],
+    "eligible_parent": [
+     "Good cause for granting leave of absence without pay may be interpreted to include but not be limited by the following: extended illness; need to provide care for family members; education which will directly increase job effectiveness; adoption of children;"
+    ],
+    "entitlement": [
+     "Leave of absence without pay may be granted to employees for good cause. Such leaves must be requested by the employee and will be approved based upon the ability of the granting department to continue to provide on-going and necessary services.",
+     "Leave without pay is a privilege, not a right"
+    ],
+    "payer": [
+     "Leave of absence without pay may be granted to employees for good cause. Such leaves must be requested by the employee and will be approved based upon the ability of the granting department to continue to provide on-going and necessary services."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system",
+    "2026_09_bos_rules_regulations_sep2025",
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_08_new_parent_resource_guide_2022",
+    "2026_03_ps36t_tenure_track_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Leave of absence without pay may be granted to employees for good cause. Such leaves must be requested by the employee and will be approved based upon the ability of the granting department to continue to provide on-going and necessary services."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leave of absence without pay may be granted to employees for good cause. Such leaves must be requested by the employee and will be approved based upon the ability of the granting department to continue to provide on-going and necessary services."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Leave of absence without pay may be granted to employees for good cause."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Leave without pay is a privilege, not a right"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (role-neutral)",
+     "quote": "Good cause for granting leave of absence without pay may be interpreted to include but not be limited by the following: extended illness; need to provide care for family members; education which will directly increase job effectiveness; adoption of children;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Good cause for granting leave of absence without pay may be interpreted to include but not be limited by the following: extended illness; need to provide care for family members; education which will directly increase job effectiveness; adoption of children;"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Leave of absence without pay may be granted to employees for good cause. Such leaves must be requested by the employee and will be approved based upon the ability of the granting department to continue to provide on-going and necessary services."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c8",
+   "institution_label": "Crisis Leave Program",
+   "description": "Donated annual or sick leave from the Crisis Leave Pool: after a birth or adoption, an eligible employee without enough leave to cover six weeks may be granted six weeks of leave immediately following the event, valued at no more than 75% of regular pay, within the pool's balance.",
+   "mechanism": "donated_leave",
+   "mechanism_note": "A pool funded by colleagues' voluntary donations of annual or sick leave, presented as its own program (R1).",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees of the flagship campus in Baton Rouge eligible to earn annual or sick leave.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "the employee experiences the birth or adoption of a child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "An employee 'may apply'; the Leave Pool Manager may approve all or part of the request or deny it, the grant cannot exceed the hours in the pool, and the decision is not subject to appeal (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "duration_note": "Six weeks immediately following the birth or adoption when the employee's own leave does not cover them; at most 240 hours in a calendar year; leave is used at a maximum of 75% effort.",
+   "pay_fraction": "may not exceed 75% of the employee’s pay received in a regular workweek",
+   "pay_fraction_pct": 75,
+   "pay_cap": "75% of the employee’s pay received in a regular workweek",
+   "cap_weeks_all_sources": 12,
+   "cap_note": "crisis leave may not be granted to any individual to extend paid leave status beyond a total time in leave status of 12 weeks",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "time_window": "immediately following the birth or adoption",
+   "medical_certification": true,
+   "medical_certification_note": "A copy of the Certification of Physician or Practitioner (FMLA-1) form accompanies the request.",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "V2",
+    "R20",
+    "U1"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Contributions to the Crisis Leave Pool are strictly voluntary"
+    ],
+    "faculty_group": [
+     "Eligible employee is an employee of Louisiana State University (flagship institution in Baton Rouge), who is eligible to earn annual or sick leave in accordance with section IV of this policy."
+    ],
+    "eligible_parent": [
+     "the employee, employee’s eligible family member, or significant other suffers from a catastrophic illness or injury or the employee experiences the birth or adoption of a child and does not have sufficient annual and/or sick leave to cover a minimum of six weeks of leave immediately following the birth or adoption; and"
+    ],
+    "entitlement": [
+     "An eligible employee may apply to receive crisis leave if the following requirements are met:",
+     "to approve all or part of the request, or deny the request"
+    ],
+    "duration": [
+     "with the exception of birth or adoption of a child, which grants six weeks of annual and/or sick leave immediately following the birth or adoption if the employee does not have sufficient paid leave to cover the six weeks."
+    ],
+    "pay_fraction": [
+     "the value of the annual and/or sick leave granted as crisis leave may not exceed 75% of the employee’s pay received in a regular workweek"
+    ],
+    "cap_weeks_all_sources": [
+     "crisis leave may not be granted to any individual to extend paid leave status beyond a total time in leave status of 12 weeks;"
+    ],
+    "must_exhaust_first": [
+     "the employee has exhausted all appropriate leave in accordance with this policy; and"
+    ],
+    "payer": [
+     "Contributions to the Crisis Leave Pool are strictly voluntary"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave",
+    "2026_02_pm20_employee_leave_system"
+   ],
+   "flags": [
+    "ambiguous: restriction: satisfactory attendance with no history of leave abuse, and not absent for disciplinary reasons"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "Contributions to the Crisis Leave Pool are strictly voluntary"
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Contributions to the Crisis Leave Pool are strictly voluntary"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Eligible employee is an employee of Louisiana State University (flagship institution in Baton Rouge), who is eligible to earn annual or sick leave in accordance with section IV of this policy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "to approve all or part of the request, or deny the request"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "the employee, employee’s eligible family member, or significant other suffers from a catastrophic illness or injury or the employee experiences the birth or adoption of a child and does not have sufficient annual and/or sick leave to cover a minimum of six weeks of leave immediately following the birth or adoption; and"
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "6 weeks exact for a birth or adoption",
+     "quote": "with the exception of birth or adoption of a child, which grants six weeks of annual and/or sick leave immediately following the birth or adoption if the employee does not have sufficient paid leave to cover the six weeks."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "at most 75% of regular weekly pay",
+     "quote": "the value of the annual and/or sick leave granted as crisis leave may not exceed 75% of the employee’s pay received in a regular workweek"
+    },
+    {
+     "field": "cap_weeks_all_sources",
+     "rule": "R20",
+     "answer": "12",
+     "quote": "crisis leave may not be granted to any individual to extend paid leave status beyond a total time in leave status of 12 weeks;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "the employee, employee’s eligible family member, or significant other suffers from a catastrophic illness or injury or the employee experiences the birth or adoption of a child and does not have sufficient annual and/or sick leave to cover a minimum of six weeks of leave immediately following the birth or adoption; and"
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c9",
+   "institution_label": "Special Leave",
+   "description": "Leave with pay that may be granted case by case for employee hardship on a formal request to the President, without charge to annual or sick leave.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Any employee (PS-12 XII).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Leave with pay may be granted to an employee by a department head or other appropriate administrative authority:"
+    ],
+    "eligible_parent": [
+     "If a formal request is made through administrative channels to the President, on a case-by-case basis due to employee hardship."
+    ],
+    "entitlement": [
+     "Leave with pay may be granted to an employee by a department head or other appropriate administrative authority:",
+     "If a formal request is made through administrative channels to the President, on a case-by-case basis due to employee hardship."
+    ],
+    "payer": [
+     "Special Leave – Leave with pay without loss of annual leave or sick leave granted by"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_ps12_employee_leave"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Special Leave – Leave with pay without loss of annual leave or sick leave granted by"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Special Leave – Leave with pay without loss of annual leave or sick leave granted by"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Leave with pay may be granted to an employee by a department head or other appropriate administrative authority:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Leave with pay may be granted to an employee by a department head or other appropriate administrative authority:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (role-neutral)",
+     "quote": "If a formal request is made through administrative channels to the President, on a case-by-case basis due to employee hardship."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "If a formal request is made through administrative channels to the President, on a case-by-case basis due to employee hardship."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Leave with pay may be granted to an employee by a department head or other appropriate administrative authority:"
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c10",
+   "institution_label": "Extension of the Tenure Clock",
+   "description": "A tenure-track faculty member may request an extension of the tenure clock, normally of one year, while on leave without pay, during a temporary part-time assignment or reassigned duties, or when personal obligations (including pregnancy, childbirth or adoption) can be expected to impede progress; approval by the Provost; no more than two extensions.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty who have not been given notice of nonreappointment and whose mandatory review year has not begun.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "pregnancy, childbirth, or the adoption of a child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The faculty member 'may request'; the Provost approves (PS-36T); the procedures page states final approval is in the sole discretion of the LSU System president or designee.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "normally"
+   },
+   "duration_note": "Normally one year; requests for less than one year considered case by case (procedures page).",
+   "time_window": "request by April 1 prior to the mandatory tenure year; the reason must have occurred before the mandatory year",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "No more than two extensions of the tenure clock may be granted to a faculty member for any reason (Covid-19 extensions granted in 2020 do not count, per the procedures page).",
+   "rule_applied": [
+    "U1",
+    "U9",
+    "V2",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A tenure-track faculty member who has not been given notice of nonreappointment, and for whom the year of the mandatory tenure review has not begun, may request an extension of the tenure clock under any of the following circumstances:"
+    ],
+    "eligible_parent": [
+     "Personal obligations or situations might include serious personal health conditions; pregnancy, childbirth, or the adoption of a child; caring for a spouse, child, or parent who has a serious health condition; death of a family member; significant delays in the provision of start-up funds or facilities; and effects of natural disasters."
+    ],
+    "entitlement": [
+     "A tenure-track faculty member who has not been given notice of nonreappointment, and for whom the year of the mandatory tenure review has not begun, may request an extension of the tenure clock under any of the following circumstances:",
+     "If the Provost approves the request, HRM will send the faculty member appropriate documentation to sign."
+    ],
+    "duration": [
+     "Requests for extension of the tenure clock are normally for a period of one year."
+    ],
+    "use_limit": [
+     "No more than two extensions of the tenure clock may be granted to a faculty member for any reason."
+    ],
+    "time_window": [
+     "A request for extension of the tenure clock must be made by the faculty member by April 1 prior to the mandatory year."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_ps36t_tenure_track_faculty",
+    "2026_04_tenure_clock_extension_procedures",
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_08_new_parent_resource_guide_2022"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A tenure-track faculty member who has not been given notice of nonreappointment, and for whom the year of the mandatory tenure review has not begun, may request an extension of the tenure clock under any of the following circumstances:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A tenure-track faculty member who has not been given notice of nonreappointment, and for whom the year of the mandatory tenure review has not begun, may request an extension of the tenure clock under any of the following circumstances:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A tenure-track faculty member who has not been given notice of nonreappointment, and for whom the year of the mandatory tenure review has not begun, may request an extension of the tenure clock under any of the following circumstances:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "If the Provost approves the request, HRM will send the faculty member appropriate documentation to sign."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "Personal obligations or situations might include serious personal health conditions; pregnancy, childbirth, or the adoption of a child; caring for a spouse, child, or parent who has a serious health condition; death of a family member; significant delays in the provision of start-up funds or facilities; and effects of natural disasters."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "While this list is not designed to be exhaustive, it is designed to communicate the substantive nature of circumstances covered by these procedures."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 per career",
+     "quote": "No more than two extensions of the tenure clock may be granted to a faculty member for any reason."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year normally",
+     "quote": "Requests for extension of the tenure clock are normally for a period of one year."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c11",
+   "institution_label": "",
+   "description": "A tenured or tenure-track faculty member may request a change to part-time status for a specified period, subject to the Provost's approval; whether the period counts toward tenure is set in writing.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenured and tenure-track faculty (PS-36T III).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "For a specified period of time; no length stated. Pay level for the part-time appointment not stated.",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Tenured and tenure-track faculty must be full-time."
+    ],
+    "eligible_parent": [
+     "Leave without pay and/or a change to part-"
+    ],
+    "entitlement": [
+     "will be handled in accordance with the request of the faculty member subject to approval by the Provost."
+    ],
+    "payer": [
+     "will be handled in accordance with the request of the faculty member subject to approval by the Provost."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_ps36t_tenure_track_faculty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Leave without pay and/or a change to part-"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent (no role stated)",
+     "quote": "Leave without pay and/or a change to part-"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "will be handled in accordance with the request of the faculty member subject to approval by the Provost."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenured and tenure-track faculty must be full-time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "will be handled in accordance with the request of the faculty member subject to approval by the Provost."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "will be handled in accordance with the request of the faculty member subject to approval by the Provost."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c12",
+   "institution_label": "Louisiana Pregnancy Disability Leave Law",
+   "description": "State pregnancy disability leave, as described in the new-parent resource guide: job protection for up to six weeks for childbirth and up to four months for disability pregnancies, available also to employees who do not meet the FMLA requirements.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees (LSU resource guide for employees).",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "employees who are temporary disabled by pregnancy and childbirth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_max": {
+    "value": 4,
+    "units": "month"
+   },
+   "duration_variants": {
+    "childbirth": "up to six weeks",
+    "disability pregnancies": "up to four months"
+   },
+   "duration_note": "Lengths as stated in the resource guide; La. R.S. 23:342(A)(2)(b) (saved as 2026_192) states six weeks for a normal pregnancy and childbirth, or the period of disability, not to exceed four months (R13b: shorter length coded, longer in duration_max).",
+   "service_requirement": "none stated (applies also to employees who do not meet the FMLA requirements)",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "louisiana_state_university_c2",
+     "note": "No document says this leave adds to FMLA leave; it runs alongside the FMLA leave from the birth (S1; S1a not applied)."
+    }
+   ],
+   "statute_source": "Louisiana Pregnancy Disability Leave Law (as named in the resource guide; section not cited)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U5",
+    "S1",
+    "S1a",
+    "R13b",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    ],
+    "eligible_parent": [
+     "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    ],
+    "entitlement": [
+     "For childbirth, employees are eligible for up to six weeks of protection. For disability pregnancies, employees are eligible for up to four months."
+    ],
+    "duration": [
+     "For childbirth, employees are eligible for up to six weeks of protection. For disability pregnancies, employees are eligible for up to four months.",
+     "means six weeks for a normal pregnancy and childbirth or the period of time during which the female employee is disabled on account of the pregnancy, childbirth, or related medical conditions, provided the period shall not exceed four months"
+    ],
+    "service_requirement": [
+     "If employees do not meet the FMLA requirements, they would still qualify for the Louisiana Pregnancy Disability Leave Law"
+    ],
+    "sequence": [
+     "If employees do not meet the FMLA requirements, they would still qualify for the Louisiana Pregnancy Disability Leave Law"
+    ]
+   },
+   "doc_ids": [
+    "2026_08_new_parent_resource_guide_2022",
+    "2026_191_la_rs_23_341_application",
+    "2026_192_la_rs_23_342_pregnancy_leave"
+   ],
+   "flags": [
+    "cross_reference_not_saved: La. R.S. 23:302 (definition of employer); 23:341-342 are saved",
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability from pregnancy and childbirth)",
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    },
+    {
+     "field": "entitlement",
+     "rule": "U2",
+     "answer": "guaranteed",
+     "quote": "For childbirth, employees are eligible for up to six weeks of protection. For disability pregnancies, employees are eligible for up to four months."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "6 weeks up_to; 4 months for disability pregnancies in duration_max",
+     "quote": "For childbirth, employees are eligible for up to six weeks of protection. For disability pregnancies, employees are eligible for up to four months."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with FMLA",
+     "quote": "If employees do not meet the FMLA requirements, they would still qualify for the Louisiana Pregnancy Disability Leave Law"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "none stated",
+     "quote": "If employees do not meet the FMLA requirements, they would still qualify for the Louisiana Pregnancy Disability Leave Law"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "The Louisiana Pregnancy Disability Leave Law allows employees who are temporary disabled by pregnancy and childbirth to take time off work."
+    }
+   ]
+  },
+  {
+   "component_id": "louisiana_state_university_c13",
+   "institution_label": "Long Term Disability Insurance",
+   "description": "Long-term disability insurance offered among the supplemental benefits; supplemental coverage is made available through payroll deduction, with no university contribution unless the Board approves one.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A long-term disability plan: recorded without a duration (schema §2).",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Active employees of the LSU System eligible for health and supplemental benefits.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "rule_applied": [
+    "R1d",
+    "M1",
+    "U1"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Long Term Disability Insurance"
+    ],
+    "faculty_group": [
+     "Any active employee of the LSU System is eligible"
+    ],
+    "eligible_parent": [
+     "Long Term Disability Insurance"
+    ],
+    "entitlement": [
+     "also offers a variety of supplemental benefits."
+    ],
+    "payer": [
+     "The University may make available to employees, through payroll deduction procedures or otherwise, other types of group coverage or benefit programs",
+     "no contribution will be made toward the cost of such additional programs without the approval of the Board."
+    ]
+   },
+   "doc_ids": [
+    "2026_07_faculty_handbook_senate_jun2023",
+    "2026_09_bos_rules_regulations_sep2025"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Long Term Disability Insurance"
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "no contribution will be made toward the cost of such additional programs without the approval of the Board."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Any active employee of the LSU System is eligible"
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed",
+     "quote": "also offers a variety of supplemental benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (long-term disability plan)",
+     "quote": "Long Term Disability Insurance"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Long Term Disability Insurance"
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "louisiana_state_university_c1",
+    "louisiana_state_university_c4"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_ps12_employee_leave",
+     "2026_02_pm20_employee_leave_system",
+     "2026_03_ps36t_tenure_track_faculty",
+     "2026_04_tenure_clock_extension_procedures",
+     "2026_05_hrm_parental_leave_page",
+     "2026_06_hrm_leave_guidelines_for_faculty",
+     "2026_07_faculty_handbook_senate_jun2023",
+     "2026_08_new_parent_resource_guide_2022",
+     "2026_09_bos_rules_regulations_sep2025"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching relief",
+     "course release",
+     "reduced load",
+     "release from teaching",
+     "workload",
+     "relief",
+     "modifications to duties"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c4",
+    "louisiana_state_university_c13"
+   ]
+  },
+  "C4": {
+   "components": [
+    "louisiana_state_university_c2",
+    "louisiana_state_university_c12"
+   ],
+   "not_components": [
+    {
+     "statute": "Family and Medical Leave Act: military exigency and military caregiver leave (26 workweeks); serious-health-condition leave",
+     "reason": "Sections not relied on for a birth or placement; the birth and placement leave is the component (U4)."
+    },
+    {
+     "statute": "Americans with Disabilities Act of 1990 (ADA) and the Rehabilitation Act",
+     "reason": "Disability-accommodation statutes (U4); the resource guide's accommodations are for any disability, not pregnancy-specific."
+    },
+    {
+     "statute": "Affordable Care Act (ACA)",
+     "reason": "Health-plan coverage of breast pumps; gives no leave, pay or job protection."
+    },
+    {
+     "statute": "Uniformed Service Employment and Reemployment Rights Act of 1994; L.A.R.S. 29:405; L.A.R.S. 29:406; Act 327 of the 2003 Regular Session and Civil Service Rule 11:26",
+     "reason": "Military leave and pay; unrelated to becoming a parent."
+    },
+    {
+     "statute": "L.A.R.S. 11:424; L.A.R.S. 17:425.1; L.A.R.S. 11:421",
+     "reason": "Retirement treatment of unused leave; unrelated to becoming a parent."
+    },
+    {
+     "statute": "La. R.S. 17:3311 (sick leave for academic personnel); Act 508 of the 2008 Regular Session",
+     "reason": "Accounting rules for faculty sick and personal leave; the sick and personal leave are coded from PS-12 and PM-20 as the employee's own accrual; statute text not saved."
+    },
+    {
+     "statute": "L.A. R.S. 42:441",
+     "reason": "Listed among PS-12's sources without a provision the documents rely on for a parent."
+    },
+    {
+     "statute": "L. R. S. 1:55 (holidays)",
+     "reason": "Holidays; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Civil Service Rules (Chapter 11 including Rule 11.36; Rules 4.1(d), 11.19(d), 21.6, 21.12)",
+     "reason": "Rules of the state classified service; the faculty parental leave is coded from PS-12 VII and PM-20 V.K. Rule 11.36 is not saved."
+    },
+    {
+     "statute": "Fair Labor Standards Act",
+     "reason": "Overtime and compensatory time; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Louisiana Constitution Art. X; Louisiana Code of Governmental Ethics (incl. Section 1115); La. R.S. 42:1123",
+     "reason": "Civil service classification and ethics; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Title VII and Title IX of the Civil Rights Act of 1964",
+     "reason": "Non-discrimination; no leave length of its own (U4)."
+    },
+    {
+     "statute": "Clery Act; FERPA; Drug-Free Workplace Act of 1988; Louisiana Public Records Act; La. R.S. 44:4(16)",
+     "reason": "Campus safety, records and workplace rules; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Bayh-Dole Act (PL 96-517); La. R.S. 17:3390F; La. R.S. 17:1608; La. R.S. 17:3351; Senate Concurrent Resolution 125 (1985)",
+     "reason": "Intellectual property, board administration, scholarships and naming; unrelated to becoming a parent."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c8"
+   ]
+  },
+  "C6": {
+   "components": [
+    "louisiana_state_university_c5",
+    "louisiana_state_university_c6",
+    "louisiana_state_university_c7",
+    "louisiana_state_university_c9"
+   ]
+  },
+  "C7": {
+   "components": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "C8": {
+   "components": [
+    "louisiana_state_university_c11"
+   ]
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_ps12_employee_leave",
+     "2026_02_pm20_employee_leave_system",
+     "2026_03_ps36t_tenure_track_faculty",
+     "2026_04_tenure_clock_extension_procedures",
+     "2026_05_hrm_parental_leave_page",
+     "2026_06_hrm_leave_guidelines_for_faculty",
+     "2026_07_faculty_handbook_senate_jun2023",
+     "2026_08_new_parent_resource_guide_2022",
+     "2026_09_bos_rules_regulations_sep2025"
+    ],
+    "terms": [
+     "pregnancy accommodation",
+     "transfer",
+     "less strenuous",
+     "light duty",
+     "hazard",
+     "lactation",
+     "breastfeeding",
+     "accommodation"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_ps12_employee_leave",
+     "2026_02_pm20_employee_leave_system",
+     "2026_07_faculty_handbook_senate_jun2023"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying absence paid",
+     "regular work time",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "louisiana_state_university_c1",
+    "louisiana_state_university_c9"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth period paid by the employer in PS-12, PM-20, the handbook or the HRM pages (searched: maternity, childbirth, childbearing, disability); the resource guide's childbirth period is paid from the employee's own balances (c4)."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "louisiana_state_university_c13"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c4",
+    "louisiana_state_university_c5",
+    "louisiana_state_university_c6"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "louisiana_state_university_c8"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid benefit named in any saved document (searched: paid family leave, disability insurance, state program)."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit (searched: top-up, supplement, integrated)."
+  },
+  "modified_duties": {
+   "absent": "No relief from duties for new parents in PS-12, PM-20, PS-36T, the handbook or the HRM pages (searched: modified duties, teaching relief, course release, workload)."
+  },
+  "unpaid_leave": {
+   "components": [
+    "louisiana_state_university_c2",
+    "louisiana_state_university_c7",
+    "louisiana_state_university_c12"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "louisiana_state_university_c11"
+   ]
+  },
+  "other": {
+   "absent": "No pregnancy accommodation, hazard program or equal-treatment provision (searched: accommodation, transfer, hazard, light duty)."
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "louisiana_state_university_c2"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees; LSU faculty are state employees."
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_ps12_employee_leave#001": {
+   "not_relevant": "Table of contents."
+  },
+  "2026_01_ps12_employee_leave#002": {
+   "not_relevant": "Table of contents and purpose (scope: all LSU campuses)."
+  },
+  "2026_01_ps12_employee_leave#003": {
+   "used_in": [
+    "louisiana_state_university_c1",
+    "louisiana_state_university_c5",
+    "louisiana_state_university_c6",
+    "louisiana_state_university_c7",
+    "louisiana_state_university_c9"
+   ]
+  },
+  "2026_01_ps12_employee_leave#004": {
+   "used_in": [
+    "louisiana_state_university_c3"
+   ]
+  },
+  "2026_01_ps12_employee_leave#005": {
+   "used_in": [
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_01_ps12_employee_leave#006": {
+   "used_in": [
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_01_ps12_employee_leave#007": {
+   "used_in": [
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_01_ps12_employee_leave#008": {
+   "used_in": [
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_01_ps12_employee_leave#009": {
+   "used_in": [
+    "louisiana_state_university_c3"
+   ]
+  },
+  "2026_01_ps12_employee_leave#010": {
+   "used_in": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c6"
+   ]
+  },
+  "2026_01_ps12_employee_leave#011": {
+   "used_in": [
+    "louisiana_state_university_c1"
+   ]
+  },
+  "2026_01_ps12_employee_leave#012": {
+   "used_in": [
+    "louisiana_state_university_c7"
+   ]
+  },
+  "2026_01_ps12_employee_leave#013": {
+   "used_in": [
+    "louisiana_state_university_c7",
+    "louisiana_state_university_c9"
+   ]
+  },
+  "2026_01_ps12_employee_leave#014": {
+   "not_relevant": "Academic subvention, workers' compensation and sabbatical; not available for a birth."
+  },
+  "2026_01_ps12_employee_leave#015": {
+   "used_in": [
+    "louisiana_state_university_c2"
+   ]
+  },
+  "2026_01_ps12_employee_leave#016": {
+   "used_in": [
+    "louisiana_state_university_c8"
+   ]
+  },
+  "2026_01_ps12_employee_leave#017": {
+   "used_in": [
+    "louisiana_state_university_c8"
+   ]
+  },
+  "2026_01_ps12_employee_leave#018": {
+   "used_in": [
+    "louisiana_state_university_c8"
+   ]
+  },
+  "2026_01_ps12_employee_leave#019": {
+   "used_in": [
+    "louisiana_state_university_c8"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#001": {
+   "used_in": [
+    "louisiana_state_university_c1",
+    "louisiana_state_university_c6"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#002": {
+   "used_in": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#003": {
+   "used_in": [
+    "louisiana_state_university_c3"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#004": {
+   "used_in": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#005": {
+   "used_in": [
+    "louisiana_state_university_c7"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#006": {
+   "used_in": [
+    "louisiana_state_university_c7"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#007": {
+   "used_in": [
+    "louisiana_state_university_c1",
+    "louisiana_state_university_c6"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#008": {
+   "used_in": [
+    "louisiana_state_university_c2"
+   ]
+  },
+  "2026_02_pm20_employee_leave_system#009": {
+   "not_relevant": "Classified-employee procedures and sources list (Civil Service Rule 11.36 accounted under C4)."
+  },
+  "2026_03_ps36t_tenure_track_faculty#001": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#002": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#003": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#004": {
+   "not_relevant": "Table of contents (lists the tenure-clock section)."
+  },
+  "2026_03_ps36t_tenure_track_faculty#005": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#006": {
+   "used_in": [
+    "louisiana_state_university_c2"
+   ]
+  },
+  "2026_03_ps36t_tenure_track_faculty#007": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#008": {
+   "used_in": [
+    "louisiana_state_university_c11"
+   ]
+  },
+  "2026_03_ps36t_tenure_track_faculty#009": {
+   "used_in": [
+    "louisiana_state_university_c11"
+   ]
+  },
+  "2026_03_ps36t_tenure_track_faculty#010": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#011": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#012": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#013": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#014": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#015": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#016": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#017": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#018": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#019": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#020": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#021": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#022": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#023": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#024": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#025": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#026": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#027": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#028": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#029": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#030": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#031": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_03_ps36t_tenure_track_faculty#032": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_03_ps36t_tenure_track_faculty#033": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#034": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#035": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#036": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#037": {
+   "not_relevant": "Appointment, review, promotion and appeal procedures; no leave or clock provision."
+  },
+  "2026_03_ps36t_tenure_track_faculty#038": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_04_tenure_clock_extension_procedures#001": {
+   "not_relevant": "Navigation menu."
+  },
+  "2026_04_tenure_clock_extension_procedures#002": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_04_tenure_clock_extension_procedures#003": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_05_hrm_parental_leave_page#001": {
+   "used_in": [
+    "louisiana_state_university_c1"
+   ]
+  },
+  "2026_06_hrm_leave_guidelines_for_faculty#001": {
+   "used_in": [
+    "louisiana_state_university_c3"
+   ]
+  },
+  "2026_06_hrm_leave_guidelines_for_faculty#002": {
+   "used_in": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c5",
+    "louisiana_state_university_c6"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#001": {
+   "not_relevant": "Political activity and nepotism."
+  },
+  "2026_07_faculty_handbook_senate_jun2023#002": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#003": {
+   "used_in": [
+    "louisiana_state_university_c10"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#004": {
+   "not_relevant": "Sabbatical and leave for an advanced degree; not available for a birth."
+  },
+  "2026_07_faculty_handbook_senate_jun2023#005": {
+   "used_in": [
+    "louisiana_state_university_c13"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#006": {
+   "used_in": [
+    "louisiana_state_university_c13",
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c5"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#007": {
+   "used_in": [
+    "louisiana_state_university_c2",
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c5",
+    "louisiana_state_university_c7"
+   ]
+  },
+  "2026_07_faculty_handbook_senate_jun2023#008": {
+   "not_relevant": "University council on gender equity (mentions stop the tenure clock work); no provision."
+  },
+  "2026_08_new_parent_resource_guide_2022#001": {
+   "used_in": [
+    "louisiana_state_university_c2",
+    "louisiana_state_university_c4",
+    "louisiana_state_university_c7"
+   ]
+  },
+  "2026_08_new_parent_resource_guide_2022#002": {
+   "used_in": [
+    "louisiana_state_university_c10",
+    "louisiana_state_university_c12"
+   ]
+  },
+  "2026_08_new_parent_resource_guide_2022#003": {
+   "used_in": [
+    "louisiana_state_university_c2"
+   ]
+  },
+  "2026_09_bos_rules_regulations_sep2025#001": {
+   "not_relevant": "Tenure and term appointments; no leave provision."
+  },
+  "2026_09_bos_rules_regulations_sep2025#002": {
+   "not_relevant": "Tenure exceptions for named centers."
+  },
+  "2026_09_bos_rules_regulations_sep2025#003": {
+   "not_relevant": "Professional practice ranks and notice of nonreappointment."
+  },
+  "2026_09_bos_rules_regulations_sep2025#004": {
+   "not_relevant": "Sabbatical and leave for an advanced degree; not available for a birth."
+  },
+  "2026_09_bos_rules_regulations_sep2025#005": {
+   "used_in": [
+    "louisiana_state_university_c3",
+    "louisiana_state_university_c7",
+    "louisiana_state_university_c13"
+   ]
+  },
+  "2026_09_bos_rules_regulations_sep2025#006": {
+   "not_relevant": "Financial exigency furloughs."
+  },
+  "2026_09_bos_rules_regulations_sep2025#007": {
+   "not_relevant": "Naming and amendment of regulations."
+  }
+ },
+ "notes": [
+  "Governing documents: Policy Statement 12 (Employee Leave, last revised December 15, 2024) and Permanent Memorandum 20 (Employee Leave, last revised March 19, 2024), which state the same paid parental leave (PS-12 VII; PM-20 V.K) effective for qualifying events on or after January 1, 2024; PS 36T.09 (last revised 02/10/2025) for the tenure clock; the Board of Supervisors Regulations (effective September 5, 2025) for the entitlement to sick leave and for leave without pay. The HRM parental leave page, the HRM Leave Guidelines for Faculty, the Faculty Handbook (June 2023) and the new-parent resource guide summarize these policies.",
+  "Paid parental leave eligibility: the leave is for employees 'in leave-earning positions'. PM-20 states that employees on an academic-year basis do not accrue annual leave but do accrue sick leave, and the Board Regulations state that academic staff on academic-year appointment are entitled to sick leave; the record reads academic-year tenure-stream faculty as holding leave-earning positions, so the leave covers them.",
+  "The new-parent resource guide carries no date; it describes leave before the 2024 parental leave (a birth parent may use 6 weeks of sick leave and 6 of annual leave, or 8 and 4 after a cesarean; a non-birth parent 'can only use accrued annual leave'). Its childbirth period is recorded as stated only in the guide (summary_only), and where it conflicts with PS-12 VII the governing policy is followed. The guide is the only saved document naming the Louisiana Pregnancy Disability Leave Law; the statute text is not saved, so its lengths are coded as the guide states them.",
+  "Documents cited but not saved: Civil Service Rule 11.36 (linked from the HRM parental leave page and listed in PM-20's sources); the Louisiana Pregnancy Disability Leave Law; PM-12 (sabbatical and educational leave); PS-79 (flexible work hours); FASOP HR-03; PS-25; PS-90; PS-61; PM-5; PM-23; PM-69; the Parental Leave Request Form.",
+  "The tenure-clock procedures page (revised March 2026) quotes PS-36T as 'Section VIII.D' and says final approval rests with the LSU System president or designee; PS 36T.09 places the provision at IV.H.2 and gives approval to the Provost. The page states it does not supersede PS-36-T; both read the extension as discretionary.",
+  "No relief from teaching or other duties for new parents, no employer-paid childbirth or maternity period, and no state paid-leave program appear in the saved documents.",
+  "Special leave for employee hardship appears in PS-12 XII.A.1.a; PM-20 V.H lists special leave without the hardship ground.",
+  "Birth parent chain: paid parental leave 6 weeks (240 hours) from the birth, with FMLA leave (12 workweeks) running concurrently with it from the birth and the Louisiana pregnancy disability leave (up to 6 weeks; up to four months for disability pregnancies) running alongside FMLA.",
+  "Non-birth parent chain: paid parental leave 6 weeks (240 hours) from the birth, with FMLA leave (12 workweeks) running concurrently with it."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

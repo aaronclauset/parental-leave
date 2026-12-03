@@ -1,0 +1,2446 @@
+{
+ "institution": "George Mason University",
+ "slug": "george_mason_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "Academic year instructional appointments extend over the nine-month period from two weeks prior to the beginning of classes in the fall semester until two weeks after the end of classes in the spring semester"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_00_faculty_paid_parental_leave",
+   "url": "https://universitypolicy.gmu.edu/policies/faculty-paid-parental-leave/",
+   "title": "University Policy 2230: Faculty Paid Parental Leave",
+   "version_or_effective_date": "effective January 1, 2019; revised January 31, 2021",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_01_faculty_handbook",
+   "url": "https://webdocs.gmu.edu/wp-content/uploads/Handbook_Faculty_ATI.pdf",
+   "title": "George Mason University Faculty Handbook",
+   "version_or_effective_date": "July 1, 2026",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_02_family_medical_leave_2215",
+   "url": "https://universitypolicy.gmu.edu/policies/family-medical-leave/",
+   "title": "University Policy 2215: Family Medical Leave",
+   "version_or_effective_date": "effective June 10, 2004; revised January 31, 2021",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_03_faculty_sick_leave_2232",
+   "url": "https://universitypolicy.gmu.edu/policies/faculty-traditional-sick-leave-policy/",
+   "title": "University Policy 2232: Sick Leave Policy for Faculty under the Traditional Sick Leave Plan",
+   "version_or_effective_date": "approved September 5, 2017; revised January 31, 2021",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_04_vsdp_gmu_hr",
+   "url": "https://hr.gmu.edu/benefits/insurance-and-benefits/virginia-sickness-disability-program-vsdp/",
+   "title": "Virginia Sickness and Disability Program (VSDP), Human Resources",
+   "version_or_effective_date": "",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_05_virginia_dhrm_4_57_vsdp",
+   "url": "https://www.dhrm.virginia.gov/docs/default-source/hrpolicy/pol457vsdp.pdf",
+   "title": "DHRM Policy 4.57: Virginia Sickness and Disability Program",
+   "version_or_effective_date": "effective 1/1/99; revised 11/25/13",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_13_sick_leave_gmu_human_resources",
+   "url": "https://hr.gmu.edu/benefits/leave/sick-leave/",
+   "title": "Sick Leave, Human Resources",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-10"
+  },
+  {
+   "doc_id": "2026_15_family_and_medical_leave_act_fmla",
+   "url": "https://hr.gmu.edu/benefits/leave/family-and-medical-leave-act-fmla/",
+   "title": "Family and Medical Leave Act (FMLA), Human Resources",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-10"
+  },
+  {
+   "doc_id": "2026_16_family_and_medical_leave_procedures",
+   "url": "https://hr.gmu.edu/wp-content/uploads/2025/09/Family-and-Medical-Leave-revised-09-2025.pdf",
+   "title": "Family and Medical Leave procedure",
+   "version_or_effective_date": "revised 09/2025",
+   "retrieved": "2026-11-10"
+  },
+  {
+   "doc_id": "2026_17_vrs_vsdp_handbook",
+   "url": "https://www.varetire.org/media/shared/pdf/publications/vsdp-handbook.pdf",
+   "title": "Virginia Sickness and Disability Program Handbook for State Employees",
+   "version_or_effective_date": "VSDPHB 07-2026",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "george_mason_university_c1",
+    "george_mason_university_c3",
+    "george_mason_university_c4"
+   ]
+  },
+  "C2": {
+   "components": [
+    "george_mason_university_c2"
+   ]
+  },
+  "C3": {
+   "components": [
+    "george_mason_university_c4",
+    "george_mason_university_c6",
+    "george_mason_university_c7",
+    "george_mason_university_c9",
+    "george_mason_university_c10"
+   ]
+  },
+  "C4": {
+   "components": [
+    "george_mason_university_c5"
+   ],
+   "not_components": [
+    {
+     "statute": "Americans with Disabilities Act",
+     "reason": "disability-accommodation statute, not leave or pay for becoming a parent (U4)"
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA)",
+     "reason": "military service; tenure extension for active duty, unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Virginia Workers' Compensation Act (Code of Virginia 65.2-101, 65.2-603)",
+     "reason": "work-related injury or illness, unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Code of Virginia Title 51.1 (Virginia Retirement System; VSDP)",
+     "reason": "the statute governing the VSDP; the program's provisions are coded from the VSDP handbook and DHRM Policy 4.57 as the employer's disability plan (components c4, c7, c8, c9); statute text not saved"
+    },
+    {
+     "statute": "Code of Virginia Title 2.2, Chapter 12 and section 2.2-1201 (DHRM authority)",
+     "reason": "authority to issue state personnel policy; grants no leave"
+    },
+    {
+     "statute": "Virginia Conflict of Interests Act (2.2-3100 et seq.)",
+     "reason": "personnel favoritism; unrelated to parental leave"
+    },
+    {
+     "statute": "Virginia Personnel Act",
+     "reason": "named in DHRM Policy 4.57 only to define covered (classified) positions; grants no leave to faculty"
+    },
+    {
+     "statute": "Social Security Disability Insurance (Social Security Act)",
+     "reason": "federal disability benefit that offsets VSDP long-term disability; not for becoming a parent"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "george_mason_university_c5",
+    "george_mason_university_c6",
+    "george_mason_university_c7"
+   ]
+  },
+  "C6": {
+   "components": [
+    "george_mason_university_c8"
+   ]
+  },
+  "C7": {
+   "components": [
+    "george_mason_university_c11",
+    "george_mason_university_c12",
+    "george_mason_university_c13"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_00_faculty_paid_parental_leave",
+     "2026_01_faculty_handbook",
+     "2026_02_family_medical_leave_2215",
+     "2026_03_faculty_sick_leave_2232",
+     "2026_15_family_and_medical_leave_act_fmla",
+     "2026_16_family_and_medical_leave_procedures"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced schedule",
+     "phased return",
+     "FTE"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_00_faculty_paid_parental_leave",
+     "2026_01_faculty_handbook",
+     "2026_02_family_medical_leave_2215",
+     "2026_03_faculty_sick_leave_2232",
+     "2026_04_vsdp_gmu_hr",
+     "2026_05_virginia_dhrm_4_57_vsdp",
+     "2026_15_family_and_medical_leave_act_fmla",
+     "2026_16_family_and_medical_leave_procedures",
+     "2026_17_vrs_vsdp_handbook"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnancy",
+     "hazard",
+     "transfer",
+     "light duty"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_00_faculty_paid_parental_leave",
+     "2026_02_family_medical_leave_2215",
+     "2026_03_faculty_sick_leave_2232",
+     "2026_15_family_and_medical_leave_act_fmla",
+     "2026_16_family_and_medical_leave_procedures",
+     "2026_01_faculty_handbook"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid FMLA"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_00_faculty_paid_parental_leave#001": {
+   "used_in": [
+    "george_mason_university_c1",
+    "george_mason_university_c2",
+    "george_mason_university_c3",
+    "george_mason_university_c4",
+    "george_mason_university_c6"
+   ]
+  },
+  "2026_00_faculty_paid_parental_leave#002": {
+   "used_in": [
+    "george_mason_university_c1",
+    "george_mason_university_c2",
+    "george_mason_university_c4",
+    "george_mason_university_c5",
+    "george_mason_university_c6",
+    "george_mason_university_c11"
+   ]
+  },
+  "2026_01_faculty_handbook#001": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#002": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#003": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#004": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#005": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#006": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#007": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#008": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#009": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#010": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#011": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#012": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#013": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#014": {
+   "used_in": [
+    "george_mason_university_c11",
+    "george_mason_university_c12",
+    "george_mason_university_c13"
+   ]
+  },
+  "2026_01_faculty_handbook#015": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#016": {
+   "used_in": [
+    "george_mason_university_c5"
+   ]
+  },
+  "2026_01_faculty_handbook#017": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#018": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#019": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#020": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#021": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#022": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_01_faculty_handbook#023": {
+   "not_relevant": "faculty handbook section on governance, appointments, evaluation, promotion or other personnel matters; no leave, relief or tenure-clock provision for parents"
+  },
+  "2026_02_family_medical_leave_2215#001": {
+   "used_in": [
+    "george_mason_university_c5"
+   ]
+  },
+  "2026_03_faculty_sick_leave_2232#001": {
+   "used_in": [
+    "george_mason_university_c6",
+    "george_mason_university_c5"
+   ]
+  },
+  "2026_04_vsdp_gmu_hr#001": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8",
+    "george_mason_university_c9"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#001": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#002": {
+   "used_in": [
+    "george_mason_university_c4"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#003": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#004": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#005": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#006": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c5",
+    "george_mason_university_c7",
+    "george_mason_university_c8"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#007": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#008": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#009": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#010": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#011": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#012": {
+   "used_in": [
+    "george_mason_university_c9"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#013": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#014": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#015": {
+   "used_in": [
+    "george_mason_university_c9"
+   ]
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#016": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_05_virginia_dhrm_4_57_vsdp#017": {
+   "not_relevant": "VSDP administration (workers' compensation, offsets, return to work, long-term care, leave effects of other statuses); no provision bearing on a birth"
+  },
+  "2026_13_sick_leave_gmu_human_resources#001": {
+   "used_in": [
+    "george_mason_university_c6"
+   ]
+  },
+  "2026_15_family_and_medical_leave_act_fmla#001": {
+   "used_in": [
+    "george_mason_university_c5",
+    "george_mason_university_c4",
+    "george_mason_university_c10"
+   ]
+  },
+  "2026_16_family_and_medical_leave_procedures#001": {
+   "used_in": [
+    "george_mason_university_c5"
+   ]
+  },
+  "2026_16_family_and_medical_leave_procedures#002": {
+   "used_in": [
+    "george_mason_university_c5",
+    "george_mason_university_c4"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#001": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#002": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#003": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#004": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#005": {
+   "used_in": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#006": {
+   "used_in": [
+    "george_mason_university_c4"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#007": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#008": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#009": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#010": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#011": {
+   "used_in": [
+    "george_mason_university_c9"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#012": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#013": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#014": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#015": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#016": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#017": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#018": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#019": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#020": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#021": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  },
+  "2026_17_vrs_vsdp_handbook#022": {
+   "used_in": [
+    "george_mason_university_c4"
+   ]
+  },
+  "2026_17_vrs_vsdp_handbook#023": {
+   "not_relevant": "VSDP handbook material on contacts, workers' compensation, retirement, long-term care or definitions; no provision bearing on a birth"
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "george_mason_university_c1",
+    "george_mason_university_c3",
+    "george_mason_university_c8"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "george_mason_university_c4"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "george_mason_university_c7",
+    "george_mason_university_c9"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "george_mason_university_c6"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "george_mason_university_c10"
+   ]
+  },
+  "government_benefit": {
+   "absent": "no state or federal paid benefit program is named in any saved document (searched all sources for 'paid family', 'PFML', 'state program', 'insurance program')"
+  },
+  "employer_topup": {
+   "absent": "no top-up of a government benefit; PPL may supplement the VSDP disability benefit to 100% (recorded in c1's link note), but VSDP is the employer's own plan (searched 'supplement', 'top', 'up to 100%')"
+  },
+  "modified_duties": {
+   "components": [
+    "george_mason_university_c2"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "george_mason_university_c5"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "george_mason_university_c11",
+    "george_mason_university_c12",
+    "george_mason_university_c13"
+   ]
+  },
+  "part_time_option": {
+   "absent": "no reduced or part-time appointment for parents in any saved document (searched 'part-time', 'reduced appointment', 'phased')"
+  },
+  "other": {
+   "absent": "no pregnancy accommodation, hazard program or equal-treatment provision in any saved document (searched 'accommodation', 'hazard', 'transfer')"
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "george_mason_university_c5"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees, not employees of a state university"
+  },
+  "Virginia paid parental leave for state employees": {
+   "absent": "no saved document mentions it"
+  },
+  "Virginia Sickness and Disability Program (VSDP)": {
+   "components": [
+    "george_mason_university_c4",
+    "george_mason_university_c7",
+    "george_mason_university_c8",
+    "george_mason_university_c9"
+   ]
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "george_mason_university_c1",
+   "institution_label": "Paid Parental Leave",
+   "description": "Paid Parental Leave for nine-month instructional faculty taken as a Work Relief Plan of 100% in one semester: no teaching or other work activities, at full pay and benefits, beginning within 12 months of the birth or placement.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "The policy names the benefit a leave ('Paid Parental Leave', 'the leave period') and the 100% option requires no teaching and no other work activities, at full pay: an employer-paid leave of one semester. The 50% option over two semesters is a separate component (R3c, V4).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Instructional nine-month faculty (tenure-track appointments are instructional faculty appointments; Faculty Handbook 2.1.2); not faculty in their first one-year appointment or in temporary or visiting appointments.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "become parents via birth, adoption, or foster or custodial care; To give birth to, care for, and bond with a newborn child.",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The faculty member 'can elect PPL' and 'is eligible to develop a Work Relief Plan'; approval by the chair and dean covers the dates, commitments and schedule (V2). Shorter notice and exceptions are discretionary, the benefit itself is not.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "Work Relief of 100% in one semester. Faculty may also propose plans below the maximum.",
+   "pay_fraction": "full pay and benefits",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "100% Work Relief in one semester: 'no teaching and other work activities would be required'.",
+   "service_requirement": "at least one calendar year of continuous employment since hire or since the end of the last Parental Leave period",
+   "return_obligation": "Expect to remain continuously employed for one calendar year following the leave (subject to contract renewal).",
+   "notice": "a minimum of three months prior to the beginning of the leave period (shorter notice at the dean's sole discretion)",
+   "time_window": "The leave period must begin within 12 months following the date of birth or placement.",
+   "dual_employee_rule": "If both parents are faculty members employed by Mason, parents work with their departments and units to develop a plan for both employees.",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Once per child and once within a 12-month period (policy section II); coded as one use per 12-month window.",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "george_mason_university_c4",
+     "note": "VSDP participants: PPL 'may be used sequentially after the VSDP benefits cease to lengthen the leave period' (or concurrently, to supplement the 60% disability benefit to 100%). The longer, sequential arrangement is coded."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "george_mason_university_c2",
+     "note": "Work Relief of 100% in one semester or 50% over two semesters (R3c)."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R3c",
+    "V4",
+    "R15",
+    "U9",
+    "U8",
+    "S1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Instructional nine-month faculty can elect PPL.",
+     "This is an instructional faculty appointment for a fixed term which allows faculty the opportunity to meet the requirements for tenure.",
+     "This leave does not apply to faculty in their first one-year appointment, or to faculty in temporary or visiting appointments."
+    ],
+    "eligible_parent": [
+     "become parents via birth, adoption, or foster or custodial care",
+     "To give birth to, care for, and bond with a newborn child."
+    ],
+    "entitlement": [
+     "All Instructional nine-month faculty can elect PPL.",
+     "With PPL, the employee is eligible to develop a Work Relief Plan (see definition below) within 12 months following the date of birth or placement (multiple births or placements will be treated as one event).",
+     "Faculty members must work with their department chairs and/or deans to coordinate the specific arrangements of the reduced work schedule."
+    ],
+    "duration": [
+     "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters.",
+     "Work Relief can be taken 100% in one semester (in which case no teaching and other work activities would be required)"
+    ],
+    "pay_fraction": [
+     "During PPL the faculty member is eligible for full pay and benefits."
+    ],
+    "relief": [
+     "Work Relief can be taken 100% in one semester (in which case no teaching and other work activities would be required)"
+    ],
+    "service_requirement": [
+     "Have been continuously employed by Mason for at least one calendar year since hire or since the end of the last Parental Leave period, prior to the birth or placement of the child."
+    ],
+    "use_limit": [
+     "PPL may be used only once per child and only once within a 12-month period"
+    ],
+    "sequence": [
+     "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period.",
+     "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    ],
+    "time_window": [
+     "The leave period must begin within 12 months following the date of birth or placement."
+    ],
+    "notice": [
+     "The faculty member must request use of this benefit in advance, a minimum of three months prior to the beginning of the leave period."
+    ],
+    "dual_employee_rule": [
+     "If both parents are faculty members employed by Mason, parents need to work closely with the departments and units (college/school/institutes) involved to develop a plan that optimizes outcomes for both employees and their academic units."
+    ],
+    "return_obligation": [
+     "Expect to remain continuously employed for one calendar year following the leave (subject to contract renewal)."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_paid_parental_leave",
+    "2026_01_faculty_handbook"
+   ],
+   "flags": [
+    "ambiguous: job protection beyond the FMLA's 12 weeks is not stated for the semester of Paid Parental Leave ('afforded the remaining job protection under FMLA for an absence up to a total of twelve (12) weeks'); no job_protected_weeks coded"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Work Relief can be taken 100% in one semester (in which case no teaching and other work activities would be required)"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "During PPL the faculty member is eligible for full pay and benefits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To give birth to, care for, and bond with a newborn child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Instructional nine-month faculty can elect PPL."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "become parents via birth, adoption, or foster or custodial care"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "All Instructional nine-month faculty can elect PPL."
+    },
+    {
+     "field": "duration",
+     "rule": "R3c",
+     "answer": "1 semester (the 100% option)",
+     "quote": "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay and benefits",
+     "quote": "During PPL the faculty member is eligible for full pay and benefits."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "Work Relief can be taken 100% in one semester (in which case no teaching and other work activities would be required)"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one calendar year of continuous employment; within two years",
+     "quote": "Have been continuously employed by Mason for at least one calendar year since hire or since the end of the last Parental Leave period, prior to the birth or placement of the child."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once within a 12-month period (once per child is a renewal, not a limit)",
+     "quote": "PPL may be used only once per child and only once within a 12-month period"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the VSDP post-partum benefit (sequential use stated)",
+     "quote": "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3c",
+     "answer": "in_lieu_of the 50% two-semester option",
+     "quote": "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c2",
+   "institution_label": "Paid Parental Leave",
+   "description": "Alternative Work Relief Plan under Paid Parental Leave for nine-month instructional faculty: 50% relief from teaching and other work activities in each of two consecutive semesters (or another distribution over two semesters), at full pay; coded by its amount of relief, one semester.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "On active service with half of the normal teaching load and other work activities required each semester, at full pay: modified duties (R3c: coded by the amount of relief, the span in the note).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All Instructional nine-month faculty.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "become parents via birth, adoption, or foster or custodial care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Same grant as the 100% option ('can elect PPL'; 'may choose'); the chair and dean arrange the schedule (V2).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "50% relief over two consecutive semesters = one semester of relief (R3c). 'Some other percentage distribution across two consecutive contractual semesters' is also allowed, within the maximum reduction per semester.",
+   "pay_fraction": "full pay and benefits",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "partially_relieved",
+    "research": "partially_relieved",
+    "advising_supervision": "partially_relieved",
+    "clinical": "partially_relieved"
+   },
+   "relief_note": "One-half of the normally assigned teaching load and other work activities required in each of two consecutive semesters (span: two semesters).",
+   "service_requirement": "at least one calendar year of continuous employment since hire or since the end of the last Parental Leave period",
+   "return_obligation": "Expect to remain continuously employed for one calendar year following the leave (subject to contract renewal).",
+   "notice": "a minimum of three months prior to the beginning of the leave period",
+   "time_window": "The leave period must begin within 12 months following the date of birth or placement.",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Once per child and once within a 12-month period (policy section II); coded as one use per 12-month window.",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "george_mason_university_c1",
+     "note": "Alternative to 100% relief in one semester (R3c)."
+    },
+    {
+     "relation": "consecutive_after",
+     "component_id": "george_mason_university_c4",
+     "note": "VSDP participants may use PPL after the VSDP benefits cease."
+    }
+   ],
+   "rule_applied": [
+    "R3c",
+    "V2",
+    "R4",
+    "U9",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All Instructional nine-month faculty can elect PPL."
+    ],
+    "eligible_parent": [
+     "become parents via birth, adoption, or foster or custodial care"
+    ],
+    "entitlement": [
+     "All Instructional nine-month faculty can elect PPL.",
+     "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    ],
+    "duration": [
+     "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters.",
+     "50% over two consecutive semesters (in which case one-half of the normally assigned teaching load and other work activities would be required to be fulfilled each semester)"
+    ],
+    "pay_fraction": [
+     "During PPL the faculty member is eligible for full pay and benefits."
+    ],
+    "relief": [
+     "50% over two consecutive semesters (in which case one-half of the normally assigned teaching load and other work activities would be required to be fulfilled each semester)"
+    ],
+    "service_requirement": [
+     "Have been continuously employed by Mason for at least one calendar year since hire or since the end of the last Parental Leave period, prior to the birth or placement of the child."
+    ],
+    "use_limit": [
+     "PPL may be used only once per child and only once within a 12-month period"
+    ],
+    "sequence": [
+     "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters.",
+     "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_paid_parental_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3c",
+     "answer": "modified_duties",
+     "quote": "50% over two consecutive semesters (in which case one-half of the normally assigned teaching load and other work activities would be required to be fulfilled each semester)"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "During PPL the faculty member is eligible for full pay and benefits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To give birth to, care for, and bond with a newborn child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All Instructional nine-month faculty can elect PPL."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "become parents via birth, adoption, or foster or custodial care"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    },
+    {
+     "field": "duration",
+     "rule": "R3c",
+     "answer": "1 semester of relief spread over two semesters",
+     "quote": "50% over two consecutive semesters (in which case one-half of the normally assigned teaching load and other work activities would be required to be fulfilled each semester)"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay and benefits",
+     "quote": "During PPL the faculty member is eligible for full pay and benefits."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties partially relieved (one-half)",
+     "quote": "50% over two consecutive semesters (in which case one-half of the normally assigned teaching load and other work activities would be required to be fulfilled each semester)"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one calendar year",
+     "quote": "Have been continuously employed by Mason for at least one calendar year since hire or since the end of the last Parental Leave period, prior to the birth or placement of the child."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once within a 12-month period",
+     "quote": "PPL may be used only once per child and only once within a 12-month period"
+    },
+    {
+     "field": "sequence",
+     "rule": "R3c",
+     "answer": "in_lieu_of the 100% option",
+     "quote": "The employee may choose to have a Work Relief Plan of 100% in one semester, 50% in two semesters, or some other percentage distribution across two consecutive contractual semesters."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the VSDP post-partum benefit",
+     "quote": "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c3",
+   "institution_label": "Paid Parental Leave",
+   "description": "Paid Parental Leave of up to 8 weeks (320 hours) for Administrative & Professional, Research and 12-month Instructional faculty, used within 12 months of the birth or placement, in one period or two periods of at least one week.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "Administrative & Professional, Research, and 12-month Instructional faculty",
+   "faculty_group_note": "A group defined by appointment length (12-month) and type that leaves out academic-year (nine-month) instructional faculty, whose benefit is the Work Relief Plan; recorded by name (schema 2b).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "become parents via birth, adoption, or foster or custodial care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may take up to 8 weeks'; 'each is entitled to up to 320 hours of PPL'; a written request with documentation of the birth or placement (V2).",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "320 hours, prorated for part-time employees.",
+   "pay_fraction": "paid leave",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "service_requirement": "FMLA eligibility: employed by Mason a minimum of 12 months and at least 1,250 hours in the previous 12 months; position greater than 20 hours per week",
+   "notice": "written request at least 30 calendar days before the leave or as soon as practicable",
+   "time_window": "within 12 months of the birth or placement",
+   "dual_employee_rule": "each is entitled to up to 320 hours of PPL",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Once per child and once within a 12-month period (policy section II); coded as one use per 12-month window.",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "george_mason_university_c4",
+     "note": "VSDP participants may use PPL sequentially after the VSDP benefits cease."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R9",
+    "U9",
+    "R15",
+    "schema"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "PPL is available to Administrative & Professional, Research, and 12-month Instructional faculty who become parents via birth, adoption, or foster or custodial care and who meet the following criteria:"
+    ],
+    "eligible_parent": [
+     "PPL is available to Administrative & Professional, Research, and 12-month Instructional faculty who become parents via birth, adoption, or foster or custodial care and who meet the following criteria:"
+    ],
+    "entitlement": [
+     "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen.",
+     "If both parents work for Mason and meet the eligibility criteria, each is entitled to up to 320 hours of PPL."
+    ],
+    "duration": [
+     "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    ],
+    "pay_fraction": [
+     "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    ],
+    "service_requirement": [
+     "Must have been employed by Mason for a minimum of 12 months in the past year, AND",
+     "Must have worked for at least 1,250 hours in the previous 12-month period.",
+     "Are in a full-time or part-time position greater than 20 hours per week (or .50 FTE and greater) upon the birth or placement of the child."
+    ],
+    "use_limit": [
+     "PPL may be used only once per child and only once within a 12-month period"
+    ],
+    "sequence": [
+     "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period."
+    ],
+    "dual_employee_rule": [
+     "If both parents work for Mason and meet the eligibility criteria, each is entitled to up to 320 hours of PPL."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_paid_parental_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "To give birth to, care for, and bond with a newborn child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Administrative & Professional, Research, and 12-month Instructional faculty",
+     "quote": "PPL is available to Administrative & Professional, Research, and 12-month Instructional faculty who become parents via birth, adoption, or foster or custodial care and who meet the following criteria:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "PPL is available to Administrative & Professional, Research, and 12-month Instructional faculty who become parents via birth, adoption, or foster or custodial care and who meet the following criteria:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "If both parents work for Mason and meet the eligibility criteria, each is entitled to up to 320 hours of PPL."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks up_to",
+     "quote": "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid leave (Paid Parental Leave), level not otherwise stated",
+     "quote": "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Eligible Administrative & Professional, Research and 12-month Instructional faculty members may take up to 8 weeks (320 hours, prorated for part time employees) of PPL to be used within 12 months of the birth of an infant, or adoptive, foster, or custodial placement of a child under the age of eighteen."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours",
+     "quote": "Must have been employed by Mason for a minimum of 12 months in the past year, AND"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once within a 12-month period",
+     "quote": "PPL may be used only once per child and only once within a 12-month period"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the VSDP post-partum benefit",
+     "quote": "PPL may be used concurrently with reduced income replacement disability benefits to supplement income up to 100%, and/or may be used sequentially after the VSDP benefits cease to lengthen the leave period."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c4",
+   "institution_label": "Short-Term Disability",
+   "description": "Virginia Sickness and Disability Program short-term disability for faculty who elected the VRS defined benefit plan: post-partum income replacement for up to six weeks after a normal delivery or C-section, including a seven-calendar-day elimination period, at 60% of pre-disability income for a member with fewer than five years of service; paid during contract periods only.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1 three-part test met by the VSDP handbook: (i) a childbirth-specific period ('post-partum income replacement following a normal delivery or C-section'), (ii) its length ('up to six weeks'), (iii) a pay level (60% income replacement for the two-year member). The plan's general maximum is 125 workdays of short-term disability (V6). The program is the Commonwealth's own disability plan for its employees; short-term benefits are paid through the employer (repayment agreement with the employer), so payer employer (M1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty members who elected the VRS defined benefit plan (enrolled in VSDP); faculty in the Optional Retirement Plan are in the Traditional Sick Leave plan instead. Election at hire (U8).",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "post-partum income replacement following a normal delivery or C-section; giving birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "A plan benefit payable on an approved claim; faculty 'must apply for short-term disability for the period of medical recovery after giving birth'.",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "paid_duration": {
+    "value": 5,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to six weeks including the seven-calendar-day elimination period, which the plan does not pay (the employee may cover it with sick or family and personal leave); paid weeks therefore up to five (R11b: 7 calendar days = 1 week). Plan maximum 125 workdays of short-term disability for any disability.",
+   "duration_variants": {
+    "normal_delivery": "up to 6 weeks",
+    "c_section": "up to 6 weeks"
+   },
+   "pay_fraction": "60% income replacement",
+   "pay_fraction_pct": 60,
+   "service_requirement": "one year of continuous participation (non-work-related coverage); 60% income replacement during the first five years",
+   "medical_certification": true,
+   "medical_certification_note": "Attending Physician Statement to the third-party administrator for an approved claim.",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "george_mason_university_c5",
+     "note": "Pay during the FMLA leave; the certified disability runs concurrently with the FMLA's 12 weeks (S1)."
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V1b",
+    "M1",
+    "U8",
+    "S1",
+    "R11b",
+    "V6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "VSDP coverage includes post-partum income replacement following a normal delivery or C-section.",
+     "Coverage is up to six weeks, which includes a seven-calendar day elimination period.",
+     "you will receive income replacement equal to 60%"
+    ],
+    "faculty_group": [
+     "A faculty member of a Virginia public college or",
+     "university who has elected the VRS defined benefit",
+     "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    ],
+    "eligible_parent": [
+     "VSDP coverage includes post-partum income replacement following a normal delivery or C-section.",
+     "Faculty members must apply for short-term disability for the period of medical recovery after giving birth."
+    ],
+    "entitlement": [
+     "VSDP coverage includes post-partum income replacement following a normal delivery or C-section.",
+     "Faculty members must apply for short-term disability for the period of medical recovery after giving birth.",
+     "After one year of employment, employees who have VSDP benefits become eligible for 60% income replacement while under an approved STD claim."
+    ],
+    "duration": [
+     "Coverage is up to six weeks, which includes a seven-calendar day elimination period."
+    ],
+    "paid_duration": [
+     "Coverage is up to six weeks, which includes a seven-calendar day elimination period.",
+     "Employees must satisfy a 7-calendar day waiting period prior to receiving their approved STD income replacement."
+    ],
+    "pay_fraction": [
+     "After one year of employment, employees who have VSDP benefits become eligible for 60% income replacement while under an approved STD claim.",
+     "you will receive income replacement equal to 60%"
+    ],
+    "service_requirement": [
+     "disability coverage after one year of continuous participation.",
+     "After one year of employment, employees who have VSDP benefits become eligible for 60% income replacement while under an approved STD claim."
+    ],
+    "sequence": [
+     "that certified disability runs concurrently with the 12-week allotment under FMLA.",
+     "Family and medical leave may run concurrent with other leave coverage such as the Virginia Sickness and Disability Program (VSDP)"
+    ],
+    "payer": [
+     "This agreement states that you will reimburse your employer for any overpayment of VSDP benefits while on short-term disability."
+    ]
+   },
+   "doc_ids": [
+    "2026_17_vrs_vsdp_handbook",
+    "2026_04_vsdp_gmu_hr",
+    "2026_00_faculty_paid_parental_leave",
+    "2026_15_family_and_medical_leave_act_fmla",
+    "2026_16_family_and_medical_leave_procedures",
+    "2026_05_virginia_dhrm_4_57_vsdp"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Coverage is up to six weeks, which includes a seven-calendar day elimination period."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "This agreement states that you will reimburse your employer for any overpayment of VSDP benefits while on short-term disability."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "VSDP coverage includes post-partum income replacement following a normal delivery or C-section."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U8",
+     "answer": "main_campus_tenure_stream",
+     "quote": "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "VSDP coverage includes post-partum income replacement following a normal delivery or C-section."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Faculty members must apply for short-term disability for the period of medical recovery after giving birth."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks up_to, including the elimination period",
+     "quote": "Coverage is up to six weeks, which includes a seven-calendar day elimination period."
+    },
+    {
+     "field": "paid_duration",
+     "rule": "R11b",
+     "answer": "5 weeks up_to: the seven-calendar-day elimination period is unpaid by the plan",
+     "quote": "Employees must satisfy a 7-calendar day waiting period prior to receiving their approved STD income replacement."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U8",
+     "answer": "60% for a member with two years of service",
+     "quote": "After one year of employment, employees who have VSDP benefits become eligible for 60% income replacement while under an approved STD claim."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of continuous participation",
+     "quote": "disability coverage after one year of continuous participation."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "within the FMLA leave",
+     "quote": "that certified disability runs concurrently with the 12-week allotment under FMLA."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c5",
+   "institution_label": "Family and Medical Leave",
+   "description": "Unpaid, job-protected family and medical leave under the federal FMLA (University Policy 2215): 12 workweeks in a rolling 12-month period, for the birth of a child (within 12 months), placement, the employee's own serious health condition or care of a family member; accrued paid leave may be substituted.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all faculty, classified and non-student wage employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.; Care of the employee's child (birth, or placement for adoption or foster care) within the first twelve months of birth or placement.",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "Statute: 'a total of 12 workweeks'; university texts: 'up to 12 weeks (60 work days; 480 work hours)'. Measured on a rolling 12-month period since January 10, 2023 (Policy 2215 still says calendar year). Leave without pay covers the part of the FMLA period not covered by paid leave.",
+   "pay_fraction": "unpaid",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "service_requirement": "12 months and 1,250 hours",
+   "medical_certification": false,
+   "medical_certification_note": "Not required for birth, adoption, foster or custodial placement (other verification such as proof of birth may be required); required for a serious health condition.",
+   "dual_employee_rule": "combined total of 12 weeks for spouses both employed by the university, for birth or placement",
+   "time_window": "within 12 months after birth",
+   "notice": "at least 30 days advance written notice when foreseeable",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "george_mason_university_c1",
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "Time taken for PPL is measured concurrently with FMLA (S1). For the birth parent the FMLA leave starts with the VSDP post-partum benefit within it."
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8",
+    "V3d",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all faculty, classified and non-student wage employees employed by the State and by George Mason University at all locations."
+    ],
+    "eligible_parent": [
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Care of the employee's child (birth, or placement for adoption or foster care) within the first twelve months of birth or placement."
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period",
+     "Under the Family Medical Leave Act (FMLA), the university is required to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for certain family and medical reasons."
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "pay_fraction": [
+     "It is the policy of George Mason University to provide unpaid family and medical leave according to the Family Medical Leave Act of 1993 (FMLA)."
+    ],
+    "service_requirement": [
+     "for at least 1,250 hours of service with such employer during the previous 12-month period.",
+     "FMLA-eligible employees have 12 months of employment, have worked a minimum of 1250 hours in the past 12 months"
+    ],
+    "sequence": [
+     "Time taken for PPL is measured concurrently with FMLA."
+    ],
+    "medical_certification": [
+     "certification is required except in the case of birth, adoption, foster or custodial"
+    ],
+    "dual_employee_rule": [
+     "When both spouses work for the university, the total amount of leave provided to both employees is limited to a combined total of 12 weeks in a 12-month period",
+     "Spouses employed by the same agency are limited in the amount of family and medical leave they may take for the birth and care of a newborn child or the placement of a child for adoption or foster care to a combined total of 12 weeks."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_family_medical_leave_2215",
+    "2026_15_family_and_medical_leave_act_fmla",
+    "2026_16_family_and_medical_leave_procedures",
+    "2026_00_faculty_paid_parental_leave",
+    "2026_01_faculty_handbook",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [
+    "conflicting_sources: 2026_02_family_medical_leave_2215 (eligibility '12 months or a minimum of 1250 hours' and a calendar-year measurement), 2026_16_family_and_medical_leave_procedures and 2026_15_family_and_medical_leave_act_fmla (12 months and 1,250 hours; rolling 12-month period); the statute's 'and' is coded",
+    "cross_reference_not_saved: DHRM Policy 4.20, Family and Medical Leave",
+    "cross_reference_not_saved: FMLA Guidelines and University Policy 2215 Family Medical Leave Procedure for Faculty under the Traditional Sick Leave Plan"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "It is the policy of George Mason University to provide unpaid family and medical leave according to the Family Medical Leave Act of 1993 (FMLA)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Under the Family Medical Leave Act (FMLA), the university is required to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for certain family and medical reasons."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Care of the employee's child (birth, or placement for adoption or foster care) within the first twelve months of birth or placement."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to all faculty, classified and non-student wage employees employed by the State and by George Mason University at all locations."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks exact (statute)",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "unpaid",
+     "quote": "It is the policy of George Mason University to provide unpaid family and medical leave according to the Family Medical Leave Act of 1993 (FMLA)."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Under the Family Medical Leave Act (FMLA), the university is required to provide up to twelve weeks of unpaid, job-protected leave to eligible employees for certain family and medical reasons."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "V3d",
+     "answer": "12 months and 1,250 hours (statute and later procedures over Policy 2215's 'or')",
+     "quote": "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with Paid Parental Leave for the non-birth parent",
+     "quote": "Time taken for PPL is measured concurrently with FMLA."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c6",
+   "institution_label": "Traditional Sick Leave",
+   "description": "Traditional Sick Leave plan (non-VSDP) for faculty who did not elect VSDP: nine-month faculty accrue 30 work days per academic year, up to 125 days; usable for the faculty member's own health condition (including pregnancy and childbirth recovery) and up to one-third for an immediate family member under FMLA; full or partial sick leave for a semester (90 days) is possible from the accumulated balance.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Eligible Faculty in the Traditional Sick Leave plan (non-VSDP), including nine-month instructional faculty; available to all new faculty (election at hire, U8).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "their or an eligible family; pregnancy or childbirth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Accrued balance the faculty member may use; use may be subject to verification and approval.",
+   "pay_fraction": "full pay from the accrued sick leave balance",
+   "service_requirement": "none stated (accrual of 30 work days per academic year)",
+   "rule_applied": [
+    "R1",
+    "U5",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to Eligible Faculty in the Traditional Sick Leave plan (non-VSDP), and describes the accrual and use of traditional sick leave.",
+     "The traditional sick leave program is available to employees hired before January 1, 1999 and to all new faculty."
+    ],
+    "eligible_parent": [
+     "Faculty have the option to use traditional sick leave to cover their time away from work due to their or an eligible family",
+     "Faculty members who must take full-time leave due to pregnancy or childbirth, and who have accrued sick leave, will be charged sick leave as appropriate",
+     "Eligible faculty may use up to one-third of their sick leave to care for members of their immediate family who are ill or incapacitated under approved Family and Medical Leave (FMLA)."
+    ],
+    "entitlement": [
+     "Faculty have the option to use traditional sick leave to cover their time away from work due to their or an eligible family",
+     "Faculty may use their accumulated sick leave days to be placed on full or partial sick leave for a semester."
+    ],
+    "pay_fraction": [
+     "In the Traditional Sick Leave Plan (non-VSDP), eligible Faculty may accrue up to 125 days of traditional sick leave.",
+     "Nine-month faculty accrue 30 work days of traditional sick leave per academic year."
+    ],
+    "service_requirement": [
+     "Nine-month faculty accrue 30 work days of traditional sick leave per academic year."
+    ],
+    "mechanism": [
+     "In the Traditional Sick Leave Plan (non-VSDP), eligible Faculty may accrue up to 125 days of traditional sick leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_faculty_sick_leave_2232",
+    "2026_13_sick_leave_gmu_human_resources",
+    "2026_00_faculty_paid_parental_leave"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "cross_reference_not_saved: DHRM Policy 4.55, Traditional Sick Leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Nine-month faculty accrue 30 work days of traditional sick leave per academic year."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "In the Traditional Sick Leave Plan (non-VSDP), eligible Faculty may accrue up to 125 days of traditional sick leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty have the option to use traditional sick leave to cover their time away from work due to their or an eligible family"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U8",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The traditional sick leave program is available to employees hired before January 1, 1999 and to all new faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own condition), non_birth_parent (family care, one-third of balance)",
+     "quote": "Eligible faculty may use up to one-third of their sick leave to care for members of their immediate family who are ill or incapacitated under approved Family and Medical Leave (FMLA)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Faculty have the option to use traditional sick leave to cover their time away from work due to their or an eligible family"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "from the employee's own accrued balance",
+     "quote": "In the Traditional Sick Leave Plan (non-VSDP), eligible Faculty may accrue up to 125 days of traditional sick leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Nine-month faculty accrue 30 work days of traditional sick leave per academic year."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c7",
+   "institution_label": "VSDP Sick Leave",
+   "description": "VSDP sick leave: an annual allotment credited each January 10 (64 hours for a full-time employee with fewer than 60 months of state service), not carried over or paid out, usable for personal illness, injury or pregnancy and for the seven-day STD waiting period, and up to 33% for family FMLA purposes.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A fixed annual allotment the employer grants and renews each year, not carried over, so the balance does not grow: an employer plan, not an accrual (R1); it handles pregnancy like any illness (V1 not met).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty enrolled in VSDP (elected the VRS defined benefit plan).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "personal illness, injury, pregnancy; you may use up to 33% of",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 64,
+    "units": "hour",
+    "qualifier": "exact"
+   },
+   "duration_max": {
+    "value": 80,
+    "units": "hour"
+   },
+   "duration_note": "64 hours a year with fewer than 60 months of service; 72 hours with 60-119 months; 80 hours with 120 or more (U8). Cannot supplement STD, apart from covering the seven-day waiting period. Not usable in months a nine-month employee is not scheduled to work.",
+   "pay_fraction": "full pay",
+   "service_requirement": "none stated (credited upon employment)",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "V6",
+    "U5",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    ],
+    "eligible_parent": [
+     "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals.",
+     "you may use up to 33% of"
+    ],
+    "entitlement": [
+     "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    ],
+    "duration": [
+     "Fewer than 60 64 hours",
+     "120 or more 80 hours"
+    ],
+    "pay_fraction": [
+     "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    ],
+    "service_requirement": [
+     "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    ],
+    "mechanism": [
+     "You cannot carry over unused sick leave from year to year",
+     "Except for the initial 7 calendar day waiting period, SL cannot be used to supplement periods of STD or LTD-W."
+    ]
+   },
+   "doc_ids": [
+    "2026_17_vrs_vsdp_handbook",
+    "2026_04_vsdp_gmu_hr",
+    "2026_05_virginia_dhrm_4_57_vsdp"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "You cannot carry over unused sick leave from year to year"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U8",
+     "answer": "main_campus_tenure_stream",
+     "quote": "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness, pregnancy), non_birth_parent (33% for family care)",
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    },
+    {
+     "field": "duration",
+     "rule": "U8",
+     "answer": "64 hours for the two-year member; 80 hours the top band",
+     "quote": "Fewer than 60 64 hours"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "On January 10 of each year, you receive sick leave to use throughout the year for personal illness, injury, pregnancy or visits with licensed treating healthcare professionals."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c8",
+   "institution_label": "Family and Personal Leave",
+   "description": "VSDP family and personal leave: 32 hours a year (fewer than 120 months of service) for any family or personal reason, not carried over; may supplement 60% or 80% disability benefits to 100%.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty enrolled in VSDP.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "for any family or personal reason",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The employee 'may use this leave for any family or personal reason' with the supervisor's approval of the absence (V2); the state policy says supervisors should approve unless agency work demands require work (V2d).",
+   "duration": {
+    "value": 32,
+    "units": "hour",
+    "qualifier": "exact"
+   },
+   "duration_max": {
+    "value": 40,
+    "units": "hour"
+   },
+   "duration_note": "32 hours a year with fewer than 120 months of state service; 40 hours with 120 or more.",
+   "pay_fraction": "full pay",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "V2d",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    ],
+    "eligible_parent": [
+     "You may use this leave for any family or personal reason, including illness or injury."
+    ],
+    "entitlement": [
+     "You may use this leave for any family or personal reason, including illness or injury.",
+     "Your supervisor approves your requests for sick leave and family and",
+     "Supervisors should approve the leave unless agency work demands require the employee to work during the requested time."
+    ],
+    "duration": [
+     "Fewer than 120 32 hours"
+    ],
+    "pay_fraction": [
+     "You may use this leave for any family or personal reason, including illness or injury."
+    ],
+    "service_requirement": [
+     "You may use this leave for any family or personal reason, including illness or injury."
+    ]
+   },
+   "doc_ids": [
+    "2026_17_vrs_vsdp_handbook",
+    "2026_04_vsdp_gmu_hr",
+    "2026_05_virginia_dhrm_4_57_vsdp"
+   ],
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: agency work demands"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U1",
+     "answer": "employer_paid_leave",
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U8",
+     "answer": "main_campus_tenure_stream",
+     "quote": "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Supervisors should approve the leave unless agency work demands require the employee to work during the requested time."
+    },
+    {
+     "field": "duration",
+     "rule": "U8",
+     "answer": "32 hours for the two-year member",
+     "quote": "Fewer than 120 32 hours"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "You may use this leave for any family or personal reason, including illness or injury."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c9",
+   "institution_label": "VSDP Long-Term Disability",
+   "description": "VSDP long-term disability: 60% income replacement after 125 workdays of short-term disability; return to the pre-disability position is not guaranteed.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability plan (schema 2): recorded without a duration.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty enrolled in VSDP.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy, complications from pregnancy",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "pay_fraction": "60% income replacement",
+   "pay_fraction_pct": 60,
+   "time_window": "begins after 125 workdays of short-term disability",
+   "service_requirement": "one year of continuous participation (non-work-related coverage)",
+   "rule_applied": [
+    "schema",
+    "M1",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    ],
+    "eligible_parent": [
+     "such as surgery, pregnancy, complications from pregnancy"
+    ],
+    "entitlement": [
+     "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    ],
+    "pay_fraction": [
+     "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    ],
+    "service_requirement": [
+     "disability coverage after one year of continuous participation."
+    ],
+    "time_window": [
+     "After an employee has been on a VSDP Short-term Disability (STD) claim for 125 workdays, they become eligible for VSDP Long-term Disability (LTD)."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_vsdp_gmu_hr",
+    "2026_17_vrs_vsdp_handbook",
+    "2026_05_virginia_dhrm_4_57_vsdp"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "After an employee has been on a VSDP Short-term Disability (STD) claim for 125 workdays, they become eligible for VSDP Long-term Disability (LTD)."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U8",
+     "answer": "main_campus_tenure_stream",
+     "quote": "New faculty electing the Virginia Retirement System will be enrolled in the Virginia Sickness and Disability Program (VSDP)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "such as surgery, pregnancy, complications from pregnancy"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60%",
+     "quote": "If approved, LTD benefits will provide an employee with 60% income replacement and are payable during periods of total or partial disability."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year",
+     "quote": "disability coverage after one year of continuous participation."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c10",
+   "institution_label": "Leave Sharing",
+   "description": "Employees with an active FMLA claim may request donated annual leave under the state leave-sharing policy (not saved).",
+   "mechanism": "donated_leave",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees with an active FMLA claim (stated on the university's FMLA page for all employees).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Employees with an active FMLA claim",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request donated annual leave', no grant language (V2).",
+   "service_requirement": "an active FMLA claim",
+   "rule_applied": [
+    "R1d",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees with an active FMLA claim may request donated annual leave."
+    ],
+    "eligible_parent": [
+     "Employees with an active FMLA claim may request donated annual leave."
+    ],
+    "entitlement": [
+     "Employees with an active FMLA claim may request donated annual leave."
+    ],
+    "service_requirement": [
+     "Employees with an active FMLA claim may request donated annual leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_15_family_and_medical_leave_act_fmla"
+   ],
+   "flags": [
+    "cross_reference_not_saved: DHRM Policy 4.35, Leave Sharing"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "an active FMLA claim",
+     "quote": "Employees with an active FMLA claim may request donated annual leave."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c11",
+   "institution_label": "Tenure-Track Contract Extension",
+   "description": "One-year extension of the tenure-track contract for the birth, adoption or foster placement of a child, requested within one year of the child's arrival and before August 25 of the tenure-decision year; multiple births count as one.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty (Faculty Handbook 2.7.4).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "A faculty member who becomes a parent; The birth, adoption, or foster placement of a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The section states that an extension 'is granted when circumstances arise' and lists the birth, adoption or foster placement of a child as such a circumstance; the request goes through the unit head and dean to the Provost 'for final approval' (V2). The approval does not judge whether the listed circumstance qualifies.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "request within one year of the child's arrival in the family and prior to August 25 of the academic year in which the tenure decision would have been made",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Two extensions are normally the maximum for any combination of circumstances; the Provost may approve exceptions, but never more than three.",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "V2",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This is an instructional faculty appointment for a fixed term which allows faculty the opportunity to meet the requirements for tenure.",
+     "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    ],
+    "eligible_parent": [
+     "A faculty member who becomes a parent should request the tenure-track contract extension within one year of the child",
+     "The birth, adoption, or foster placement of a child"
+    ],
+    "entitlement": [
+     "Extension of a tenure-track contract is granted when circumstances arise that may interfere",
+     "who forwards a recommendation to the Provost for final approval."
+    ],
+    "duration": [
+     "Tenure-track contract extensions are granted in one-year increments.",
+     "Multiple births or multiple adoptions at the same time result in the same one-year extension as single births or adoptions."
+    ],
+    "use_limit": [
+     "Two extensions are normally the maximum that will be granted for any combination of circumstances.",
+     "in no case will a candidate receive more than three extensions."
+    ],
+    "service_requirement": [
+     "Tenure-track contract extensions are granted in one-year increments."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook",
+    "2026_00_faculty_paid_parental_leave"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The birth, adoption, or foster placement of a child"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "The birth, adoption, or foster placement of a child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 per career (normally; never more than three)",
+     "quote": "Two extensions are normally the maximum that will be granted for any combination of circumstances."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c12",
+   "institution_label": "Tenure-Track Contract Extension",
+   "description": "One-year extension of the tenure-track contract for a serious personal health condition or a serious health condition of an immediate family member, defined by FMLA criteria and certified by the treating physician.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty (Faculty Handbook 2.7.4).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "a serious personal health condition or a serious health condition of a member of the faculty member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Same grant as for a birth ('is granted when circumstances arise'); the circumstance is defined by FMLA criteria and certified by Human Resources, so the Provost's approval covers the request, not whether the condition qualifies (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "request within three months of Human Resources' certification of family and medical leave",
+   "medical_certification": true,
+   "medical_certification_note": "written certification by the primary treating physician",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Two extensions are normally the maximum for any combination of circumstances; never more than three.",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "V2",
+    "U5",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    ],
+    "eligible_parent": [
+     "A tenure-track contract extension may be requested based on a serious personal health condition or a serious health condition of a member of the faculty member"
+    ],
+    "entitlement": [
+     "Extension of a tenure-track contract is granted when circumstances arise that may interfere",
+     "A tenure-track contract extension may be requested based on a serious personal health condition or a serious health condition of a member of the faculty member"
+    ],
+    "duration": [
+     "Tenure-track contract extensions are granted in one-year increments."
+    ],
+    "use_limit": [
+     "Two extensions are normally the maximum that will be granted for any combination of circumstances."
+    ],
+    "service_requirement": [
+     "Tenure-track contract extensions are granted in one-year increments."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A tenure-track contract extension may be requested based on a serious personal health condition or a serious health condition of a member of the faculty member"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own condition), non_birth_parent (family member)",
+     "quote": "A tenure-track contract extension may be requested based on a serious personal health condition or a serious health condition of a member of the faculty member"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 per career (normally)",
+     "quote": "Two extensions are normally the maximum that will be granted for any combination of circumstances."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    }
+   ]
+  },
+  {
+   "component_id": "george_mason_university_c13",
+   "institution_label": "Tenure-Track Contract Extension",
+   "description": "Tenure-track contract extension on request for important public or University service, or for other circumstances beyond the faculty member's control that prevent fulfilling the responsibilities required for tenure.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty (Faculty Handbook 2.7.4).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Tenure-track faculty members who engage in important public or University service may request a tenure-track contract extension.",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request'; the Provost's approval decides whether the circumstances justify an extension (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Two extensions are normally the maximum for any combination of circumstances; never more than three.",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    ],
+    "eligible_parent": [
+     "Tenure-track faculty members who engage in important public or University service may request a tenure-track contract extension."
+    ],
+    "entitlement": [
+     "Tenure-track faculty members who engage in important public or University service may request a tenure-track contract extension.",
+     "who forwards a recommendation to the Provost for final approval."
+    ],
+    "duration": [
+     "Tenure-track contract extensions are granted in one-year increments."
+    ],
+    "use_limit": [
+     "Two extensions are normally the maximum that will be granted for any combination of circumstances."
+    ],
+    "service_requirement": [
+     "Tenure-track contract extensions are granted in one-year increments."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Other Extraordinary Circumstances"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Extension of a tenure-track contract is granted when circumstances arise that may interfere"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Tenure-track faculty members who engage in important public or University service may request a tenure-track contract extension."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Tenure-track faculty members who engage in important public or University service may request a tenure-track contract extension."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 per career (normally)",
+     "quote": "Two extensions are normally the maximum that will be granted for any combination of circumstances."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Tenure-track contract extensions are granted in one-year increments."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: University Policy 2230 (Faculty Paid Parental Leave), the Faculty Handbook (July 1, 2026; tenure-track contract extension 2.7.4), University Policy 2215 (Family Medical Leave) with the federal FMLA, University Policy 2232 (Traditional Sick Leave) and, for faculty enrolled in it, the Virginia Sickness and Disability Program (VSDP handbook, DHRM Policy 4.57). HR pages and the FMLA procedure summarize and implement these.",
+  "Two paths set by an election at hire: faculty who elect the VRS defined benefit plan are enrolled in VSDP (annual sick and family/personal leave allotments, short-term disability including up to six weeks of post-partum income replacement at 60% for a member with under five years of service, long-term disability); faculty in the Optional Retirement Plan are in the Traditional Sick Leave plan (accrued sick leave, 30 days a year to 125). Both are recorded. Under U8 the figures take the more generous path, VSDP, whose post-partum benefit is employer-funded; the Traditional plan's sick leave is the employee's own balance and counts in no paid figure.",
+  "Paid Parental Leave for nine-month instructional faculty (the tenure stream's standard appointment) is a Work Relief Plan at full pay: 100% relief in one semester, or 50% over two consecutive semesters, or another distribution over two semesters (coded as two alternatives, c1 and c2, R3c). The 8-week (320-hour) Paid Parental Leave applies to Administrative & Professional, Research and 12-month Instructional faculty (c3, recorded by group name, not counted).",
+  "VSDP participants must apply for short-term disability for the period of medical recovery after giving birth; Paid Parental Leave may then be used concurrently to bring the disability benefit up to 100% of salary, or sequentially after the VSDP benefits cease to lengthen the leave. The sequential arrangement is coded (c1 and c2 consecutive_after c4).",
+  "Birth parent chain (VSDP path): VSDP post-partum income replacement up to 6 weeks (7-day unpaid elimination period, then 60%) within the FMLA's 12 weeks → Paid Parental Leave, one semester of full relief at full pay (or the 50% two-semester alternative); FMLA from the start.",
+  "Non-birth parent chain: Paid Parental Leave, one semester of full relief at full pay (or the 50% two-semester alternative), with the FMLA's 12 weeks concurrent from its start.",
+  "Paid Parental Leave time is measured concurrently with the FMLA, and the policy states job protection only as 'the remaining job protection under FMLA for an absence up to a total of twelve (12) weeks'; it neither disclaims nor extends protection for the rest of the semester. No job_protected_weeks is coded; c1 carries an ambiguous flag.",
+  "Policy 2215 states FMLA eligibility as 12 months 'or' 1,250 hours and a calendar-year measurement; the FMLA procedure (revised 09/2025), the HR FMLA page and the statute state 12 months and 1,250 hours, and the HR page reports a rolling 12-month period from January 10, 2023. The statute's terms are coded; c5 carries a conflicting_sources flag.",
+  "Policy 2232 refers to Faculty Handbook section 2.7.3.2 for stopping the tenure clock; the current Handbook places tenure-track contract extensions in section 2.7.4, to which Policy 2230 refers.",
+  "Documents cited but not saved: DHRM Policy 4.20 (Family and Medical Leave), DHRM Policy 4.55 (Sick Leave), DHRM Policy 4.35 (Leave Sharing), DHRM Policy 4.10 (Annual Leave) and the other DHRM policies listed in Policy 4.57, the FMLA Guidelines, University Policy 2215 Family Medical Leave Procedure for Faculty under the Traditional Sick Leave Plan, University Policy 1203 (Non-Discrimination and Reasonable Accommodation on the Basis of Disability), the Administrative/Professional Faculty Handbook, and the VSDP College and University Opt-Out Form.",
+  "DHRM Policy 4.57 applies by its terms to classified employees in VSDP and notes that faculty in VRS may participate; its job-protection and leave-with-pay provisions for short-term disability are therefore not coded as a faculty leave. The VSDP handbook, which covers faculty who elected the VRS plan, supplies the post-partum benefit.",
+  "The Faculty Handbook's tenure-track study leave (3.6.1) and leave program for instructional faculty (3.6.2) are research and development leaves, not usable for a birth; Policy 2230 bars Paid Parental Leave immediately before or after a study leave except by approved exception."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

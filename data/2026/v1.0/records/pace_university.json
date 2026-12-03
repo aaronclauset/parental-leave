@@ -1,0 +1,3107 @@
+{
+ "institution": "Pace University",
+ "slug": "pace_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "Academic Term is defined as the Spring or Fall semester."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_00_faculty_handbook_2013_edition",
+   "url": "https://www.pace.edu/sites/default/files/2025-09/faculty-handbook_0.pdf",
+   "title": "Pace University Faculty Handbook, 2013 Edition",
+   "version_or_effective_date": "2013 Edition",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_01_hr_faculty_leaves_of_absence_page",
+   "url": "https://www.pace.edu/human-resources/benefits-and-wellness/work-life/full-time/faculty-leaves-of-absence",
+   "title": "Human Resources: Faculty Leaves of Absence",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_hr_short_term_disability_full_time_page",
+   "url": "https://www.pace.edu/human-resources/benefits-and-wellness/income-protection/full-time/short-term-disability-leave-full",
+   "title": "Short Term Disability Leave for Full-Time Employees",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_hr_employee_handbook_and_policies_page",
+   "url": "https://www.pace.edu/human-resources/working-pace/employee-handbook-and-policies",
+   "title": "Employee Handbook and Policies",
+   "version_or_effective_date": "Last revised November 16, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr_family_and_medical_leave_policy",
+   "url": "https://www.pace.edu/sites/default/files/2025-04/hr-family-and-medical-leave-policy_0.pdf",
+   "title": "Family And Medical Leave Act policy",
+   "version_or_effective_date": "Effective Date: September 30, 2020",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_hr_nys_paid_family_leave_policy",
+   "url": "https://www.pace.edu/sites/default/files/2026-01/hr-nys-paid-family-leave-policy.pdf",
+   "title": "New York State Paid Family Leave (PFL) policy",
+   "version_or_effective_date": "Last updated: 1/2026; Effective Date: January 1, 2018",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_hr_nys_paid_family_leave_full_time_page",
+   "url": "https://www.pace.edu/human-resources/benefits-and-wellness/income-protection/full-time/new-york-state-paid-family-leave",
+   "title": "NYS Paid Family Leave for Full-Time Employees",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_provost_tenure_clock_stoppage_form",
+   "url": "https://www.pace.edu/sites/default/files/2022-12/provost-tenure-clock-stoppage.docx",
+   "title": "Tenure Clock Stoppage Option Form",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_uafp_adjunct_cba_2024_2027",
+   "url": "https://www.pace.edu/sites/default/files/2025-11/human-resources-uafp-collective-bargaining-agreement-2024.pdf",
+   "title": "Collective Bargaining Agreement between Pace University and the Union of Adjunct Faculty at Pace",
+   "version_or_effective_date": "July 1, 2024 to June 30, 2027",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "pace_university_c2",
+    "pace_university_c8",
+    "pace_university_c19"
+   ]
+  },
+  "C2": {
+   "components": [
+    "pace_university_c1",
+    "pace_university_c17"
+   ]
+  },
+  "C3": {
+   "components": [
+    "pace_university_c3",
+    "pace_university_c4",
+    "pace_university_c5",
+    "pace_university_c10",
+    "pace_university_c11"
+   ]
+  },
+  "C4": {
+   "components": [
+    "pace_university_c6",
+    "pace_university_c7",
+    "pace_university_c8",
+    "pace_university_c9"
+   ],
+   "not_components": [
+    {
+     "statute": "FMLA, 29 U.S.C. 2612(a)(1)(E) and (a)(3) (qualifying exigency; military caregiver leave)",
+     "reason": "military family leave; not related to becoming a parent (U4)"
+    },
+    {
+     "statute": "New York Disability Benefits Law (WCL art. 9, disability benefits)",
+     "reason": "named only as the benefit for full-time employees with less than three months of service; the member with two years of service is on the University's salary-continuation path (U8), noted on c3"
+    },
+    {
+     "statute": "Workers' Compensation Law (workers' compensation disability leave)",
+     "reason": "work-injury benefit, not related to becoming a parent; named only in the 26-week combined limit"
+    },
+    {
+     "statute": "Americans with Disabilities Act; Section 504 of the Rehabilitation Act",
+     "reason": "disability-accommodation statutes (U4)"
+    },
+    {
+     "statute": "Pregnant Workers Fairness Act; Title VII of the Civil Rights Act of 1964 (Workplace Accommodation Policy)",
+     "reason": "accommodation and equal-treatment statutes with no leave length of their own; the Workplace Accommodation Policy itself is not saved (U4)"
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA)",
+     "reason": "military leave (U4)"
+    },
+    {
+     "statute": "New York military spouse leave (state law, 10 days unpaid)",
+     "reason": "military leave (U4)"
+    },
+    {
+     "statute": "New York State Paid Sick Leave Law; New York City Earned Safe and Sick Time Act",
+     "reason": "the University's sick leave policy that implements them is coded (c10, c11); the statutes add no parental provision"
+    },
+    {
+     "statute": "Fair Labor Standards Act; New York State Law on expressing milk",
+     "reason": "relied on for the nursing-mothers policy, coded as c18"
+    },
+    {
+     "statute": "Title IX; Title VI; New York Correction Law art. 23-A; NYC Administrative Code s. 8-107; N.Y. Education Law ss. 3002, 6430; ERISA; Immigration Reform and Control Act; Copyright Act",
+     "reason": "unrelated to becoming a parent (U4)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "pace_university_c6",
+    "pace_university_c7",
+    "pace_university_c10",
+    "pace_university_c11"
+   ]
+  },
+  "C6": {
+   "components": [
+    "pace_university_c12",
+    "pace_university_c13"
+   ]
+  },
+  "C7": {
+   "components": [
+    "pace_university_c14",
+    "pace_university_c15",
+    "pace_university_c16"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_00_faculty_handbook_2013_edition",
+     "2026_01_hr_faculty_leaves_of_absence_page",
+     "2026_02_hr_short_term_disability_full_time_page",
+     "2026_03_hr_employee_handbook_and_policies_page",
+     "2026_04_hr_family_and_medical_leave_policy",
+     "2026_05_hr_nys_paid_family_leave_policy",
+     "2026_06_hr_nys_paid_family_leave_full_time_page",
+     "2026_07_provost_tenure_clock_stoppage_form",
+     "2026_08_uafp_adjunct_cba_2024_2027"
+    ],
+    "terms": [
+     "part-time",
+     "reduced load",
+     "reduced schedule",
+     "phased return",
+     "fractional appointment"
+    ]
+   }
+  },
+  "C9": {
+   "components": [
+    "pace_university_c18"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_00_faculty_handbook_2013_edition",
+     "2026_01_hr_faculty_leaves_of_absence_page",
+     "2026_02_hr_short_term_disability_full_time_page",
+     "2026_03_hr_employee_handbook_and_policies_page",
+     "2026_04_hr_family_and_medical_leave_policy",
+     "2026_05_hr_nys_paid_family_leave_policy",
+     "2026_06_hr_nys_paid_family_leave_full_time_page",
+     "2026_07_provost_tenure_clock_stoppage_form",
+     "2026_08_uafp_adjunct_cba_2024_2027"
+    ],
+    "terms": [
+     "first days of FMLA",
+     "paid as regular work time",
+     "FMLA-qualifying",
+     "substitution of paid leave"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_00_faculty_handbook_2013_edition#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_00_faculty_handbook_2013_edition#002": {
+   "not_relevant": "table of contents"
+  },
+  "2026_00_faculty_handbook_2013_edition#003": {
+   "used_in": [
+    "pace_university_c7",
+    "pace_university_c8",
+    "pace_university_c12"
+   ]
+  },
+  "2026_00_faculty_handbook_2013_edition#004": {
+   "not_relevant": "handbook amendment and waiver procedure"
+  },
+  "2026_00_faculty_handbook_2013_edition#005": {
+   "not_relevant": "search and evaluation committees"
+  },
+  "2026_00_faculty_handbook_2013_edition#006": {
+   "not_relevant": "minimum qualifications for rank"
+  },
+  "2026_00_faculty_handbook_2013_edition#007": {
+   "used_in": [
+    "pace_university_c14",
+    "pace_university_c15",
+    "pace_university_c16"
+   ]
+  },
+  "2026_00_faculty_handbook_2013_edition#008": {
+   "not_relevant": "notice of non-renewal"
+  },
+  "2026_00_faculty_handbook_2013_edition#009": {
+   "not_relevant": "promotion and tenure appeals"
+  },
+  "2026_00_faculty_handbook_2013_edition#010": {
+   "not_relevant": "department chair terms and removal"
+  },
+  "2026_00_faculty_handbook_2013_edition#011": {
+   "not_relevant": "outside activities and conflict of interest"
+  },
+  "2026_00_faculty_handbook_2013_edition#012": {
+   "not_relevant": "absence from classes; cites a 'Sick Leave' section that the handbook does not contain (noted in notes)"
+  },
+  "2026_00_faculty_handbook_2013_edition#013": {
+   "used_in": [
+    "pace_university_c1"
+   ]
+  },
+  "2026_00_faculty_handbook_2013_edition#014": {
+   "not_relevant": "summer teaching and compensation"
+  },
+  "2026_00_faculty_handbook_2013_edition#015": {
+   "not_relevant": "teaching awards and sabbatical leave (not usable for a birth)"
+  },
+  "2026_00_faculty_handbook_2013_edition#016": {
+   "not_relevant": "sabbatical leave (not usable for a birth)"
+  },
+  "2026_00_faculty_handbook_2013_edition#017": {
+   "used_in": [
+    "pace_university_c1",
+    "pace_university_c13",
+    "pace_university_c17"
+   ]
+  },
+  "2026_00_faculty_handbook_2013_edition#018": {
+   "not_relevant": "nepotism policy"
+  },
+  "2026_00_faculty_handbook_2013_edition#019": {
+   "not_relevant": "academic dismissal for financial exigency"
+  },
+  "2026_00_faculty_handbook_2013_edition#020": {
+   "not_relevant": "sanctions and personnel file"
+  },
+  "2026_00_faculty_handbook_2013_edition#021": {
+   "not_relevant": "academic freedom complaints"
+  },
+  "2026_00_faculty_handbook_2013_edition#022": {
+   "used_in": [
+    "pace_university_c4"
+   ]
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#001": {
+   "used_in": [
+    "pace_university_c2",
+    "pace_university_c13"
+   ]
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#002": {
+   "used_in": [
+    "pace_university_c2",
+    "pace_university_c3"
+   ]
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#003": {
+   "not_relevant": "military leave"
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#004": {
+   "not_relevant": "sabbatical leave"
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#005": {
+   "not_relevant": "sabbatical leave"
+  },
+  "2026_01_hr_faculty_leaves_of_absence_page#006": {
+   "used_in": [
+    "pace_university_c1",
+    "pace_university_c6"
+   ]
+  },
+  "2026_02_hr_short_term_disability_full_time_page#001": {
+   "used_in": [
+    "pace_university_c3",
+    "pace_university_c4"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#001": {
+   "not_relevant": "table of contents; revision date noted in documents"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#002": {
+   "not_relevant": "background check policy"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#003": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#004": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#005": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#006": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#007": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#008": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#009": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#010": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#011": {
+   "used_in": [
+    "pace_university_c2",
+    "pace_university_c5"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#012": {
+   "not_relevant": "military leave"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#013": {
+   "used_in": [
+    "pace_university_c7"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#014": {
+   "used_in": [
+    "pace_university_c9",
+    "pace_university_c10"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#015": {
+   "used_in": [
+    "pace_university_c10"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#016": {
+   "used_in": [
+    "pace_university_c3",
+    "pace_university_c10",
+    "pace_university_c11",
+    "pace_university_c12"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#017": {
+   "not_relevant": "staff vacation accrual"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#018": {
+   "not_relevant": "staff vacation and holidays"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#019": {
+   "not_relevant": "time reporting"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#020": {
+   "not_relevant": "overtime"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#021": {
+   "not_relevant": "flexible work arrangements for staff"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#022": {
+   "not_relevant": "nepotism policy"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#023": {
+   "not_relevant": "remote and hybrid work (faculty excluded)"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#024": {
+   "not_relevant": "workplace accommodation policy; statutes listed under C4"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#025": {
+   "used_in": [
+    "pace_university_c3"
+   ]
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#026": {
+   "not_relevant": "personnel file policy"
+  },
+  "2026_03_hr_employee_handbook_and_policies_page#027": {
+   "not_relevant": "university property"
+  },
+  "2026_04_hr_family_and_medical_leave_policy#001": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#002": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#003": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#004": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#005": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#006": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#007": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_04_hr_family_and_medical_leave_policy#008": {
+   "used_in": [
+    "pace_university_c6"
+   ]
+  },
+  "2026_05_hr_nys_paid_family_leave_policy#001": {
+   "used_in": [
+    "pace_university_c7",
+    "pace_university_c8"
+   ]
+  },
+  "2026_06_hr_nys_paid_family_leave_full_time_page#001": {
+   "used_in": [
+    "pace_university_c7",
+    "pace_university_c8"
+   ]
+  },
+  "2026_07_provost_tenure_clock_stoppage_form#001": {
+   "used_in": [
+    "pace_university_c14"
+   ]
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#001": {
+   "not_relevant": "table of contents"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#002": {
+   "not_relevant": "dues and reappointment"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#003": {
+   "not_relevant": "reappointment"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#004": {
+   "not_relevant": "reappointment"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#005": {
+   "not_relevant": "reappointment and non-reappointment"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#006": {
+   "used_in": [
+    "pace_university_c19",
+    "pace_university_c10"
+   ]
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#007": {
+   "not_relevant": "evaluations"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#008": {
+   "not_relevant": "dues authorization form"
+  },
+  "2026_08_uafp_adjunct_cba_2024_2027#009": {
+   "not_relevant": "tuition remission"
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "absent": "The only paid-leave component is the prenatal leave, coded other"
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "pace_university_c2"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "pace_university_c3",
+    "pace_university_c5"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "pace_university_c10"
+   ]
+  },
+  "donated_leave": {
+   "absent": "searched all usable sources for 'donated', 'leave bank', 'sick leave bank', 'shared leave': none"
+  },
+  "government_benefit": {
+   "components": [
+    "pace_university_c7"
+   ]
+  },
+  "employer_topup": {
+   "absent": "searched all usable sources for 'top-up', 'supplement', 'difference between': no employer supplement to Paid Family Leave or disability benefits (accrued paid leave may supplement them only by agreement)"
+  },
+  "modified_duties": {
+   "components": [
+    "pace_university_c1"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "pace_university_c4",
+    "pace_university_c6",
+    "pace_university_c8",
+    "pace_university_c11",
+    "pace_university_c12",
+    "pace_university_c13",
+    "pace_university_c19"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "pace_university_c14",
+    "pace_university_c15",
+    "pace_university_c16"
+   ]
+  },
+  "part_time_option": {
+   "absent": "searched all usable sources for 'part-time', 'reduced load', 'reduced schedule', 'phased return': none for faculty"
+  },
+  "other": {
+   "components": [
+    "pace_university_c18",
+    "pace_university_c9",
+    "pace_university_c17"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "pace_university_c6"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only"
+  },
+  "Paid Family Leave (PFL)": {
+   "components": [
+    "pace_university_c7",
+    "pace_university_c8"
+   ]
+  },
+  "Disability Benefits Law (DBL)": {
+   "not_applicable": "named only as the benefit for full-time employees with less than three months of service; the member with two years of service receives the University's salary continuation (U8); noted on c3"
+  },
+  "Paid prenatal leave": {
+   "components": [
+    "pace_university_c9"
+   ]
+  }
+ },
+ "leave_limits": [
+  {
+   "weeks": 26,
+   "components": [
+    "pace_university_c2",
+    "pace_university_c3",
+    "pace_university_c4",
+    "pace_university_c7",
+    "pace_university_c8"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "26 weeks within a 52-week period is the combined maximum duration of short-term disability, New York Paid Family Leave and workers' compensation disability leave.",
+   "evidence": [
+    "**26 weeks within a 52-week period is the combined maximum duration of the following leaves: Short-Term Disability, New York Paid Family Leave, Workers’ Compensation disability leave.",
+    "Your combined disability leave and PFL in any 52-week period may not exceed 26 weeks."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "26 weeks over the maternity period, short-term disability leave and pay, and Paid Family Leave (benefit and leave), both roles",
+     "quote": "**26 weeks within a 52-week period is the combined maximum duration of the following leaves: Short-Term Disability, New York Paid Family Leave, Workers’ Compensation disability leave."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "pace_university_c1",
+   "institution_label": "Faculty Parental Leave Policy",
+   "description": "For a full-time tenured or tenure-track faculty member who is the primary caregiver of a newborn or newly adopted or placed child (under 6), a reduction of in-classroom teaching by two courses in one semester, without reduction of salary; advising and administrative duties continue.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "Called a leave, but the policy defines it as a two-course reduction in classroom teaching within one semester while advising and administrative duties continue: relief on active service.",
+   "rule_applied": [
+    "R4",
+    "R4b",
+    "R11b",
+    "V2",
+    "R6",
+    "R5",
+    "R3",
+    "U1"
+   ],
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "University full-time tenured or tenure-track faculty members",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "natural parent; same-sex partner; new adoptive parent; new legal custodian",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "Primary Caregiver is defined as someone who has primary responsibility for the care of a child immediately following birth.",
+   "service_requirement": "employed for at least 12 months",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Eligible faculty 'are eligible for' the leave and it 'shall consist of' the reduction; the request process (an affidavit naming the primary caregiver, the choice of term) covers the arrangements.",
+   "duration": {
+    "value": 2,
+    "units": "course",
+    "qualifier": "exact"
+   },
+   "duration_note": "A reduction of two courses of in-classroom instruction within one semester (fall or spring). Course reductions are not converted to weeks (R11b). For scale: tenure-track faculty carry 18 credit hours a year, about three courses a semester, so two courses are most but not all of a semester's classroom teaching.",
+   "pay_fraction": "without reduction of salary",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Two of the semester's courses are released; advising and administrative duties continue (on-campus presence not required); research is not named and continues (R4b).",
+   "time_window": "during the academic term in which the birth, adoption or new custodial care occurs, or the academic term immediately following; adoption or custodial care of a child younger than 6",
+   "notice": "request with an affidavit naming the primary caregiver",
+   "evidence": {
+    "faculty_group": [
+     "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    ],
+    "eligible_parent": [
+     "Parent is defined as a natural parent, same-sex partner, or a new adoptive parent or a new legal custodian who is the primary caregiver.",
+     "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    ],
+    "caregiver_condition": [
+     "Primary Caregiver is defined as someone who has primary responsibility for the care of a child immediately following birth.",
+     "The faculty member determines who in his or her family the primary caregiver is by signing an affidavit as part of the leave request process."
+    ],
+    "service_requirement": [
+     "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    ],
+    "entitlement": [
+     "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave.",
+     "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    ],
+    "duration": [
+     "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    ],
+    "pay_fraction": [
+     "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    ],
+    "relief": [
+     "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary.",
+     "The faculty member must continue advising and other administrative duties as determined by his or her department chair; however, such responsibilities shall not require the faculty member to be on-campus."
+    ],
+    "time_window": [
+     "Faculty members with term-based teaching responsibilities must take this leave during the academic term during which the birth, adoption or newly established legal custodial care occurs, or during the academic term immediately following the birth, adoption or newly established legal custodial care.",
+     "Academic Term is defined as the Spring or Fall semester."
+    ],
+    "mechanism": [
+     "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition",
+    "2026_01_hr_faculty_leaves_of_absence_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4",
+     "answer": "modified_duties",
+     "quote": "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive (custodial care recorded in note)",
+     "quote": "Parent is defined as a natural parent, same-sex partner, or a new adoptive parent or a new legal custodian who is the primary caregiver."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Primary Caregiver is defined as someone who has primary responsibility for the care of a child immediately following birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "2 courses, not converted to weeks",
+     "quote": "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching partially relieved; advising and service continue (stated); research and clinical continue (unnamed)",
+     "quote": "The faculty member must continue advising and other administrative duties as determined by his or her department chair; however, such responsibilities shall not require the faculty member to be on-campus."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without reduction of salary (100%)",
+     "quote": "Parental leave shall consist of a reduction of in-classroom instruction in a semester by two (2) courses without reduction of salary."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months; within the two-year member's service",
+     "quote": "University full-time tenured or tenure-track faculty members who have been employed for at least 12 months and who become parents (through birth, or by adoption or newly established legal custodial care involving a child younger than 6 years of age) and who, during the period of the requested leave will be the primary caregivers, are eligible for the Faculty Parental Leave."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c2",
+   "institution_label": "Maternity",
+   "description": "Paid maternity disability leave for the birth parent, treated as short-term disability: usually six weeks for a vaginal delivery and eight for a cesarean, at full base salary for an employee with 12 or more months of full-time service, subject to a physician's verification.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: the documents state a childbirth-specific period ('Maternity Disability'), its usual length (six or eight weeks) and the pay (salary continuation at full base salary after 12 months of service), although it is paid through the short-term disability allowance.",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "R13b",
+    "U8",
+    "R15",
+    "R3b",
+    "V3d"
+   ],
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Stated on the Faculty Leaves of Absence page for 'our full time faculty' and 'our full time employees'; the Employee Handbook states the same policy for eligible employees.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "A woman; The birthing parent",
+   "caregiver_condition": "none",
+   "service_requirement": "full base salary with 12 months or more of full-time service; 3-12 months: two months at full salary and up to four more at half salary; under 3 months: no salary continuation",
+   "entitlement": "guaranteed",
+   "medical_certification": true,
+   "medical_certification_note": "subject to verification by a physician",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 8,
+    "units": "week"
+   },
+   "duration_variants": {
+    "vaginal": "6 weeks",
+    "c_section": "8 weeks"
+   },
+   "duration_note": "'Usually six weeks for a normal delivery and eight weeks for a cesarean section', distributed before and/or after the birth as needed; deducted from the 26-week short-term disability allowance. Short-term disability leave begins on the eighth consecutive calendar day of absence.",
+   "pay_fraction": "full base salary",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "pace_university_c4",
+     "note": "deducted from the 26-week short-term disability allowance"
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Maternity Disability shall be considered as falling within the category of leave for short-term disability, and is deducted from the total allowance of 26 weeks.",
+     "This period is usually six weeks for a normal delivery and eight weeks for a cesarean section.",
+     "12 Months and OverFull base salary and benefits up to 26 weeks within a 52-week period"
+    ],
+    "faculty_group": [
+     "Pace University has paid and unpaid leave options available to our full time faculty.",
+     "The University provides salary and benefits continuation to our full time employees as indicated below:"
+    ],
+    "eligible_parent": [
+     "A woman shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage.",
+     "The birthing parent shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    ],
+    "entitlement": [
+     "A woman shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    ],
+    "duration": [
+     "This period is usually six weeks for a normal delivery and eight weeks for a cesarean section.",
+     "This period is usually six weeks for a vaginal delivery and eight weeks for a cesarean section."
+    ],
+    "pay_fraction": [
+     "12 Months and OverFull base salary and benefits up to 26 weeks within a 52-week period"
+    ],
+    "service_requirement": [
+     "12 Months and OverFull base salary and benefits up to 26 weeks within a 52-week period",
+     "3-12 MonthsEligible to a maximum of two (2) months at full base salary and up to four (4) additional months at one-half salary.",
+     "Less than 3 MonthsNo salary or benefits continuation. May be eligible for the NYS Disability benefit only."
+    ],
+    "medical_certification": [
+     "A woman shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    ],
+    "sequence": [
+     "Maternity Disability shall be considered as falling within the category of leave for short-term disability, and is deducted from the total allowance of 26 weeks.",
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_hr_faculty_leaves_of_absence_page",
+    "2026_03_hr_employee_handbook_and_policies_page",
+    "2026_02_hr_short_term_disability_full_time_page",
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "cross_reference_not_saved: short-term disability Plan documents",
+    "conflicting_sources: 2026_03_hr_employee_handbook_and_policies_page (heads its short-term disability section 'Full-Time Staff Employees'), 2026_01_hr_faculty_leaves_of_absence_page; the heading is on a page last revised 2026-11-16, after the reference date"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "This period is usually six weeks for a normal delivery and eight weeks for a cesarean section."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The University provides salary and benefits continuation to our full time employees as indicated below:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Maternity Disability shall be considered as falling within the category of leave for short-term disability, and is deducted from the total allowance of 26 weeks."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3d",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Pace University has paid and unpaid leave options available to our full time faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "The birthing parent shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A woman shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "6 weeks at_least, max 8 (vaginal or cesarean)",
+     "quote": "This period is usually six weeks for a normal delivery and eight weeks for a cesarean section."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U8",
+     "answer": "full base salary for the member with two years of service",
+     "quote": "12 Months and OverFull base salary and benefits up to 26 weeks within a 52-week period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12+ months band applies to the two-year member",
+     "quote": "12 Months and OverFull base salary and benefits up to 26 weeks within a 52-week period"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "A woman shall receive paid leave subject to verification by a physician for a period distributed in accordance with need before and/or after childbirth or miscarriage."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the short-term disability leave and within the balance-of-semester assignment",
+     "quote": "Maternity Disability shall be considered as falling within the category of leave for short-term disability, and is deducted from the total allowance of 26 weeks."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c3",
+   "institution_label": "Short-Term Disability",
+   "description": "Employer salary and benefits continuation for full-time employees unable to work because of illness, injury or pregnancy: with 12 or more months of service, up to 26 weeks at full base salary in a 52-week period.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A general disability plan; its childbirth period is coded separately as the maternity benefit (V1, V6). The pay of the short-term disability leave (U6).",
+   "rule_applied": [
+    "V6",
+    "V1",
+    "U6",
+    "U8",
+    "M1",
+    "R21",
+    "V3d"
+   ],
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'eligible full-time employees'; the page excepts tenured faculty members from the end of employment after 26 weeks, so faculty are within the plan; the Faculty Leaves of Absence page gives the same salary-continuation table for 'our full time employees'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy",
+   "caregiver_condition": "none",
+   "service_requirement": "3 months of full-time service for any salary continuation; 26 weeks at full base salary with 12 months or more",
+   "entitlement": "guaranteed",
+   "medical_certification": true,
+   "medical_certification_note": "the claim must be medically certified",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum 26 weeks within a 52-week period with 12 months or more of service; with 3-12 months, two months at full salary and up to four more at half salary; under 3 months, no salary continuation (the New York State disability benefit only; recorded here under U8, not as a component). Begins on the eighth consecutive calendar day of absence; the first seven days are not paid by the plan. Combined maximum of 26 weeks with New York Paid Family Leave and workers' compensation leave.",
+   "pay_fraction": "full base salary",
+   "pay_fraction_pct": 100,
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "pace_university_c4",
+     "note": "the pay of the short-term disability leave (U6)"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period.",
+     "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    ],
+    "eligible_parent": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    ],
+    "entitlement": [
+     "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    ],
+    "duration": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    ],
+    "pay_fraction": [
+     "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    ],
+    "service_requirement": [
+     "12 Months and OverEligible to a maximum of 26 weeks at full base salary.",
+     "3-12 MonthsEligible to a maximum of two (2) months at full base salary and up to four (4) additional months at one-half salary.",
+     "Less than 3 MonthsNo salary or benefits continuation. May be eligible for the NYS Disability benefit only."
+    ],
+    "sequence": [
+     "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays."
+    ],
+    "medical_certification": [
+     "If a short-term disability claim is medically certified, it will also count as time taken under the Family and Medical Leave Act (FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_hr_short_term_disability_full_time_page",
+    "2026_01_hr_faculty_leaves_of_absence_page",
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "ambiguous: restriction: waiting period (benefit begins on the eighth consecutive calendar day of absence)",
+    "cross_reference_not_saved: short-term disability Plan documents",
+    "conflicting_sources: 2026_03_hr_employee_handbook_and_policies_page (heads its short-term disability section 'Full-Time Staff Employees'), 2026_02_hr_short_term_disability_full_time_page; the heading is on a page last revised 2026-11-16, after the reference date"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V6",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The University provides salary and benefits continuation to our full time employees as indicated below:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3d",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability, including pregnancy)",
+     "quote": "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    },
+    {
+     "field": "duration",
+     "rule": "U8",
+     "answer": "26 weeks up_to for the member with 12+ months of service",
+     "quote": "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U8",
+     "answer": "full base salary",
+     "quote": "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12+ months band applies",
+     "quote": "12 Months and OverEligible to a maximum of 26 weeks at full base salary."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within the short-term disability leave",
+     "quote": "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c4",
+   "institution_label": "Short-Term Disability leave",
+   "description": "The leave status of short-term disability: a medically certified disability leave of up to 26 weeks in a 52-week period, during which the position is held; tenured faculty keep a right to return after it.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "U6: the text grants an absence ('Short-Term Disability leave', 'medically certified disability leave', 'the maximum of 26 weeks of leave'), so the leave is coded with its pay (c3) within it.",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "U3",
+    "R9",
+    "V3d"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "eligible full-time employees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated for the leave; salary continuation requires 3 months of full-time service",
+   "entitlement": "guaranteed",
+   "medical_certification": true,
+   "medical_certification_note": "medically certified disability",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 26 weeks within a 52-week period, beginning on the eighth consecutive calendar day of absence; after 26 weeks the position of a full-time employee other than a tenured faculty member is no longer held. Combined 26-week maximum with New York Paid Family Leave.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays.",
+     "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    ],
+    "faculty_group": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period.",
+     "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    ],
+    "eligible_parent": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    ],
+    "entitlement": [
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period.",
+     "A tenured faculty member who is out on sick leave or disability is entitled to return to his/her tenured appointment if he/she is medically cleared to return to work."
+    ],
+    "duration": [
+     "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end.",
+     "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    ],
+    "service_requirement": [
+     "Less than 3 MonthsNo salary or benefits continuation. May be eligible for the NYS Disability benefit only."
+    ],
+    "medical_certification": [
+     "If a short-term disability claim is medically certified, it will also count as time taken under the Family and Medical Leave Act (FMLA)."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_hr_short_term_disability_full_time_page",
+    "2026_00_faculty_handbook_2013_edition",
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: short-term disability Plan documents"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3d",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "The University provides eligible full-time employees with a Short-Term Disability (STD) benefit, which provides salary and benefits continuation (according to the chart below), in the event that an eligible employee is unable to perform the duties of their job due to illness, injury or pregnancy, to a maximum of 26 weeks** within a 52-week period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "A tenured faculty member who is out on sick leave or disability is entitled to return to his/her tenured appointment if he/she is medically cleared to return to work."
+    },
+    {
+     "field": "duration",
+     "rule": "U6",
+     "answer": "26 weeks up_to, the stated maximum of the leave",
+     "quote": "For all full-time employees (with the exception of tenured faculty members), if Short-Term Disability benefits exhaust after 26 weeks, and you are still unable to return to work due to disability (following the maximum of 26 weeks of leave), you may elect to file for Long-Term Disability (LTD) benefits (if eligible); however, regardless of approval or eligibility for LTD, your position will no longer be held and your employment with Pace University will end."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave",
+     "quote": "Short-Term Disability leave begins on the eighth consecutive calendar day of absence, including weekends and holidays."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "no service stated for the leave itself",
+     "quote": "Less than 3 MonthsNo salary or benefits continuation. May be eligible for the NYS Disability benefit only."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c5",
+   "institution_label": "Long Term Disability",
+   "description": "University-paid long-term disability insurance for full-time faculty and staff disabled more than 26 weeks in a 52-week period: up to 60% of base salary, capped at $7,500 a month.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability (schema §2): recorded without a duration.",
+   "rule_applied": [
+    "schema",
+    "M1",
+    "U8"
+   ],
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All active full-time faculty and staff",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "one year of continuous full-time service",
+   "entitlement": "guaranteed",
+   "pay_fraction": "up to 60% of base salary, not to exceed $7,500.00 per month",
+   "pay_cap": "$7,500.00 per month",
+   "time_window": "disabled more than 26 weeks within a 52-week period",
+   "evidence": {
+    "faculty_group": [
+     "All active full-time faculty and staff, who have completed one year of continuous full-time service, are eligible for this benefit."
+    ],
+    "eligible_parent": [
+     "The University provides an insurance benefit to assist full-time employees who are disabled more than 26 weeks within a 52-week period."
+    ],
+    "entitlement": [
+     "If approved for long-term disability, employees are entitled to the following benefits covered by this insurance:"
+    ],
+    "pay_fraction": [
+     "Income of up to 60% of your current base salary, not to exceed $7,500.00 per month up to the date you are no longer deemed disabled, or to age 65, whichever occurs first."
+    ],
+    "service_requirement": [
+     "All active full-time faculty and staff, who have completed one year of continuous full-time service, are eligible for this benefit."
+    ],
+    "payer": [
+     "The University pays the premium for Long-Term Disability insurance.",
+     "The University provides an insurance benefit to assist full-time employees who are disabled more than 26 weeks within a 52-week period."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "version_uncertain"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "The University provides an insurance benefit to assist full-time employees who are disabled more than 26 weeks within a 52-week period."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "The University pays the premium for Long-Term Disability insurance."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University provides an insurance benefit to assist full-time employees who are disabled more than 26 weeks within a 52-week period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All active full-time faculty and staff, who have completed one year of continuous full-time service, are eligible for this benefit."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "The University provides an insurance benefit to assist full-time employees who are disabled more than 26 weeks within a 52-week period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "If approved for long-term disability, employees are entitled to the following benefits covered by this insurance:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year: within two years",
+     "quote": "All active full-time faculty and staff, who have completed one year of continuous full-time service, are eligible for this benefit."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "up to 60% of base salary",
+     "quote": "Income of up to 60% of your current base salary, not to exceed $7,500.00 per month up to the date you are no longer deemed disabled, or to age 65, whichever occurs first."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c6",
+   "institution_label": "Family And Medical Leave Act",
+   "description": "Up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for the birth or placement of a child (concluded within 12 months), the employee's own serious health condition, or care of a spouse, child or parent; disability, workers' compensation and Paid Family Leave absences run concurrently.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R3b",
+    "U3"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees who have worked for the University for at least twelve (12) months and 1250 hours",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "(i) the birth of a child; (ii) the placement of a child for adoption or foster care;",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "dual_employee_rule": "spouses both employed by the University: combined total of 12 weeks for birth or placement",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "12 workweeks in a rolling 12-month period, unpaid; accrued paid leave may be substituted. The 26-workweek military caregiver leave is not a parental provision.",
+   "time_window": "leave for the birth or placement must conclude within 12 months of the birth or placement",
+   "notice": "30 days written notice for foreseeable leave, or as soon as practicable",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "pace_university_c4",
+     "note": "a medically certified short-term disability absence also counts as FMLA leave (S1)"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees who have worked for the University for at least twelve (12) months and at least one thousand two hundred and fifty (1250) hours during the twelve (12) month period preceding the commencement of leave are eligible for unpaid, job protected family or medical leave"
+    ],
+    "eligible_parent": [
+     "(i) the birth of a child;",
+     "(ii) the placement of a child for adoption or foster care;"
+    ],
+    "entitlement": [
+     "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:"
+    ],
+    "service_requirement": [
+     "Employees who have worked for the University for at least twelve (12) months and at least one thousand two hundred and fifty (1250) hours during the twelve (12) month period preceding the commencement of leave are eligible for unpaid, job protected family or medical leave"
+    ],
+    "time_window": [
+     "Leave for birth of a child, or placement of a child for adoption or foster care, must conclude within twelve (12) months of the birth or placement of the child."
+    ],
+    "dual_employee_rule": [
+     "they are limited in the amount of leave they may take for the birth of a child, placement of a child for adoption or foster care, or to care for a parent who has a serious health condition to a combined total of twelve (12) weeks."
+    ],
+    "sequence": [
+     "If a short-term disability claim is medically certified, it will also count as time taken under the Family and Medical Leave Act (FMLA).",
+     "Any leave of absence taken pursuant to an applicable disability law, Workers’ Compensation law , or NY Paid Family Leave legislation shall run concurrently with FMLA leave.",
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "statute_source": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_hr_family_and_medical_leave_policy",
+    "2026_03_hr_employee_handbook_and_policies_page",
+    "2026_02_hr_short_term_disability_full_time_page",
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "(i) the birth of a child;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees who have worked for the University for at least twelve (12) months and at least one thousand two hundred and fifty (1250) hours during the twelve (12) month period preceding the commencement of leave are eligible for unpaid, job protected family or medical leave"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth, non-birth, adoptive and foster parents",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours",
+     "quote": "Employees who have worked for the University for at least twelve (12) months and at least one thousand two hundred and fifty (1250) hours during the twelve (12) month period preceding the commencement of leave are eligible for unpaid, job protected family or medical leave"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave",
+     "quote": "Eligible employees may take up to twelve (12) workweeks of unpaid, job-protected leave during a rolling twelve (12) month period measured backward from the date an employee uses any FMLA leave for one or more of the following reasons:"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with the short-term disability leave; within the balance-of-semester assignment (R3b)",
+     "quote": "If a short-term disability claim is medically certified, it will also count as time taken under the Family and Medical Leave Act (FMLA)."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c7",
+   "institution_label": "New York State Paid Family Leave (PFL)",
+   "description": "New York Paid Family Leave benefits, paid by the University's carrier: 67% of the average weekly wage (capped at $1,228.53 a week in 2026) for up to 12 weeks, to bond with a new child in the first 12 months after birth, adoption or foster placement, or to care for a seriously ill family member.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "New York Paid Family Leave: a state family-leave program (programs table; M1).",
+   "rule_applied": [
+    "M1",
+    "R14",
+    "U2",
+    "R21",
+    "U3",
+    "S1",
+    "R15",
+    "R20"
+   ],
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'All eligible employees' (full-time employees with 20 or more hours a week); the Faculty Handbook applies University policies for all employees to faculty unless the Handbook supersedes them, and the Handbook has no Paid Family Leave provision. The statute excludes persons in a teaching capacity at an educational institution unless the employer covers them; the University's policy covers all eligible employees.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee.",
+   "caregiver_condition": "none",
+   "service_requirement": "26 consecutive weeks of employment (full-time, 20 or more hours a week)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 weeks in a 52-week period; payable from the first full day of family leave (no waiting period, WCL s. 204(1)). Combined with disability benefits, no more than 26 weeks in 52 weeks.",
+   "pay_fraction": "67% of the employee's Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage",
+   "pay_fraction_pct": 67,
+   "pay_cap": "$1,228.53 per week (2026)",
+   "time_window": "within the first 12 months after the child's birth or placement",
+   "notice": "30 days advance notice if foreseeable",
+   "statute_source": "N.Y. Workers' Compensation Law s. 204(2)(a)(iv); s. 205(2)(a)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "pace_university_c8",
+     "note": "the benefit paid during the job-protected family leave; no waiting period (WCL s. 204(1))"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All eligible employees are entitled to participate in PFL.",
+     "Full-time employees: If you work a regular work schedule of 20 or more hours per week, you are eligible to apply for PFL after 26 consecutive weeks of employment.",
+     "The University’s policies and procedures applicable to all employees also apply to Faculty, adjunct faculty and part-time instructors, except to the extent that they are superseded by the policies and procedures in this Handbook"
+    ],
+    "eligible_parent": [
+     "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    ],
+    "entitlement": [
+     "All eligible employees are entitled to participate in PFL.",
+     "PFL is not optional for most employees."
+    ],
+    "duration": [
+     "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks."
+    ],
+    "pay_fraction": [
+     "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks.",
+     "As such, 67% will be a maximum of $1,228.53 per week."
+    ],
+    "service_requirement": [
+     "Full-time employees: If you work a regular work schedule of 20 or more hours per week, you are eligible to apply for PFL after 26 consecutive weeks of employment."
+    ],
+    "sequence": [
+     "Family leave benefits shall be payable to an eligible employee for the first full day when family leave is required"
+    ],
+    "payer": [
+     "You will be paid by check directly by Reliance Matrix."
+    ],
+    "statute_source": [
+     "shall not exceed twelve weeks during any fifty-two week calendar period and shall be sixty-seven percent of the employee's average weekly wage"
+    ]
+   },
+   "doc_ids": [
+    "2026_05_hr_nys_paid_family_leave_policy",
+    "2026_06_hr_nys_paid_family_leave_full_time_page",
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "You will be paid by check directly by Reliance Matrix."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All eligible employees are entitled to participate in PFL."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U4",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The University’s policies and procedures applicable to all employees also apply to Faculty, adjunct faculty and part-time instructors, except to the extent that they are superseded by the policies and procedures in this Handbook"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth, non-birth, adoptive and foster parents",
+     "quote": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "All eligible employees are entitled to participate in PFL."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks up_to",
+     "quote": "shall not exceed twelve weeks during any fifty-two week calendar period and shall be sixty-seven percent of the employee's average weekly wage"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "67% of average weekly wage, capped",
+     "quote": "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "26 consecutive weeks",
+     "quote": "Full-time employees: If you work a regular work schedule of 20 or more hours per week, you are eligible to apply for PFL after 26 consecutive weeks of employment."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with the protected family leave, no offset",
+     "quote": "Family leave benefits shall be payable to an eligible employee for the first full day when family leave is required"
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c8",
+   "institution_label": "New York State Paid Family Leave (PFL)",
+   "description": "The job-protected family leave under New York Paid Family Leave: up to 12 weeks, with restoration to the same or a comparable position; for the birth parent it begins after short-term disability leave ends; it runs concurrently with FMLA.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The job protection of New York Paid Family Leave, coded as a leave beside the benefit (U3; checklist §5 example 8).",
+   "rule_applied": [
+    "U3",
+    "U4",
+    "S1",
+    "R15",
+    "R20",
+    "U2"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'All eligible employees' (full-time employees with 20 or more hours a week); the Faculty Handbook applies University policies for all employees to faculty unless the Handbook supersedes them, and the Handbook has no Paid Family Leave provision. The statute excludes persons in a teaching capacity at an educational institution unless the employer covers them; the University's policy covers all eligible employees.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee.",
+   "caregiver_condition": "none",
+   "service_requirement": "26 consecutive weeks of employment (full-time, 20 or more hours a week)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 weeks; combined with disability leave, no more than 26 weeks in any 52-week period.",
+   "time_window": "within the first 12 months after the child's birth or placement",
+   "statute_source": "N.Y. Workers' Compensation Law s. 203-b; s. 205(2)(a)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "pace_university_c2",
+     "roles": [
+      "birth"
+     ],
+     "note": "'PFL only begins after short-term disability leave ends': for the birth parent the family leave follows the maternity disability period"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "pace_university_c6",
+     "note": "PFL and FMLA run concurrently"
+    }
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All eligible employees are entitled to participate in PFL.",
+     "The University’s policies and procedures applicable to all employees also apply to Faculty, adjunct faculty and part-time instructors, except to the extent that they are superseded by the policies and procedures in this Handbook"
+    ],
+    "eligible_parent": [
+     "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    ],
+    "entitlement": [
+     "PFL is job protected.",
+     "Employees on PFL are entitled to restoration to “the position of employment held by the employee when the leave commenced or to be restored to a comparable position with comparable employment benefits.”"
+    ],
+    "duration": [
+     "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks."
+    ],
+    "service_requirement": [
+     "Full-time employees: If you work a regular work schedule of 20 or more hours per week, you are eligible to apply for PFL after 26 consecutive weeks of employment."
+    ],
+    "sequence": [
+     "PFL only begins after short-term disability leave ends.",
+     "If an eligible employee experiences an event that qualifies for leave under both Family and Medical Leave (FMLA) and New York Paid Family Leave (PFL), both leaves will run concurrently."
+    ],
+    "statute_source": [
+     "shall be entitled, on return from such leave, to be restored by the employer to the position of employment held by the employee when the leave commenced"
+    ]
+   },
+   "doc_ids": [
+    "2026_05_hr_nys_paid_family_leave_policy",
+    "2026_06_hr_nys_paid_family_leave_full_time_page",
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U3",
+     "answer": "unpaid_leave",
+     "quote": "PFL is job protected."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "PFL is job protected."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All eligible employees are entitled to participate in PFL."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth, non-birth, adoptive and foster parents",
+     "quote": "Bond with the employee’s new child during the first 12 months after the child’s birth, or the first 12 months after the child’s placement for adoption or foster care with the employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Employees on PFL are entitled to restoration to “the position of employment held by the employee when the leave commenced or to be restored to a comparable position with comparable employment benefits.”"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks up_to",
+     "quote": "In 2026 the PFL benefit is 67% of the employee’s Average Weekly Wage, not to exceed 67% of the New York State Average Weekly Wage, for a maximum of 12 weeks."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "26 consecutive weeks",
+     "quote": "Full-time employees: If you work a regular work schedule of 20 or more hours per week, you are eligible to apply for PFL after 26 consecutive weeks of employment."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave",
+     "quote": "PFL is job protected."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the maternity disability period (birth parent); concurrent_with FMLA",
+     "quote": "PFL only begins after short-term disability leave ends."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c9",
+   "institution_label": "Paid Prenatal Leave",
+   "description": "20 hours a year of paid leave for prenatal health care during or related to the employee's pregnancy, separate from sick leave, for employees who live or work in New York State.",
+   "mechanism": "other",
+   "rule_applied": [
+    "U4",
+    "U1",
+    "R11"
+   ],
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "employees who receive an IRS Form W-2, including academic employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "receiving prenatal health care",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (no minimum hours)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 20 hours in a 52-week period, for prenatal health care services; unused hours do not carry over.",
+   "pay_fraction": "Paid Prenatal Leave",
+   "pay_fraction_pct": 100,
+   "time_window": "prenatal health care services during or related to the pregnancy",
+   "statute_source": "N.Y. Labor Law s. 196-b (paid prenatal leave)",
+   "statute_verified": false,
+   "evidence": {
+    "faculty_group": [
+     "Individuals who receive an IRS Form W-2 from the University are eligible for sick leave under this policy.",
+     "This includes temporary, casual, and academic employees.",
+     "Paid Prenatal Leave is only available to employees (i.e., individuals who receive an IRS Form W-2) receiving prenatal health care and live or physically work in New York State."
+    ],
+    "eligible_parent": [
+     "Paid Prenatal Leave is only available to employees (i.e., individuals who receive an IRS Form W-2) receiving prenatal health care and live or physically work in New York State.",
+     "Spouses, partners, or other support persons accompanying a pregnant individual to appointments are not eligible for Paid Prenatal Leave."
+    ],
+    "entitlement": [
+     "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    ],
+    "duration": [
+     "Eligible employees may use up to 20 hours of Paid Prenatal Leave allotment for prenatal health care services during or related to their pregnancy during a 52-week period."
+    ],
+    "pay_fraction": [
+     "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    ],
+    "service_requirement": [
+     "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "version_uncertain",
+    "cross_reference_not_saved: New York State Paid Prenatal Leave (statute)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "other",
+     "quote": "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible employees may use up to 20 hours of Paid Prenatal Leave allotment for prenatal health care services during or related to their pregnancy during a 52-week period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This includes temporary, casual, and academic employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Spouses, partners, or other support persons accompanying a pregnant individual to appointments are not eligible for Paid Prenatal Leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "20 hours = 0.5 week",
+     "quote": "Eligible employees may use up to 20 hours of Paid Prenatal Leave allotment for prenatal health care services during or related to their pregnancy during a 52-week period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none",
+     "quote": "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "paid",
+     "quote": "Eligible employees, including full-time, part-time, and student workers, are entitled to a separate allotment of 20 hours of Paid Prenatal Leave per year."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c10",
+   "institution_label": "Paid Sick and Prenatal Leave Policy",
+   "description": "Paid sick time of 70 hours a year for full-time employees, loaded at hire or at the start of each calendar year, usable for the employee's or a family member's illness, health condition or care.",
+   "mechanism": "own_accrual",
+   "mechanism_note": "A general sick-time allowance usable for the employee's and family members' health, not a childbirth-specific period (V1); carried over from year to year, use capped at 70 hours a year (R1).",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U5"
+   ],
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "employees who receive an IRS Form W-2, including academic employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 70,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "70 hours loaded at hire or each January 1; unused hours carry over, but use is capped at 70 hours a year. Required to be used concurrently with intermittent FMLA leave. Adjunct faculty are covered by the same policy under their agreement (Art. 11.1).",
+   "evidence": {
+    "mechanism": [
+     "For mental or physical illness, injury, or health condition of the employee or the employee’s family member",
+     "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    ],
+    "faculty_group": [
+     "Individuals who receive an IRS Form W-2 from the University are eligible for sick leave under this policy.",
+     "This includes temporary, casual, and academic employees."
+    ],
+    "eligible_parent": [
+     "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    ],
+    "entitlement": [
+     "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    ],
+    "duration": [
+     "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier.",
+     "Accrual and usage per calendar year is capped at 70 hours."
+    ],
+    "service_requirement": [
+     "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page",
+    "2026_08_uafp_adjunct_cba_2024_2027"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "version_uncertain"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "own_accrual",
+     "quote": "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This includes temporary, casual, and academic employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness) and non_birth_parent (family member's care)",
+     "quote": "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "70 hours = 1.75 weeks",
+     "quote": "Accrual and usage per calendar year is capped at 70 hours."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none",
+     "quote": "Eligible full-time employees will have 70 hours of paid sick time loaded at hire or at the start of each calendar year, whichever occurs earlier."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c11",
+   "institution_label": "Unpaid Sick Leave",
+   "description": "32 hours a year of unpaid sick time, for the same purposes as paid sick leave.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U5",
+    "U3"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "employees who receive an IRS Form W-2, including academic employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 32,
+    "units": "hour",
+    "qualifier": "exact"
+   },
+   "evidence": {
+    "faculty_group": [
+     "Individuals who receive an IRS Form W-2 from the University are eligible for sick leave under this policy.",
+     "This includes temporary, casual, and academic employees."
+    ],
+    "eligible_parent": [
+     "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    ],
+    "entitlement": [
+     "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    ],
+    "duration": [
+     "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    ],
+    "service_requirement": [
+     "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave",
+    "version_uncertain"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This includes temporary, casual, and academic employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent and non_birth_parent",
+     "quote": "For mental or physical illness, injury, or health condition of the employee or the employee’s family member"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "32 hours = 0.8 week",
+     "quote": "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none",
+     "quote": "Unpaid Sick Leave: Employees will be allotted an additional 32 hours of unpaid sick time immediately upon hire."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c12",
+   "institution_label": "Personal Leave of Absence",
+   "description": "Unpaid personal leave of up to 6 months for employees with a year of service, for reasons such as parental obligations, after FMLA and Paid Family Leave are exhausted; return to the same position is not guaranteed beyond one month. For faculty, the Faculty Handbook's own leave of absence (c13) supersedes it.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U3",
+    "V3d"
+   ],
+   "payer": "none",
+   "faculty_group": "employees under the Employee Handbook (staff); faculty leave of absence is governed by the Faculty Handbook",
+   "faculty_group_note": "'Employees who have at least one year of service'; the Faculty Handbook applies all-employee policies to faculty except where it supersedes them, and its section D.30 provides the faculty leave of absence.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "at least one year of service",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "job_protected_weeks": 0,
+   "duration_note": "Maximum 6 months; return to the same position normally guaranteed only for leaves under one calendar month. FMLA and Paid Family Leave must be exhausted first for a birth or adoption.",
+   "must_exhaust_first": [
+    "FMLA",
+    "New York Paid Family Leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months.",
+     "The University’s policies and procedures applicable to all employees also apply to Faculty, adjunct faculty and part-time instructors, except to the extent that they are superseded by the policies and procedures in this Handbook",
+     "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    ],
+    "eligible_parent": [
+     "Personal leave may be granted for reasons such as:"
+    ],
+    "entitlement": [
+     "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months.",
+     "Personal leave may be granted for reasons such as:",
+     "When reviewing the request, supervisors will consider the department’s operating needs as well as the employee’s job performance and length of service."
+    ],
+    "duration": [
+     "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    ],
+    "service_requirement": [
+     "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    ],
+    "job_protected_weeks": [
+     "For leaves that extend beyond one calendar month, the University cannot guarantee that the employee will return to the same position."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page",
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "general_purpose",
+    "version_uncertain"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Personal leave may be granted for reasons such as:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3d",
+     "answer": "employees under the Employee Handbook (staff); faculty leave of absence is governed by the Faculty Handbook",
+     "quote": "The University’s policies and procedures applicable to all employees also apply to Faculty, adjunct faculty and part-time instructors, except to the extent that they are superseded by the policies and procedures in this Handbook"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Personal leave may be granted for reasons such as:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Personal leave may be granted for reasons such as:"
+    },
+    {
+     "field": "job_protected_weeks",
+     "rule": "U3",
+     "answer": "0: return not guaranteed beyond one month",
+     "quote": "For leaves that extend beyond one calendar month, the University cannot guarantee that the employee will return to the same position."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year",
+     "quote": "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "6 months up_to",
+     "quote": "Employees who have at least one year of service may request a personal leave without pay for a maximum of 6 months."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c13",
+   "institution_label": "Leave of Absence",
+   "description": "Unpaid leave of absence for full-time faculty, normally not more than one year, for personal or University-related reasons, granted on request with the approval of the Council of Academic Deans.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time faculty members",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'would not normally exceed one year' (Q1: up_to, normally).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "evidence": {
+    "faculty_group": [
+     "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    ],
+    "eligible_parent": [
+     "Leaves may be granted for either personal or University related (e.g. educational) reasons."
+    ],
+    "entitlement": [
+     "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request.",
+     "Requests for leave shall be in writing and require the approval of the Council of Academic Deans."
+    ],
+    "duration": [
+     "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    ],
+    "service_requirement": [
+     "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Leaves may be granted for either personal or University related (e.g. educational) reasons."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Leaves may be granted for either personal or University related (e.g. educational) reasons."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year up_to",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "A leave of absence without salary for a period that would not normally exceed one year may be granted to full-time faculty members upon request."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c14",
+   "institution_label": "Tenure Clock Stoppage",
+   "description": "A one-academic-year stoppage of the tenure clock, granted automatically on notification to the chair and dean, for a parent primarily responsible for the care of a newborn, newly adopted child, or new foster, guardianship or custodial placement.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U9",
+    "R6",
+    "R5",
+    "U1",
+    "schema"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in the tenure probationary period",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "“Primary care” means day-to-day responsibility for the care of a child, parent, spouse or registered domestic partner for a substantial portion of the period of clock stoppage.",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One academic year. Total tenure-clock stoppage is capped at two academic years in the probationary period; no single stoppage longer than one academic year except in extraordinary circumstances.",
+   "notice": "notification to the Department Chairperson and the Dean; requests no later than three months after the event",
+   "evidence": {
+    "faculty_group": [
+     "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    ],
+    "eligible_parent": [
+     "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    ],
+    "caregiver_condition": [
+     "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean.",
+     "“Primary care” means day-to-day responsibility for the care of a child, parent, spouse or registered domestic partner for a substantial portion of the period of clock stoppage."
+    ],
+    "entitlement": [
+     "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    ],
+    "duration": [
+     "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean.",
+     "I am writing to inform you that I am choosing to opt-in for the one-year stoppage of my Tenure and/or Promotion review."
+    ],
+    "service_requirement": [
+     "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition",
+    "2026_07_provost_tenure_clock_stoppage_form"
+   ],
+   "flags": [
+    "ambiguous: restriction: total tenure-clock stoppage capped at two academic years (U9)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth, non-birth, adoptive and foster parents",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    },
+    {
+     "field": "duration",
+     "rule": "U9",
+     "answer": "one academic year; two-year cap in duration_note",
+     "quote": "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Tenure clock stoppage for one academic year will be granted automatically in the case of a parent primarily responsible for the care of a newborn child, newly adopted child, new foster care or guardianship placement, or newly-established legal custodial care, upon notification to the Department Chairperson and the Dean."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c15",
+   "institution_label": "Tenure Clock Stoppage",
+   "description": "A tenure-clock stoppage that may be authorized for primary caregivers of a child, or of a parent, spouse or domestic partner in an extended health crisis, with the approval of the chair, dean and Provost.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "U9",
+    "R6"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in the tenure probationary period",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "primary caregivers of a child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "“Primary care” means day-to-day responsibility for the care of a child, parent, spouse or registered domestic partner for a substantial portion of the period of clock stoppage.",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "One or more years up to a total of two academic years; no single stoppage longer than one academic year except in extraordinary circumstances.",
+   "evidence": {
+    "faculty_group": [
+     "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    ],
+    "eligible_parent": [
+     "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    ],
+    "caregiver_condition": [
+     "“Primary care” means day-to-day responsibility for the care of a child, parent, spouse or registered domestic partner for a substantial portion of the period of clock stoppage."
+    ],
+    "entitlement": [
+     "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration.",
+     "In all other cases, a request for tenure clock stoppage and the duration thereof, shall require approval by the Department Chairperson, the Dean and the Provost"
+    ],
+    "duration": [
+     "Except in extraordinary circumstances, no single tenure clock stoppage will be granted for longer than one academic year.",
+     "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    ],
+    "service_requirement": [
+     "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "ambiguous: restriction: total tenure-clock stoppage capped at two academic years (U9)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "parents who are primary caregivers of a child",
+     "quote": "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "“Primary care” means day-to-day responsibility for the care of a child, parent, spouse or registered domestic partner for a substantial portion of the period of clock stoppage."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "In all other cases, a request for tenure clock stoppage and the duration thereof, shall require approval by the Department Chairperson, the Dean and the Provost"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to per stoppage",
+     "quote": "Except in extraordinary circumstances, no single tenure clock stoppage will be granted for longer than one academic year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Tenure clock stoppage may be authorized to faculty members who are the primary caregivers of a child; and to primary caregivers of a parent, a spouse or domestic partner in a health crisis of extended duration."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c16",
+   "institution_label": "Tenure Clock Stoppage",
+   "description": "A tenure-clock stoppage that may be authorized for a faculty member granted one or more full semesters of illness/disability (including maternity) leave or personal leave, or for extraordinary circumstances.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in the tenure probationary period",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Total stoppage capped at two academic years in the probationary period.",
+   "time_window": "one or more full semesters of leave",
+   "evidence": {
+    "faculty_group": [
+     "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    ],
+    "eligible_parent": [
+     "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    ],
+    "entitlement": [
+     "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook.",
+     "In all other cases, a request for tenure clock stoppage and the duration thereof, shall require approval by the Department Chairperson, the Dean and the Provost"
+    ],
+    "duration": [
+     "Except in extraordinary circumstances, no single tenure clock stoppage will be granted for longer than one academic year."
+    ],
+    "service_requirement": [
+     "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: restriction: total tenure-clock stoppage capped at two academic years (U9)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Tenure clock stoppage may be granted for one or more years up to a maximum of two academic years during the tenure probationary period."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to per stoppage",
+     "quote": "Except in extraordinary circumstances, no single tenure clock stoppage will be granted for longer than one academic year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Tenure clock stoppage may be authorized for a faculty member who is granted one or more full semesters of leave for any one of, or combination of, illness/disability (including maternity) leave, or a personal leave of absence (for a purpose other than an approved professional pursuit) in accordance with Section D.30 of the Faculty Handbook."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c17",
+   "institution_label": "Faculty returning from Disability or Family Medical Leave Act (FMLA) Leave",
+   "description": "A full-time faculty member who returns from short-term disability, long-term disability or FMLA leave during the fall or spring semester continues advising and is assigned other administrative duties for the rest of that semester instead of teaching.",
+   "mechanism": "other",
+   "mechanism_note": "Listed alternate duties (advising and administrative duties) that exclude teaching make the period teaching relief (R4b); it covers the balance of the semester in which the leave ends, so the semester is its length and the leave lies within it (R3b).",
+   "rule_applied": [
+    "R4b",
+    "R3b",
+    "R3",
+    "R8",
+    "S1"
+   ],
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Full-time faculty members",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA))",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (follows a short-term disability, long-term disability or FMLA leave)",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "The rest of the semester in which the faculty member returns, coded as the semester containing the leave (R3b); applies only when the return falls after the start and before the end of a fall or spring semester.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Required to continue advising and assigned other administrative duties; teaching is not among the assigned duties; research not named (continues).",
+   "time_window": "return after the start of, and before the end of, a fall or spring semester",
+   "evidence": {
+    "faculty_group": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "eligible_parent": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "entitlement": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "duration": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair.",
+     "Academic Term is defined as the Spring or Fall semester."
+    ],
+    "relief": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "service_requirement": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ],
+    "mechanism": [
+     "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    ]
+   },
+   "doc_ids": [
+    "2026_00_faculty_handbook_2013_edition"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)",
+    "ambiguous: whether an FMLA leave taken to care for a newborn (not for a medical reason) is a 'medically approved related leave'; the non-birth parent's eligibility rests on that reading"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R4b",
+     "answer": "other",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (disability or FMLA) and non_birth_parent (FMLA)",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "one semester containing the leave",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching relieved; advising and administrative duties continue; research and clinical continue (unnamed)",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Full-time faculty members who return from a medically approved related leave (short-term disability, long-term disability, or Family Medical Leave Act (FMLA)) following the start of, and before the end of, either the Spring or Fall semester, will be required to continue advising and will be assigned other administrative duties as determined by their department chair."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c18",
+   "institution_label": "Rights Of Nursing Mothers",
+   "description": "Reasonable unpaid break time and a private location to express milk, for up to three years after a birth.",
+   "mechanism": "other",
+   "mechanism_note": "An accommodation for a nursing parent that changes the work schedule without relief (R16): counted in no figure.",
+   "rule_applied": [
+    "R16",
+    "U4"
+   ],
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "any employee who is nursing",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "any employee who is nursing",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "time_window": "up to three years following the birth of a child",
+   "evidence": {
+    "faculty_group": [
+     "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    ],
+    "eligible_parent": [
+     "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    ],
+    "entitlement": [
+     "Employees shall be provided sufficient unpaid break time to allow the employee to express milk."
+    ],
+    "service_requirement": [
+     "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_hr_employee_handbook_and_policies_page"
+   ],
+   "flags": [
+    "version_uncertain"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Employees shall be provided sufficient unpaid break time to allow the employee to express milk."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Employees shall be provided sufficient unpaid break time to allow the employee to express milk."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Employees shall be provided sufficient unpaid break time to allow the employee to express milk."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "none stated",
+     "quote": "Upon return to work, any employee who is nursing is eligible for up to three (3) years following the birth of a child."
+    }
+   ]
+  },
+  {
+   "component_id": "pace_university_c19",
+   "institution_label": "Child Care Leave",
+   "description": "Under the adjunct faculty collective agreement, up to one year of unpaid child care leave, in full semesters, for adjunct faculty and part-time instructors with three or more years of continuous service, for a newly born or adopted child. Full-time faculty are excluded from the unit.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U8",
+    "R5",
+    "V3d",
+    "U9"
+   ],
+   "payer": "none",
+   "faculty_group": "adjunct faculty members and part-time instructors (Union of Adjunct Faculty at Pace)",
+   "faculty_group_note": "the bargaining unit excludes all full-time faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "newly born or adopted child of the adjunct faculty member or part-time instructor",
+   "caregiver_condition": "none",
+   "service_requirement": "three or more years of continuous service; two more years for each successive leave",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "A maximum of one year, taken in full semesters; no fringe benefits continue.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "evidence": {
+    "faculty_group": [
+     "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same.",
+     "excluding adjunct faculty members and paii-time instructors employed in the School",
+     "of Law, all full-time faculty, casual employees"
+    ],
+    "eligible_parent": [
+     "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    ],
+    "entitlement": [
+     "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    ],
+    "duration": [
+     "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same.",
+     "Such leave shall only be taken in full semesters (or equivalent for part-time instructors)."
+    ],
+    "service_requirement": [
+     "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same.",
+     "For each successive child care leave following the adjunct faculty member or part-time instructor's initial child care leave, the adjunct faculty member or part-time instructor must serve an additional two (2) or more years of continuous service."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_uafp_adjunct_cba_2024_2027"
+   ],
+   "flags": [
+    "excludes_main_faculty",
+    "service_over_two_years"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "adjunct faculty members and part-time instructors (Union of Adjunct Faculty at Pace)",
+     "quote": "of Law, all full-time faculty, casual employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth, non-birth and adoptive parents",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year up_to ('a maximum of')",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "three years: over two years, flagged",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave",
+     "quote": "Adjunct faculty members and part-time instructors with three (3) or more years of continuous service, including continuous service prior to the execution of this Agreement, shall be entitled to a maximum of one ( 1) year (the equivalent of a year for part-time instructors) of unpaid child care leave for the care of a newly born or adopted child of the adjunct faculty member or part-time instructor or the preparation for same."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: the Faculty Handbook (2013 edition, the current edition linked from the Provost's pages) for tenured and tenure-track faculty, who are not in a bargaining unit; University policies for all employees (the Employee Handbook, the Family and Medical Leave and Paid Family Leave policies) apply to faculty except where the Faculty Handbook supersedes them. The Faculty Leaves of Absence page restates the Handbook's parental policy and states the maternity and short-term disability terms for full-time faculty.",
+  "The Faculty Parental Leave Policy is a two-course reduction of classroom teaching in one semester at full salary for a primary caregiver with 12 months of service; it is recorded as relief in courses, which is not converted to weeks.",
+  "Paid time for the birth parent comes from short-term disability: maternity disability, usually six weeks (eight after a cesarean), at full base salary for a member with 12 or more months of service, within a 26-week short-term disability allowance.",
+  "The Faculty Handbook provides that a faculty member returning from disability or FMLA leave during a semester continues advising and is assigned administrative duties for the rest of the semester; this is coded as teaching relief for the semester containing the leave (R3b, R4b), with its pay level not stated and full pay inferred (R3).",
+  "New York Paid Family Leave is coded for the faculty: the statute excludes persons in a teaching capacity at an educational institution unless the employer covers them, and the University's policy covers all eligible employees (full-time employees after 26 weeks), with all-employee policies applying to faculty under the Faculty Handbook foreword. For the birth parent the University's policy states that Paid Family Leave begins after short-term disability leave ends.",
+  "A combined maximum of 26 weeks in 52 applies to short-term disability, Paid Family Leave and workers' compensation disability leave (recorded in leave_limits).",
+  "The Employee Handbook page states 'Last revised November 16, 2026', the day after the reference date; the earlier version is not saved, so components resting on it alone are flagged version_uncertain. Its maternity and short-term disability terms are also stated on the undated Faculty Leaves of Absence and Short-Term Disability pages.",
+  "The Employee Handbook heads its short-term disability section 'Full-Time Staff Employees', while the Faculty Leaves of Absence page gives the same terms for full-time faculty and the Short-Term Disability page names tenured faculty within the plan; the faculty-specific statements are followed (V3d) and the other reading kept as conflicting_sources.",
+  "Documents cited but not saved: the short-term disability Plan documents (which govern over the web pages); the Faculty Handbook's 'Sick Leave' section (cited in D.15; not in the Handbook text); the Disability Accommodations / Workplace Accommodation Policy; the Law School Faculty Handbook (Law School faculty are partly governed by it); the New York State Paid Prenatal Leave statute.",
+  "The adjunct faculty agreement (Union of Adjunct Faculty at Pace, 2024-2027) excludes all full-time faculty; its child care leave is recorded for adjuncts only.",
+  "New York Disability Benefits Law: named only for full-time employees with under three months of service; the member with two years of service receives the University's salary continuation instead (U8).",
+  "Chain, birth parent: maternity disability 6 (max 8) weeks within short-term disability leave (up to 26) and within the balance-of-semester assignment, with FMLA alongside → Paid Family Leave 12 weeks (benefit and protected leave together) after the maternity period; all within the 26-week combined limit.",
+  "Chain, non-birth parent: FMLA 12 weeks, within the balance-of-semester assignment, with Paid Family Leave 12 weeks (benefit and protected leave together) concurrent with FMLA.",
+  "Checked for outside explanations of the 2013 'returning from leave' clause; Pace's posted Faculty Handbook (https://www.pace.edu/sites/default/files/2024-09/faculty-handbook.pdf) is still the 2013 text: c17: unresolved; the coded reading is kept and flagged."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

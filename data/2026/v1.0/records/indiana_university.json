@@ -1,0 +1,2533 @@
+{
+ "institution": "Indiana University",
+ "slug": "indiana_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "Semester: The spring and fall terms as defined by the common calendar, including grading periods."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_bot17_leaves_academic_appointees",
+   "url": "https://policies.iu.edu/policies/bot-17-leaves-for-academic-appointees/index.html",
+   "title": "BOT-17 Leaves for Academic Appointees",
+   "version_or_effective_date": "Effective 03-07-1967; last review/update 06-12-2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_iub_paid_family_leave_application_rev2026",
+   "url": "https://vpfaa.indiana.edu/doc/family-leave-application-2026.pdf",
+   "title": "Indiana University Paid Family Leave Application (IU Bloomington)",
+   "version_or_effective_date": "Rev. April 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_bot11_faculty_librarian_tenure",
+   "url": "https://policies.iu.edu/policies/bot-11-faculty-librarian-tenure/index.html",
+   "title": "BOT-11 Faculty Tenure and Promotion",
+   "version_or_effective_date": "Effective 12-03-1968; last review/update 06-12-2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_iub_vpfaa_leaves_absences_page",
+   "url": "https://vpfaa.indiana.edu/faculty-affairs/leaves-absences/index.html",
+   "title": "Leaves & Absences (IU Bloomington Office of the Vice Provost for Faculty & Academic Affairs)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_iub_vpfaa_leaves_tenure_clock_page",
+   "url": "https://vpfaa.indiana.edu/faculty-affairs/leaves-absences/leaves-tenure-clock.html",
+   "title": "Leaves & the Tenure Clock (IU Bloomington Office of the Vice Provost for Faculty & Academic Affairs)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_iub_understanding_probationary_status_form",
+   "url": "https://vpfaa.indiana.edu/doc/understanding-on-probationary-status.pdf",
+   "title": "Understanding on Probationary Status form",
+   "version_or_effective_date": "Revised 5/2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_iub_new_faculty_guide_2026",
+   "url": "https://vpfaa.indiana.edu/images/faculty-resources/2026-july_new-fac-guide.pdf",
+   "title": "New Faculty Guide, Indiana University Bloomington",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_hr0565_staff_paid_parental_leave",
+   "url": "https://policies.iu.edu/policies/hr-05-65-paid-parental-leave/index.html",
+   "title": "HR-05-65 Paid Parental Leave (staff)",
+   "version_or_effective_date": "Effective 04-14-2017; last review/update 03-02-2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_hr0520_fmla_staff",
+   "url": "https://policies.iu.edu/policies/hr-05-20-fmla-family-medical-leave/index.html",
+   "title": "HR-05-20 Family and Medical Leave Act (FMLA) Rights (staff and temporary employees)",
+   "version_or_effective_date": "Effective 10-28-2009; last review/update 02-21-2021",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_hr1270_bargaining_unit_determination",
+   "url": "https://policies.iu.edu/policies/hr-12-70-bargaining-unit-determination/index.html",
+   "title": "HR-12-70 University Bargaining Unit Determination",
+   "version_or_effective_date": "Last review/update 06-14-2024",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_11_iub_paid_family_leave_application_rev2025",
+   "url": "https://vpfaa.indiana.edu/doc/family-leave-application.pdf",
+   "title": "Indiana University Paid Family Leave Application (earlier revision)",
+   "version_or_effective_date": "Rev. January 2025",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "indiana_university_c1",
+   "institution_label": "Medical Leave",
+   "description": "Formal paid medical leave for a full-time academic appointee, including pregnancy-related medical leave: up to 15 weeks in all (6 at full pay, then up to 9 at half pay). Coded as the leave of absence; its pay is coded in c2 and c3.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The policy grants leave status ('request a formal medical leave'), so the leave is coded as the absence at its stated maximum of 15 weeks (U6); the full-pay pregnancy period (c2) and the half-pay continuation (c3) are its pay, placed within it.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy-related medical leave",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'is eligible for paid medical leave'; the appointee must request the leave and follow the documentation procedures, which set the arrangements, not whether the leave exists (V2).",
+   "duration": {
+    "value": 15,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum of paid medical leave 15 weeks: up to six weeks at full pay and up to nine additional weeks at half pay. For pregnancy, no documentation is needed for two weeks before and four weeks after the birth; the additional nine weeks require medical necessity and documentation. Informal absences for the same issue count toward the 15-week maximum. The leave may be intermittent, continuous or on a reduced schedule. The appointee must return to work before a further paid leave for the same or a related condition. The campus page describes the half-pay stage as 'the remainder of the semester at half pay', extendable into a new semester for a maximum total of nine weeks at half pay; the university policy's nine weeks is coded.",
+   "medical_certification": true,
+   "medical_certification_note": "No medical documentation for the period two weeks before and four weeks after the birth; documentation of medical necessity for the additional nine weeks, under campus- or unit-specific procedures.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "The policy states that an appointee on leave is not expected to perform duties, make up work or be on call in clinical settings.",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "V2",
+    "R13",
+    "R4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater).",
+     "A full-time (75% or greater) academic appointee is eligible for paid medical leave."
+    ],
+    "eligible_parent": [
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    ],
+    "entitlement": [
+     "A full-time (75% or greater) academic appointee is eligible for paid medical leave.",
+     "Any appointee seeking a leave pursuant to this section must request a medical leave and follow campus- or unit-specific procedures governing the medical documentation required to support the leave."
+    ],
+    "duration": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    ],
+    "relief": [
+     "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    ],
+    "medical_certification": [
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth.",
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_04_iub_vpfaa_leaves_absences_page"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: campus- or unit-specific procedures governing the medical documentation required to support the leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Any appointee seeking a leave pursuant to this section must request a medical leave"
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own medical leave; flag own_illness_leave)",
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A full-time (75% or greater) academic appointee is eligible for paid medical leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "15 weeks, up_to",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For medical absences of more than three weeks (15 working days) in a year, academic appointees are eligible for medical leave as follows:"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c2",
+   "institution_label": "pregnancy-related medical leave",
+   "description": "The first six weeks of pregnancy-related medical leave at full pay (two weeks before and four weeks after the birth need no medical documentation).",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: a childbirth-specific period (two weeks before and four weeks after the birth, no documentation needed), its length (six weeks at full pay) and its pay level (full pay) are all stated; the campus page and application form describe the same six full-pay weeks for pregnancy.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy-related medical leave; giving birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'is eligible for paid medical leave'; the leave is requested, and for pregnancy no documentation is needed for these six weeks (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to six weeks of leave at full pay'; for pregnancy the period is two weeks before and four weeks after the birth. The campus page says pregnancy leave may start up to two weeks before the birth or immediately after it.",
+   "duration_variants": "two weeks before birth and four weeks after birth (no documentation)",
+   "pay_fraction": "full pay",
+   "medical_certification": false,
+   "medical_certification_note": "no medical documentation is needed for the period of two weeks before birth and four weeks after birth",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "On leave: not expected to perform duties, make up work or be on call in clinical settings.",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "indiana_university_c1",
+     "note": "the full-pay weeks of the medical leave"
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V2",
+    "R13",
+    "R4",
+    "R15",
+    "U6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth.",
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "The sick leave plan applies to pregnancy and allows six weeks at full pay and, if medical need continues, the remainder of the semester at half pay."
+    ],
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater).",
+     "A full-time (75% or greater) academic appointee is eligible for paid medical leave."
+    ],
+    "eligible_parent": [
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth.",
+     "Pregnancy leave may be taken up to two weeks prior to giving birth or immediately after."
+    ],
+    "entitlement": [
+     "A full-time (75% or greater) academic appointee is eligible for paid medical leave.",
+     "Any appointee seeking a leave pursuant to this section must request a medical leave and follow campus- or unit-specific procedures governing the medical documentation required to support the leave."
+    ],
+    "duration": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    ],
+    "pay_fraction": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "The sick leave plan applies to pregnancy and allows six weeks at full pay and, if medical need continues, the remainder of the semester at half pay.",
+     "If leave is being requested due to childbirth, the full-pay medical leave plan may be combined with the paid family leave for a total of 18 weeks, providing that the birth occurs while on paid contract."
+    ],
+    "relief": [
+     "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    ],
+    "sequence": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_04_iub_vpfaa_leaves_absences_page",
+    "2026_02_iub_paid_family_leave_application_rev2026"
+   ],
+   "flags": [
+    "ambiguous: restriction: the application form allows the full-pay medical leave to be combined with family formation leave for a total of 18 weeks only 'providing that the birth occurs while on paid contract'"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A full-time (75% or greater) academic appointee is eligible for paid medical leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within c1 (the pay of the medical leave of absence)",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c3",
+   "institution_label": "",
+   "description": "Up to nine additional weeks of medical leave at half pay after the six full-pay weeks, if medically necessary and documented; the general medical-leave plan's second stage applied to pregnancy.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "The additional nine weeks depend on medical necessity, like any other medical leave ('up to nine additional weeks at half pay' for any condition); no childbirth-specific period is stated for them, so V1 keeps them a generic plan.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnancy-related medical leave",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'An appointee may take an additional 9 weeks' if medically necessary and documented: the documentation decides eligibility on a medical finding, not institutional discretion (V2).",
+   "duration": {
+    "value": 9,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Campus page: 'the remainder of the semester at half pay', extendable into a new semester, 'for a maximum total of nine weeks at half pay'.",
+   "pay_fraction": "half pay",
+   "medical_certification": true,
+   "medical_certification_note": "medically necessary and documented according to campus- or unit-specific procedures",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "indiana_university_c2"
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V6",
+    "V2",
+    "R13",
+    "R15",
+    "U6"
+   ],
+   "evidence": {
+    "mechanism": [
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures.",
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    ],
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater).",
+     "A full-time (75% or greater) academic appointee is eligible for paid medical leave."
+    ],
+    "eligible_parent": [
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures.",
+     "For a pregnancy-related medical leave, no medical documentation is needed for the period of two weeks before birth and four weeks after birth."
+    ],
+    "entitlement": [
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    ],
+    "duration": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    ],
+    "pay_fraction": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay.",
+     "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    ],
+    "sequence": [
+     "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_04_iub_vpfaa_leaves_absences_page"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "9 weeks, up_to",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "half pay",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c2 (the nine additional weeks follow the six full-pay weeks, inside the medical leave c1)",
+     "quote": "The maximum amount of paid medical leave for a full-time academic appointee is 15 weeks, up to six weeks of leave at full pay and up to nine additional weeks at half pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An appointee may take an additional 9 weeks of medical leave at half pay if medically necessary and documented according to campus- or unit-specific procedures."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c4",
+   "institution_label": "Informal medical absences",
+   "description": "Informal medical absences of less than three weeks (15 working days) a year, handled within the unit and fully paid.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A paid allowance for any medical absence that the employer grants each year, not a childbirth-specific period and not an accrued balance (R1, V1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Informal medical absences",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The absences are 'fully paid'; the appointee 'must make arrangements' with the chair, which sets the arrangements (V2).",
+   "duration": {
+    "value": 15,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'less than three weeks (15 working days) per year'. If the appointee then applies for formal medical leave for the same or a related issue, the informal time counts toward the 15-week maximum of c1.",
+   "pay_fraction": "fully paid",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "V6",
+    "V2",
+    "U5",
+    "R11"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    ],
+    "eligible_parent": [
+     "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    ],
+    "entitlement": [
+     "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid.",
+     "The academic appointee must make arrangements with the department chair or unit director."
+    ],
+    "duration": [
+     "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    ],
+    "pay_fraction": [
+     "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own medical absence)",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "15 working days, up_to (3 weeks)",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "fully paid",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Informal medical absences that will last less than three weeks (15 working days) per year are handled within the unit and are fully paid."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c5",
+   "institution_label": "Family Formation Leave",
+   "description": "Paid family formation leave of up to 12 weeks at full salary for the birth, adoption or foster placement of a child, for an academic appointee with one year of continuous full-time service; in addition to any pregnancy-related medical leave.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees, 10- and 12-month (75% effort or greater); the School of Medicine governs its own family formation leave",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth or placement of a child with an academic appointee through adoption or foster care; academic appointee’s spouse or domestic partner",
+   "caregiver_condition": "none",
+   "service_requirement": "one year of continuous full-time Indiana University service",
+   "dual_employee_rule": "each parent may take the family formation leave",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Appointees 'become eligible for up to 12 weeks' and must give written notice; the application's approvals and any agreement for a leave spanning two terms set the arrangements, not whether the leave is given (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "All academic breaks count in the leave period; for 12-month appointees, vacation days do not count in the twelve weeks. The campus page describes paid family leave as 'up to 12 weeks of fully or partially paid leave for either or both' family formation and family care; the university policy treats them as separate leaves (see notes).",
+   "pay_fraction": "full salary",
+   "time_window": "must be concluded within six months of the birth of the child (or of placement for adoption or foster care)",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "window",
+     "window_years": 5,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "up to twice every five years, counting any combination of family formation and family support leave; a 10-month appointee must return to full-time service for at least one fall or spring semester between leaves, a 12-month appointee for at least five months",
+   "notice": "written notice according to campus- or unit-specific procedures",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "On leave: not expected to perform duties, make up work or be on call in clinical settings.",
+   "sequence": [
+    {
+     "relation": "also_available",
+     "component_id": "indiana_university_c1",
+     "note": "'separate from and in addition to any medical leave ... including pregnancy-related medical leave'; the form and campus page state that the full-pay medical leave and family leave combine for 18 weeks"
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "R13",
+    "R4",
+    "R15",
+    "R3d",
+    "U9",
+    "U8",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater).",
+     "Family formation leave for academic appointees at the IU School of Medicine is governed by the IU School of Medicine."
+    ],
+    "eligible_parent": [
+     "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care.",
+     "Family formation, which includes birth, adoption, or foster care of a child by the academic appointee or the academic appointee’s spouse or domestic partner."
+    ],
+    "entitlement": [
+     "eligible for up to 12 weeks of family formation leave after one year of continuous full",
+     "When an academic appointee intends to take family formation leave, the appointee must provide written notice according to campus- or unit-specific procedures"
+    ],
+    "duration": [
+     "eligible for up to 12 weeks of family formation leave after one year of continuous full",
+     "Leave period shall not exceed twelve (12) weeks."
+    ],
+    "pay_fraction": [
+     "Leaves for the purpose of family formation shall be at full salary."
+    ],
+    "service_requirement": [
+     "eligible for up to 12 weeks of family formation leave after one year of continuous full",
+     "Must be a full-time academic appointee with at least one year of continuous full-time service"
+    ],
+    "use_limit": [
+     "Academic appointees may take family formation leave up to twice every five years.",
+     "The maximum of twice in five years applies to any combination of family support leave (Section C. below) and family formation leave, but does not apply to medical leave, including medical leave for pregnancy.",
+     "A 10-month appointee must return to full-time service for at least one fall or spring semester between leaves; a 12-month appointee must return to full-time service for at least five months between leaves."
+    ],
+    "relief": [
+     "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    ],
+    "sequence": [
+     "Family formation leave is separate from and in addition to any medical leave for which the appointee may be eligible, including pregnancy-related medical leave provided in Section A.6. above.",
+     "If leave is being requested due to childbirth, the full-pay medical leave plan may be combined with the paid family leave for a total of 18 weeks, providing that the birth occurs while on paid contract.",
+     "Pregnancy leave may be combined with paid family leave, providing 18 weeks at full pay if the appointee is eligible."
+    ],
+    "time_window": [
+     "must be concluded within six months of the birth of the child"
+    ],
+    "dual_employee_rule": [
+     "each parent may take the family formation leave provided under this policy, if the parent is an academic appointee"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_02_iub_paid_family_leave_application_rev2026",
+    "2026_04_iub_vpfaa_leaves_absences_page",
+    "2026_07_iub_new_faculty_guide_2026"
+   ],
+   "flags": [
+    "cross_reference_not_saved: campus- or unit-specific procedures for written notice of family formation leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Leaves for the purpose of family formation shall be at full salary."
+    },
+    {
+     "field": "payer",
+     "rule": "source_precedence",
+     "answer": "employer",
+     "quote": "Leaves for the purpose of family formation shall be at full salary."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Family formation, which includes birth, adoption, or foster care of a child by the academic appointee or the academic appointee’s spouse or domestic partner."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "eligible for up to 12 weeks of family formation leave after one year of continuous full"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "eligible for up to 12 weeks of family formation leave after one year of continuous full"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "source_precedence",
+     "answer": "full salary",
+     "quote": "Leaves for the purpose of family formation shall be at full salary."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of continuous full-time service (within two years)",
+     "quote": "eligible for up to 12 weeks of family formation leave after one year of continuous full"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "twice per five-year window",
+     "quote": "Academic appointees may take family formation leave up to twice every five years."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3d",
+     "answer": "also_available with the medical leave c1 (in addition to it, no order stated)",
+     "quote": "Family formation leave is separate from and in addition to any medical leave for which the appointee may be eligible, including pregnancy-related medical leave provided in Section A.6. above."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c6",
+   "institution_label": "Flexibility and Teaching Assignments",
+   "description": "Where family formation leave would disrupt teaching in two consecutive terms, the appointee and unit agree an arrangement that may include a reduced teaching schedule, partial-term teaching, additional non-teaching duties, or a mix of paid and unpaid leave, in place of a block of leave.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "An arranged reduction of teaching offered as an alternative form of the family formation leave; its amount is not stated, so it carries no duration (R3c).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth or placement of a child with an academic appointee through adoption or foster care",
+   "caregiver_condition": "none",
+   "entitlement": "negotiated",
+   "entitlement_note": "The form and amount are set by agreement with the unit and approved by the campus chief academic affairs officer, with no stated minimum (R12).",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Reduced teaching schedule in one or more terms, partial-term teaching schedules or additional non-teaching duties; the amount of relief is not stated. The same arrangement applies to family support leave spanning two terms.",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "indiana_university_c5"
+    }
+   ],
+   "rule_applied": [
+    "R3c",
+    "R12",
+    "R4b",
+    "R15b"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    ],
+    "eligible_parent": [
+     "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    ],
+    "entitlement": [
+     "When a family formation leave would prevent an academic appointee from carrying out regular teaching responsibilities in two consecutive terms, the appointee must reach an agreement with the relevant academic unit that meets the needs of both the appointee and the academic unit.",
+     "All family formation leave agreements that span two terms must be committed to writing and approved by the campus chief academic affairs officer"
+    ],
+    "relief": [
+     "Agreements may include a reduced teaching schedule in one or more terms, partial-term teaching schedules, additional non"
+    ],
+    "sequence": [
+     "When a family formation leave would prevent an academic appointee from carrying out regular teaching responsibilities in two consecutive terms, the appointee must reach an agreement with the relevant academic unit that meets the needs of both the appointee and the academic unit.",
+     "Agreements may include a reduced teaching schedule in one or more terms, partial-term teaching schedules, additional non"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3c",
+     "answer": "modified_duties",
+     "quote": "Agreements may include a reduced teaching schedule in one or more terms, partial-term teaching schedules, additional non"
+    },
+    {
+     "field": "payer",
+     "rule": "R3",
+     "answer": "employer",
+     "quote": "Agreements may include a reduced teaching schedule in one or more terms, partial-term teaching schedules, additional non"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "negotiated",
+     "quote": "When a family formation leave would prevent an academic appointee from carrying out regular teaching responsibilities in two consecutive terms, the appointee must reach an agreement with the relevant academic unit that meets the needs of both the appointee and the academic unit."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching partially_relieved; unnamed duties continue",
+     "quote": "Agreements may include a reduced teaching schedule in one or more terms, partial-term teaching schedules, additional non"
+    },
+    {
+     "field": "sequence",
+     "rule": "R3c",
+     "answer": "in_lieu_of c5 (an alternative form of the leave, amount unstated)",
+     "quote": "When a family formation leave would prevent an academic appointee from carrying out regular teaching responsibilities in two consecutive terms, the appointee must reach an agreement with the relevant academic unit that meets the needs of both the appointee and the academic unit."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "When a family formation leave would prevent an academic appointee from carrying out regular teaching responsibilities in two consecutive terms, the appointee must reach an agreement with the relevant academic unit that meets the needs of both the appointee and the academic unit."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c7",
+   "institution_label": "Family Support Leave",
+   "description": "Paid leave of up to 12 weeks for the primary care of a spouse, domestic partner, parent or dependent child with a serious health condition; full salary up to $125,000, reduced above that to no less than 50%.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees, 10- and 12-month; the School of Medicine governs its own family support leave",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "primary care of an academic appointee’s eligible family member with a serious health condition",
+   "service_requirement": "one year of continuous full-time Indiana University service",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Appointees 'become eligible for family support leave' and follow campus procedures with medical documentation; the leave 'shall be compensated' at the stated amounts (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Informal absences of less than three weeks a year are fully paid and normally do not count toward the 12 weeks. After the paid leave is exhausted, a leave without pay may be requested (c11).",
+   "pay_fraction": "full salary for salaries up to and including $125,000; above that, reduced by 1% for each $2,000 of salary above $125,000, not below 50%",
+   "medical_certification": true,
+   "medical_certification_note": "documentation of the medical need and the necessity for caregiving; the form requires written medical certification and an affidavit of primary caregiver role",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "window",
+     "window_years": 5,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "up to twice every five years, counting any combination of family support and family formation leave; return to full-time service required between leaves",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "On leave: not expected to perform duties, make up work or be on call in clinical settings.",
+   "rule_applied": [
+    "U5",
+    "V2",
+    "R6",
+    "R13",
+    "U9",
+    "U8",
+    "R4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    ],
+    "eligible_parent": [
+     "Eligible family members are the spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner."
+    ],
+    "caregiver_condition": [
+     "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition.",
+     "Written medical certification and an affidavit attesting to role of primary caregiver must accompany this application."
+    ],
+    "entitlement": [
+     "academic appointees become eligible for family support leave after one year of continuous full",
+     "An eligible academic appointee shall be compensated at the following amounts for the duration of a paid family support leave period (twelve weeks maximum per instance, up to twice within each five years):"
+    ],
+    "duration": [
+     "A family support leave may last up to 12 weeks, and may be intermittent, continuous block, or reduced schedule (i.e., part-time), depending on the medical condition and the necessity for care."
+    ],
+    "pay_fraction": [
+     "For academic appointees earning salaries up to and including $125,000 annually, the leave shall be at full salary.",
+     "For academic appointees earning salaries above $125,000 annually, the percentage of pay they receive shall be reduced by 1% for each $2,000 in salary above $125,000; however, the percentage of paid leave shall not fall below 50% of the academic appointee’s salary."
+    ],
+    "service_requirement": [
+     "academic appointees become eligible for family support leave after one year of continuous full"
+    ],
+    "use_limit": [
+     "Eligible academic appointees may take paid family support leave up to twice every five years.",
+     "The maximum of twice in five years applies to any combination of family support leave (Section C. below) and family formation leave, but does not apply to medical leave, including medical leave for pregnancy."
+    ],
+    "relief": [
+     "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    ],
+    "medical_certification": [
+     "including documentation of the medical need and the necessity for caregiving",
+     "Written medical certification and an affidavit attesting to role of primary caregiver must accompany this application."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_02_iub_paid_family_leave_application_rev2026",
+    "2026_04_iub_vpfaa_leaves_absences_page"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "An eligible academic appointee shall be compensated at the following amounts for the duration of a paid family support leave period (twelve weeks maximum per instance, up to twice within each five years):"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "For academic appointees earning salaries up to and including $125,000 annually, the leave shall be at full salary."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of the birth parent's serious health condition; flag family_illness_leave)",
+     "quote": "Eligible family members are the spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An eligible academic appointee shall be compensated at the following amounts for the duration of a paid family support leave period (twelve weeks maximum per instance, up to twice within each five years):"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "A family support leave may last up to 12 weeks, and may be intermittent, continuous block, or reduced schedule (i.e., part-time), depending on the medical condition and the necessity for care."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary up to $125,000, reduced above, floor 50%",
+     "quote": "For academic appointees earning salaries up to and including $125,000 annually, the leave shall be at full salary."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of continuous full-time service",
+     "quote": "academic appointees become eligible for family support leave after one year of continuous full"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "twice per five-year window",
+     "quote": "Eligible academic appointees may take paid family support leave up to twice every five years."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "all duties relieved (stated)",
+     "quote": "An academic appointee should not be expected to perform duties while on leave, to make up time or work, or to be on call in clinical settings."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c8",
+   "institution_label": "Family and Medical Leave Act (FMLA)",
+   "description": "Federal FMLA leave of 12 workweeks in a 12-month period for the birth of a child and to care for the newborn, or for placement for adoption or foster care, for employees with 12 months of service and 1,250 hours; the leave policy for academic appointees implements it.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic appointees (the leave policy implements the FMLA for them); eligible employees under the Act",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter; Because of the placement of a son or daughter with the employee for adoption or foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "duration_note": "a total of 12 workweeks during any 12-month period; the documents state no length, so it is taken from the statute (U2). Runs alongside the university's own leaves (S1).",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "indiana_university_c1"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "indiana_university_c5"
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "U7",
+    "U8"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "how Indiana University implements its responsibilities under the federal Family and Medical Leave Act (FMLA) and other laws for its academic appointees"
+    ],
+    "eligible_parent": [
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Because of the placement of a son or daughter with the employee for adoption or foster care."
+    ],
+    "entitlement": [
+     "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "duration": [
+     "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "service_requirement": [
+     "for at least 12 months by the employer with respect to whom leave is requested under section 2612 of this title;",
+     "at least 1,250 hours of service with such employer during the previous 12-month period"
+    ],
+    "sequence": [
+     "how Indiana University implements its responsibilities under the federal Family and Medical Leave Act (FMLA) and other laws for its academic appointees"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "how Indiana University implements its responsibilities under the federal Family and Medical Leave Act (FMLA) and other laws for its academic appointees"
+    },
+    {
+     "field": "payer",
+     "rule": "U2",
+     "answer": "none",
+     "quote": "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "U4",
+     "answer": "main_campus_tenure_stream",
+     "quote": "how Indiana University implements its responsibilities under the federal Family and Medical Leave Act (FMLA) and other laws for its academic appointees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, exact (from the statute)",
+     "quote": "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "at least 1,250 hours of service with such employer during the previous 12-month period"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1 and c5 (statutory leave alongside the university's leaves)",
+     "quote": "how Indiana University implements its responsibilities under the federal Family and Medical Leave Act (FMLA) and other laws for its academic appointees"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c9",
+   "institution_label": "Extensions of Probationary Period",
+   "description": "Extension of the probationary period, automatically approved for approved family formation, family support or medical leave unless the faculty member requests otherwise; extensions are normally in one-year increments.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all tenure-track and tenured academic appointees, including assistant, associate, full professors and librarians",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Approved leave related to family formation or family support; birth or placement of a child with an academic appointee through adoption or foster care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'will be automatically approved, unless the faculty member requests otherwise'; the leave policy says the tenure clock stops during these leaves unless the appointee requests otherwise.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "normally"
+   },
+   "duration_note": "University tenure policy (June 2026): extensions normally in one-year increments. The campus tenure-clock page says these leaves extend the clock 'for the duration of the leave', cumulatively, with 10 months of leave representing one year off the clock, and that a one-semester stop typically delays tenure consideration by one academic year; the probationary-status form says a semester counts for a 5-month extension. The university policy, which supersedes campus policies, is coded (V3d). No cap on total time off the clock is stated.",
+   "rule_applied": [
+    "V3d",
+    "U1",
+    "U9",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all tenure-track and tenured academic appointees, including assistant, associate, full professors and librarians."
+    ],
+    "eligible_parent": [
+     "Approved leave related to family formation or family support (See BOT-17: Leaves for Academic Appointees)",
+     "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    ],
+    "entitlement": [
+     "In the following circumstances, an extension of the probationary period will be automatically approved, unless the faculty member requests otherwise:",
+     "During a family formation leave, the tenure clock stops unless the academic appointee requests otherwise."
+    ],
+    "duration": [
+     "Extensions are normally granted in one-year increments."
+    ],
+    "flags": [
+     "Paid Medical Leave, Paid Pregnancy Leave, and Paid Family Leave automatically extend the tenure clock for the duration of the leave.",
+     "Tenure clock adjustments are cumulative, with 10 months of leave representing one year off the clock.",
+     "This policy shall supersede all campus, school and college, program, department, center, institute, and unit policies on any core or regional campuses of Indiana University."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_bot11_faculty_librarian_tenure",
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_05_iub_vpfaa_leaves_tenure_clock_page",
+    "2026_06_iub_understanding_probationary_status_form",
+    "2026_02_iub_paid_family_leave_application_rev2026"
+   ],
+   "flags": [
+    "conflicting_sources: 2026_05_iub_vpfaa_leaves_tenure_clock_page, 2026_06_iub_understanding_probationary_status_form (campus pages: clock extended for the duration of the leave, 10 months of leave = one year)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "In the following circumstances, an extension of the probationary period will be automatically approved, unless the faculty member requests otherwise:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "In the following circumstances, an extension of the probationary period will be automatically approved, unless the faculty member requests otherwise:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to all tenure-track and tenured academic appointees, including assistant, associate, full professors and librarians."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster (through family formation leave)",
+     "quote": "Approved leave related to family formation or family support (See BOT-17: Leaves for Academic Appointees)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "In the following circumstances, an extension of the probationary period will be automatically approved, unless the faculty member requests otherwise:"
+    },
+    {
+     "field": "duration",
+     "rule": "V3d",
+     "answer": "1 year, normally (university policy over the campus page; the policy supersedes campus policies)",
+     "quote": "Extensions are normally granted in one-year increments."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Approved leave related to family formation or family support (See BOT-17: Leaves for Academic Appointees)"
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Approved leave related to family formation or family support (See BOT-17: Leaves for Academic Appointees)"
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c10",
+   "institution_label": "",
+   "description": "Extension of the probationary period that may be considered for other compelling circumstances, on the faculty member's request, with final approval by the chancellor or chief academic officer, the President and the Board of Trustees.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "all tenure-track and tenured academic appointees",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "faculty member",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may also be considered'; approval decides whether there is an extension (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "normally"
+   },
+   "duration_note": "Extensions are normally granted in one-year increments.",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to all tenure-track and tenured academic appointees, including assistant, associate, full professors and librarians."
+    ],
+    "eligible_parent": [
+     "Under certain circumstances, a faculty member may request an extension of the probationary period."
+    ],
+    "entitlement": [
+     "Extensions may also be considered for other compelling circumstances.",
+     "In these cases, requests are initiated by the faculty member and reviewed by the department or unit head and the dean."
+    ],
+    "duration": [
+     "Extensions are normally granted in one-year increments."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_bot11_faculty_librarian_tenure"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Extensions may also be considered for other compelling circumstances."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Extensions may also be considered for other compelling circumstances."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "This policy applies to all tenure-track and tenured academic appointees, including assistant, associate, full professors and librarians."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Under certain circumstances, a faculty member may request an extension of the probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Extensions may also be considered for other compelling circumstances."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, normally",
+     "quote": "Extensions are normally granted in one-year increments."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Extensions may also be considered for other compelling circumstances."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Extensions may also be considered for other compelling circumstances."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c11",
+   "institution_label": "Leave Without Pay; Prestigious Leave",
+   "description": "Leave without pay, full or partial, that an academic appointee may request for any stated reason; typically limited to one year, extendable for a second year for good cause; final approval by the campus provost.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "academic appointee",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may request'; 'Final approval of LWOP rests with the campus Provost/Chancellor' (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'typically limited to one year, but may be extended for a second year for good cause' (Q1). The campus page allows a full or partial unpaid leave. Time on leave without pay typically counts toward tenure. Health contributions continue for six months if the appointee pays their share (campus page).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    ],
+    "eligible_parent": [
+     "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    ],
+    "entitlement": [
+     "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus.",
+     "Final approval of LWOP rests with the campus Provost/Chancellor."
+    ],
+    "duration": [
+     "A LWOP is typically limited to one year, but may be extended for a second year for good cause.",
+     "Leaves of absence without pay are normally limited to one year."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees",
+    "2026_04_iub_vpfaa_leaves_absences_page"
+   ],
+   "flags": [
+    "general_purpose",
+    "cross_reference_not_saved: campus procedure and criteria for leave without pay"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Final approval of LWOP rests with the campus Provost/Chancellor."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year, up_to (typically limited to)",
+     "quote": "A LWOP is typically limited to one year, but may be extended for a second year for good cause."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A request for LWOP should be made in writing to the department chair or unit head and should be accompanied by a brief statement of the reasons for which the leave is sought."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic appointee may request leave without pay (LWOP), including a prestigious leave, through the procedure adopted by the campus."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c12",
+   "institution_label": "Other",
+   "description": "A discretionary leave of a kind not listed in the policy, requested in writing and approved by the chair, the dean and the campus chief academic affairs officer; no length or pay stated.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The text states neither pay nor length; coded as a leave with no stated pay.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "full-time academic appointees (75% effort or greater) under the university-wide leave policy for academic appointees, including tenured and tenure-track faculty",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "academic appointees",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "approval by the chair, the dean and the campus chief academic affairs officer decides whether the leave is given (V2).",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    ],
+    "eligible_parent": [
+     "While the categories set forth in this policy cover most kinds of leave available to academic appointees, they are not exhaustive."
+    ],
+    "entitlement": [
+     "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U1",
+     "answer": "unpaid_leave",
+     "quote": "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The following types of leaves are available, subject to eligibility standards, to full-time academic appointees (75% effort or greater)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "While the categories set forth in this policy cover most kinds of leave available to academic appointees, they are not exhaustive."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "While the categories set forth in this policy cover most kinds of leave available to academic appointees, they are not exhaustive."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A request for a discretionary leave shall be submitted in writing and approved by the department chair or unit head of the appointee's unit, the Dean of the school or college, and the campus chief academic affairs officer."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c13",
+   "institution_label": "Vacation Leave for 12-month Appointees",
+   "description": "22 working days of paid vacation a year for academic appointees on 12-month appointments, not carried over; use approved by the unit head. Vacation days do not count in the twelve weeks of family formation leave.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "Academic appointees with 12-month appointments",
+   "faculty_group_note": "Academic appointees with 12-month appointments; vacation leave is not provided to 10-month appointees",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "12-month appointees",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "the appointees 'have 22 working days'; the unit head approves the scheduling (V2).",
+   "duration": {
+    "value": 22,
+    "units": "workday",
+    "qualifier": "exact"
+   },
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "schema"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Vacation leave is voluntary paid time off that is available to 12-month appointees.",
+     "Academic appointees with 12-month appointments have 22 working days of vacation leave per year"
+    ],
+    "eligible_parent": [
+     "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    ],
+    "entitlement": [
+     "Academic appointees with 12-month appointments have 22 working days of vacation leave per year",
+     "The use of vacation leave must be approved by the unit head."
+    ],
+    "duration": [
+     "Academic appointees with 12-month appointments have 22 working days of vacation leave per year"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Academic appointees with 12-month appointments have 22 working days of vacation leave per year"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Academic appointees with 12-month appointments",
+     "quote": "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "The use of vacation leave must be approved by the unit head."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "22 working days, exact",
+     "quote": "Academic appointees with 12-month appointments have 22 working days of vacation leave per year"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Vacation leave is voluntary paid time off that is available to 12-month appointees."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c14",
+   "institution_label": "",
+   "description": "Up to 12 weeks of unpaid family formation leave for visiting and post-doctoral academic appointees, who are not eligible for the paid leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "Visiting and post-doctoral academic appointees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth or placement of a child with an academic appointee through adoption or foster care",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'they are eligible for up to 12 weeks of unpaid leave' (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "V2",
+    "R13",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ],
+    "eligible_parent": [
+     "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    ],
+    "entitlement": [
+     "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ],
+    "duration": [
+     "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Visiting and post-doctoral academic appointees",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "academic appointees are not eligible for family formation leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Family formation refers to the birth or placement of a child with an academic appointee through adoption or foster care."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c15",
+   "institution_label": "",
+   "description": "Up to 12 weeks of unpaid family support leave for visiting and post-doctoral academic appointees, for the primary care of a family member with a serious health condition.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "Visiting and post-doctoral academic appointees",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "primary care of an academic appointee’s eligible family member with a serious health condition",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'they are eligible for up to 12 weeks of unpaid leave' (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U5",
+    "V2",
+    "R13",
+    "R9",
+    "R6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ],
+    "eligible_parent": [
+     "Eligible family members are the spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner."
+    ],
+    "caregiver_condition": [
+     "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition."
+    ],
+    "entitlement": [
+     "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ],
+    "duration": [
+     "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_bot17_leaves_academic_appointees"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Visiting and post-doctoral academic appointees",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent",
+     "quote": "Eligible family members are the spouse, domestic partner, parent, dependent child, or dependent child of the appointee’s spouse or domestic partner."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 weeks, up_to",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "Visiting and post-doctoral academic appointees are not eligible for family support leave with pay, but they are eligible for up to 12 weeks of unpaid leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family support leave is intended for the primary care of an academic appointee’s eligible family member with a serious health condition."
+    }
+   ]
+  },
+  {
+   "component_id": "indiana_university_c16",
+   "institution_label": "Paid Parental Leave",
+   "description": "Up to 6 weeks (240 hours) of paid parental leave at 100% of base pay for eligible staff employees after a birth or adoption, taken within six months, at most twice in a career; runs concurrently with FMLA. Does not cover academic appointees.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "Staff employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "parent of a newborn or newly adopted child; Surrogate mothers and sperm donors are not eligible",
+   "caregiver_condition": "none",
+   "service_requirement": "at least one year (12 months) continuously employed in a 30 hours or more per week benefits eligible staff position",
+   "dual_employee_rule": "If both parents are eligible staff employees, each parent may receive up to 6 weeks (240 hours) of Paid Parental Leave.",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'will be provided up to 6 weeks'; the request form and approval set the arrangements (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Prorated by FTE; may be taken continuously, intermittently or on a reduced schedule.",
+   "pay_fraction": "100 percent of the employee’s base pay rate",
+   "time_window": "within 6 months following the birth or adoption",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "a maximum of twice during their career at Indiana University",
+   "notice": "request form at least 30 days before the start of the leave, or as soon as practicable",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "V2",
+    "R13",
+    "U9",
+    "R9",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "This policy applies to Staff employees."
+    ],
+    "eligible_parent": [
+     "Paid Parental Leave will be provided to an eligible staff employee who is the parent of a newborn or newly adopted child.",
+     "Surrogate mothers and sperm donors are not eligible for Paid Parental Leave."
+    ],
+    "entitlement": [
+     "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    ],
+    "duration": [
+     "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    ],
+    "pay_fraction": [
+     "Paid parental leave will be paid at 100 percent of the employee’s base pay rate."
+    ],
+    "service_requirement": [
+     "The employee has been continuously employed in a 30 hours or more per week benefits eligible staff position for at least one year (12 months) at the time of the birth or adoption."
+    ],
+    "use_limit": [
+     "An eligible staff employee may receive Paid Parental Leave a maximum of twice during their career at Indiana University."
+    ],
+    "time_window": [
+     "The Paid Parental Leave must be taken within 6 months following the birth or adoption."
+    ],
+    "runs_concurrently_with": [
+     "Paid Parental Leave will run concurrently with FMLA."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_hr0565_staff_paid_parental_leave"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Staff Paid Parental Leave Request Form; Paid Parental Leave FAQs"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Paid parental leave will be paid at 100 percent of the employee’s base pay rate."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Staff employees",
+     "quote": "This policy applies to Staff employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "Paid Parental Leave will be provided to an eligible staff employee who is the parent of a newborn or newly adopted child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100 percent of base pay",
+     "quote": "Paid parental leave will be paid at 100 percent of the employee’s base pay rate."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year",
+     "quote": "The employee has been continuously employed in a 30 hours or more per week benefits eligible staff position for at least one year (12 months) at the time of the birth or adoption."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "twice per career",
+     "quote": "An eligible staff employee may receive Paid Parental Leave a maximum of twice during their career at Indiana University."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave, all duties relieved",
+     "quote": "An eligible staff employee will be provided up to 6 weeks (240 hours) of Paid Parental Leave following the birth of a newborn or newly adopted child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Paid Parental Leave will be provided to an eligible staff employee who is the parent of a newborn or newly adopted child."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Paid Parental Leave will be provided to an eligible staff employee who is the parent of a newborn or newly adopted child."
+    }
+   ],
+   "pay_fraction_pct": 100
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "indiana_university_c2",
+    "indiana_university_c5",
+    "indiana_university_c14",
+    "indiana_university_c16"
+   ]
+  },
+  "C2": {
+   "components": [
+    "indiana_university_c6"
+   ]
+  },
+  "C3": {
+   "components": [
+    "indiana_university_c1",
+    "indiana_university_c2",
+    "indiana_university_c3",
+    "indiana_university_c4"
+   ]
+  },
+  "C4": {
+   "components": [
+    "indiana_university_c8"
+   ],
+   "not_components": [
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA) and federal military-leave law",
+     "reason": "military leave; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Indiana law on leave for family members of individuals on active duty in the uniformed services",
+     "reason": "military family leave; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Families First Coronavirus Response Act (FFCRA)",
+     "reason": "interim provisions expired on December 31, 2020; not in force on the reference date"
+    },
+    {
+     "statute": "Indiana Code 21-38-11, 21-38-3.5 and 21-39.5",
+     "reason": "governance and tenure-criteria statutes named in the tenure policy; they give no leave, pay or job protection (U4)"
+    },
+    {
+     "statute": "Indiana law defining 'spouse' (named in the staff FMLA policy)",
+     "reason": "a definition within the staff FMLA policy; no leave of its own (U4)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "indiana_university_c7",
+    "indiana_university_c15"
+   ]
+  },
+  "C6": {
+   "components": [
+    "indiana_university_c11",
+    "indiana_university_c12",
+    "indiana_university_c13"
+   ]
+  },
+  "C7": {
+   "components": [
+    "indiana_university_c9",
+    "indiana_university_c10"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_01_bot17_leaves_academic_appointees",
+     "2026_03_bot11_faculty_librarian_tenure",
+     "2026_04_iub_vpfaa_leaves_absences_page",
+     "2026_05_iub_vpfaa_leaves_tenure_clock_page",
+     "2026_07_iub_new_faculty_guide_2026",
+     "2026_02_iub_paid_family_leave_application_rev2026"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced schedule",
+     "partial",
+     "phased",
+     "half-time",
+     "fractional"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2026_01_bot17_leaves_academic_appointees",
+     "2026_02_iub_paid_family_leave_application_rev2026",
+     "2026_03_bot11_faculty_librarian_tenure",
+     "2026_04_iub_vpfaa_leaves_absences_page",
+     "2026_05_iub_vpfaa_leaves_tenure_clock_page",
+     "2026_07_iub_new_faculty_guide_2026",
+     "2026_08_hr0565_staff_paid_parental_leave",
+     "2026_09_hr0520_fmla_staff"
+    ],
+    "terms": [
+     "accommodation",
+     "pregnan",
+     "hazard",
+     "transfer",
+     "lactation",
+     "equal treatment",
+     "discriminat"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_bot17_leaves_academic_appointees",
+     "2026_04_iub_vpfaa_leaves_absences_page",
+     "2026_09_hr0520_fmla_staff"
+    ],
+    "terms": [
+     "FMLA",
+     "first days",
+     "regular work time",
+     "qualifying absence",
+     "fully paid"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "indiana_university_c5",
+    "indiana_university_c7",
+    "indiana_university_c16"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "indiana_university_c2"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "indiana_university_c3",
+    "indiana_university_c4"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "indiana_university_c13"
+   ]
+  },
+  "donated_leave": {
+   "absent": "searched all usable documents for 'donat', 'shared leave', 'leave bank', 'pool': none for academic appointees"
+  },
+  "government_benefit": {
+   "absent": "searched all usable documents for 'state', 'disability insurance', 'paid family leave program', 'benefit': no government program named; Indiana has no state paid-leave program in the program table"
+  },
+  "employer_topup": {
+   "absent": "searched all usable documents for 'top-up', 'supplement', 'integrated': none"
+  },
+  "modified_duties": {
+   "components": [
+    "indiana_university_c6"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "indiana_university_c1",
+    "indiana_university_c8",
+    "indiana_university_c11",
+    "indiana_university_c12",
+    "indiana_university_c14",
+    "indiana_university_c15"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "indiana_university_c9",
+    "indiana_university_c10"
+   ]
+  },
+  "part_time_option": {
+   "absent": "searched all usable documents for 'part-time', 'reduced appointment', 'partial', 'phased': the only reduced-schedule wording is the mode of taking medical or family leave and a partial leave without pay (c11)"
+  },
+  "other": {
+   "absent": "searched all usable documents for 'accommodation', 'pregnan', 'hazard', 'transfer': the employment-accommodation request process is general disability accommodation, not a component"
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "indiana_university_c8"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees; Indiana University's faculty are not federal employees"
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_bot17_leaves_academic_appointees#001": {
+   "used_in": [
+    "indiana_university_c1",
+    "indiana_university_c2",
+    "indiana_university_c3",
+    "indiana_university_c4",
+    "indiana_university_c5",
+    "indiana_university_c6",
+    "indiana_university_c7",
+    "indiana_university_c11",
+    "indiana_university_c12"
+   ]
+  },
+  "2026_01_bot17_leaves_academic_appointees#002": {
+   "used_in": [
+    "indiana_university_c1",
+    "indiana_university_c2",
+    "indiana_university_c3",
+    "indiana_university_c4",
+    "indiana_university_c5",
+    "indiana_university_c8",
+    "indiana_university_c9",
+    "indiana_university_c14"
+   ]
+  },
+  "2026_01_bot17_leaves_academic_appointees#003": {
+   "used_in": [
+    "indiana_university_c6",
+    "indiana_university_c7"
+   ]
+  },
+  "2026_01_bot17_leaves_academic_appointees#004": {
+   "used_in": [
+    "indiana_university_c5",
+    "indiana_university_c7",
+    "indiana_university_c9",
+    "indiana_university_c11"
+   ]
+  },
+  "2026_01_bot17_leaves_academic_appointees#005": {
+   "not_relevant": "sabbatical eligibility and conditions; a research leave a parent cannot take for a birth"
+  },
+  "2026_01_bot17_leaves_academic_appointees#006": {
+   "not_relevant": "military leave; unrelated to becoming a parent (listed under C4)"
+  },
+  "2026_01_bot17_leaves_academic_appointees#007": {
+   "used_in": [
+    "indiana_university_c12"
+   ]
+  },
+  "2026_02_iub_paid_family_leave_application_rev2026#001": {
+   "used_in": [
+    "indiana_university_c2",
+    "indiana_university_c5",
+    "indiana_university_c7",
+    "indiana_university_c9"
+   ]
+  },
+  "2026_03_bot11_faculty_librarian_tenure#001": {
+   "not_relevant": "tenure criteria and the probationary period's length; no leave or extension provision"
+  },
+  "2026_03_bot11_faculty_librarian_tenure#002": {
+   "used_in": [
+    "indiana_university_c9",
+    "indiana_university_c10"
+   ]
+  },
+  "2026_04_iub_vpfaa_leaves_absences_page#001": {
+   "not_relevant": "site navigation"
+  },
+  "2026_04_iub_vpfaa_leaves_absences_page#002": {
+   "used_in": [
+    "indiana_university_c1",
+    "indiana_university_c2",
+    "indiana_university_c3",
+    "indiana_university_c5",
+    "indiana_university_c7",
+    "indiana_university_c11"
+   ]
+  },
+  "2026_05_iub_vpfaa_leaves_tenure_clock_page#001": {
+   "not_relevant": "site navigation"
+  },
+  "2026_05_iub_vpfaa_leaves_tenure_clock_page#002": {
+   "used_in": [
+    "indiana_university_c9"
+   ]
+  },
+  "2026_06_iub_understanding_probationary_status_form#001": {
+   "used_in": [
+    "indiana_university_c9"
+   ]
+  },
+  "2026_07_iub_new_faculty_guide_2026#001": {
+   "not_relevant": "description of the vice provost's office"
+  },
+  "2026_07_iub_new_faculty_guide_2026#002": {
+   "not_relevant": "programs for women faculty; no leave provision"
+  },
+  "2026_07_iub_new_faculty_guide_2026#003": {
+   "used_in": [
+    "indiana_university_c1",
+    "indiana_university_c5",
+    "indiana_university_c7"
+   ]
+  },
+  "2026_08_hr0565_staff_paid_parental_leave#001": {
+   "used_in": [
+    "indiana_university_c16"
+   ]
+  },
+  "2026_09_hr0520_fmla_staff#001": {
+   "not_relevant": "staff and temporary employees' FMLA procedures; the FMLA for academic appointees is coded from the statute (c8)"
+  },
+  "2026_09_hr0520_fmla_staff#002": {
+   "not_relevant": "staff FMLA qualifying reasons and staff use of time-off accruals; does not cover academic appointees"
+  },
+  "2026_09_hr0520_fmla_staff#003": {
+   "not_relevant": "staff FMLA certification, designation and military caregiver procedures"
+  },
+  "2026_09_hr0520_fmla_staff#004": {
+   "not_relevant": "military caregiver leave definitions; unrelated to becoming a parent"
+  },
+  "2026_09_hr0520_fmla_staff#005": {
+   "not_relevant": "staff military caregiver certification and staff discretionary leave after FMLA"
+  },
+  "2026_11_iub_paid_family_leave_application_rev2025#001": {
+   "not_relevant": "earlier revision (January 2025) of the application form, identical in substance to the April 2026 revision coded in c2, c5, c7 and c9"
+  }
+ },
+ "notes": [
+  "Governing documents: the university-wide Board of Trustees policy BOT-17 Leaves for Academic Appointees (last updated June 2025), which covers full-time academic appointees including tenured and tenure-track faculty on all campuses, and BOT-11 Faculty Tenure and Promotion (June 2026), which states that it supersedes campus and unit policies. The IU Bloomington Office of the Vice Provost for Faculty and Academic Affairs pages, application form, probationary-status form and new faculty guide implement and summarize BOT-17 for the Bloomington campus. No faculty bargaining unit exists: the university recognizes only staff bargaining units (HR-12-70).",
+  "Family formation leave pay: BOT-17 calls the leave paid ('paid family formation leave') but states its pay level only for family support leave. The campus application form (Rev. April 2026) states 'Leaves for the purpose of family formation shall be at full salary', and the campus page and form state that pregnancy-related medical leave and family leave combine for 18 weeks at full pay. The form's statement supplies the pay level of a provision the policy contains (source precedence).",
+  "Family formation and family support leave are separate leaves under BOT-17, each up to 12 weeks, counted together toward the limit of twice in five years, with a return to full-time service (one fall or spring semester, or five months) required between leaves. They are therefore not linked as available one after the other for the same birth. The campus page's 'up to 12 weeks of fully or partially paid leave for either or both' of the two events is consistent with a single leave of 12 weeks; it is not recorded as a leave limit because the two components are not linked.",
+  "The pregnancy-related medical leave is coded as the leave of absence (c1, 15 weeks, flagged own illness) with its pay: six weeks at full pay (c2, a childbirth benefit under V1) and up to nine weeks at half pay if medically necessary (c3, the general plan). Family formation leave is 'separate from and in addition to' medical leave and must be concluded within six months of the birth; a medical leave starting two weeks before the birth and lasting 15 weeks, followed by 12 weeks of family formation leave, ends within that window.",
+  "Not components: sabbatical leave (a research leave), funeral or bereavement leave, military leave, jury and witness leave, and the general employment-accommodation request process. The IU School of Medicine governs its own family formation and family support leave for its appointees; that policy is not saved and the School is not a main-campus unit.",
+  "The staff FMLA policy (HR-05-20) applies to staff and temporary employees only; the FMLA for academic appointees is coded from the statute (c8), which the leave policy for academic appointees says it implements. The staff paid parental leave policy (HR-05-65) is recorded for staff (c16) and does not count.",
+  "Documents cited but not saved: campus- or unit-specific procedures for medical documentation and leave notice; the campus procedure and criteria for leave without pay; the HR leave-of-absence benefits page (hr.iu.edu/bcc/status/leave_of_absence.htm); HR-05-60 Leaves for Military Duty; the IU School of Medicine family leave policy; ACA-32, BOT-15, BOT-18, BOT-24, BOT-25 and BOT-26 (tenure policy cross-references); the staff FMLA Procedures, Discretionary Leave of Absence, Income Protection Time, Paid Time Off and Vacation policies; the Staff Paid Parental Leave Request Form and FAQs.",
+  "The application form saved in two revisions (Rev. January 2025 and Rev. April 2026) differs only in its revision line and the cited policy number; the April 2026 revision is coded. Undated campus pages are read as in force on their retrieval date.",
+  "Birth parent chain: pregnancy-related medical leave c1 (full pay c2, 6 weeks, then half pay c3, up to 9 weeks, within it) → family formation leave c5 (12 weeks, full salary), with FMLA c8 alongside from the start; the tenure clock c9 extends for the leaves.",
+  "Non-birth parent chain: family formation leave c5 (12 weeks, full salary), with FMLA c8 alongside; family support leave c7 for the care of the birth parent is a separate leave not linked to c5."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

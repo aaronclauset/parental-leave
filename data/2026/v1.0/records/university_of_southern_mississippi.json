@@ -1,0 +1,2286 @@
+{
+ "institution": "University of Southern Mississippi",
+ "slug": "university_of_southern_mississippi",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The expected teaching load for full-time members of the Corps of Instruction is four courses or twelve credit hours per semester, or the equivalent, for the fall and spring semesters each."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_faculty_handbook_july_2026",
+   "url": "https://www.usm.edu/provost/_faculty-handbook/faculty-handbook-july-2026_accessible.pdf",
+   "title": "The University of Southern Mississippi Faculty Handbook (2026)",
+   "version_or_effective_date": "7/1/2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_ihl_board_policies_bylaws_sept_2026",
+   "url": "https://www.mississippi.edu/sites/default/files/ihl/files/Board%20Policies%20%26%20Bylaws%20September%202026.pdf",
+   "title": "Mississippi Board of Trustees of State Institutions of Higher Learning, Policies and Bylaws",
+   "version_or_effective_date": "Amended Through September 17, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_ms_hb1063_paid_parental_leave_act_2025",
+   "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1000-1099/HB1063SG.pdf",
+   "title": "Mississippi House Bill 1063 (2025 Regular Session), Mississippi State Employees Paid Parental Leave Act",
+   "version_or_effective_date": "in force from and after January 1, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_hr_fringe_benefits_summary_feb_2026",
+   "url": "https://www.usm.edu/employment-human-resources/new_employees/usm_fringe_benefits_summary.pdf",
+   "title": "University of Southern Mississippi Fringe Benefits Summary",
+   "version_or_effective_date": "Revised February 16, 2026",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_employee_handbook_fy24_july_2023",
+   "url": "https://www.usm.edu/employment-human-resources/employee_handbook-fy24.pdf",
+   "title": "The University of Southern Mississippi Employee Handbook (July 2023 edition)",
+   "version_or_effective_date": "July 2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_employee_handbook_may_2026",
+   "url": "https://www.usm.edu/employment-human-resources/employee_handbook_5_2026.pdf",
+   "title": "The University of Southern Mississippi Employee Handbook (May 2026 edition)",
+   "version_or_effective_date": "May 2026",
+   "retrieved": "2026-11-18"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_southern_mississippi_c1",
+    "university_of_southern_mississippi_c2"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_july_2026",
+     "2026_06_employee_handbook_may_2026",
+     "2026_02_ihl_board_policies_bylaws_sept_2026",
+     "2026_04_hr_fringe_benefits_summary_feb_2026"
+    ],
+    "terms": [
+     "modified duties",
+     "teaching relief",
+     "course release",
+     "reassigned time",
+     "workload",
+     "reduced load",
+     "parental",
+     "birth",
+     "childbearing"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "university_of_southern_mississippi_c4",
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c6",
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_southern_mississippi_c1",
+    "university_of_southern_mississippi_c2",
+    "university_of_southern_mississippi_c3"
+   ],
+   "not_components": [
+    {
+     "statute": "Miss. Code Ann. §25-3-95 (major medical leave and donated leave, other than subsection (9))",
+     "reason": "Accrual and use of the employee's own balance and colleague donations; recorded as own_accrual (c5) and donated_leave (c7), not as a statutory leave."
+    },
+    {
+     "statute": "Miss. Code Ann. §25-3-93 (personal leave)",
+     "reason": "Accrual of the employee's own balance; recorded as own_accrual (c6); nine-month faculty are not eligible."
+    },
+    {
+     "statute": "Miss. Code Ann. §25-3-97 (cited by IHL Policy 804 and the Employee Handbook)",
+     "reason": "Cited as the authority for the Board's disability leave and for payment of major medical leave on termination; the disability leave is coded from the Board policy's own terms (c4); the statute text is not saved."
+    },
+    {
+     "statute": "H.B. 1063 (2025), Section 1(9) and Section 2 (community and school districts; personal-leave conforming amendments)",
+     "reason": "Section 1(9) concerns school and community college districts; Section 2 restates personal-leave accrual. Neither gives University faculty a parental benefit beyond c1, c2 and c6."
+    },
+    {
+     "statute": "Pregnant Workers Fairness Act",
+     "reason": "An accommodation statute; the University's pregnancy accommodation under it is recorded as c12 (other, C9), not as a statutory leave."
+    },
+    {
+     "statute": "Americans with Disabilities Act; Section 504 of the Rehabilitation Act (29 USCS 706(8))",
+     "reason": "Disability-accommodation and nondiscrimination statutes (U4)."
+    },
+    {
+     "statute": "Title VI, Title VII, Title IX, ADEA (equal employment opportunity)",
+     "reason": "Nondiscrimination statutes; no leave, pay or job protection for becoming a parent."
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act; Miss. Code Ann. §33-1-21 (military leave)",
+     "reason": "Military service and leave (U4)."
+    },
+    {
+     "statute": "Miss. Code Ann. §25-3-92 (administrative leave: jury duty, weather)",
+     "reason": "Administrative leave for civic duties and emergencies; a parent could not use it for a birth."
+    },
+    {
+     "statute": "Miss. Code Ann. §25-3-103 (organ donor leave)",
+     "reason": "Donor leave; not available for a birth."
+    },
+    {
+     "statute": "Mississippi Workers' Compensation Law (Miss. Code Ann. §§71-3-5, 71-3-9, 71-3-17, 71-3-21)",
+     "reason": "Work-injury benefits; not related to becoming a parent."
+    },
+    {
+     "statute": "Families First Coronavirus Response Act emergency paid sick leave and expanded FMLA (Handbook 5.11, 6.14)",
+     "reason": "Expired December 31, 2020; not in force on the reference date."
+    },
+    {
+     "statute": "Internal Revenue Code §§125, 152, 403(b), 457; COBRA; Affordable Care Act",
+     "reason": "Tax, benefit-plan and health-coverage provisions (a birth is a qualifying life event for enrollment changes); no leave or pay."
+    },
+    {
+     "statute": "Fair Labor Standards Act (29 CFR 785.48, 553.201); Fair Credit Reporting Act; Immigration Reform and Control Act; FERPA; Military Selective Service Act; 2 CFR 200; Miss. Code Ann. §25-1-53 (nepotism)",
+     "reason": "Pay administration, hiring and records statutes; not related to parental leave."
+    },
+    {
+     "statute": "Miss. Code Ann. §§37-101-183, 37-101-181 (sabbatical and credential leave); §25-11-109(8) (professional leave)",
+     "reason": "Academic leaves for professional improvement or external employment; their stated purposes exclude a birth."
+    },
+    {
+     "statute": "Other Miss. Code Ann. sections and constitutional provisions cited in the IHL Policies and Bylaws (Board organization, institutional officers, finance, admissions, residency, property, contracts, legal matters, ethics, H.B. 1193 of 2025)",
+     "reason": "Governance, student, finance and property provisions; none concerns leave for employees becoming parents."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_southern_mississippi_c8",
+    "university_of_southern_mississippi_c9"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_southern_mississippi_c10",
+    "university_of_southern_mississippi_c11"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2026_01_faculty_handbook_july_2026",
+     "2026_06_employee_handbook_may_2026",
+     "2026_02_ihl_board_policies_bylaws_sept_2026",
+     "2026_04_hr_fringe_benefits_summary_feb_2026"
+    ],
+    "terms": [
+     "part-time",
+     "reduced appointment",
+     "reduced schedule",
+     "phased return",
+     "partial leave"
+    ]
+   }
+  },
+  "C9": {
+   "components": [
+    "university_of_southern_mississippi_c12",
+    "university_of_southern_mississippi_c13"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_06_employee_handbook_may_2026",
+     "2026_02_ihl_board_policies_bylaws_sept_2026",
+     "2026_01_faculty_handbook_july_2026",
+     "2026_04_hr_fringe_benefits_summary_feb_2026"
+    ],
+    "terms": [
+     "first days of FMLA",
+     "paid as regular work time",
+     "FMLA-qualifying absence pay"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_faculty_handbook_july_2026#001": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#002": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#003": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#004": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#005": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#006": {
+   "used_in": [
+    "university_of_southern_mississippi_c11"
+   ]
+  },
+  "2026_01_faculty_handbook_july_2026#007": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#008": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#009": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#010": {
+   "used_in": [
+    "university_of_southern_mississippi_c10"
+   ]
+  },
+  "2026_01_faculty_handbook_july_2026#011": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#012": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_01_faculty_handbook_july_2026#013": {
+   "not_relevant": "Faculty Handbook text with no parental leave, relief or tenure-clock provision (table of contents, governance, workload allocation, evaluation, tenure criteria, academic leaves for professional purposes, termination)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#001": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#002": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#003": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#004": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#005": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#006": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#007": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#008": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#009": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#010": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#011": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#012": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#013": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#014": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#015": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#016": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#017": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#018": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#019": {
+   "used_in": [
+    "university_of_southern_mississippi_c4",
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c6"
+   ]
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#020": {
+   "used_in": [
+    "university_of_southern_mississippi_c8"
+   ]
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#021": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#022": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#023": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_02_ihl_board_policies_bylaws_sept_2026#024": {
+   "not_relevant": "Board policy text with no parental provision (table of contents, governance, tenure and evaluation rules, sabbatical and professional leave for professional purposes, students, finance, index)."
+  },
+  "2026_03_ms_hb1063_paid_parental_leave_act_2025#001": {
+   "used_in": [
+    "university_of_southern_mississippi_c1",
+    "university_of_southern_mississippi_c6"
+   ]
+  },
+  "2026_03_ms_hb1063_paid_parental_leave_act_2025#002": {
+   "used_in": [
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "2026_03_ms_hb1063_paid_parental_leave_act_2025#003": {
+   "used_in": [
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "2026_03_ms_hb1063_paid_parental_leave_act_2025#004": {
+   "used_in": [
+    "university_of_southern_mississippi_c2",
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#001": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#002": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#003": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#004": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#005": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#006": {
+   "used_in": [
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c6"
+   ]
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#007": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_04_hr_fringe_benefits_summary_feb_2026#008": {
+   "not_relevant": "Benefits summary text on retirement, insurance premiums, tax plans, tuition and holidays; no leave provision."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#001": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#002": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#003": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#004": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#005": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#006": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#007": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#008": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#009": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#010": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#011": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#012": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#013": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#014": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#015": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#016": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#017": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#018": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#019": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#020": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#021": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#022": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#023": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#024": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#025": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#026": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#027": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#028": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#029": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#030": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#031": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#032": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#033": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#034": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#035": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_05_employee_handbook_fy24_july_2023#036": {
+   "not_relevant": "Superseded July 2023 edition of the Employee Handbook; the May 2026 edition repeals and supersedes it."
+  },
+  "2026_06_employee_handbook_may_2026#001": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#002": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#003": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#004": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#005": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#006": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#007": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#008": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#009": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#010": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#011": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#012": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#013": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#014": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#015": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#016": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#017": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#018": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#019": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#020": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#021": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#022": {
+   "used_in": [
+    "university_of_southern_mississippi_c13"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#023": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#024": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#025": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#026": {
+   "used_in": [
+    "university_of_southern_mississippi_c3"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#027": {
+   "used_in": [
+    "university_of_southern_mississippi_c3"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#028": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#029": {
+   "used_in": [
+    "university_of_southern_mississippi_c9"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#030": {
+   "used_in": [
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#031": {
+   "used_in": [
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#032": {
+   "used_in": [
+    "university_of_southern_mississippi_c1"
+   ]
+  },
+  "2026_06_employee_handbook_may_2026#033": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#034": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#035": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#036": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  },
+  "2026_06_employee_handbook_may_2026#037": {
+   "not_relevant": "Employee Handbook text with no parental provision (table of contents, hiring, pay, tuition, insurance qualifying events, workers' compensation, overtime, holidays, military caregiver leave, grievance, nondiscrimination, retiree privileges)."
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_southern_mississippi_c1",
+    "university_of_southern_mississippi_c2"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth-specific paid period: searched Employee Handbook, IHL Policies and Bylaws, Faculty Handbook, H.B. 1063 and Fringe Benefits Summary for maternity, childbirth, childbearing, recovery, disability benefit."
+  },
+  "generic_sick_or_disability_plan": {
+   "absent": "No employer short- or long-term disability plan or salary continuation: searched all sources for disability insurance, short-term disability, long-term disability, salary continuation; sick pay is the employee's accrued major medical leave (own_accrual)."
+  },
+  "own_accrual": {
+   "components": [
+    "university_of_southern_mississippi_c5",
+    "university_of_southern_mississippi_c6"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "university_of_southern_mississippi_c7"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid program applies in Mississippi; searched all sources for paid family leave, state disability insurance, government benefit."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit: searched all sources for supplement, top-up, integrated."
+  },
+  "modified_duties": {
+   "absent": "No relief from duties for new parents: searched Faculty Handbook, Employee Handbook and IHL policies for modified duties, teaching relief, course release, reassigned time, workload reduction."
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_southern_mississippi_c3",
+    "university_of_southern_mississippi_c4",
+    "university_of_southern_mississippi_c8",
+    "university_of_southern_mississippi_c9"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_southern_mississippi_c10",
+    "university_of_southern_mississippi_c11"
+   ]
+  },
+  "part_time_option": {
+   "absent": "No reduced or part-time appointment for parents: searched all sources for part-time, reduced appointment, phased return."
+  },
+  "other": {
+   "components": [
+    "university_of_southern_mississippi_c12",
+    "university_of_southern_mississippi_c13"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "university_of_southern_mississippi_c3"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Covers federal civilian employees; University employees are state employees."
+  },
+  "Mississippi paid parental leave for state employees": {
+   "components": [
+    "university_of_southern_mississippi_c1"
+   ]
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_southern_mississippi_c1",
+   "institution_label": "Paid Parental Leave",
+   "description": "Six weeks of leave at full salary for an eligible employee who is the primary caregiver after the birth of the employee's biological child or a legal adoption, implementing the Mississippi State Employees Paid Parental Leave Act (effective January 1, 2026).",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "A dedicated paid parental leave the University provides at 100% of regular salary; it is not drawn from accrued personal or major medical leave.",
+   "rule_applied": [
+    "R5",
+    "R6",
+    "R9",
+    "V2b",
+    "U9",
+    "S1",
+    "U2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook, official handbook 'for all faculty and staff'; eligibility: 'employed by the University in a regular, full-time, benefit-eligible position'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "primary caregivers of a child following the birth of the employee’s biological child or legal adoption of a child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "Is designated as the primary caregiver of the child following birth or legal adoption of a child; \"Primary caregiver\" means the parent who has the; primary responsibility for the care of a child following the birth",
+   "service_requirement": "twelve (12) consecutive months of continuous employment with the State of Mississippi immediately preceding the qualifying event; regular, full-time, benefit-eligible position",
+   "dual_employee_rule": "If both parents are University employees, only one employee may take primary caregiver leave at a time; the twelve-week period must be taken separately and may not overlap",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The handbook states an entitlement ('is entitled to'), granted on a request to Human Resources for eligibility verification; the Act lets the agency head restrict its use for public-safety concerns, a stated ground for refusal (V2b).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "240 hours. The Act states 'six (6) weeks (two hundred forty (240) hours)'; the Handbook 'up to six (6) weeks'. State and federal holidays do not count against it.",
+   "pay_fraction": "100% of the employee’s regular salary",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A leave of absence; the Handbook (6.16) expects employees on approved leave to refrain from work-related duties.",
+   "time_window": "must be used within twelve (12) weeks of the birth or adoption",
+   "use_limit": [
+    {
+     "times": 1,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "Paid parental leave may be taken only once within a rolling twelve (12)-month period.",
+   "notice": "at least thirty (30) calendar days before the anticipated start, when foreseeable",
+   "medical_certification": true,
+   "medical_certification_note": "Request form with attestation of primary caregiver status and applicable medical certification and/or legal adoption documents",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "statute_source": "Mississippi State Employees Paid Parental Leave Act, H.B. 1063 (2025 Regular Session), Section 1",
+   "statute_verified": true,
+   "flags": [
+    "conditional_refusal: use may be restricted due to public safety concerns, at the discretion of the agency head (H.B. 1063, Section 1(6))"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The employee handbook is maintained by University Human Resources and is the official employee handbook for all faculty and staff of the University.",
+     "Is employed by the University in a regular, full-time, benefit-eligible position;"
+    ],
+    "eligible_parent": [
+     "In accordance with the Mississippi State Employees Paid Parental Leave Act, the University of Southern Mississippi provides paid parental leave to eligible employees who are the primary caregivers of a child following the birth of the employee’s biological child or legal adoption of a child."
+    ],
+    "caregiver_condition": [
+     "Is designated as the primary caregiver of the child following birth or legal adoption of a child",
+     "\"Primary caregiver\" means the parent who has the",
+     "primary responsibility for the care of a child following the birth"
+    ],
+    "entitlement": [
+     "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child.",
+     "be restricted due to public safety concerns, at the discretion of",
+     "Requests must be submitted to Human Resources using the Paid Parental Leave Request Form for Primary Caregiver for eligibility verification prior to the start of leave."
+    ],
+    "duration": [
+     "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    ],
+    "pay_fraction": [
+     "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    ],
+    "service_requirement": [
+     "Has completed twelve (12) consecutive months of continuous employment with the State of Mississippi immediately preceding the qualifying event; and"
+    ],
+    "use_limit": [
+     "Paid parental leave may be taken only once within a rolling twelve (12)-month period."
+    ],
+    "time_window": [
+     "Paid parental leave must be used within twelve (12) weeks of the birth or adoption."
+    ],
+    "dual_employee_rule": [
+     "If both parents are University employees, only one employee may take primary caregiver leave at a time. The twelve (12)-week period must be taken separately and may not overlap."
+    ],
+    "notice": [
+     "Employees should provide at least thirty (30) calendar days’ notice prior to the anticipated start of Paid Parental Leave when foreseeable."
+    ],
+    "medical_certification": [
+     "Required supporting documentation, including attestation of primary caregiver status and applicable medical certification and/or legal adoption documents, must be included."
+    ],
+    "runs_concurrently_with": [
+     "Paid parental leave runs concurrently with Family and Medical Leave Act (FMLA) leave, when applicable."
+    ],
+    "statute_source": [
+     "Effective January 1, 2026",
+     "and after January 1, 2026."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026",
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "In accordance with the Mississippi State Employees Paid Parental Leave Act, the University of Southern Mississippi provides paid parental leave to eligible employees who are the primary caregivers of a child following the birth of the employee’s biological child or legal adoption of a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The employee handbook is maintained by University Human Resources and is the official employee handbook for all faculty and staff of the University."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent (a biological parent who is the primary caregiver), adoptive",
+     "quote": "In accordance with the Mississippi State Employees Paid Parental Leave Act, the University of Southern Mississippi provides paid parental leave to eligible employees who are the primary caregivers of a child following the birth of the employee’s biological child or legal adoption of a child."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "Is designated as the primary caregiver of the child following birth or legal adoption of a child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "be restricted due to public safety concerns, at the discretion of"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100%",
+     "quote": "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An eligible employee who is the primary caregiver is entitled to up to six (6) weeks (240 hours) of paid parental leave at 100% of the employee’s regular salary, to be used for bonding and care following the birth or adoption of a child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 consecutive months with the State; within the two-year member",
+     "quote": "Has completed twelve (12) consecutive months of continuous employment with the State of Mississippi immediately preceding the qualifying event; and"
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "once per rolling 12-month window",
+     "quote": "Paid parental leave may be taken only once within a rolling twelve (12)-month period."
+    }
+   ],
+   "pay_fraction_pct": 100
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c2",
+   "institution_label": "",
+   "description": "After using paid parental leave, an employee may use up to six weeks of earned major medical leave for the birth of a biological child or the placement of a child for adoption or foster care (Miss. Code Ann. §25-3-95(9) as amended in 2025); the pay comes only from the employee's own balance.",
+   "mechanism": "employer_paid_leave",
+   "mechanism_note": "A dedicated parental use of leave, funded from the employee's own major medical leave balance (V1: a dedicated parent leave funded from a sick bank stays a leave; R1b: own-balance pay counts 0 paid weeks).",
+   "rule_applied": [
+    "V1",
+    "R1",
+    "R1b",
+    "R5",
+    "V2",
+    "R9",
+    "R15",
+    "U3"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Miss. Code Ann. §25-3-95: 'All employees and appointed officers of the State of Mississippi', with accrual rates stated for nine-month faculty.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth of the employee's biological child; placement with the employee of a child for adoption or; foster care",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated beyond eligibility for the preceding paid parental leave",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'An employee may use': the statute gives the use of the balance; no approval of whether is stated (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Limited by the employee's earned balance; for nine-month faculty the balance is frozen in June, July and August (Employee Handbook 6.3; see time_window).",
+   "payer": "own_balance",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "time_window": "foster or adoptive placement: to care for the newly placed child within one (1) year of placement; nine-month faculty: accrued major medical leave usable during the nine-month contract period, not in June, July and August",
+   "statute_source": "Miss. Code Ann. §25-3-95(9), as amended by H.B. 1063 (2025), Section 3",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_southern_mississippi_c1",
+     "note": "available 'after using the paid parental leave authorized under Section 1'"
+    }
+   ],
+   "flags": [],
+   "evidence": {
+    "mechanism": [
+     "An employee may use up to six (6) weeks of earned major",
+     "medical leave for the birth of the employee's biological child or"
+    ],
+    "faculty_group": [
+     "Faculty members employed by the eight (8) public universities",
+     "on a nine-month contract shall accrue credit for major medical"
+    ],
+    "eligible_parent": [
+     "medical leave for the birth of the employee's biological child or",
+     "for the placement with the employee of a child for adoption or"
+    ],
+    "entitlement": [
+     "An employee may use up to six (6) weeks of earned major"
+    ],
+    "duration": [
+     "An employee may use up to six (6) weeks of earned major"
+    ],
+    "sequence": [
+     "year of placement, after using the paid parental leave authorized"
+    ],
+    "service_requirement": [
+     "year of placement, after using the paid parental leave authorized"
+    ],
+    "statute_source": [
+     "An employee may use up to six (6) weeks of earned major"
+    ],
+    "time_window": [
+     "to care for the newly placed child within one (1)",
+     "leave is frozen and not available during June, July and August"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025",
+    "2026_06_employee_handbook_may_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_paid_leave",
+     "quote": "medical leave for the birth of the employee's biological child or"
+    },
+    {
+     "field": "payer",
+     "rule": "R1b",
+     "answer": "own_balance",
+     "quote": "An employee may use up to six (6) weeks of earned major"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "medical leave for the birth of the employee's biological child or"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "on a nine-month contract shall accrue credit for major medical"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent (biological parent), adoptive, foster",
+     "quote": "medical leave for the birth of the employee's biological child or"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An employee may use up to six (6) weeks of earned major"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to",
+     "quote": "An employee may use up to six (6) weeks of earned major"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An employee may use up to six (6) weeks of earned major"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after university_of_southern_mississippi_c1",
+     "quote": "year of placement, after using the paid parental leave authorized"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated beyond eligibility for paid parental leave",
+     "quote": "year of placement, after using the paid parental leave authorized"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c3",
+   "institution_label": "Family and Medical Leave Act",
+   "description": "Federal FMLA leave of up to 12 workweeks in a 12-month period for the birth of a child and care of the newborn, adoption or foster placement, the employee's own serious health condition (including pregnancy) or a family member's serious health condition, with return to the same or an equivalent position.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U3",
+    "U8",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook 6.4, for 'eligible employees' (all faculty and staff).",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Birth of a child and to care for a newborn child of the employee; Placement with the employee of a child through adoption or foster care of a child",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months of employment and 1,250 hours worked in the preceding 12 months",
+   "dual_employee_rule": "a husband and wife both employed by the University may take a combined total of 12 weeks for a birth or placement",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "12 workweeks in a 12-month period measured backward (29 U.S.C. 2612(a)(1)). Handbook 6.4.4 requires staff to use accrued compensatory, personal and major medical leave during FMLA leave; no such requirement is stated for faculty. The remainder after paid leave is unpaid.",
+   "pay_fraction": "unpaid (accrued leave may be used)",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "29 U.S.C. 2612(a)(1)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_southern_mississippi_c1",
+     "note": "The Handbook and the Act state that paid parental leave runs concurrently with FMLA leave; FMLA continues unpaid (or on accrued leave) after the six paid weeks."
+    }
+   ],
+   "medical_certification": false,
+   "medical_certification_note": "Certification is required for a serious health condition, not for leave for a birth or placement.",
+   "notice": "at least 30 days advance notice of an anticipated FMLA leave, or as soon as practicable",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "It is the policy of The University of Southern Mississippi to provide a leave of absence in accordance with the Family and Medical Leave Act (FMLA) of 1993."
+    ],
+    "eligible_parent": [
+     "Birth of a child and to care for a newborn child of the employee",
+     "Placement with the employee of a child through adoption or foster care of a child"
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period",
+     "Employees will be entitled to return to the same or an equivalent position at the conclusion of the leave, if they are able to perform the essential functions of the position."
+    ],
+    "duration": [
+     "An eligible employee may take up to 12 workweeks of leave during a 12-month period measured backward from the date an employee uses or requests leave under the FMLA."
+    ],
+    "service_requirement": [
+     "The employee must have been employed by The University of Southern Mississippi for at least 12 months.",
+     "For the 12 months immediately preceding the first day of the FMLA leave, the employee must have worked at least 1,250 hours."
+    ],
+    "dual_employee_rule": [
+     "the husband and wife may only take a combined total of 12 weeks of leave"
+    ],
+    "sequence": [
+     "Paid parental leave runs concurrently with Family and Medical Leave Act (FMLA) leave, when applicable.",
+     "the federal Family and Medical Leave Act (FMLA) where applicable."
+    ],
+    "must_exhaust_first": [
+     "Beginning on the first day of the leave, staff must use all time off accruals (Compensatory Time, Personal or Major Medical Leave) as part of the 12-week FMLA leave."
+    ],
+    "notice": [
+     "Employees must provide at least 30 days advance notice of an anticipated FMLA leave."
+    ],
+    "pay_fraction": [
+     "When the time off accruals are exhausted, the remainder of the FMLA leave is without pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026",
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "It is the policy of The University of Southern Mississippi to provide a leave of absence in accordance with the Family and Medical Leave Act (FMLA) of 1993."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "When the time off accruals are exhausted, the remainder of the FMLA leave is without pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Birth of a child and to care for a newborn child of the employee"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "It is the policy of The University of Southern Mississippi to provide a leave of absence in accordance with the Family and Medical Leave Act (FMLA) of 1993."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Birth of a child and to care for a newborn child of the employee"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, up_to",
+     "quote": "An eligible employee may take up to 12 workweeks of leave during a 12-month period measured backward from the date an employee uses or requests leave under the FMLA."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "It is the policy of The University of Southern Mississippi to provide a leave of absence in accordance with the Family and Medical Leave Act (FMLA) of 1993."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "unpaid statutory leave",
+     "quote": "When the time off accruals are exhausted, the remainder of the FMLA leave is without pay."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours",
+     "quote": "For the 12 months immediately preceding the first day of the FMLA leave, the employee must have worked at least 1,250 hours."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with university_of_southern_mississippi_c1",
+     "quote": "Paid parental leave runs concurrently with Family and Medical Leave Act (FMLA) leave, when applicable."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c4",
+   "institution_label": "Disability Leave",
+   "description": "Board of Trustees disability leave, which expressly includes leave for childbearing: after accrued personal and major medical leave, a regular full-time employee unable to work because of a temporary disability may be granted an unpaid leave of absence for a reasonable time, normally not beyond twelve months, with return to the former or an equivalent position.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The Board policy grants a leave of absence (U6); the paid part of the disability period is the employee's own accrued leave (component c5).",
+   "rule_applied": [
+    "U5",
+    "U6",
+    "V2",
+    "Q1",
+    "R13",
+    "R9",
+    "R15",
+    "U8",
+    "U3"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "IHL Policy 804.02: 'Any regular full-time employee' of the universities; 804.03 adds rules for nine-month faculty members.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Leave necessary for the purpose of childbearing",
+   "caregiver_condition": "none",
+   "service_requirement": "successful completion of the institution's or agency's probation period",
+   "entitlement": "discretionary",
+   "entitlement_note": "'may be granted'; the policy also states that it 'does not guarantee an entitlement' for employees with frequent or regular absences.",
+   "duration": {
+    "value": 12,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'a reasonable time, but not to extend normally beyond a twelve-month period' (Q1: up_to, 'normally' kept here); the unpaid leave accompanies the employee's accrued personal and major medical leave.",
+   "pay_fraction": "without pay",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "medical_certification": true,
+   "medical_certification_note": "Beginning and ending dates of disability determined by the employee's physician; a physician's statement of ability to resume work on return",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_southern_mississippi_c5",
+     "note": "unpaid leave 'to accompany the combined accrued personal and major medical leave'"
+    }
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: Miss. Code Ann. §25-3-97",
+    "ambiguous: restriction: eligibility requires completing 'the respective institution's or agency's probation period'; the documents define a 90-day probationary period for staff only, and do not say which period applies to faculty"
+   ],
+   "evidence": {
+    "eligible_parent": [
+     "Leave necessary for the purpose of childbearing is included in this policy."
+    ],
+    "faculty_group": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    ],
+    "entitlement": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave.",
+     "This policy does not guarantee an entitlement for any employee who is absent from work on a frequent and/or regular basis"
+    ],
+    "duration": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    ],
+    "service_requirement": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    ],
+    "sequence": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    ],
+    "job_protection": [
+     "Upon returning to employment, the employee will be returned to his or her former position or to an equivalent position."
+    ],
+    "medical_certification": [
+     "When the employee returns to his or her duties, the employee shall present a statement from his or her physician stating the ability to resume work."
+    ],
+    "statute_reference": [
+     "Miss. Code Ann., §25-3-97, as amended."
+    ],
+    "pay_fraction": [
+     "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_ihl_board_policies_bylaws_sept_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Leave necessary for the purpose of childbearing is included in this policy."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability, including childbearing); own_illness_leave",
+     "quote": "Leave necessary for the purpose of childbearing is included in this policy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "12 months, up_to ('not to extend normally beyond')",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after university_of_southern_mississippi_c5",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without pay",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "completion of the probation period; not over two years on the staff reading",
+     "quote": "Any regular full-time employee who has successfully completed the respective institution's or agency's probation period and who suffers temporary sickness or disability, thus making him or her unable to perform assigned duties, may be granted a leave of absence without pay for a reasonable time, but not to extend normally beyond a twelve-month period, to accompany the combined accrued personal and major medical leave."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c5",
+   "institution_label": "Major Medical Leave",
+   "description": "Accrued major medical leave (13.33 to 16 hours a month for nine-month faculty), usable for the employee's own illness or the illness of an immediate family member; unlimited accumulation. For nine-month faculty it is usable only during the contract period.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "U5",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook 6.3 and Miss. Code Ann. §25-3-95, with accrual rates for nine-month faculty; Fringe Benefits Summary: 'Full-time faculty and staff'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "Have a medical or mental health condition or caring for a member of his/her immediate family with a medical or mental health condition; spouse",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (accrues from the first day of employment)",
+   "entitlement": "guaranteed",
+   "payer": "own_balance",
+   "medical_certification": true,
+   "medical_certification_note": "A medical release for each absence of 32 consecutive working hours (Handbook); physician certification for absences of 32 consecutive working hours (statute)",
+   "duration_note": "No stated length: an accrued balance. Nine-month faculty: 13.33 hours a month (1 month to 3 years of service), rising to 16 hours after 15 years; faculty who accrue major medical leave and no personal leave may use it from the first hour of illness. IHL 804.03: a nine-month faculty member disabled between academic years, or whose contract ends before the leave is used, is not continued on paid leave status (see time_window).",
+   "time_window": "nine-month faculty: usable during the nine-month contract period; frozen in June, July and August; not continued on paid status after the contract period ends",
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University.",
+     "Faculty members employed by the eight (8) public universities"
+    ],
+    "eligible_parent": [
+     "Have a medical or mental health condition or caring for a member of his/her immediate family with a medical or mental health condition.",
+     "The immediate family is defined as spouse, parent, step-parent, sibling, child, step-child, grandchild, grandparent"
+    ],
+    "entitlement": [
+     "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    ],
+    "medical_certification": [
+     "For each absence due to illness of thirty-two(32) consecutive working hours (combined personal leave and major medical leave) a medical release is required upon the employees return to work."
+    ],
+    "service_requirement": [
+     "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    ],
+    "time_window": [
+     "leave is frozen and not available during June, July and August",
+     "If any nine-month faculty member becomes temporarily disabled between the end of one academic year and the beginning of another (during the interim the employee is not teaching), he or she is not eligible for paid leave status."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026",
+    "2026_02_ihl_board_policies_bylaws_sept_2026",
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025",
+    "2026_04_hr_fringe_benefits_summary_feb_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Have a medical or mental health condition or caring for a member of his/her immediate family with a medical or mental health condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness), non_birth_parent (care of the ill birth parent); both flags",
+     "quote": "Have a medical or mental health condition or caring for a member of his/her immediate family with a medical or mental health condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Employees are entitled to major medical leave benefits beginning on their first effective date of employment with the University."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c6",
+   "institution_label": "Personal Leave",
+   "description": "Accrued personal leave (vacation, personal business and the first day of illness) for staff and twelve-month faculty; nine-month faculty do not earn personal leave.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "U5"
+   ],
+   "faculty_group": "12-month staff and 12-month faculty (nine-month faculty not eligible)",
+   "faculty_group_note": "Board Policy 802.02 and the Fringe Benefits Summary exclude nine-month faculty, the University's standard faculty appointment.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Personal leave may be used for vacation and personal business",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (accrues from the first day of employment)",
+   "entitlement": "discretionary",
+   "entitlement_note": "Accrues by right; its use requires the supervisor's approval and may be denied for workload reasons.",
+   "payer": "own_balance",
+   "duration_note": "No stated length: an accrued balance (12 to 18 hours a month by service).",
+   "flags": [
+    "general_purpose",
+    "excludes_main_faculty"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members employed by the eight (8) public universities on a nine-month contract shall not be eligible for personal leave.",
+     "Nine-month faculty earns only major medical leave, not personal leave."
+    ],
+    "eligible_parent": [
+     "Personal leave may be used for vacation and personal business and shall be used for the first day of an employee's illness."
+    ],
+    "entitlement": [
+     "Personal leave can be taken only with approval of the employee's supervisor and may be denied if such leave causes a major problem in the workload distribution within the unit."
+    ],
+    "service_requirement": [
+     "Staff employees are entitled to personal leave benefits beginning on their first effective date of employment with the University."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_ihl_board_policies_bylaws_sept_2026",
+    "2026_06_employee_handbook_may_2026",
+    "2026_04_hr_fringe_benefits_summary_feb_2026",
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Personal leave may be used for vacation and personal business and shall be used for the first day of an employee's illness."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Personal leave may be used for vacation and personal business and shall be used for the first day of an employee's illness."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Personal leave may be used for vacation and personal business and shall be used for the first day of an employee's illness."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "12-month staff and 12-month faculty (nine-month faculty not eligible)",
+     "quote": "Faculty members employed by the eight (8) public universities on a nine-month contract shall not be eligible for personal leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Personal leave may be used for vacation and personal business and shall be used for the first day of an employee's illness."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Personal leave can be taken only with approval of the employee's supervisor and may be denied if such leave causes a major problem in the workload distribution within the unit."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Staff employees are entitled to personal leave benefits beginning on their first effective date of employment with the University."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c7",
+   "institution_label": "Donated Leave",
+   "description": "Personal or major medical leave donated by colleagues to an employee who has exhausted all earned leave and is absent because of a catastrophic (life-threatening, totally incapacitating) injury or illness of the employee or an immediate family member; up to 720 hours without returning to work.",
+   "mechanism": "donated_leave",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "U5",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook 6.13 and Miss. Code Ann. §25-3-95(8): 'employees'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "suffering from a catastrophic injury or illness; caring for a member of the employee’s immediate family who is suffering from a catastrophic injury of illness; spouse",
+   "caregiver_condition": "none",
+   "service_requirement": "employed with the University for at least one year and 1,250 hours worked in the year preceding the request",
+   "must_exhaust_first": [
+    "personal",
+    "major medical"
+   ],
+   "entitlement": "discretionary",
+   "entitlement_note": "Depends on colleagues' voluntary donations and on the appointing authority's determination that the illness is catastrophic.",
+   "duration": {
+    "value": 720,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The maximum an employee may receive without returning to work; the statute states 90 days.",
+   "pay_fraction": "donated leave at the recipient's pay",
+   "payer": "own_balance",
+   "medical_certification": true,
+   "medical_certification_note": "Physician certification of the beginning date, description, prognosis and anticipated return date",
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    ],
+    "eligible_parent": [
+     "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness.",
+     "An immediate family member is defined as a spouse, parent, stepparent, sibling, child or stepchild."
+    ],
+    "entitlement": [
+     "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness.",
+     "A catastrophic injury or illness is defined as a life-threatening injury or illness of an employee or a member of an employee’s immediate family which totally incapacitates the employee from work"
+    ],
+    "duration": [
+     "The maximum amount of donated leave an employee may receive without returning to work is 720 hours."
+    ],
+    "service_requirement": [
+     "Be employed with the University of Southern Mississippi for at least one year, and",
+     "Have worked at least 1,250 hours in the year preceding the request, and"
+    ],
+    "must_exhaust_first": [
+     "Have exhausted all of their own earned Personal and Major Medical Leave"
+    ],
+    "pay_fraction": [
+     "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026",
+    "2026_03_ms_hb1063_paid_parental_leave_act_2025"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own catastrophic illness), non_birth_parent (care of the birth parent); both flags",
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A catastrophic injury or illness is defined as a life-threatening injury or illness of an employee or a member of an employee’s immediate family which totally incapacitates the employee from work"
+    },
+    {
+     "field": "duration",
+     "rule": "R11",
+     "answer": "720 hours, up_to (18 weeks)",
+     "quote": "The maximum amount of donated leave an employee may receive without returning to work is 720 hours."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1d",
+     "answer": "colleague-funded; 0 paid weeks",
+     "quote": "employees may donate a portion of their earned Personal and/or Major Medical Leave to another employee who is suffering from a catastrophic injury or illness, or to an employee who is caring for a member of his or her immediate family who is suffering from a catastrophic injury or illness."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year and 1,250 hours",
+     "quote": "Be employed with the University of Southern Mississippi for at least one year, and"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c8",
+   "institution_label": "LEAVE WITHOUT PAY",
+   "description": "Board policy allowing unpaid leave for personal business, arranged with the department head and approved by the President.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "IHL Policy 805.06, a Board personnel policy for employees of the universities, no group limit stated.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Leave without pay for attending to personal business",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "pay_fraction": "without pay",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "duration_note": "No length stated.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    ],
+    "eligible_parent": [
+     "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    ],
+    "entitlement": [
+     "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    ],
+    "pay_fraction": [
+     "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_ihl_board_policies_bylaws_sept_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without pay",
+     "quote": "Leave without pay for attending to personal business may be arranged with the department head, subject to approval by the Institutional Executive Officer."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c9",
+   "institution_label": "Leave of Absence without Pay",
+   "description": "Employee Handbook unpaid leave of absence, granted to staff employees for illness or emergencies beyond their leave balances or for approved professional development, with assurance of reinstatement unless clearly impractical.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9",
+    "schema"
+   ],
+   "faculty_group": "staff employees",
+   "faculty_group_note": "The section 'applies to all employees', but the grounds on which the leave 'may be granted' are stated for 'staff employees' (the Handbook defines staff as benefit-eligible employees who are not faculty).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Necessary absences due to illness or for emergency reasons",
+   "caregiver_condition": "none",
+   "must_exhaust_first": [
+    "personal",
+    "major medical"
+   ],
+   "entitlement": "discretionary",
+   "pay_fraction": "without pay",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "duration_note": "No length stated.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Leave of absence without pay may be granted to staff employees for the following reasons:",
+     "This policy applies to all employees of the University including non-benefit eligible such as adjunct faculty, graduate assistants and student workers.",
+     "Staff: Any full-time or part-time benefit-eligible employee that is not a member of faculty."
+    ],
+    "eligible_parent": [
+     "Necessary absences due to illness or for emergency reasons when such absences extend beyond available personal and major medical leave accruals"
+    ],
+    "entitlement": [
+     "In no instance are leaves of absence granted automatically.",
+     "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    ],
+    "general_purpose": [
+     "Approved professional development in the areas of education, research, and advanced training."
+    ],
+    "job_protection": [
+     "Leaves of absence will be granted with the assurance of reinstatement to the same or comparable position within the University unless circumstances make it clearly impractical."
+    ],
+    "pay_fraction": [
+     "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    ],
+    "must_exhaust_first": [
+     "Leave of Absence without Pay will not be granted for individuals who have not exhausted all accrued leave banks without approval of the Head of Human Resources"
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Approved professional development in the areas of education, research, and advanced training."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "staff employees",
+     "quote": "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Necessary absences due to illness or for emergency reasons when such absences extend beyond available personal and major medical leave accruals"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "In no instance are leaves of absence granted automatically."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without pay",
+     "quote": "Leave of absence without pay may be granted to staff employees for the following reasons:"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c10",
+   "institution_label": "Extension of Probationary Period",
+   "description": "A tenure-track faculty member may request a one-year extension of the probationary period for personal circumstances, including becoming a parent by birth or adoption; the Provost decides.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Handbook 5.7.1, 'Tenure-Track Faculty'.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "becoming a parent (birth or adoption)",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One-year increments; no limit on the number of extensions is stated.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Only those faculty members who hold a rank of assistant professor, associate professor, or professor are eligible for tenure and are classified as tenure-track faculty."
+    ],
+    "eligible_parent": [
+     "Circumstances that warrant an extension of the probationary period include, but are not limited to, the following: becoming a parent (birth or adoption), significant responsibilities for the care of an immediate relative (spouse/domestic partner, parent, child), death in the immediate family (spouse/domestic partner, parent, child), serious medical conditions or disability, professional impediments, and prestigious external commitments."
+    ],
+    "entitlement": [
+     "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control.",
+     "A final decision on the request is rendered by the Provost."
+    ],
+    "duration": [
+     "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_july_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Circumstances that warrant an extension of the probationary period include, but are not limited to, the following: becoming a parent (birth or adoption), significant responsibilities for the care of an immediate relative (spouse/domestic partner, parent, child), death in the immediate family (spouse/domestic partner, parent, child), serious medical conditions or disability, professional impediments, and prestigious external commitments."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Only those faculty members who hold a rank of assistant professor, associate professor, or professor are eligible for tenure and are classified as tenure-track faculty."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "Circumstances that warrant an extension of the probationary period include, but are not limited to, the following: becoming a parent (birth or adoption), significant responsibilities for the care of an immediate relative (spouse/domestic partner, parent, child), death in the immediate family (spouse/domestic partner, parent, child), serious medical conditions or disability, professional impediments, and prestigious external commitments."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact (one-year increments)",
+     "quote": "Candidates may request an extension of the probationary period in one-year increments in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    }
+   ],
+   "payer": "none"
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c11",
+   "institution_label": "",
+   "description": "A tenure-track faculty member may request a one-year extension of the third-year pre-tenure review for personal circumstances, including becoming a parent by birth or adoption, with the approval of the school director, dean and Provost.",
+   "mechanism": "tenure_clock",
+   "mechanism_note": "Delays the pre-tenure (third-year) review; the probationary period itself is extended under component c10.",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty Handbook 5.2, tenure-track faculty.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "becoming a parent (birth or adoption)",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "payer": "none",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Pre-Tenure Review is intended to evaluate the progress of tenure-track faculty towards the award of tenure"
+    ],
+    "eligible_parent": [
+     "Circumstances that warrant an extension of the pre-tenure review include, but are not limited to, the following: becoming a parent (birth or adoption)"
+    ],
+    "entitlement": [
+     "Candidates may request an extension of the pre-tenure review by one year in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control.",
+     "Candidates may be granted an extension by the approval of their school director, dean, and Provost."
+    ],
+    "duration": [
+     "Candidates may request an extension of the pre-tenure review by one year in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_faculty_handbook_july_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Candidates may request an extension of the pre-tenure review by one year in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Candidates may request an extension of the pre-tenure review by one year in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Circumstances that warrant an extension of the pre-tenure review include, but are not limited to, the following: becoming a parent (birth or adoption)"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Pre-Tenure Review is intended to evaluate the progress of tenure-track faculty towards the award of tenure"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "Circumstances that warrant an extension of the pre-tenure review include, but are not limited to, the following: becoming a parent (birth or adoption)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Candidates may be granted an extension by the approval of their school director, dean, and Provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "Candidates may request an extension of the pre-tenure review by one year in exceptional cases of personal circumstances beyond either the candidate’s or the University’s control."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c12",
+   "institution_label": "Pregnant Workers Fairness Act",
+   "description": "Reasonable accommodation for known limitations due to pregnancy, childbirth or related conditions (including lactation and post-partum depression), through the University's accommodation process, unless it imposes an undue hardship.",
+   "mechanism": "other",
+   "mechanism_note": "A pregnancy accommodation that changes the work or schedule without a stated relief from teaching or service (R16).",
+   "rule_applied": [
+    "R16",
+    "U4",
+    "V2b"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook 7.5.4, 'employees'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "known limitation due to pregnancy, childbirth, or related medical conditions",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Employees are 'eligible to pursue' an accommodation; the University may decline one that imposes an undue hardship (V2b).",
+   "payer": "none",
+   "flags": [
+    "conditional_refusal: undue hardship"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    ],
+    "eligible_parent": [
+     "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    ],
+    "entitlement": [
+     "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3.",
+     "The University is not required to provide an accommodation that would impose an undue hardship nor is the University obligated to provide the accommodation of choice if an alternative is available."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Per the Pregnant Workers Fairness Act (PWFA), employees who have a known limitation due to pregnancy, childbirth, or related medical conditions are eligible to pursue a reasonable accommodation per the process outlined in 7.5.3."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2b",
+     "answer": "guaranteed_on_request",
+     "quote": "The University is not required to provide an accommodation that would impose an undue hardship nor is the University obligated to provide the accommodation of choice if an alternative is available."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_southern_mississippi_c13",
+   "institution_label": "Lactation/Breastfeeding Breaks",
+   "description": "Reasonable break time and a private space, other than a bathroom, to express breast milk for up to one year after the birth.",
+   "mechanism": "other",
+   "mechanism_note": "An accommodation of the work schedule, not leave or relief (R16).",
+   "rule_applied": [
+    "R16"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employee Handbook 5.4.7 and 4.10, 'an employee'.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "an employee to express breast milk for her nursing child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "time_window": "for up to one year after the child’s birth",
+   "payer": "none",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    ],
+    "eligible_parent": [
+     "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    ],
+    "entitlement": [
+     "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth.",
+     "USM will provide a place, other than a bathroom, that is shielded from view and free from intrusion by coworkers and the public, which may be used by an employee to express breast milk."
+    ],
+    "time_window": [
+     "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_employee_handbook_may_2026"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "USM will provide a reasonable break time for an employee to express breast milk for her nursing child for up to one year after the child’s birth."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: the Faculty Handbook (cover date 7/1/2026) governs faculty and states that the Employee Handbook's policies also apply to faculty and that leave such as annual and medical leave is in Employee Handbook Chapter 6; the IHL Board Policies and Bylaws (amended through September 17, 2026) take precedence over the Faculty Handbook; the Employee Handbook (May 2026 edition), 'the official employee handbook for all faculty and staff', states it repeals and supersedes all previous editions and is read as in force on the reference date.",
+  "The July 2023 (FY24) Employee Handbook is superseded by the May 2026 edition and is not used for any component; its leave chapter differs from the May 2026 edition only in wording and in lacking section 6.18 (Paid Parental Leave).",
+  "Mississippi H.B. 1063 (2025) is saved among the institution's sources; it creates the Mississippi State Employees Paid Parental Leave Act (in force from January 1, 2026) and amends Miss. Code Ann. §§25-3-93 and 25-3-95. The Employee Handbook's section 6.18 implements the Act.",
+  "The Fringe Benefits Summary (revised February 16, 2026) is a summary; it restates major medical and personal leave accrual (nine-month faculty earn only major medical leave) and mentions no parental, FMLA or disability leave.",
+  "Paid leave: six weeks at full salary for the primary caregiver after a birth or adoption (c1). The six weeks of major medical leave that may follow it (c2), all other sick pay (c5) and donated leave (c7) come from the employee's own or colleagues' balances and count as no paid weeks. No employer disability plan, modified duties or teaching relief for new parents is stated.",
+  "Nine-month faculty (the standard faculty appointment) earn major medical leave but not personal leave, and their accrued major medical leave is usable only during the nine-month contract period.",
+  "Chain, birth parent: paid parental leave 6 weeks (primary caregiver) → up to 6 weeks of own major medical leave; FMLA 12 workweeks runs alongside from the start of paid parental leave. Separately, at the University's discretion, the Board's disability leave (which includes childbearing) may extend unpaid leave, normally up to twelve months, after accrued leave is used.",
+  "Chain, non-birth parent: paid parental leave 6 weeks if the parent is the biological parent and the primary caregiver (only one University-employed parent may take it at a time) → up to 6 weeks of own major medical leave; FMLA 12 workweeks alongside (a husband and wife both employed by the University share 12 weeks for a birth).",
+  "Employee Handbook 6.1 also allows time off without pay at the department head's discretion once personal leave is exhausted; this is a general scheduling provision and is covered by the general-purpose leaves c8 and c9.",
+  "Documents cited but not saved: Miss. Code Ann. §25-3-97 (cited as authority for the Board's disability leave); the University's FMLA Procedures and the Paid Parental Leave Request Form (procedural); the State Personnel Board policies implementing the Paid Parental Leave Act (H.B. 1063, Section 1(8)).",
+  "The calendar is semester-based (fall and spring semesters); no document states a semester's length in weeks."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

@@ -130,3 +130,49 @@ ol.mini-toc li { margin: .3rem 0; }
 .skip-link:focus { top: .5rem; }
 h1[tabindex="-1"]:focus { outline: none; }
 .picker-label { display: block; font-size: .84rem; color: var(--ink-2); margin-bottom: .25rem; }
+/* policy viewer: darkness shows pay, stripes mark relief, dashes mark discretionary */
+:root { --p-full: #2e7d4f; --p-part: #7db892; --p-low: #c4dfcc; }
+.pv-legend i { width: 1.4rem; border: 1px solid var(--accent-edge); }
+.pv-chart { position: relative; }
+.pv-chart svg { width: 100%; height: auto; display: block; font-family: var(--sans); }
+.pv-notes { font-family: var(--sans); font-size: .8rem; color: var(--muted); margin: .5rem 0 0; padding-left: 1.1rem; }
+.pv-notes li { margin: .15rem 0; }
+.pv-other { font-family: var(--sans); font-size: .82rem; color: var(--ink-2); margin: .6rem 0 0; }
+.seg button:disabled { opacity: .45; cursor: default; }
+.pv-list-toggle { font: inherit; font-family: var(--sans); font-size: .84rem; margin: .8rem 0 0; padding: .35rem .8rem; border: 1px solid var(--rule); border-radius: 6px;
+  background: #fff; color: var(--accent); cursor: pointer; display: inline-flex; align-items: baseline; gap: .45rem; transition: background-color .2s ease, border-color .2s ease; }
+.pv-list-toggle:hover { background: var(--side); }
+.pv-list-toggle[aria-expanded="true"] { background: var(--accent-pale); border-color: var(--accent-light); }
+.pv-tri { display: inline-block; width: .8em; transition: transform .25s ease; }
+.pv-list-toggle[aria-expanded="true"] .pv-tri { transform: rotate(90deg); }
+/* both labels occupy one grid cell, so the button keeps the wider label's width in both states */
+.pv-labels { display: inline-grid; }
+.pv-labels > span { grid-area: 1 / 1; }
+.pv-list-toggle[aria-expanded="true"] .pv-show, .pv-list-toggle[aria-expanded="false"] .pv-hide { visibility: hidden; }
+/* the provision list slides open and shut */
+.pv-list-wrap { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .35s ease, opacity .3s ease; }
+.pv-list-wrap.open { grid-template-rows: 1fr; opacity: 1; }
+.pv-list-inner { overflow: hidden; min-height: 0; margin-top: 0; }
+.pv-list-inner > :first-child { margin-top: .8rem; }  /* the space sits inside the clipped panel, so a shut list takes none */
+@media (prefers-reduced-motion: reduce) { .pv-list-toggle, .pv-tri, .pv-list-wrap { transition: none; } }
+@media (pointer: coarse) { .pv-list-toggle { min-height: 44px; } }
+/* section numbers hang in the left gutter, so the heading text lines up with the text beneath it (where the gutter is wide enough) */
+@media (min-width: 861px) {
+  h2 { position: relative; }
+  h2 .num { position: absolute; right: 100%; margin-right: .55rem; }
+}
+/* superseded versions sit behind a disclosure, so the current version is the default download */
+details.older { margin-top: 1.4rem; border: 1px solid var(--rule); border-radius: 6px; padding: .55rem .9rem; box-sizing: border-box; max-width: 50rem; }  /* no wider than the table above it (table.plain) */
+details.older > summary { cursor: pointer; color: var(--ink-2); font-size: .95rem; }
+details.older[open] > summary { margin-bottom: .4rem; }
+details.older table { margin-bottom: .3rem; }
+/* long addresses (a citation URL) wrap on a phone instead of widening the page */
+main { overflow-wrap: break-word; }
+/* the contents' grouping: the sections about one data year sit under a heading, apart from the project's own sections */
+aside nav .toc-group { margin: 0 0 .35rem .6rem; padding-left: .2rem; border-left: 2px solid var(--rule); }
+/* example buttons read as links */
+.examples button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.examples button:hover { color: var(--accent-edge); }
+h3[id] { scroll-margin-top: .5rem; }  /* a linked subsection (2018/#changes) lands at its heading */
+aside a.t { display: block; color: inherit; text-decoration: none; }  /* the site title links to the main page */
+aside a.t:hover { text-decoration: underline; }

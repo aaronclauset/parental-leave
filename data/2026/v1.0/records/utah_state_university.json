@@ -1,0 +1,2338 @@
+{
+ "institution": "Utah State University",
+ "slug": "utah_state_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "term_weeks": 16,
+  "kind": "semester",
+  "note": "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_policy3111_pcmd_parental_caregiving",
+   "url": "https://www.usu.edu/policies/3111/3111.pdf",
+   "title": "USU Policy 3111: Parental Caregiving with Modified Duties (PCMD)",
+   "version_or_effective_date": "Date of Origin and Effective Date: 6/23/2017",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_policy3101_family_medical_leave",
+   "url": "https://www.usu.edu/policies/3101/3101.pdf",
+   "title": "USU Policy 3101: Family and Medical Leave Act (FMLA)",
+   "version_or_effective_date": "Last Revised: 2024/01/05",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_policy3104_sick_leave",
+   "url": "https://www.usu.edu/policies/3104/3104.pdf",
+   "title": "USU Policy 3104: Sick Leave",
+   "version_or_effective_date": "Last Revised: 2022/06/23",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_policy3108_disability_insurance",
+   "url": "https://www.usu.edu/policies/3108/3108.pdf",
+   "title": "USU Policy 3108: Disability Insurance Programs",
+   "version_or_effective_date": "Last Revised: 2022/06/23",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_policy4004_tenure_promotion_retention",
+   "url": "https://www.usu.edu/policies/4004/4004.pdf",
+   "title": "USU Policy 4004: Tenured and Term Appointments: Evaluation, Promotion and Retention",
+   "version_or_effective_date": "Last Revised: 2026/08/07",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_policy3105_other_leave",
+   "url": "https://www.usu.edu/policies/3105/3105.pdf",
+   "title": "USU Policy 3105: Other Leave",
+   "version_or_effective_date": "Last Revised: 2023/05/03",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_policy3102_leave_without_pay",
+   "url": "https://www.usu.edu/policies/3102/3102.pdf",
+   "title": "USU Policy 3102: Leave Without Pay",
+   "version_or_effective_date": "Date of Origin: January 24, 1997",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_policy3100_vacation_leave",
+   "url": "https://www.usu.edu/policies/3100/3100.pdf",
+   "title": "USU Policy 3100: Vacation Leave",
+   "version_or_effective_date": "Last Revised: 2022/10/14",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_hr_medical_leave_timeline",
+   "url": "https://www.usu.edu/hr/files/resources/other/usu-medical-leave-timeline.pdf",
+   "title": "USU Medical Leave Option Timeline (Human Resources)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_hr_fmla_with_other_leave_types",
+   "url": "https://www.usu.edu/hr/benefits/fmla/fmla-with-other-leave-types",
+   "title": "Coordinating FMLA with Other Leave Types (Human Resources)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_11_hr_short_term_disability_page",
+   "url": "https://www.usu.edu/hr/benefits/life-disability-insurance/short-term-disability",
+   "title": "Short-Term Disability (Human Resources)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_12_std_certificate_2024",
+   "url": "https://www.usu.edu/hr/files/benefits/usu-std-certificate-7-1-2024.pdf",
+   "title": "Standard Insurance Company, Group Short Term Disability Insurance Certificate, Utah State University, Policy 762781-B",
+   "version_or_effective_date": "Effective Date: July 1, 2024",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "utah_state_university_c4"
+   ]
+  },
+  "C2": {
+   "components": [
+    "utah_state_university_c1"
+   ]
+  },
+  "C3": {
+   "components": [
+    "utah_state_university_c5",
+    "utah_state_university_c6",
+    "utah_state_university_c7",
+    "utah_state_university_c8"
+   ]
+  },
+  "C4": {
+   "components": [
+    "utah_state_university_c3"
+   ],
+   "not_components": [
+    {
+     "statute": "Family and Medical Leave Act, military caregiver leave (29 U.S.C. 2612(a)(3)-(4)) and qualifying exigency leave",
+     "reason": "Leave for a covered servicemember's care or a military exigency; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Americans with Disabilities Act (as amended 2008; ADAAA)",
+     "reason": "Disability accommodation statute (U4); named for return-to-work accommodations."
+    },
+    {
+     "statute": "Genetic Information Nondiscrimination Act (GINA) of 2008",
+     "reason": "Anti-discrimination statute unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "HB 449 Bereavement Leave Modifications (Utah)",
+     "reason": "Bereavement leave; a leave for a death cannot be used for a birth or adoption."
+    },
+    {
+     "statute": "Internal Revenue Code sections 125, 179, 401(k), 403(b), 408(k), 408(p), 457",
+     "reason": "Tax provisions named in the STD certificate's definitions of earnings; not leave, pay or protection for a parent."
+    },
+    {
+     "statute": "Workers' compensation law",
+     "reason": "Named generically for work-related disability; unrelated to becoming a parent."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "utah_state_university_c3",
+    "utah_state_university_c5"
+   ]
+  },
+  "C6": {
+   "components": [
+    "utah_state_university_c9",
+    "utah_state_university_c10"
+   ]
+  },
+  "C7": {
+   "components": [
+    "utah_state_university_c11",
+    "utah_state_university_c12",
+    "utah_state_university_c13",
+    "utah_state_university_c14"
+   ]
+  },
+  "C8": {
+   "components": [
+    "utah_state_university_c2"
+   ]
+  },
+  "C9": {
+   "components": [
+    "utah_state_university_c15"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_policy3111_pcmd_parental_caregiving",
+     "2026_02_policy3101_family_medical_leave",
+     "2026_03_policy3104_sick_leave",
+     "2026_04_policy3108_disability_insurance",
+     "2026_05_policy4004_tenure_promotion_retention",
+     "2026_06_policy3105_other_leave",
+     "2026_07_policy3102_leave_without_pay",
+     "2026_08_policy3100_vacation_leave",
+     "2026_09_hr_medical_leave_timeline",
+     "2026_10_hr_fmla_with_other_leave_types",
+     "2026_11_hr_short_term_disability_page",
+     "2026_12_std_certificate_2024"
+    ],
+    "terms": [
+     "first days",
+     "FMLA event",
+     "paid as regular",
+     "qualifying absence",
+     "paid family leave",
+     "parental leave with pay"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_policy3111_pcmd_parental_caregiving#001": {
+   "used_in": [
+    "utah_state_university_c1",
+    "utah_state_university_c2",
+    "utah_state_university_c3",
+    "utah_state_university_c6",
+    "utah_state_university_c7",
+    "utah_state_university_c11",
+    "utah_state_university_c15"
+   ]
+  },
+  "2026_01_policy3111_pcmd_parental_caregiving#002": {
+   "used_in": [
+    "utah_state_university_c1",
+    "utah_state_university_c3",
+    "utah_state_university_c5",
+    "utah_state_university_c6",
+    "utah_state_university_c7"
+   ]
+  },
+  "2026_01_policy3111_pcmd_parental_caregiving#003": {
+   "used_in": [
+    "utah_state_university_c1"
+   ]
+  },
+  "2026_02_policy3101_family_medical_leave#001": {
+   "used_in": [
+    "utah_state_university_c3",
+    "utah_state_university_c14"
+   ]
+  },
+  "2026_02_policy3101_family_medical_leave#002": {
+   "used_in": [
+    "utah_state_university_c3"
+   ]
+  },
+  "2026_02_policy3101_family_medical_leave#003": {
+   "not_relevant": "Non-policy resources section and policy history dates."
+  },
+  "2026_03_policy3104_sick_leave#001": {
+   "used_in": [
+    "utah_state_university_c4",
+    "utah_state_university_c5"
+   ]
+  },
+  "2026_04_policy3108_disability_insurance#001": {
+   "used_in": [
+    "utah_state_university_c6",
+    "utah_state_university_c7",
+    "utah_state_university_c5"
+   ]
+  },
+  "2026_04_policy3108_disability_insurance#002": {
+   "not_relevant": "Responsibilities, references (ADA, FMLA, GINA) and resources; statutes accounted for under C4."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#001": {
+   "used_in": [
+    "utah_state_university_c11",
+    "utah_state_university_c12",
+    "utah_state_university_c13"
+   ]
+  },
+  "2026_05_policy4004_tenure_promotion_retention#002": {
+   "used_in": [
+    "utah_state_university_c11",
+    "utah_state_university_c12",
+    "utah_state_university_c13"
+   ]
+  },
+  "2026_05_policy4004_tenure_promotion_retention#003": {
+   "not_relevant": "Tenure criteria (service expectations)."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#004": {
+   "not_relevant": "Tenure criteria for librarians."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#005": {
+   "not_relevant": "Initial appointment of extension faculty without tenure."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#006": {
+   "not_relevant": "Initial appointment of career and technical education faculty without tenure."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#007": {
+   "not_relevant": "Tenure advisory committee procedures."
+  },
+  "2026_05_policy4004_tenure_promotion_retention#008": {
+   "not_relevant": "Administrative nominations for tenure and transfers."
+  },
+  "2026_06_policy3105_other_leave#001": {
+   "not_relevant": "Bereavement (including miscarriage or stillbirth), jury and special development leave: none can be used for a birth or adoption."
+  },
+  "2026_06_policy3105_other_leave#002": {
+   "not_relevant": "Bone marrow and organ donor leave."
+  },
+  "2026_07_policy3102_leave_without_pay#001": {
+   "used_in": [
+    "utah_state_university_c10"
+   ]
+  },
+  "2026_08_policy3100_vacation_leave#001": {
+   "used_in": [
+    "utah_state_university_c9"
+   ]
+  },
+  "2026_09_hr_medical_leave_timeline#001": {
+   "used_in": [
+    "utah_state_university_c3",
+    "utah_state_university_c6",
+    "utah_state_university_c7",
+    "utah_state_university_c8",
+    "utah_state_university_c1"
+   ]
+  },
+  "2026_10_hr_fmla_with_other_leave_types#001": {
+   "used_in": [
+    "utah_state_university_c1",
+    "utah_state_university_c3",
+    "utah_state_university_c7"
+   ]
+  },
+  "2026_11_hr_short_term_disability_page#001": {
+   "used_in": [
+    "utah_state_university_c6",
+    "utah_state_university_c7"
+   ]
+  },
+  "2026_12_std_certificate_2024#001": {
+   "not_relevant": "Index of defined terms."
+  },
+  "2026_12_std_certificate_2024#002": {
+   "used_in": [
+    "utah_state_university_c7"
+   ]
+  },
+  "2026_12_std_certificate_2024#003": {
+   "not_relevant": "When insurance ends; continuation during leaves."
+  },
+  "2026_12_std_certificate_2024#004": {
+   "used_in": [
+    "utah_state_university_c6"
+   ]
+  },
+  "2026_12_std_certificate_2024#005": {
+   "not_relevant": "Return-to-work earnings offsets."
+  },
+  "2026_12_std_certificate_2024#006": {
+   "not_relevant": "Temporary recovery and when benefits end (benefits end when LTD becomes payable, noted in c7)."
+  },
+  "2026_12_std_certificate_2024#007": {
+   "not_relevant": "Predisability earnings and deductible income."
+  },
+  "2026_12_std_certificate_2024#008": {
+   "not_relevant": "Claims review procedure."
+  },
+  "2026_12_std_certificate_2024#009": {
+   "used_in": [
+    "utah_state_university_c6",
+    "utah_state_university_c7"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "absent": "No employer-paid leave: searched all twelve documents for 'paid leave', 'with pay', 'parental leave', 'maternity', 'paternity'; the only paid leaves are own sick and vacation balances, bereavement, jury, donor and discretionary special development leave."
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "utah_state_university_c4"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "utah_state_university_c7",
+    "utah_state_university_c8"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "utah_state_university_c5",
+    "utah_state_university_c9"
+   ]
+  },
+  "donated_leave": {
+   "absent": "Searched all documents for 'donated', 'leave bank', 'shared leave', 'pool': none (the STD certificate mentions donated amounts only as Deductible Income)."
+  },
+  "government_benefit": {
+   "absent": "Searched all documents for 'state', 'paid family', 'disability insurance law', 'unemployment': no state or federal paid program named; Utah has none in the program table."
+  },
+  "employer_topup": {
+   "absent": "Searched for 'top-up', 'supplement': only the employee's own sick or vacation leave may supplement STD (20%), which is own accrual (c5)."
+  },
+  "modified_duties": {
+   "components": [
+    "utah_state_university_c1"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "utah_state_university_c3",
+    "utah_state_university_c6",
+    "utah_state_university_c10"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "utah_state_university_c11",
+    "utah_state_university_c12",
+    "utah_state_university_c13",
+    "utah_state_university_c14"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "utah_state_university_c2"
+   ]
+  },
+  "other": {
+   "components": [
+    "utah_state_university_c15"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "utah_state_university_c3"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "Applies to federal civilian employees; the university's faculty are not federal employees."
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "utah_state_university_c1",
+   "institution_label": "Parental Caregiving with Modified Duties (PCMD)",
+   "description": "One semester of relief from up to six credit hours of teaching for a faculty member who is the primary caregiver after a birth or adoption, at 90% of base salary; research, work with graduate students and other responsibilities continue. Granted at the university's discretion.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "Teaching relief on active service: the faculty member continues research, graduate students and other job responsibilities (3111.1). The 10% salary reduction is smaller than the reduction in duties, so it is coded as relief with its pay level (R3), not as a reduced appointment.",
+   "rule_applied": [
+    "V2",
+    "R3",
+    "R4",
+    "R4b",
+    "R6",
+    "R8",
+    "R15b",
+    "S1",
+    "R5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All faculty (as defined in 4000.3 and 4000.4)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "All faculty, both male and female, are eligible for PCMD.; due to the birth or adoption of a child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place.",
+   "service_requirement": "none stated",
+   "dual_employee_rule": "A faculty couple jointly sharing responsibility as primary caregivers may split one PCMD: relief from a total of six credits for the couple for a semester, each at 95% of salary (3111.1.1(4)).",
+   "entitlement": "discretionary",
+   "entitlement_note": "The approval decides whether there is a benefit: administrative approval 'may be granted' and PCMD is 'a privilege granted at the University's discretion' (V2). The statement that the requested semester is approved in most cases concerns which semester, once PCMD is granted.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "One semester, spring or fall; the leave cannot span two semesters. For this policy a semester is defined as January 1 to June 30 (spring) and July 1 to December 31 (fall), a pay period; the policy itself calls it 'the 16-week semester' (2.4), recorded as the term length. Relief of up to six credit hours of teaching.",
+   "pay_fraction": "90% of base salary",
+   "pay_fraction_pct": 90,
+   "pay_cap": "The university is not obliged to pay more than the PCMD compensation that, with outside (grant or contract) compensation, equals 110% of full regular salary for the period of leave.",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Relief of up to six credit hours of teaching for one semester; research and working with graduate students are stated to continue, and 'other job responsibilities' (service) continue. Clinical duties are not named and are coded as continuing (R4b). Faculty teaching more than six credit hours may request further teaching reduction with a commensurate salary reduction (component c2).",
+   "time_window": "PCMD begins January 1 (spring) or July 1 (fall), no more than three months before the expected birth or placement and no more than twelve months after it",
+   "notice": "Formal request on the HR PCMD form as soon as possible; normally no fewer than four months before the expected arrival of the child",
+   "return_obligation": "Return to university service for at least one semester after PCMD; otherwise repay the salary released by PCMD (10%) plus other funding used to cover the teaching assignment",
+   "sequence": [],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    ],
+    "eligible_parent": [
+     "All faculty, both male and female, are eligible for PCMD.",
+     "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities.",
+     "An adopted child must be under the age of six or a special needs child under 18 years of age."
+    ],
+    "caregiver_condition": [
+     "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    ],
+    "entitlement": [
+     "Administrative approval may be granted after determining that the PCMD leave request is in the mutual best interest of the faculty member and the University.",
+     "PCMD leave is a privilege granted at the University’s discretion.",
+     "In most cases, the semester requested by the faculty member will be approved."
+    ],
+    "duration": [
+     "The leave cannot span over two semesters.",
+     "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD."
+    ],
+    "pay_fraction": [
+     "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD.",
+     "Each faculty member would then receive 95% of their salary during the 16 week semester (or two different semesters) that they use the PCMD policy.",
+     "will equal 110% of the faculty member’s full regular salary for the period of leave."
+    ],
+    "relief": [
+     "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities.",
+     "The faculty member will be expected to continue professional activities such as research and working with graduate students."
+    ],
+    "time_window": [
+     "Under this policy, PCMD shall begin January 1 for spring semester and July 1 for fall semester",
+     "no more than three (3) months prior to the expected birth/placement of a child and no more than twelve (12) months following the birth/placement."
+    ],
+    "return_obligation": [
+     "The faculty member is obligated to return to university service for at least one semester following the use of PCMD.",
+     "he/she will owe the university the amount of salary released by the PCMD (10%) plus any other funding used to cover the costs of the faculty member’s teaching assignment."
+    ],
+    "notice": [
+     "This notice would normally be no fewer than four months prior to the expected arrival of the child"
+    ],
+    "dual_employee_rule": [
+     "A faculty couple jointly sharing responsibility as primary caregivers for a child may split the use of PCMD and each receive relief from a total of six credits for the couple for a semester.",
+     "Each faculty member would then receive 95% of their salary during the 16 week semester (or two different semesters) that they use the PCMD policy."
+    ],
+    "service_requirement": [
+     "All faculty, both male and female, are eligible for PCMD."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_policy3111_pcmd_parental_caregiving",
+    "2026_10_hr_fmla_with_other_leave_types"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "modified_duties",
+     "quote": "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent and adoptive: any faculty member, male or female, after a birth or adoption",
+     "quote": "All faculty, both male and female, are eligible for PCMD."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "PCMD leave is a privilege granted at the University’s discretion."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, exact; the term length is the policy's stated 16-week semester (R8)",
+     "quote": "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "90% of base salary for the faculty member using PCMD alone (2.4); the 95% in 1.1(4) applies to each member of a faculty couple splitting the six credits",
+     "quote": "The faculty member receives 90% of base salary during the 16-week semester that he/she is on PCMD."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching relieved; research and advising (graduate students) continue as stated; service continues as one of the 'other job responsibilities'; clinical not stated",
+     "quote": "The faculty member will be expected to continue professional activities such as research and working with graduate students."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "All faculty, both male and female, are eligible for PCMD."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c2",
+   "institution_label": "",
+   "description": "A faculty member using PCMD who teaches more than six credit hours may request a further teaching reduction, with salary reduced in proportion to the credit hours beyond six.",
+   "mechanism": "part_time_option",
+   "mechanism_note": "A reduction in duties with pay reduced in proportion (R3): a reduced appointment, not counted.",
+   "rule_applied": [
+    "R3",
+    "V2",
+    "R15"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All faculty (as defined in 4000.3 and 4000.4); faculty who teach more than six credit hours",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "All faculty, both male and female, are eligible for PCMD.; due to the birth or adoption of a child",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place.",
+   "entitlement": "discretionary",
+   "entitlement_note": "'May request' with no grant language (V2).",
+   "pay_fraction": "salary reduced commensurate with the credit hours beyond six",
+   "payer": "employer",
+   "relief": {
+    "teaching": "partially_relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Additional teaching credit hours beyond the six relieved under PCMD; the amount is not stated.",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "utah_state_university_c1",
+     "note": "An additional reduction requested together with PCMD for the same semester."
+    }
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    ],
+    "eligible_parent": [
+     "All faculty, both male and female, are eligible for PCMD.",
+     "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities."
+    ],
+    "caregiver_condition": [
+     "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    ],
+    "entitlement": [
+     "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    ],
+    "pay_fraction": [
+     "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    ],
+    "relief": [
+     "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    ],
+    "sequence": [
+     "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_policy3111_pcmd_parental_caregiving"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "request relief of up to six credit hours of teaching for one semester either spring or fall due to the birth or adoption of a child, while continuing to perform other job responsibilities."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "the roles PCMD names",
+     "quote": "All faculty, both male and female, are eligible for PCMD."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay reduced in proportion to the further reduction",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "teaching partially relieved; unnamed duties continue",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c1: the further reduction applies in the PCMD semester",
+     "quote": "Faculty who teach more than six credit hours may request to receive additional reduction in teaching credit hours with a reduction in salary commensurate with the number of credit hours beyond six credits."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c3",
+   "institution_label": "Family and Medical Leave Act (FMLA)",
+   "description": "Up to 12 workweeks of unpaid, job-protected leave in a rolling 12-month period for the birth of a child, placement for adoption or foster care, the employee's own serious health condition or care of a family member; birth and placement leave must be completed within 12 months. Paid leaves (sick, vacation, STD, PCMD) run concurrently with it.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U7",
+    "U3",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit-eligible Employees",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child or the placement of a child for adoption or foster care with the employee.",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours in the preceding 12 months",
+   "dual_employee_rule": "When both spouses work for USU and each is eligible, the FMLA limits their combined leave for some qualifying reasons (29 U.S.C. 2612(f): an aggregate of 12 workweeks for birth or placement may be imposed).",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 workweeks in a rolling 12-month period across all FMLA reasons. Faculty must apply for FMLA in the semester they apply for PCMD; a faculty member may not be eligible for PCMD if FMLA leave for the birth or adoption has already been exhausted.",
+   "payer": "none",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": false,
+   "medical_certification_note": "Certification is required for medical or caregiver leave, not for leave for a birth or placement.",
+   "time_window": "Leave for a birth or placement must be completed within 12 months of the birth or placement",
+   "notice": "As much notice as possible (30 days, if practicable)",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); eligibility 29 U.S.C. 2611(2)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "utah_state_university_c1",
+    "utah_state_university_c4",
+    "utah_state_university_c6"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "utah_state_university_c1",
+     "note": "FMLA runs concurrently with PCMD (3101.2.4; 3111.2.5(1)); the unpaid remainder follows any paid time."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "utah_state_university_c4",
+     "note": "FMLA runs concurrently with sick leave (3104.2.3)."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "utah_state_university_c6",
+     "note": "STD leave runs concurrently with FMLA (3108.2.1)."
+    }
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Benefit-eligible Employees"
+    ],
+    "eligible_parent": [
+     "The birth of a child or the placement of a child for adoption or foster care with the employee.",
+     "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter.",
+     "Because of the placement of a son or daughter with the employee for adoption or foster care."
+    ],
+    "entitlement": [
+     "Utah State University (USU) provides up to 12 workweeks of unpaid, job-protected leave for eligible employees.",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "Utah State University (USU) provides up to 12 workweeks of unpaid, job-protected leave for eligible employees.",
+     "An eligible employee may take leave for up to a maximum of 12 workweeks during a rolling 12-month period, for the following qualifying events:"
+    ],
+    "service_requirement": [
+     "USU employees who have worked for USU for at least 12 months, and have worked at least 1,250 hours during the 12-month period immediately preceding the leave.",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "sequence": [
+     "FMLA leave under this policy will run concurrently with PCMD",
+     "For eligible employees, FMLA will run concurrently with sick leave.",
+     "STD leave will run concurrently with the Family and Medical Leave Act (FMLA), as applicable.",
+     "Where applicable, this policy runs concurrently with USU’s Vacation Leave, Sick Leave, Organ Donor Leave, Military Leave, Workers Compensation Leave, Short-term Disability Leave, Parental Caregiving with Modified Duties (PCMD) Leave, and Leave without Pay policies."
+    ],
+    "time_window": [
+     "FMLA leave period must be completed within 12 months of the birth, adoption, or foster care placement of the child."
+    ],
+    "dual_employee_rule": [
+     "When both spouses work for USU, and each spouse is eligible to take FMLA leave, the FMLA limits the combined amount of leave they may take for some qualifying leave reasons."
+    ],
+    "must_exhaust_first": [
+     "An employee must use the following types of accrued paid leave (as applicable) before unpaid leave will begin for an eligible FMLA event."
+    ],
+    "notice": [
+     "Provide as much notice as possible when requesting leave (30 days, if practicable)"
+    ],
+    "job_protection": [
+     "After an approved FMLA leave, USU will restore the employee to the previous position, or a position of equivalent status, seniority, benefits, and pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_policy3101_family_medical_leave",
+    "2026_01_policy3111_pcmd_parental_caregiving",
+    "2026_03_policy3104_sick_leave",
+    "2026_04_policy3108_disability_insurance"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Utah State University (USU) provides up to 12 workweeks of unpaid, job-protected leave for eligible employees."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Utah State University (USU) provides up to 12 workweeks of unpaid, job-protected leave for eligible employees."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An eligible employee may take leave for up to a maximum of 12 workweeks during a rolling 12-month period, for the following qualifying events:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Individuals: Benefit-eligible Employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "The birth of a child or the placement of a child for adoption or foster care with the employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, up_to",
+     "quote": "Utah State University (USU) provides up to 12 workweeks of unpaid, job-protected leave for eligible employees."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "12 months and 1,250 hours; within the two-year member",
+     "quote": "USU employees who have worked for USU for at least 12 months, and have worked at least 1,250 hours during the 12-month period immediately preceding the leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1 (PCMD), c4 (sick leave for a birth or adoption) and c6 (STD leave)",
+     "quote": "Where applicable, this policy runs concurrently with USU’s Vacation Leave, Sick Leave, Organ Donor Leave, Military Leave, Workers Compensation Leave, Short-term Disability Leave, Parental Caregiving with Modified Duties (PCMD) Leave, and Leave without Pay policies."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c4",
+   "institution_label": "Sick Leave Taken for Maternity/Paternity Situations",
+   "description": "A parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately after the birth or adoption; a birth mother may take more sick leave as directed by her physician. Paid only from the employee's own sick-leave balance; FMLA runs concurrently.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "A dedicated birth and adoption use of sick leave with its own period (R1b); pay comes from the employee's accrued balance, so it counts 0 paid weeks. As a dedicated leave it counts in protected weeks (U3).",
+   "rule_applied": [
+    "R1",
+    "R1b",
+    "U3",
+    "V2",
+    "R13",
+    "R15",
+    "S1",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "parent of a newborn or newly adopted child; natural birth mother",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; limited to accrued sick leave (8 hours per employed month for full-time employees)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'May take' gives the parent the use of accrued sick leave; approval covers the reporting of the absence (V2).",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to six weeks immediately following the birth or adoption, limited to the accrued balance. A natural birth mother may take additional sick leave as directed by her physician (no stated maximum; limited by her balance).",
+   "pay_fraction": "accrued sick leave (full pay from the employee's balance)",
+   "payer": "own_balance",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "time_window": "immediately following the birth or adoption of the child",
+   "sequence": [],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Benefit Eligible Employees",
+     "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits."
+    ],
+    "eligible_parent": [
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child.",
+     "A natural birth mother of a newborn child may take additional sick leave as directed by her physician."
+    ],
+    "entitlement": [
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    ],
+    "duration": [
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child.",
+     "A natural birth mother of a newborn child may take additional sick leave as directed by her physician."
+    ],
+    "pay_fraction": [
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    ],
+    "service_requirement": [
+     "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    ],
+    "mechanism": [
+     "Sick Leave Taken for Maternity/Paternity Situations",
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    ],
+    "time_window": [
+     "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_policy3104_sick_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1b",
+     "answer": "employer_childbirth_benefit",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "payer",
+     "rule": "R1b",
+     "answer": "own_balance",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive: any parent of a newborn or newly adopted child",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 weeks, up_to; the birth mother's physician-directed extension in duration_note",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "pay from accrued sick leave only",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved: an absence on sick leave states no relief",
+     "quote": "An employee who is the parent of a newborn or newly adopted child may take up to six weeks of accrued sick leave immediately following the birth or adoption of the child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated; limited by the accrued balance",
+     "quote": "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c5",
+   "institution_label": "Sick Leave",
+   "description": "Accrued paid sick leave (8 hours per employed month full time, up to 1,040 hours carried over) usable for the employee's own illness or incapacity, a birth or adoption, or a family member's illness; a supervisor may advance up to 80 more hours; 20% of accrued sick leave may supplement STD payments.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "U5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member",
+   "caregiver_condition": "none",
+   "service_requirement": "accrual begins on the effective date of appointment; 50% time or greater",
+   "entitlement": "guaranteed",
+   "pay_fraction": "full pay from the accrued balance",
+   "payer": "own_balance",
+   "medical_certification": true,
+   "medical_certification_note": "A healthcare provider's certificate may be required for absences of more than three days.",
+   "duration_note": "Accrues at 8 hours per employed month (full time) to a maximum of 1,040 hours; a supervisor may approve up to 80 additional hours (negative balance) at his or her discretion once paid leaves are exhausted. During STD, 20% of accrued sick leave (8 hours per week at 100% FTE) may supplement the STD benefit (3108.2.1). Sick leave may not be used in conjunction with PCMD (3111.2.5(3)).",
+   "sequence": [],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits."
+    ],
+    "eligible_parent": [
+     "The University grants sick leave to employees due to personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member"
+    ],
+    "entitlement": [
+     "The University grants sick leave to employees due to personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member"
+    ],
+    "service_requirement": [
+     "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits.",
+     "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    ],
+    "pay_fraction": [
+     "Full-time employees accrue sick leave at the rate of 8 hours per employed month.",
+     "Sick leave can accrue to a maximum of 1,040 hours which may be carried from one year to the next."
+    ],
+    "duration_note": [
+     "Sick leave can accrue to a maximum of 1,040 hours which may be carried from one year to the next.",
+     "a supervisor may, at his/her discretion, approve up to an additional 80 hours (resulting in a negative balance) of sick leave",
+     "An employee may use 20% of accrued sick leave to supplement STD insurance payments",
+     "Sick or annual leave may not be used in conjunction with PCMD."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_policy3104_sick_leave",
+    "2026_04_policy3108_disability_insurance",
+    "2026_01_policy3111_pcmd_parental_caregiving"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The University grants sick leave to employees due to personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "own illness (birth parent), birth or adoption, and family illness (non-birth parent)",
+     "quote": "The University grants sick leave to employees due to personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The University grants sick leave to employees due to personal illness, injury, incapacity, birth, adoption; or for the illness, injury, or incapacity of an employee's family member"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "own accrued balance",
+     "quote": "Full-time employees accrue sick leave at the rate of 8 hours per employed month."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "accrual from appointment; 50% time or more",
+     "quote": "Benefit eligible employees working on a fiscal or academic year base appointment at 50% time or greater are eligible for sick leave benefits."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c6",
+   "institution_label": "STD leave",
+   "description": "Job-protected absence on short-term disability for the employee's own disability, pregnancy and childbirth included: the employee may not be terminated for using STD benefits and resumes the same or an equivalent position on return. Its length follows the STD benefit (up to 120 days). The birth parent may use the pregnancy portion of STD instead of PCMD.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Policy 3108 grants leave status ('STD leave will run concurrently with the FMLA'; no termination for using STD; return to the regular or an equivalent position), so the STD period is a leave plus its pay (U6): this component is the leave; the insurance benefit is c7. The leave states no length of its own and takes the benefit's.",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "U3",
+    "R11b",
+    "R13",
+    "R15b",
+    "S1",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit Eligible Employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy.",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (STD coverage begins on the date the employee becomes a Member)",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The policy states that an employee 'shall not be terminated' for using STD and 'shall resume' the regular or an equivalent position; the leave follows from a qualifying disability certified to the insurer.",
+   "duration": {
+    "value": 120,
+    "units": "calendar_day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The policy states no length for the leave; it follows the STD benefit: 'up to 120 days (3.9 months)', the 120-day benefit period of the STD insurance (c7). The days are calendar days (14 calendar days or 10 work days; one-seventh of the weekly benefit per day). The employee may be terminated if unable to return after STD is exhausted.",
+   "medical_certification": true,
+   "medical_certification_note": "Proof of disability to the insurer and a release from the attending healthcare provider to return to work.",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "utah_state_university_c1",
+     "roles": [
+      "birth"
+     ],
+     "note": "A faculty member with STD available may choose the pregnancy portion of STD leave instead of PCMD (3111.2.5(2))."
+    }
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Benefit Eligible Employees",
+     "All benefit-eligible employees are automatically enrolled in the STD insurance program."
+    ],
+    "eligible_parent": [
+     "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy.",
+     "at the employee’s discretion, the employee may choose to use the pregnancy portion of this leave instead of PCMD."
+    ],
+    "entitlement": [
+     "An employee shall not be terminated for using STD benefits.",
+     "Upon returning from STD, the employee shall resume the duties of his or her regular position or a position of equivalent status, seniority, and pay."
+    ],
+    "duration": [
+     "up to 120 days (3.9 months)",
+     "(120 days or less)",
+     "Maximum Benefit Period means the longest period for which STD Benefits are payable for any one period of continuous Disability, whether from one or more causes."
+    ],
+    "service_requirement": [
+     "If you become a Member after the Group Policy Effective Date, you are eligible on the date you become a Member."
+    ],
+    "sequence": [
+     "at the employee’s discretion, the employee may choose to use the pregnancy portion of this leave instead of PCMD.",
+     "STD leave will run concurrently with the Family and Medical Leave Act (FMLA), as applicable."
+    ],
+    "relief": [
+     "Upon returning from STD, the employee shall resume the duties of his or her regular position or a position of equivalent status, seniority, and pay."
+    ],
+    "medical_certification": [
+     "Returning to work at the conclusion of a disability period requires the employee to obtain a release from the attending healthcare provider that indicates the employee is fit to return to work."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_policy3108_disability_insurance",
+    "2026_09_hr_medical_leave_timeline",
+    "2026_11_hr_short_term_disability_page",
+    "2026_12_std_certificate_2024",
+    "2026_01_policy3111_pcmd_parental_caregiving"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "STD leave will run concurrently with the Family and Medical Leave Act (FMLA), as applicable."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "An employee shall not be terminated for using STD benefits."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "You can use your short-term disability benefit to receive income replacement benefits when you are unable to work due to your own medical reason."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All benefit-eligible employees are automatically enrolled in the STD insurance program."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: leave for the employee's own disability, pregnancy and childbirth included; flag own_illness_leave",
+     "quote": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "An employee shall not be terminated for using STD benefits."
+    },
+    {
+     "field": "duration",
+     "rule": "U6",
+     "answer": "120 calendar days, up_to, taken from the STD benefit the leave is paired with (R11b: the documents count calendar days)",
+     "quote": "up to 120 days (3.9 months)"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved: a formal leave",
+     "quote": "Upon returning from STD, the employee shall resume the duties of his or her regular position or a position of equivalent status, seniority, and pay."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "If you become a Member after the Group Policy Effective Date, you are eligible on the date you become a Member."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of c1 for the birth parent: the pregnancy portion of STD may be used instead of PCMD",
+     "quote": "at the employee’s discretion, the employee may choose to use the pregnancy portion of this leave instead of PCMD."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c7",
+   "institution_label": "Short Term Disability (STD) insurance",
+   "description": "Group short-term disability insurance (The Standard), automatic enrolment with opt-out, premiums shared by employer and employee: 66 2/3% of the first $2,250 of weekly earnings, up to $1,500 a week, after a 14-day waiting period, for up to 120 days; pregnancy and childbirth are covered disabilities.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Pregnancy and childbirth are covered like any other disability; no childbirth-specific period is stated (V1 fails part (i)), so it stays a generic plan (R2, V6): generic_plan_weeks is the short-term entitlement, 120 days.",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "V6",
+    "U6",
+    "R1d",
+    "R11b",
+    "R15",
+    "R15b",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Benefit Eligible Employees; Member: a benefit-eligible regular employee actively at work at least 20 hours each week",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy.",
+   "caregiver_condition": "none",
+   "service_requirement": "none (eligible on the date the employee becomes a Member); actively at work at least 20 hours each week; a 60-day Extended Benefit Waiting Period for pregnancy applies in the first 12 months of coverage to those who enrol late",
+   "entitlement": "guaranteed",
+   "entitlement_note": "All benefit-eligible employees are automatically enrolled; benefits are paid on a qualifying disability under the plan.",
+   "duration": {
+    "value": 120,
+    "units": "calendar_day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum Benefit Period 120 days, beginning at the end of the 14-day Benefit Waiting Period (no benefit is paid for the waiting period); benefits end when long-term disability becomes payable. The certificate says the Group Policy governs where it differs; the policy says the plan document prevails over the policy.",
+   "pay_fraction": "66 2/3% of the first $2,250 of weekly Predisability Earnings, reduced by Deductible Income",
+   "pay_cap": "$1,500 per week before reduction by Deductible Income",
+   "payer": "insurance_plan",
+   "time_window": "14-day Benefit Waiting Period (60 days for late enrolees in their first 12 months of coverage)",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "utah_state_university_c6",
+     "start_offset_weeks": 2,
+     "note": "Benefits begin after the 14-day Benefit Waiting Period (14 calendar days = 2 weeks)."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "utah_state_university_c1",
+     "roles": [
+      "birth"
+     ],
+     "note": "Part of the STD option chosen instead of PCMD (3111.2.5(2))."
+    }
+   ],
+   "flags": [],
+   "evidence": {
+    "mechanism": [
+     "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy.",
+     "STD Benefit: 66 2/3% of the first $2,250 of your Predisability Earnings, reduced by Deductible Income."
+    ],
+    "faculty_group": [
+     "All benefit-eligible employees are automatically enrolled in the STD insurance program.",
+     "A benefit-eligible employee of the Employer who is: a. A regular employee; or",
+     "Actively At Work at least 20 hours each week; and"
+    ],
+    "eligible_parent": [
+     "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy."
+    ],
+    "entitlement": [
+     "All benefit-eligible employees are automatically enrolled in the STD insurance program."
+    ],
+    "duration": [
+     "Maximum Benefit Period means the longest period for which STD Benefits are payable for any one period of continuous Disability, whether from one or more causes.",
+     "It begins at the end of the Benefit Waiting Period.",
+     "(120 days or less)"
+    ],
+    "pay_fraction": [
+     "STD Benefit: 66 2/3% of the first $2,250 of your Predisability Earnings, reduced by Deductible Income.",
+     "Maximum: $1,500 before reduction by Deductible Income.",
+     "It pays 66.67% of your pre-disability earnings, up to $1,500 per week."
+    ],
+    "service_requirement": [
+     "If you become a Member after the Group Policy Effective Date, you are eligible on the date you become a Member.",
+     "Actively At Work at least 20 hours each week; and"
+    ],
+    "sequence": [
+     "For Disability caused by Physical Disease, Pregnancy or Mental Disorder: 14 days",
+     "No STD Benefits are payable for the Benefit Waiting Period or the Extended Benefit Waiting Period.",
+     "at the employee’s discretion, the employee may choose to use the pregnancy portion of this leave instead of PCMD."
+    ],
+    "payer": [
+     "Contributory; you and your Employer share the cost of coverage.",
+     "USU pays a portion of the premium, so you only pay $2.25 semi-monthly.",
+     "Employees may opt out of the STD insurance program within 30 days of hire or annually during the open enrollment period."
+    ],
+    "time_window": [
+     "For Disability caused by Physical Disease, Pregnancy or Mental Disorder: 14 days"
+    ]
+   },
+   "doc_ids": [
+    "2026_12_std_certificate_2024",
+    "2026_04_policy3108_disability_insurance",
+    "2026_11_hr_short_term_disability_page",
+    "2026_09_hr_medical_leave_timeline",
+    "2026_01_policy3111_pcmd_parental_caregiving"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "insurance_plan",
+     "quote": "Contributory; you and your Employer share the cost of coverage."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All benefit-eligible employees are automatically enrolled in the STD insurance program."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent: the employee's own disability, pregnancy included",
+     "quote": "Pregnancy means your pregnancy, childbirth, or related medical conditions, including complications of pregnancy."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "All benefit-eligible employees are automatically enrolled in the STD insurance program."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "120 calendar days, up_to (the plan's short-term entitlement; no childbirth period stated)",
+     "quote": "Maximum Benefit Period means the longest period for which STD Benefits are payable for any one period of continuous Disability, whether from one or more causes."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "66 2/3% to a $1,500 weekly maximum",
+     "quote": "STD Benefit: 66 2/3% of the first $2,250 of your Predisability Earnings, reduced by Deductible Income."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none; Member status",
+     "quote": "If you become a Member after the Group Policy Effective Date, you are eligible on the date you become a Member."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "concurrent_with c6 (the STD leave), start_offset_weeks 2 for the 14-day waiting period; in_lieu_of c1 for the birth parent",
+     "quote": "No STD Benefits are payable for the Benefit Waiting Period or the Extended Benefit Waiting Period."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c8",
+   "institution_label": "Long-Term Disability Insurance Program",
+   "description": "Employer-paid long-term disability insurance for all benefit-eligible employees, replacing 66.67% of pre-disability salary after a 120-day waiting period. Recorded without a length.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: one component, no duration (schema §2).",
+   "rule_applied": [
+    "V6",
+    "R2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All benefit-eligible employees",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "pay_fraction": "66.67% of pre-disability salary",
+   "payer": "insurance_plan",
+   "time_window": "120-day waiting period (met while on short-term disability)",
+   "flags": [
+    "cross_reference_not_saved: LTD summary plan document"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    ],
+    "eligible_parent": [
+     "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program.",
+     "beyond the initial 120 days covered by short-term disability."
+    ],
+    "entitlement": [
+     "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    ],
+    "pay_fraction": [
+     "This insurance replaces 66.67% of your pre-disability salary"
+    ],
+    "payer": [
+     "The University pays the entire premium of the LTD insurance program."
+    ],
+    "time_window": [
+     "120 day waiting period"
+    ]
+   },
+   "doc_ids": [
+    "2026_04_policy3108_disability_insurance",
+    "2026_09_hr_medical_leave_timeline"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "insurance_plan",
+     "quote": "The University pays the entire premium of the LTD insurance program."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent (long-term disability)",
+     "quote": "beyond the initial 120 days covered by short-term disability."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "All benefit-eligible employees are covered under the long-term disability (LTD) insurance program."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "66.67% (HR timeline; the LTD summary plan document is not saved)",
+     "quote": "This insurance replaces 66.67% of your pre-disability salary"
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c9",
+   "institution_label": "Vacation Leave",
+   "description": "Accrued paid vacation (22 days a year for full-time fiscal-year faculty and exempt staff) for any personal purpose; academic-year (9-month) faculty do not accrue vacation.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V3",
+    "schema"
+   ],
+   "faculty_group": "Benefit-Eligible Staff and Fiscal Year Faculty",
+   "faculty_group_note": "Fiscal-year appointees; employees with an academic year base appointment (9-month faculty) do not accrue vacation leave.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "fiscal year base appointment at 50% time or greater",
+   "entitlement": "discretionary",
+   "entitlement_note": "Each use must be authorized in advance by the supervisor, who approves or denies it.",
+   "pay_fraction": "full pay from the accrued balance",
+   "payer": "own_balance",
+   "duration_note": "22 days accrued per 12 months for full-time fiscal-year faculty; up to 30 days carried over.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Benefit-Eligible Staff and Fiscal Year Faculty",
+     "Employees with an academic year base appointment (e.g., 9-month faculty) do not accrue vacation leave."
+    ],
+    "eligible_parent": [
+     "allow employees paid time off to handle personal issues, revitalize, relax, maintain morale, minimize burnout, and return to work refreshed."
+    ],
+    "entitlement": [
+     "All vacation leave, except for emergencies, must be authorized in advance",
+     "USU supervisors are responsible for coordinating, reviewing, approving/denying, and ensuring the vacation leave of staff and fiscal year faculty"
+    ],
+    "pay_fraction": [
+     "For each 12 months of employment, 22 days of vacation leave are accrued."
+    ],
+    "service_requirement": [
+     "Employees with an academic year base appointment (e.g., 9-month faculty) do not accrue vacation leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_policy3100_vacation_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "For each 12 months of employment, 22 days of vacation leave are accrued."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "For each 12 months of employment, 22 days of vacation leave are accrued."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "allow employees paid time off to handle personal issues, revitalize, relax, maintain morale, minimize burnout, and return to work refreshed."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Benefit-Eligible Staff and Fiscal Year Faculty",
+     "quote": "Employees with an academic year base appointment (e.g., 9-month faculty) do not accrue vacation leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: no role named",
+     "quote": "allow employees paid time off to handle personal issues, revitalize, relax, maintain morale, minimize burnout, and return to work refreshed."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "All vacation leave, except for emergencies, must be authorized in advance"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R1",
+     "answer": "own balance",
+     "quote": "For each 12 months of employment, 22 days of vacation leave are accrued."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "fiscal-year appointment",
+     "quote": "Employees with an academic year base appointment (e.g., 9-month faculty) do not accrue vacation leave."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c10",
+   "institution_label": "Leave Without Pay",
+   "description": "Unpaid leave for circumstances including, but not limited to, family and medical leave, short educational programs and political activities: normally granted for up to 12 weeks for family and medical leave and up to one year for other situations, with reinstatement to the previous or a similar position.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2d",
+    "R13",
+    "R9"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Budgeted Employees",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (length of service is a factor supervisors consider)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'Normally, leave without pay will be granted' (V2d); supervisors weigh need and urgency, length of service and the effect on the department.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 weeks for family and medical leave (the FMLA leave, c3) and up to one year for other situations; extensions beyond one year case by case with the President's Office.",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "flags": [
+    "general_purpose",
+    "conditional_refusal: Normally, leave without pay will be granted; supervisors consider the need and urgency, the employee's length of service and the effect on the department's operations"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Employees: Budgeted Employees"
+    ],
+    "eligible_parent": [
+     "These circumstances may include, but are not limited to, family and medical leave, short-term educational programs, and political activities."
+    ],
+    "entitlement": [
+     "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations.",
+     "All such requests will be approved or disapproved and additional information may be requested before a decision is made.",
+     "supervisors should consider the need and urgency, the employee's length of service, the overall effect the absence will have on the department's operations"
+    ],
+    "duration": [
+     "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations.",
+     "Leaves without pay will not be granted for a period greater than one year."
+    ],
+    "service_requirement": [
+     "supervisors should consider the need and urgency, the employee's length of service, the overall effect the absence will have on the department's operations"
+    ],
+    "relief": [
+     "Upon returning to work, the employee will be reinstated to his/her previous position or a similar position of equal value"
+    ]
+   },
+   "doc_ids": [
+    "2026_07_policy3102_leave_without_pay"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "These circumstances may include, but are not limited to, family and medical leave, short-term educational programs, and political activities."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Employees: Budgeted Employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "These circumstances may include, but are not limited to, family and medical leave, short-term educational programs, and political activities."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2d",
+     "answer": "guaranteed_on_request",
+     "quote": "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, up_to",
+     "quote": "Normally, leave without pay will be granted for up to 12 weeks for family and medical leave (see policy 3101) and up to one year for other situations."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "formal leave: all duties relieved",
+     "quote": "Upon returning to work, the employee will be reinstated to his/her previous position or a similar position of equal value"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "supervisors should consider the need and urgency, the employee's length of service, the overall effect the absence will have on the department's operations"
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c11",
+   "institution_label": "Extension of Pre-tenure Probationary Period",
+   "description": "A tenure-eligible faculty member may request a one-year extension of the pre-tenure probationary period, without taking leave, for reasons including medical needs, family responsibilities and the birth or adoption of a child; the provost may approve it; it may be requested up to two times. PCMD users are pointed to this extension.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9",
+    "V3d"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-eligible faculty member",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "family responsibilities (including birth of a child or adoption)",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "The faculty member 'can request'; the provost 'may approve' on the recommendation of the department head and dean (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year per extension. Policy 3111.2.2 restates that a tenure-eligible faculty member approved for PCMD may seek a one-year extension under 4004.1.4(4); it defers to 4004 and is read as part of this provision (V3d).",
+   "use_limit": [
+    {
+     "times": 2,
+     "per": "career",
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "This extension may be requested up to two times.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Faculty",
+     "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    ],
+    "eligible_parent": [
+     "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    ],
+    "entitlement": [
+     "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption).",
+     "the provost may approve an extension of the faculty member's pre-tenure probationary period."
+    ],
+    "duration": [
+     "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    ],
+    "use_limit": [
+     "This extension may be requested up to two times."
+    ],
+    "service_requirement": [
+     "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    ],
+    "description": [
+     "Upon approval of a PCMD request, a tenure-eligible faculty member may seek a one-year extension of her/his pre-tenure probationary period",
+     "When the faculty member that has extended the pre-tenure probationary period goes forward for tenure, expectations will be no greater than if the tenure extension had not been utilized."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_policy4004_tenure_promotion_retention",
+    "2026_01_policy3111_pcmd_parental_caregiving"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable: no pay",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "2 uses per career",
+     "quote": "This extension may be requested up to two times."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "at any time during the tenure process a tenure-eligible faculty member can request an extension of the pre-tenure probationary period for one year for reasons including, but not limited to, medical needs of the faculty member or a family member or family responsibilities (including birth of a child or adoption)."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c12",
+   "institution_label": "Leaves of Absence",
+   "description": "An academic year in which leave without pay is taken does not count toward the pre-tenure probationary period, whatever the purpose of the leave.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "schema"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-eligible faculty member",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration_note": "Each academic year in which leave without pay is taken does not count toward the probationary period; no other length stated.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Individuals: Faculty"
+    ],
+    "eligible_parent": [
+     "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    ],
+    "entitlement": [
+     "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    ],
+    "service_requirement": [
+     "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_policy4004_tenure_promotion_retention"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable: no pay",
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Individuals: Faculty"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: any leave without pay",
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "An academic year(s) in which leave without pay is taken will not count as part of the faculty member's pre-tenure probationary period."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c13",
+   "institution_label": "Leaves of Absence",
+   "description": "When a tenure-eligible faculty member is on any paid leave of absence for one or more semesters in an academic year, the provost may approve an extension of the pre-tenure probationary period (for example for Family and Medical Leave, sick leave, military leave or jury leave).",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-eligible faculty member",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "'The provost may approve' on recommendation (V2).",
+   "duration_note": "Length of the extension not stated; applies to a paid leave of one or more semesters.",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "When a tenure-eligible faculty member is on any leave of absence with pay for one or more semesters in an academic year"
+    ],
+    "eligible_parent": [
+     "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    ],
+    "entitlement": [
+     "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    ],
+    "service_requirement": [
+     "When a tenure-eligible faculty member is on any leave of absence with pay for one or more semesters in an academic year"
+    ]
+   },
+   "doc_ids": [
+    "2026_05_policy4004_tenure_promotion_retention"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable: no pay",
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "When a tenure-eligible faculty member is on any leave of absence with pay for one or more semesters in an academic year"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent: any paid leave",
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "the provost may approve an extension of the faculty member's pre-tenure probationary period in cases such as, but not limited to, Family and Medical Leave, Sick Leave, Military Leave, and Jury and Witness leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "When a tenure-eligible faculty member is on any leave of absence with pay for one or more semesters in an academic year"
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c14",
+   "institution_label": "Pre-tenure Probationary Period",
+   "description": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the department head and dean may recommend a hiatus from the pre-tenure probationary period equal to the duration of the FMLA leave; requests go to the Provost's Office.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R17"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-eligible faculty member",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "The birth of a child or the placement of a child for adoption or foster care with the employee.",
+   "caregiver_condition": "none",
+   "service_requirement": "FMLA eligibility: 12 months and 1,250 hours",
+   "entitlement": "discretionary",
+   "entitlement_note": "Department head and dean 'may recommend'; the request is decided by the Provost's Office (V2).",
+   "duration_note": "A hiatus equal to the duration of the FMLA leave (at most 12 workweeks).",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    ],
+    "eligible_parent": [
+     "The birth of a child or the placement of a child for adoption or foster care with the employee.",
+     "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    ],
+    "entitlement": [
+     "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave.",
+     "All requests must be submitted to the Provost’s Office."
+    ],
+    "service_requirement": [
+     "USU employees who have worked for USU for at least 12 months, and have worked at least 1,250 hours during the 12-month period immediately preceding the leave."
+    ]
+   },
+   "doc_ids": [
+    "2026_02_policy3101_family_medical_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable: no pay",
+     "quote": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "the FMLA's roles",
+     "quote": "The birth of a child or the placement of a child for adoption or foster care with the employee."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "When a tenure-eligible faculty member is on FMLA leave in an academic year, the faculty member's department head or supervisor and dean may recommend a hiatus from the faculty member's pre-tenure probationary period, equal to the duration of the FMLA leave."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "FMLA eligibility",
+     "quote": "USU employees who have worked for USU for at least 12 months, and have worked at least 1,250 hours during the 12-month period immediately preceding the leave."
+    }
+   ]
+  },
+  {
+   "component_id": "utah_state_university_c15",
+   "institution_label": "",
+   "description": "Post-tenure review may be postponed for one year if PCMD is used. The cross-referenced section of the faculty code (4004.12.2) does not contain a postponement.",
+   "mechanism": "other",
+   "mechanism_note": "A postponement of post-tenure review for tenured faculty: neither leave, pay, relief nor a pre-tenure clock extension.",
+   "rule_applied": [
+    "V2",
+    "schema"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All faculty (as defined in 4000.3 and 4000.4); tenured faculty using PCMD",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "All faculty, both male and female, are eligible for PCMD.",
+   "caregiver_condition": "primary",
+   "caregiver_condition_wording": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place.",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "entitlement_note": "'May be postponed' with no stated grant (V2).",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "flags": [
+    "ambiguous: Policy 3111.2.2 points to 4004.12.2 for the postponement, but 4004.12.2 (last revised 2026/08/07) sets a review every five years and states no postponement"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    ],
+    "eligible_parent": [
+     "All faculty, both male and female, are eligible for PCMD."
+    ],
+    "caregiver_condition": [
+     "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    ],
+    "entitlement": [
+     "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    ],
+    "duration": [
+     "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    ],
+    "service_requirement": [
+     "All faculty, both male and female, are eligible for PCMD."
+    ],
+    "flags": [
+     "Following the granting of tenure, faculty will undergo an in-depth post-tenure review every five years",
+     "The PRC will conduct its first Post-Tenure Review in the fall of the faculty member’s sixth year after the granting of tenure and subsequently every five years in the fall semester."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_policy3111_pcmd_parental_caregiving",
+    "2026_05_policy4004_tenure_promotion_retention"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "other",
+     "quote": "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "not applicable: no pay",
+     "quote": "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Covered Employees: All faculty (as defined in 4000.3 and 4000.4)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "PCMD users",
+     "quote": "All faculty, both male and female, are eligible for PCMD."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "primary",
+     "quote": "The faculty member must be the primary caregiver for the newborn or adopted child during the period that PCMD is in place."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "If applicable, post-tenure review (Policy 4004.12.2) may be postponed for one year if PCMD is used."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "All faculty, both male and female, are eligible for PCMD."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents for faculty leave: Policy 3111 (Parental Caregiving with Modified Duties, effective 6/23/2017), Policy 3101 (FMLA, revised 2024/01/05), Policy 3104 (Sick Leave, revised 2022/06/23), Policy 3108 (Disability Insurance Programs, revised 2022/06/23), Policy 3102 (Leave Without Pay, origin 1997), Policy 3100 (Vacation Leave, revised 2022/10/14), Policy 3105 (Other Leave, revised 2023/05/03) and Policy 4004 (Faculty Code, tenure, revised 2026/08/07); with the Standard Insurance STD certificate (effective July 1, 2024), which Policy 3108 says prevails over the policy on STD benefits. The three HR pages (medical leave timeline, FMLA coordination, STD page) are undated summaries, read as in force on their retrieval date; they agree with the policies.",
+  "The university provides no employer-paid parental leave for faculty. Its parental provision is PCMD: one semester of relief from up to six credit hours of teaching at 90% of base salary for a primary caregiver after a birth or adoption, with research and work with graduate students continuing, granted at the university's discretion. A birth mother may instead use the pregnancy portion of short-term disability (insurer-paid 66 2/3% to $1,500 a week after a 14-day wait, up to 120 days); STD is a job-protected leave under Policy 3108. Up to six weeks of the employee's own accrued sick leave may be used after a birth or adoption. FMLA (12 workweeks) runs concurrently with all of these.",
+  "PCMD pay: 3111.2.4 states 90% of base salary for the faculty member on PCMD; 3111.1.1(4) states 95% of salary for each member of a faculty couple who split the six credit hours. The HR FMLA page states 90%. The record codes 90% for a single faculty member and notes the couple's 95%.",
+  "Sick or annual leave may not be used in conjunction with PCMD (3111.2.5(3)); the sick-leave period after a birth (c4) and PCMD are left unlinked because the text bars concurrent use but does not make them alternatives.",
+  "STD enrolment: Policy 3108 says all benefit-eligible employees are automatically enrolled and may opt out; the HR page says an employee who does not enrol as a new employee can enrol at open enrolment, subject to a 60-day Extended Benefit Waiting Period for pregnancy in the first 12 months. The certificate states the insurance is contributory (employer and employee share the premium; the employee pays $2.25 semi-monthly). The member described here is enrolled at hire.",
+  "Vacation leave accrues only to fiscal-year faculty and staff; academic-year (9-month) faculty, the usual tenure-stream appointment, do not accrue it (c9 is recorded with its group).",
+  "Not components: bereavement leave (3105.2.1, three paid days, including the loss of a child through miscarriage or stillbirth), jury and witness leave, special development leave (for developmental purposes, discretionary) and bone marrow or organ donor leave cannot be used for a birth or adoption.",
+  "Policy 3111.2.2 points PCMD users to a one-year pre-tenure extension under 4004.1.4(4) (coded in c11) and to a one-year postponement of post-tenure review under 4004.12.2, which 4004 (revised 2026/08/07) does not contain (c15, flagged).",
+  "Documents cited but not saved: Policies 4000.3 and 4000.4 (faculty definitions), 4003, 4005, 4006, 3005 (Employees with Disabilities), 3103 (Military Leave), 3109 (Worker's Compensation), 3116 (Sabbatical Leave), 3201, 3202, 3205 (Time and Attendance), the LTD summary plan document, the STD Group Policy (which the certificate says governs where it differs), and the HR PCMD request form. None of them is needed for a coded provision except the LTD summary plan document (flagged on c8).",
+  "Birth parent chain: PCMD relief, one 16-week semester at 90% pay (discretionary), with FMLA alongside; or, instead of PCMD, STD leave up to 120 days with the STD benefit from week 3 (concurrent with the leave, offset 2 weeks), FMLA alongside; own sick leave up to six weeks immediately after the birth, FMLA alongside.",
+  "Non-birth parent chain: PCMD relief, one 16-week semester at 90% pay (discretionary), with FMLA alongside; own sick leave up to six weeks immediately after the birth, FMLA alongside."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

@@ -1,0 +1,3823 @@
+{
+ "institution": "Massachusetts Institute of Technology",
+ "slug": "mit",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "In counting years, the semester is the quantum by which years of service are determined"
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_pp_7_5_leaves_teaching_relief",
+   "url": "https://policies.mit.edu/policies-procedures/70-general-employment-policies/75-leaves-absence-and-faculty-teaching-relief",
+   "title": "MIT Policies & Procedures 7.5 Leaves of Absence and Faculty Teaching Relief",
+   "version_or_effective_date": "last updated September 2, 2025",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_02_hr_faculty_leaves",
+   "url": "https://hr.mit.edu/employee-leaves/faculty",
+   "title": "MIT Human Resources: Faculty Leaves (earlier capture)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_03_epm_4_4_family_leaves",
+   "url": "https://policies.mit.edu/employment-policy-manual/40-leave-policies/44-family-leaves",
+   "title": "MIT Employment Policy Manual 4.4 Family Leaves",
+   "version_or_effective_date": "last updated January 4, 2024",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_04_pp_3_2_tenure_process",
+   "url": "https://policies.mit.edu/policies-procedures/30-faculty-appointment-promotion-and-tenure-guidelines/32-tenure-process",
+   "title": "MIT Policies & Procedures 3.2 Tenure Process",
+   "version_or_effective_date": "last updated October 10, 2023",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_05_epm_4_3_injury_illness_pfmla",
+   "url": "https://policies.mit.edu/employment-policy-manual/40-leave-policies/43-leaves-employee-injury-or-illness",
+   "title": "MIT Employment Policy Manual 4.3 Leaves for Employee Injury or Illness",
+   "version_or_effective_date": "last updated January 5, 2026",
+   "retrieved": "2026-10-18"
+  },
+  {
+   "doc_id": "2026_11_4_8_unpaid_leaves",
+   "url": "https://policies.mit.edu/employment-policy-manual/40-leave-policies/48-unpaid-leaves",
+   "title": "MIT Employment Policy Manual 4.8 Unpaid Leaves",
+   "version_or_effective_date": "last updated December 20, 2023",
+   "retrieved": "2026-11-10"
+  },
+  {
+   "doc_id": "2026_12_7_4_benefits_for_faculty_and_staff",
+   "url": "https://policies.mit.edu/policies-procedures/70-general-employment-policies/74-benefits-faculty-and-staff-members",
+   "title": "MIT Policies & Procedures 7.4 Benefits for Faculty and Staff Members",
+   "version_or_effective_date": "last updated June 22, 2026",
+   "retrieved": "2026-11-10"
+  },
+  {
+   "doc_id": "2026_13_hr_faculty_leaves",
+   "url": "https://hr.mit.edu/employee-leaves/faculty",
+   "title": "MIT Human Resources: Faculty Leaves",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_14_hr_overview_employee_leaves_nonfaculty",
+   "url": "https://hr.mit.edu/employee-leaves/overview",
+   "title": "MIT Human Resources: Overview of Employee Leaves",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_15_hr_faqs_employee_leaves",
+   "url": "https://hr.mit.edu/employee-leaves/faqs",
+   "title": "MIT Human Resources: FAQs on Employee Leaves",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_16_hr_long_term_disability_plan",
+   "url": "https://hr.mit.edu/benefits/disability",
+   "title": "MIT Human Resources: Long-Term Disability Plan",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_17_pp_update_history",
+   "url": "https://policies.mit.edu/policies-procedures/update-history",
+   "title": "MIT Policies & Procedures: Update History",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [
+  {
+   "weeks": 26,
+   "components": [
+    "mit_c1",
+    "mit_c2",
+    "mit_c5",
+    "mit_c6",
+    "mit_c7",
+    "mit_c8",
+    "mit_c9",
+    "mit_c10",
+    "mit_c13"
+   ],
+   "roles": [
+    "birth",
+    "nonbirth"
+   ],
+   "note": "Up to 26 weeks in the aggregate of paid sick and family leave per Benefit Year; all PFMLA leaves capped at 26 weeks in a Benefit Year (M.G.L. c. 175M s. 2(c)(1)).",
+   "evidence": [
+    "Employees may take up to 26 weeks, in the aggregate, of total paid leave (that is, sick leave and family leave combined) per Benefit Year.",
+    "As described in that policy, all leaves falling under the PFMLA are limited to 26 weeks in a Benefit Year.",
+    "A covered individual shall not take more than 26 weeks, in the aggregate, of family and medical leave under this chapter in the same benefit year."
+   ],
+   "decision_log": [
+    {
+     "field": "leave_limits",
+     "rule": "R20",
+     "answer": "26 weeks (stated in weeks); covers the faculty medical and family leaves and the PFMLA leaves and their pay, both roles; teaching relief not named, so not included",
+     "quote": "Employees may take up to 26 weeks, in the aggregate, of total paid leave (that is, sick leave and family leave combined) per Benefit Year."
+    }
+   ]
+  }
+ ],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "mit_c1",
+   "institution_label": "Childbirth leave (maternity leave)",
+   "description": "Paid leave for the birth parent's incapacity for pregnancy, childbirth and recovery, under the faculty sick/medical leave policy; a period of eight weeks is generally assumed, longer with medical documentation, at regular salary.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1/V1b: the faculty HR page states a childbirth-specific period with a default length (eight weeks); the pay level (regular salary) comes from the governing faculty medical-leave provision, P&P 7.5.2.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the Faculty (P&P 7.5.2); the HR page addresses MIT faculty",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "birth parent; Childbirth leave (maternity leave)",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "The governing text says the faculty member 'will be paid their regular salary' during the medical leave, and the HR page says childbirth leave 'is paid at 100%'. The surrounding 'may be paid ... up to ... six months' governs the length of long absences; flagged ambiguous.",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "normally"
+   },
+   "duration_note": "'generally assumes a period of incapacity of eight weeks'; longer if supported by medical documentation, within the faculty medical leave (up to, but not normally exceeding, six months).",
+   "pay_fraction": "100% of the faculty member's regular pay",
+   "pay_fraction_pct": 100,
+   "medical_certification": true,
+   "medical_certification_note": "appropriate medical documentation for a period longer than eight weeks",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "'during the actual medical/childbirth leave, no work-related duties are required' (HR page)",
+   "runs_concurrently_with": [
+    "Massachusetts Paid Family and Medical Leave Act",
+    "FMLA"
+   ],
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "mit_c3",
+     "note": "Administrative Teaching Relief covers the weeks of the semester before and/or after the childbirth leave, so it contains the leave (R3b)"
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V1b",
+    "R13",
+    "R9",
+    "R3b",
+    "source_precedence"
+   ],
+   "flags": [
+    "ambiguous: entitlement: the governing paragraph says prolonged absences 'will be treated on an individual basis' and 'may be paid ... up to, but not normally exceeding, a period of six months', and also that the faculty member 'will be paid their regular salary' during the medical leave; read as guaranteed pay during the medical leave"
+   ],
+   "evidence": {
+    "mechanism": [
+     "MIT generally assumes a period of incapacity of eight weeks for childbirth and recovery; that period may be longer if supported by appropriate medical documentation.",
+     "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    ],
+    "faculty_group": [
+     "The information below applies only to MIT faculty."
+    ],
+    "eligible_parent": [
+     "Childbirth leave (maternity leave) covers time that a faculty member cannot work due to:"
+    ],
+    "entitlement": [
+     "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave.",
+     "Childbirth leave, like other sick/medical leaves, is paid at 100% of the faculty member’s regular pay."
+    ],
+    "duration": [
+     "MIT generally assumes a period of incapacity of eight weeks for childbirth and recovery; that period may be longer if supported by appropriate medical documentation."
+    ],
+    "pay_fraction": [
+     "Childbirth leave, like other sick/medical leaves, is paid at 100% of the faculty member’s regular pay."
+    ],
+    "relief": [
+     "Note that during the actual medical/childbirth leave, no work-related duties are required."
+    ],
+    "sequence": [
+     "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    ]
+   },
+   "doc_ids": [
+    "2026_13_hr_faculty_leaves",
+    "2026_01_pp_7_5_leaves_teaching_relief"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1b",
+     "answer": "employer_childbirth_benefit",
+     "quote": "MIT generally assumes a period of incapacity of eight weeks for childbirth and recovery; that period may be longer if supported by appropriate medical documentation."
+    },
+    {
+     "field": "mechanism",
+     "rule": "V1b",
+     "answer": "employer_childbirth_benefit",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "guaranteed",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks, normally (generally assumed; no maximum stated for the childbirth period)",
+     "quote": "MIT generally assumes a period of incapacity of eight weeks for childbirth and recovery; that period may be longer if supported by appropriate medical documentation."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Note that during the actual medical/childbirth leave, no work-related duties are required."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within mit_c3 (relief for the rest of the semester contains the leave)",
+     "quote": "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The information below applies only to MIT faculty."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "MIT generally assumes a period of incapacity of eight weeks for childbirth and recovery; that period may be longer if supported by appropriate medical documentation."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "Childbirth leave (maternity leave) covers time that a faculty member cannot work due to:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of the faculty member's regular pay",
+     "quote": "Childbirth leave, like other sick/medical leaves, is paid at 100% of the faculty member’s regular pay."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c2",
+   "institution_label": "Prolonged Absence Due to Serious Health Condition",
+   "description": "Faculty sick/medical leave pay: short justifiable absences are paid in full, and a prolonged absence for the faculty member's own serious health condition (including pregnancy and childbirth) may be paid at regular salary for up to, but not normally more than, six months.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A general medical-leave pay provision for any serious health condition; its childbirth period is coded separately as mit_c1 (V1). U6 not applied: the text pays an absence 'treated on an individual basis' and does not grant a leave of absence for a stated period; job-protected medical leave comes from the PFMLA (mit_c8) and FMLA (mit_c11).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'members of the Faculty' (P&P 7.5.2)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a faculty member’s serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Same paragraph as mit_c1: regular salary during the medical leave; length individually determined up to six months.",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'up to, but not normally exceeding, a period of six months' (Q1: up_to, 'normally' kept here). Short absences: 'A reasonable number of justifiable absences are paid in full', no stated number.",
+   "pay_fraction": "regular salary",
+   "pay_fraction_pct": 100,
+   "medical_certification": true,
+   "medical_certification_note": "'Medical evidence may be required by the department'",
+   "runs_concurrently_with": [
+    "Massachusetts Paid Family and Medical Leave Act"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c1",
+     "note": "the childbirth period is the start of the medical leave"
+    }
+   ],
+   "rule_applied": [
+    "V1",
+    "V6",
+    "Q1",
+    "U5",
+    "U6"
+   ],
+   "flags": [
+    "ambiguous: entitlement: the governing paragraph says prolonged absences 'will be treated on an individual basis' and 'may be paid ... up to, but not normally exceeding, a period of six months', and also that the faculty member 'will be paid their regular salary' during the medical leave; read as guaranteed pay during the medical leave",
+    "own_illness_leave"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Cases of a prolonged absence due to a faculty member’s serious health condition will be treated on an individual basis",
+     "may be paid for the duration of the absence up to, but not normally exceeding, a period of six months"
+    ],
+    "faculty_group": [
+     "There is no formal method of sick leave accrual or accounting for members of the Faculty."
+    ],
+    "eligible_parent": [
+     "Cases of a prolonged absence due to a faculty member’s serious health condition will be treated on an individual basis"
+    ],
+    "entitlement": [
+     "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave.",
+     "Faculty are provided paid sick/medical leave when they cannot work because of: minor illness or injury, medical appointments, and serious health conditions."
+    ],
+    "duration": [
+     "may be paid for the duration of the absence up to, but not normally exceeding, a period of six months"
+    ],
+    "pay_fraction": [
+     "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    ],
+    "sequence": [
+     "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Cases of a prolonged absence due to a faculty member’s serious health condition will be treated on an individual basis"
+    },
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "may be paid for the duration of the absence up to, but not normally exceeding, a period of six months"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "guaranteed",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "6 months up_to",
+     "quote": "may be paid for the duration of the absence up to, but not normally exceeding, a period of six months"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "Cases of a prolonged absence due to a faculty member’s serious health condition will be treated on an individual basis"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with mit_c1",
+     "quote": "Childbirth leave, like other sick/medical leaves, is paid at 100% of the faculty member’s regular pay."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "There is no formal method of sick leave accrual or accounting for members of the Faculty."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Cases of a prolonged absence due to a faculty member’s serious health condition will be treated on an individual basis"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "regular salary",
+     "quote": "The faculty member will be paid their regular salary under the Modified Annual Plan (MAP) during their medical leave."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c3",
+   "institution_label": "Administrative Teaching Relief related to Prolonged Medical Leave",
+   "description": "Relief from teaching and administrative duties, at full pay, for the weeks of a semester before and/or after a prolonged medical leave (including childbirth) when at least six weeks of the leave fall in a teaching semester; research and advising continue. Granted by the dean's office case by case.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'a faculty member' (P&P 7.5.3)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "the birth parent; their own serious health condition (including recovery from childbirth)",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "The governing text (P&P 7.5.2, 7.5.3) says the dean's office 'may grant' the relief 'on a case-by-case basis', depending on 'the needs of the department'. The HR page says the Dean's office 'will normally grant such requests from the birth parent', which alone would be guaranteed_on_request with a conditional refusal (V2d); the governing document decides (source precedence).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "duration_note": "The weeks of the semester before and/or after the medical leave; coded as the semester that contains the leave (R3b).",
+   "time_window": "at least six continuous weeks of the medical leave fall during a semester in which the faculty member would otherwise be teaching",
+   "pay_fraction": "100% of a faculty member's regular pay",
+   "pay_fraction_pct": 100,
+   "medical_certification": true,
+   "medical_certification_note": "appropriate medical documentation upon request",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "HR page: 'continues their research and advising duties, and is relieved of teaching and administrative duties'.",
+   "rule_applied": [
+    "V2",
+    "R3b",
+    "R4",
+    "source_precedence"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    ],
+    "eligible_parent": [
+     "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth).",
+     "The Dean's office will normally grant such requests from the birth parent."
+    ],
+    "entitlement": [
+     "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth).",
+     "This Administrative Teaching Relief may be granted by the dean’s office on a case-by-case basis."
+    ],
+    "duration": [
+     "If at least six continuous weeks of a medical leave fall during a semester when a faculty member otherwise would be teaching, Administrative Teaching Relief may be available in that semester immediately before and/or after the medical leave, depending on the timing of the leave and the needs of the department."
+    ],
+    "pay_fraction": [
+     "Administrative Teaching Relief is paid at 100% of a faculty member’s regular pay."
+    ],
+    "relief": [
+     "During the Administrative Teaching Relief period, the faculty member continues their research and advising duties, and is relieved of teaching and administrative duties."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "This Administrative Teaching Relief may be granted by the dean’s office on a case-by-case basis."
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "discretionary",
+     "quote": "The Dean's office will normally grant such requests from the birth parent."
+    },
+    {
+     "field": "duration",
+     "rule": "R3b",
+     "answer": "1 semester (the semester containing the leave)",
+     "quote": "If at least six continuous weeks of a medical leave fall during a semester when a faculty member otherwise would be teaching, Administrative Teaching Relief may be available in that semester immediately before and/or after the medical leave, depending on the timing of the leave and the needs of the department."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Administrative Teaching Relief is paid at 100% of a faculty member’s regular pay."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "During the Administrative Teaching Relief period, the faculty member continues their research and advising duties, and is relieved of teaching and administrative duties."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "Upon request from a department, the dean's office may grant Administrative Teaching Relief for the weeks during a semester before and/or after a faculty member's prolonged medical leave due to their own serious health condition (including recovery from childbirth)."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of a faculty member's regular pay",
+     "quote": "Administrative Teaching Relief is paid at 100% of a faculty member’s regular pay."
+    },
+    {
+     "field": "relief",
+     "rule": "schema",
+     "answer": "{\"teaching\": \"relieved\", \"service_admin\": \"relieved\", \"research\": \"continues\", \"advising_supervision\": \"continues\", \"clinical\": \"continues\"}",
+     "quote": "During the Administrative Teaching Relief period, the faculty member continues their research and advising duties, and is relieved of teaching and administrative duties."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c4",
+   "institution_label": "Teaching Relief for Childcare and Bonding",
+   "description": "One semester of release from teaching and administrative duties at full pay for a faculty parent who commits to spending the majority of academic time caring for a newborn, adopted or foster child; thesis advising and research continue. An alternative to Continuous Bonding Leave.",
+   "mechanism": "modified_duties",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Faculty members, regardless of gender'",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Faculty members, regardless of gender; a newborn child or a child newly placed with them for adoption or foster care",
+   "caregiver_condition": "majority_or_50pct",
+   "caregiver_condition_wording": "commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'will be released' on the faculty member's written notification; the department's role is to cover teaching. Starting in the semester of an expected birth needs departmental approval.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "time_window": "any term that begins within one year after the arrival of a child; with departmental approval, from the beginning of the semester in which a child is expected",
+   "notice": "written notification to the department head, as far in advance as possible (normally one semester)",
+   "pay_fraction": "full pay",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "Released from teaching and administrative duties; thesis advising and the research program continue. The department may end the relief or change the pay if the faculty member does not spend the majority of academic time on child care. HR page: considered a reduced-schedule bonding leave under the PFMLA.",
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "mit_c5"
+    },
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c1",
+     "roles": [
+      "birth"
+     ],
+     "note": "for birth parents, parental leave follows the childbirth leave"
+    },
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "and any Administrative Teaching Relief in the semester of the birth"
+    }
+   ],
+   "rule_applied": [
+    "R4",
+    "R4b",
+    "R6",
+    "R3d",
+    "R15b",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "eligible_parent": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "caregiver_condition": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "entitlement": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "duration": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "pay_fraction": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "relief": [
+     "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    ],
+    "sequence": [
+     "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement.",
+     "For birth parents, parental leave follows the medical/childbirth leave and any Administrative Teaching Relief in the semester of the birth."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "majority_or_50pct",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of mit_c5",
+     "quote": "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3d",
+     "answer": "consecutive_after mit_c1 and mit_c3 (birth parent)",
+     "quote": "For birth parents, parental leave follows the medical/childbirth leave and any Administrative Teaching Relief in the semester of the birth."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 semester exact",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    },
+    {
+     "field": "relief",
+     "rule": "schema",
+     "answer": "{\"teaching\": \"relieved\", \"service_admin\": \"relieved\", \"research\": \"continues\", \"advising_supervision\": \"continues\", \"clinical\": \"continues\"}",
+     "quote": "Faculty members, regardless of gender, who commit to spending the majority of their academic time on the care of and responsibility for a newborn child or a child newly placed with them for adoption or foster care will be released from teaching and administrative duties for one semester at full pay, but they will continue to be expected to fulfill their thesis-advising responsibilities and sustain their research program."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c5",
+   "institution_label": "Continuous Bonding Leave",
+   "description": "Up to 12 consecutive weeks of leave with no work duties for a new faculty parent, within the academic year and concluding within one year of the birth or placement; an alternative to Teaching Relief. Its pay (four weeks at full pay, then State Formula Rate) is coded in mit_c6 and mit_c7.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The leave itself; its two pay stages are separate components (V4).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Faculty members who become new parents'",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may take parental leave either as Teaching Relief ... or as Continuous Bonding Leave': the faculty member chooses (V2).",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "time_window": "consecutive weeks during the 9-month academic year; must conclude within one year of the child's birth, adoption, or foster placement; summer months generally do not count",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "HR page: 'no work duties'",
+   "runs_concurrently_with": [
+    "Massachusetts Paid Family and Medical Leave Act"
+   ],
+   "sequence": [
+    {
+     "relation": "in_lieu_of",
+     "component_id": "mit_c4"
+    },
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c1",
+     "roles": [
+      "birth"
+     ]
+    },
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c3",
+     "roles": [
+      "birth"
+     ]
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "V4",
+    "R9",
+    "R15b",
+    "R3d"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "eligible_parent": [
+     "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    ],
+    "entitlement": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "duration": [
+     "Continuous Bonding Leave may be taken for up to 12 weeks in a Benefit Year"
+    ],
+    "relief": [
+     "12 consecutive weeks of Continuous Bonding Leave with no work duties; reduced pay"
+    ],
+    "sequence": [
+     "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement.",
+     "For birth parents, parental leave follows the medical/childbirth leave and any Administrative Teaching Relief in the semester of the birth."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "mechanism",
+     "rule": "V4",
+     "answer": "unpaid_leave",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved",
+     "quote": "12 consecutive weeks of Continuous Bonding Leave with no work duties; reduced pay"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of mit_c4",
+     "quote": "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after mit_c1 and mit_c3 (birth parent)",
+     "quote": "For birth parents, parental leave follows the medical/childbirth leave and any Administrative Teaching Relief in the semester of the birth."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "12 week up_to",
+     "quote": "Continuous Bonding Leave may be taken for up to 12 weeks in a Benefit Year"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c6",
+   "institution_label": "",
+   "description": "Full pay for the first four weeks of Continuous Bonding Leave.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty taking Continuous Bonding Leave",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 4,
+    "units": "week",
+    "qualifier": "exact"
+   },
+   "pay_fraction": "full pay",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "mit_c5"
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "mit_c4"
+    }
+   ],
+   "rule_applied": [
+    "V4",
+    "R15b",
+    "R9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "eligible_parent": [
+     "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    ],
+    "entitlement": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "duration": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    ],
+    "pay_fraction": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    ],
+    "sequence": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate",
+     "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V4",
+     "answer": "employer_paid_leave",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "within mit_c5; in_lieu_of mit_c4",
+     "quote": "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "12 consecutive weeks of Continuous Bonding Leave with no work duties; reduced pay"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "4 week exact",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c7",
+   "institution_label": "",
+   "description": "Pay at the Massachusetts PFML State Formula Rate for the remaining (up to eight) weeks of Continuous Bonding Leave, paid by MIT under its PFMLA plan.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "Massachusetts Paid Family and Medical Leave family (bonding) benefit (program table: family and medical leave benefit; family leave -> government_benefit, M1), which MIT meets through its own PFMLA plan and payroll.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty taking Continuous Bonding Leave",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "State Formula Rate (weekly maximum $1,230.39 in 2026)",
+   "pay_cap": "In 2026, the maximum weekly benefit rate is $1,230.39.",
+   "statute_source": "M.G.L. c. 175M s. 2(a)(1)(i), (c)(1); s. 3",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c6",
+     "note": "The statute's 7-day unpaid wait (c. 175M s. 3(a)) delays nothing here: MIT's private plan requires no waiting period, s. 2(c)(1) waives it for family leave that follows a childbirth medical leave, and this stage begins only after four weeks of full pay."
+    },
+    {
+     "relation": "in_lieu_of",
+     "component_id": "mit_c4"
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "R14",
+    "R21",
+    "V4",
+    "R15b",
+    "V2"
+   ],
+   "flags": [
+    "cross_reference_not_saved: MIT PFMLA Plan (MIT login required)"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate",
+     "MIT has adopted a detailed plan setting out its legal obligations under the PFMLA"
+    ],
+    "faculty_group": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "eligible_parent": [
+     "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    ],
+    "entitlement": [
+     "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    ],
+    "duration": [
+     "Pay: First 4 weeks at full pay; remaining time (up to 8 weeks) at the State Formula Rate."
+    ],
+    "pay_fraction": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate",
+     "In 2026, the maximum weekly benefit rate is $1,230.39."
+    ],
+    "sequence": [
+     "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate",
+     "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies.",
+     "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves",
+    "2026_05_epm_4_3_injury_illness_pfmla",
+    "2026_15_hr_faqs_employee_leaves",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "MIT has adopted a detailed plan setting out its legal obligations under the PFMLA"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks up_to",
+     "quote": "Pay: First 4 weeks at full pay; remaining time (up to 8 weeks) at the State Formula Rate."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "consecutive_after mit_c6, no start_offset_weeks (waiting period waived by MIT's plan)",
+     "quote": "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15b",
+     "answer": "in_lieu_of mit_c4",
+     "quote": "A faculty member may take either Continuous Bonding Leave or Teaching Relief but not both for the same birth, adoption, or foster placement."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members who become new parents may take parental leave either as Teaching Relief (described in Section 7.5.3) or as Continuous Bonding Leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Parental leave is available for all faculty parents – birth parents, their spouses or partners, adoptive parents, and parents of children in foster placement."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "State Formula Rate (weekly maximum $1,230.39 in 2026)",
+     "quote": "Continuous Bonding Leave is paid for four weeks at full pay followed by eight weeks at the State Formula Rate"
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c8",
+   "institution_label": "Massachusetts Paid Family and Medical Leave Act",
+   "description": "Job-protected medical leave for the employee's own serious health condition, including pregnancy, childbirth and recovery, up to 20 weeks in a benefit year (26 weeks of family and medical leave combined).",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The statutory job-protected leave; its pay for faculty is the faculty medical-leave pay (mit_c1, mit_c2) and the PFML benefit met through MIT's plan (mit_c9).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act'",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a covered individual with a serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "service_requirement": "covered individual: services localized in Massachusetts and the financial eligibility of M.G.L. c. 151A s. 24(a)",
+   "medical_certification": true,
+   "medical_certification_note": "serious health condition certified by a health care provider",
+   "statute_source": "M.G.L. c. 175M s. 2(a)(2), (c)(1), (e)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA",
+    "M.G.L. c. 149 s. 105D"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c1",
+     "note": "statutory leave alongside the paid childbirth leave (S1)"
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "U5",
+    "S1",
+    "R13"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: MIT PFMLA Plan (MIT login required)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    ],
+    "eligible_parent": [
+     "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position.",
+     "The term Serious Health Condition includes any period of incapacity due to pregnancy or for prenatal care, and for childbirth and recovery from childbirth"
+    ],
+    "entitlement": [
+     "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    ],
+    "duration": [
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year.",
+     "Up to 20 weeks of paid leave per year for an employee’s own serious health condition"
+    ],
+    "service_requirement": [
+     "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    ],
+    "sequence": [
+     "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves",
+    "2026_05_epm_4_3_injury_illness_pfmla",
+    "2026_15_hr_faqs_employee_leaves",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks up_to",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own serious health condition, including childbirth)",
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with mit_c1",
+     "quote": "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "covered individual (Massachusetts work, financial eligibility)",
+     "quote": "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c9",
+   "institution_label": "Massachusetts Paid Family and Medical Leave Act",
+   "description": "The PFML weekly benefit for the employee's own serious health condition (up to 20 weeks), which MIT meets for faculty through its own medical-leave pay; no childbirth period is stated for it.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "M1: a state benefit for the employee's own disability is a generic plan unless the documents state a childbirth period with its length; neither the statute nor the documents do for the PFML benefit itself (the eight-week period is MIT's, coded in mit_c1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty eligible under the PFMLA",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a covered individual with a serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "State Formula Rate",
+   "service_requirement": "covered individual: services localized in Massachusetts and the financial eligibility of M.G.L. c. 151A s. 24(a)",
+   "statute_source": "M.G.L. c. 175M s. 2(c)(1), (d); s. 3",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c2",
+     "note": "MIT meets the PFML benefit through its own medical-leave pay (M1); the statute's 7-day unpaid wait (s. 3(a)) is not applied under MIT's private plan"
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "U2",
+    "R21",
+    "U5"
+   ],
+   "flags": [
+    "cross_reference_not_saved: MIT PFMLA Plan (MIT login required)"
+   ],
+   "evidence": {
+    "mechanism": [
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year.",
+     "Up to 20 weeks of paid leave per year for an employee’s own serious health condition"
+    ],
+    "faculty_group": [
+     "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    ],
+    "eligible_parent": [
+     "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    ],
+    "entitlement": [
+     "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    ],
+    "duration": [
+     "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year.",
+     "Up to 20 weeks of paid leave per year for an employee’s own serious health condition"
+    ],
+    "pay_fraction": [
+     "The Massachusetts Paid Family and Medical Leave Act (PFMLA) provides certain job-protected medical and family leaves to eligible employees, paid at the State Formula Rate."
+    ],
+    "service_requirement": [
+     "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    ],
+    "sequence": [
+     "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap.",
+     "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_05_epm_4_3_injury_illness_pfmla",
+    "2026_15_hr_faqs_employee_leaves",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_96_ma_gl_175m_s3_benefits"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "MIT has adopted a detailed plan setting out its legal obligations under the PFMLA"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "20 weeks up_to",
+     "quote": "A covered individual shall not be eligible for medical leave for more than 20 weeks in a benefit year."
+    },
+    {
+     "field": "sequence",
+     "rule": "M1",
+     "answer": "concurrent_with mit_c2",
+     "quote": "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "no start_offset_weeks: MIT's private plan has no waiting period",
+     "quote": "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "covered individual",
+     "quote": "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "Medical leave shall be available to any covered individual with a serious health condition that makes the covered individual unable to perform the functions of the covered individual's position."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "State Formula Rate",
+     "quote": "The Massachusetts Paid Family and Medical Leave Act (PFMLA) provides certain job-protected medical and family leaves to eligible employees, paid at the State Formula Rate."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c10",
+   "institution_label": "Massachusetts Paid Family and Medical Leave Act",
+   "description": "Job-protected family leave of up to 12 weeks in a benefit year to bond with a child in the 12 months after birth, adoption or foster placement; for a birth parent it may immediately follow medical leave for pregnancy or recovery, within 26 weeks combined.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The statutory job-protected leave; its pay for faculty is the Continuous Bonding Leave pay (mit_c6, mit_c7).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act'",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "to bond with the covered individual's child during the first 12 months after the child's birth",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "time_window": "during the first 12 months after the child's birth or placement",
+   "service_requirement": "covered individual: services localized in Massachusetts and the financial eligibility of M.G.L. c. 151A s. 24(a)",
+   "statute_source": "M.G.L. c. 175M s. 2(a)(1)(i), (c)(1), (e)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "FMLA",
+    "M.G.L. c. 149 s. 105D"
+   ],
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "mit_c8",
+     "roles": [
+      "birth"
+     ],
+     "note": "S1a: the statute provides family leave immediately following medical leave for pregnancy or recovery from childbirth, within the 26-week aggregate"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c5",
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "S1: alongside the institution's bonding leave"
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "S1a",
+    "R13"
+   ],
+   "flags": [
+    "cross_reference_not_saved: MIT PFMLA Plan (MIT login required)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    ],
+    "eligible_parent": [
+     "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth"
+    ],
+    "entitlement": [
+     "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth"
+    ],
+    "duration": [
+     "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year",
+     "Up to 12 weeks of paid leave per year for the birth, adoption, or foster care placement of a child"
+    ],
+    "service_requirement": [
+     "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    ],
+    "sequence": [
+     "Nothing in this section shall prevent a covered individual from taking a medical leave during pregnancy or recovery from childbirth if supported by documentation by a health care provider that is immediately followed by family leave, in which case the 7 day waiting period for family leave shall not be required.",
+     "A covered individual shall not take more than 26 weeks, in the aggregate, of family and medical leave under this chapter in the same benefit year."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_05_epm_4_3_injury_illness_pfmla",
+    "2026_15_hr_faqs_employee_leaves",
+    "2026_95_ma_gl_175m_s2_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An employee who has taken family or medical leave shall be restored to the employee's previous position or to an equivalent position"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 weeks up_to",
+     "quote": "A covered individual shall not be eligible for more than 12 weeks of family leave in a benefit year"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1a",
+     "answer": "consecutive_after mit_c8 (birth parent)",
+     "quote": "Nothing in this section shall prevent a covered individual from taking a medical leave during pregnancy or recovery from childbirth if supported by documentation by a health care provider that is immediately followed by family leave, in which case the 7 day waiting period for family leave shall not be required."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with mit_c5 (non-birth parent)",
+     "quote": "Any sick/medical leave used by a faculty member will run concurrently with the PFMLA to the extent of any overlap."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "covered individual",
+     "quote": "MIT employees are covered by the PFMLA if they perform services that are localized in Massachusetts and if they meet the financial eligibility criteria set forth in MIT's PFMLA Plan"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty members may also be eligible for leaves under the Massachusetts Paid Family and Medical Leave Act, as described in the MIT Employment Policy Manual Section 4.3.7."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Family leave shall be available to any covered individual for any of the following reasons: (i) to bond with the covered individual's child during the first 12 months after the child's birth"
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c11",
+   "institution_label": "Leaves Provided Under the Family and Medical Leave Act",
+   "description": "Unpaid job-protected FMLA leave of up to 12 workweeks in 12 months for the employee's own serious health condition (including pregnancy and childbirth) or the birth, adoption or foster placement of a child; runs concurrently with MIT's paid leaves and the PFMLA.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'regular full-time or part-time employees who are working 50% or more of a normal workweek' (EPM 4.8.3); P&P 7.5 refers faculty to the FMLA",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Birth and care of the employee's newborn child; Placement of a child with the employee for adoption or foster care; Employee's own serious health condition (including conditions related to pregnancy and childbirth)",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "exact"
+   },
+   "service_requirement": "employed by MIT for at least one year, working 50% or more of a normal workweek (statute: 12 months and 1,250 hours)",
+   "time_window": "parental leave completed within 12 months of the birth or placement",
+   "dual_employee_rule": "Spouses both employed by MIT: combined total of 12 weeks for the care of a new child",
+   "statute_source": "29 U.S.C. 2612(a)(1); 2611(2)",
+   "statute_verified": true,
+   "runs_concurrently_with": [
+    "Massachusetts Paid Family and Medical Leave Act"
+   ],
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c1"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c5"
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "U8",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "MIT provides these unpaid leaves to regular full-time or part-time employees who are working 50% or more of a normal workweek and who have been employed by the Institute for a least one year."
+    ],
+    "eligible_parent": [
+     "Birth and care of the employee's newborn child (leave must be completed within 12 months of the date of birth)",
+     "Employee's own serious health condition (including conditions related to pregnancy and childbirth);"
+    ],
+    "entitlement": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:",
+     "Eligible employees are entitled to leave of up to 12 weeks in a 12-month period."
+    ],
+    "duration": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "service_requirement": [
+     "MIT provides these unpaid leaves to regular full-time or part-time employees who are working 50% or more of a normal workweek and who have been employed by the Institute for a least one year.",
+     "for at least 1,250 hours of service with such employer during the previous 12-month period."
+    ],
+    "sequence": [
+     "Leaves under the FMLA, the PFMLA, and MIT’s paid sick and family leave benefits all run concurrently with one another"
+    ]
+   },
+   "doc_ids": [
+    "2026_11_4_8_unpaid_leaves",
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "decision_log": [
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks (statute; MIT text 'up to 12 weeks')",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "While all leave under the FMLA are unpaid"
+    },
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "While all leave under the FMLA are unpaid"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with mit_c1 and mit_c5",
+     "quote": "Leaves under the FMLA, the PFMLA, and MIT’s paid sick and family leave benefits all run concurrently with one another"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of employment and 50% effort; within two years",
+     "quote": "MIT provides these unpaid leaves to regular full-time or part-time employees who are working 50% or more of a normal workweek and who have been employed by the Institute for a least one year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "MIT provides these unpaid leaves to regular full-time or part-time employees who are working 50% or more of a normal workweek and who have been employed by the Institute for a least one year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Employee's own serious health condition (including conditions related to pregnancy and childbirth);"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "Birth and care of the employee's newborn child (leave must be completed within 12 months of the date of birth)"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c12",
+   "institution_label": "Massachusetts Parental Leave Act",
+   "description": "Up to eight weeks of unpaid leave per child under the Massachusetts Parental Leave Act for the birth, adoption or court-ordered placement of a child, running concurrently with maternity, parental and bonding leave.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'Employees ... employed for at least 3 consecutive months in a benefits-eligible capacity' (EPM 4.4.1.3; the statute covers all employees)",
+   "eligible_parent": [
+    "birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "eligible new parents",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "service_requirement": "at least 3 consecutive months in a benefits-eligible capacity",
+   "notice": "at least 2 weeks",
+   "dual_employee_rule": "if both parents work for MIT, only eight weeks' unpaid leave per child is granted to both parents",
+   "statute_source": "M.G.L. c. 149 s. 105D",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c1"
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c5"
+    }
+   ],
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1"
+   ],
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "Employees are eligible for unpaid leave under this law if they have been employed for at least 3 consecutive months in a benefits-eligible capacity and if they provide MIT with at least 2 weeks of notice of the need for leave."
+    ],
+    "eligible_parent": [
+     "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    ],
+    "entitlement": [
+     "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    ],
+    "duration": [
+     "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above",
+     "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    ],
+    "service_requirement": [
+     "Employees are eligible for unpaid leave under this law if they have been employed for at least 3 consecutive months in a benefits-eligible capacity and if they provide MIT with at least 2 weeks of notice of the need for leave."
+    ],
+    "sequence": [
+     "This time runs concurrently with any leaves for maternity leave, parental leave, and bonding leave to the extent permissible under state and federal law."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_epm_4_4_family_leaves",
+    "2026_95_ma_gl_175m_s2_leave",
+    "2026_180_ma_gl_149_s105d_parental_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "8 weeks up_to (stated by the policy; statute not saved)",
+     "quote": "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    },
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with mit_c1 and mit_c5",
+     "quote": "This time runs concurrently with any leaves for maternity leave, parental leave, and bonding leave to the extent permissible under state and federal law."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "3 consecutive months",
+     "quote": "Employees are eligible for unpaid leave under this law if they have been employed for at least 3 consecutive months in a benefits-eligible capacity and if they provide MIT with at least 2 weeks of notice of the need for leave."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Employees are eligible for unpaid leave under this law if they have been employed for at least 3 consecutive months in a benefits-eligible capacity and if they provide MIT with at least 2 weeks of notice of the need for leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Under Massachusetts law, eligible new parents may take up to eight weeks of unpaid leave for the same reasons as set forth above"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, adoptive",
+     "quote": "shall be entitled to 8 weeks of parental leave for the purpose of giving birth or for the placement of a child under the age of 18"
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c13",
+   "institution_label": "Leave to care for Family Member with a Serious Health Condition",
+   "description": "Up to 12 weeks in a benefit year to care for a family member with a serious health condition; the first five days a year are paid in full as sick-family absences, the rest may be paid at the State Formula Rate.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Coded as the leave; its pay (State Formula Rate after five days, arranged case by case) counts in no paid figure for family care (U5).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'A faculty member'",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "to care for a Family Member with a Serious Health Condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'may take up to 12 weeks': the faculty member's option (V2); also the PFMLA family leave right.",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Pay: up to 40 hours a year of family-care absences paid in full; any further family leave 'may be paid at the State Formula Rate' (HR: specifics of pay arranged case by case).",
+   "medical_certification": true,
+   "medical_certification_note": "serious health condition of the family member",
+   "runs_concurrently_with": [
+    "Massachusetts Paid Family and Medical Leave Act",
+    "FMLA"
+   ],
+   "rule_applied": [
+    "U5",
+    "V2",
+    "R13"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    ],
+    "eligible_parent": [
+     "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    ],
+    "entitlement": [
+     "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    ],
+    "duration": [
+     "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of the birth parent)",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "mechanism",
+     "rule": "U5",
+     "answer": "unpaid_leave",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "12 week up_to",
+     "quote": "A faculty member may take up to 12 weeks in a Benefit Year to care for a Family Member with a Serious Health Condition. Any such family leave over five days per year may be paid at the State Formula Rate"
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c14",
+   "institution_label": "Extension of Tenure Clock for Faculty Leaves",
+   "description": "Automatic one-year extension of the tenure probationary period for a birth parent, for each birth event; the faculty member may opt out.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in their tenure probationary period",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "birth parents",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "Twins or multiple births are one event (one year). Extensions for birth and adoptive parents do not count toward the general two-year maximum.",
+   "rule_applied": [
+    "U9",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a faculty member who becomes a new parent by birth or adoption during their tenure probationary period may have that period extended as described below."
+    ],
+    "eligible_parent": [
+     "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    ],
+    "entitlement": [
+     "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    ],
+    "duration": [
+     "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a faculty member who becomes a new parent by birth or adoption during their tenure probationary period may have that period extended as described below."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "a faculty member who becomes a new parent by birth or adoption during their tenure probationary period may have that period extended as described below."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year exact",
+     "quote": "For birth parents, a one-year extension is automatic because of their prolonged medical leave, though they may choose to opt out of the extension."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c15",
+   "institution_label": "Extension of Tenure Clock for Faculty Leaves",
+   "description": "One-year tenure-clock extension for a non-birth or adoptive parent who, for at least six of the first twelve months, spends the majority of academic time caring for the child and is its primary or equal caregiver.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in their tenure probationary period",
+   "eligible_parent": [
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "other parents by birth or adoption",
+   "caregiver_condition": "equal_or_more_than_partner",
+   "caregiver_condition_wording": "will be the primary or equal caregiver for the child",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "time_window": "for at least six months within the first 12 months after the child's birth or adoption",
+   "rule_applied": [
+    "R6",
+    "U9",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a faculty member who becomes a new parent by birth or adoption during their tenure probationary period may have that period extended as described below."
+    ],
+    "eligible_parent": [
+     "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    ],
+    "caregiver_condition": [
+     "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    ],
+    "entitlement": [
+     "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    ],
+    "duration": [
+     "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process",
+    "2026_13_hr_faculty_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "equal_or_more_than_partner",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a faculty member who becomes a new parent by birth or adoption during their tenure probationary period may have that period extended as described below."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"non_birth_parent\", \"adoptive\"]",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year exact",
+     "quote": "For other parents by birth or adoption, a one-year extension will be granted if, for at least six months within the first 12 months after the child’s birth or adoption (1) the faculty member will be spending the majority of their academic time on caring for the child; and (2) will be the primary or equal caregiver for the child."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c16",
+   "institution_label": "Extension of Tenure Clock for Faculty Leaves",
+   "description": "Tenure-clock extension for foster parents, on written request, granted only by the Provost case by case.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in their tenure probationary period",
+   "eligible_parent": [
+    "foster"
+   ],
+   "eligible_parent_wording": "foster parents",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "rule_applied": [
+    "V2",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    ],
+    "eligible_parent": [
+     "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    ],
+    "entitlement": [
+     "only the Provost can grant the request."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "only the Provost can grant the request."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"foster\"]",
+     "quote": "foster parents who wish to request an extension of the tenure clock should submit their request in writing to the Provost"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c17",
+   "institution_label": "Family Care; Medical Leave; Personal Leave",
+   "description": "Tenure-clock extension on request for other family reasons (care of a seriously ill family member or a member of the armed services) or a prolonged medical leave.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty in their tenure probationary period",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "A faculty member with a prolonged medical leave; care for a family member with a serious health condition",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "Generally the maximum total extension is two years; extensions for birth and adoptive parents do not count toward it.",
+   "time_window": "may not be requested during the academic year in which tenure would normally be decided",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "U5",
+    "U9"
+   ],
+   "flags": [
+    "ambiguous: restriction: tenure clock extensions generally limited to two years in total (birth and adoption extensions excluded)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    ],
+    "eligible_parent": [
+     "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    ],
+    "entitlement": [
+     "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process",
+    "2026_01_pp_7_5_leaves_teaching_relief"
+   ],
+   "decision_log": [
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own medical leave); non_birth_parent (family care)",
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A faculty member may also request an extension of the tenure clock for other family reasons, including leaves covered under Section 7.5.2 (care for a family member with a serious health condition, and care for a member of the armed services). A faculty member with a prolonged medical leave may also request an extension of the tenure clock."
+    },
+    {
+     "field": "flags",
+     "rule": "U9",
+     "answer": "two-year cap on total extensions in duration_note, flagged",
+     "quote": "Generally, the maximum extension is two years, with the exception that leaves granted to birth and adoptive parents as described above do not count towards the two year maximum."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c18",
+   "institution_label": "Family Care; Medical Leave; Personal Leave",
+   "description": "A personal leave normally extends the tenure clock: personal leaves are not counted as years of service for tenure decisions.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "untenured faculty on personal leave",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "a personal leave granted under Section 7.5.4",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Follows from a granted personal leave ('shall not be included'); the leave itself is discretionary (mit_c19).",
+   "duration_note": "Generally the maximum total extension is two years.",
+   "rule_applied": [
+    "U1",
+    "U9"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: restriction: tenure clock extensions generally limited to two years in total (birth and adoption extensions excluded)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    ],
+    "eligible_parent": [
+     "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    ],
+    "entitlement": [
+     "For the purpose of computing years of service for tenure decisions, personal leaves shall not be included."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process",
+    "2026_01_pp_7_5_leaves_teaching_relief"
+   ],
+   "decision_log": [
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "For the purpose of computing years of service for tenure decisions, personal leaves shall not be included."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    },
+    {
+     "field": "flags",
+     "rule": "U9",
+     "answer": "two-year cap on total extensions in duration_note, flagged",
+     "quote": "Generally, the maximum extension is two years, with the exception that leaves granted to birth and adoptive parents as described above do not count towards the two year maximum."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"any_parent\"]",
+     "quote": "Note that a personal leave granted under Section 7.5.4 normally extends the tenure clock."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c19",
+   "institution_label": "Personal Leave",
+   "description": "Unpaid personal leave that may be granted to faculty facing personal crises or other urgent obligations.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'eligible faculty'",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "eligible faculty who face personal crises or other matters",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    ],
+    "eligible_parent": [
+     "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    ],
+    "entitlement": [
+     "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work.",
+     "Leaves are granted by department heads with the approval of the dean and in consideration of applicable law."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_pp_7_5_leaves_teaching_relief"
+   ],
+   "decision_log": [
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Except as provided in Section 7.5.2, personal leaves are unpaid."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Except as provided in Section 7.5.2, personal leaves are unpaid."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"any_parent\"]",
+     "quote": "Personal leaves may be granted to eligible faculty who face personal crises or other matters that prevent full attention to their academic and scholarly duties, or who have other urgent obligations that interfere with their work."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c20",
+   "institution_label": "Part-Time Appointment with Tenure for Family Care",
+   "description": "Tenured faculty may request a reduced-time (at least 50%), reduced-pay appointment for family care, for one or more semesters up to five years, renewable, with the dean's approval.",
+   "mechanism": "part_time_option",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'tenured faculty members' (not tenure-track)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "tenured faculty members, regardless of gender, who need time for family care (children, partners, elders)",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 5,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "one or more semesters up to five years, with possible renewal",
+   "pay_fraction": "reduced pay, in proportion to the reduced time",
+   "rule_applied": [
+    "R3",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    ],
+    "eligible_parent": [
+     "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    ],
+    "entitlement": [
+     "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal.",
+     "Details of the arrangement must be made with the department head and require the approval of the Dean of the School or the College."
+    ],
+    "duration": [
+     "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    ],
+    "pay_fraction": [
+     "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_pp_3_2_tenure_process"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Details of the arrangement must be made with the department head and require the approval of the Dean of the School or the College."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "This arrangement is limited to family care and does not apply to any other reason for requesting a part-time appointment."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"any_parent\"]",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "5 year up_to",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "reduced pay, in proportion to the reduced time",
+     "quote": "Normally, tenured faculty members, regardless of gender, who need time for family care (children, partners, elders) may request a reduced-time (but not below 50-percent time), reduced-pay appointment for one or more semesters up to five years, with possible renewal."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c21",
+   "institution_label": "",
+   "description": "Reasonable accommodations on request for pregnant and nursing employees, with protection from discrimination and harassment due to pregnancy.",
+   "mechanism": "other",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "'pregnant and nursing employees'",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnant and nursing employees",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "rule_applied": [
+    "R16",
+    "U4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    ],
+    "eligible_parent": [
+     "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    ],
+    "entitlement": [
+     "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    ]
+   },
+   "doc_ids": [
+    "2026_11_4_8_unpaid_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "MIT will make reasonable accommodations upon request for pregnant and nursing employees."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c22",
+   "institution_label": "MIT Long-Term Disability Plan",
+   "description": "Employer-paid long-term disability insurance paying 60% of monthly base pay (up to $15,000 a month) after a six-month waiting period.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability plan (schema §2): recorded without a duration.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "those paid by MIT, appointed at least three months, at least 50% time",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "totally disabled",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "pay_fraction": "60% of your monthly base pay",
+   "pay_fraction_pct": 60,
+   "pay_cap": "maximum monthly payments of $15,000",
+   "time_window": "waiting period of six months following the date the disability occurred",
+   "service_requirement": "appointed to work at MIT for at least three months, at least 50% of the normal full-time schedule",
+   "rule_applied": [
+    "R1d",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "You are eligible for the MIT Long-Term Disability Plan if you are paid by MIT, are appointed to work at MIT for at least three months, and work at least 50% of the normal full-time work schedule."
+    ],
+    "eligible_parent": [
+     "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    ],
+    "entitlement": [
+     "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    ],
+    "pay_fraction": [
+     "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    ],
+    "service_requirement": [
+     "You are eligible for the MIT Long-Term Disability Plan if you are paid by MIT, are appointed to work at MIT for at least three months, and work at least 50% of the normal full-time work schedule."
+    ]
+   },
+   "doc_ids": [
+    "2026_16_hr_long_term_disability_plan"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employer",
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "You are eligible for the MIT Long-Term Disability Plan if you are paid by MIT, are appointed to work at MIT for at least three months, and work at least 50% of the normal full-time work schedule."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "three months, 50% time",
+     "quote": "You are eligible for the MIT Long-Term Disability Plan if you are paid by MIT, are appointed to work at MIT for at least three months, and work at least 50% of the normal full-time work schedule."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60% of your monthly base pay",
+     "quote": "Enrollment is automatic, and MIT pays the full cost of your coverage. If you become totally disabled while employed at MIT, the Long-Term Disability Plan pays you 60% of your monthly base pay up to maximum monthly payments of $15,000."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c23",
+   "institution_label": "Pregnancy and Childbirth Leaves",
+   "description": "For staff: maternity leave of a generally assumed eight weeks for childbirth and recovery, paid from accrued Sick Time or by Serious Illness Reduced Pay at 80%.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: a childbirth-specific period (eight weeks), its length, and a pay level (SIRP at 80%, employer-paid; or the employee's own Sick Time).",
+   "payer": "employer",
+   "faculty_group": "benefits-eligible staff",
+   "faculty_group_note": "EPM 4.3 covers non-faculty staff; the faculty policy is in Policies & Procedures 7.5",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "birth mother",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "normally"
+   },
+   "duration_note": "longer if supported by medical documentation",
+   "pay_fraction": "80% of an employee's normal pay (SIRP), or 100% from accrued Sick Time",
+   "pay_fraction_pct": 80,
+   "rule_applied": [
+    "V1",
+    "R1",
+    "R13"
+   ],
+   "evidence": {
+    "mechanism": [
+     "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery",
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ],
+    "faculty_group": [
+     "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:",
+     "The sick leave policy for faculty is found at Policies & Procedures Section 7.5.4."
+    ],
+    "eligible_parent": [
+     "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    ],
+    "entitlement": [
+     "Benefits-eligible employees may use their accrued Sick Time for pregnancy and childbirth leaves (including maternity leave), or may use SIRP."
+    ],
+    "duration": [
+     "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    ],
+    "pay_fraction": [
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_epm_4_3_injury_illness_pfmla"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    },
+    {
+     "field": "payer",
+     "rule": "R1c",
+     "answer": "employer",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Benefits-eligible employees may use their accrued Sick Time for pregnancy and childbirth leaves (including maternity leave), or may use SIRP."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "benefits-eligible staff",
+     "quote": "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks normally",
+     "quote": "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "For a birth mother, MIT generally assumes a period of inability to work for eight weeks for childbirth and recovery"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "80% of an employee's normal pay (SIRP), or 100% from accrued Sick Time",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c24",
+   "institution_label": "MIT Paid Parental Leave",
+   "description": "Up to 20 working days of leave at full pay within 12 months of a birth, adoption or placement, for benefits-eligible employees other than faculty.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "benefits-eligible employees in all payroll categories, except faculty",
+   "faculty_group_note": "P&P 7.5.6 and EPM 4.4.1.1 exclude faculty; the HR overview and FAQ pages say their parental-leave information applies to faculty as well",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster",
+    "surrogacy"
+   ],
+   "eligible_parent_wording": "Domestic partners are entitled to MIT Paid Parental Leave in the same way as spouses; parents who have a child by surrogacy",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 20,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "100% of the employee's normal pay",
+   "pay_fraction_pct": 100,
+   "time_window": "within the first 12 months after the birth, adoption or placement; a subsequent leave must begin at least six months after the prior one ends",
+   "dual_employee_rule": "both parents are eligible for up to 20 days, at the same or different times",
+   "rule_applied": [
+    "V3d",
+    "source_precedence",
+    "R5"
+   ],
+   "flags": [
+    "excludes_main_faculty",
+    "conflicting_sources: 2026_14_hr_overview_employee_leaves_nonfaculty, 2026_15_hr_faqs_employee_leaves"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "MIT Paid Parental Leave is available to benefits-eligible employees in all payroll categories (including academic payrolls), except for faculty.",
+     "This MIT Paid Parental Leave is available to eligible employees in all payroll categories except faculty."
+    ],
+    "eligible_parent": [
+     "Domestic partners are entitled to MIT Paid Parental Leave in the same way as spouses, and parents who have a child by surrogacy are also entitled to MIT Paid Parental Leave."
+    ],
+    "entitlement": [
+     "Domestic partners are entitled to MIT Paid Parental Leave in the same way as spouses, and parents who have a child by surrogacy are also entitled to MIT Paid Parental Leave."
+    ],
+    "duration": [
+     "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    ],
+    "pay_fraction": [
+     "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_epm_4_4_family_leaves",
+    "2026_01_pp_7_5_leaves_teaching_relief",
+    "2026_14_hr_overview_employee_leaves_nonfaculty",
+    "2026_15_hr_faqs_employee_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "source_precedence",
+     "answer": "benefits-eligible employees in all payroll categories, except faculty",
+     "quote": "MIT Paid Parental Leave is available to benefits-eligible employees in all payroll categories (including academic payrolls), except for faculty."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Domestic partners are entitled to MIT Paid Parental Leave in the same way as spouses, and parents who have a child by surrogacy are also entitled to MIT Paid Parental Leave."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\", \"surrogacy\"]",
+     "quote": "Domestic partners are entitled to MIT Paid Parental Leave in the same way as spouses, and parents who have a child by surrogacy are also entitled to MIT Paid Parental Leave."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "20 workday up_to",
+     "quote": "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% of the employee's normal pay",
+     "quote": "Benefits-eligible employees may take MIT Paid Parental Leave of up to 20 working days (160 hours for full-time staff members) under the MIT Paid Parental Leave policy, paid at 100% of the employee’s normal pay."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c25",
+   "institution_label": "Bonding Leave",
+   "description": "For staff: Bonding Leave of up to 12 weeks within 12 months of a birth, adoption or placement, paid at the State Formula Rate under MIT's PFMLA plan; for benefits-eligible staff the first four weeks are the MIT Paid Parental Leave.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "Massachusetts PFML family benefit met by MIT through its own plan (M1).",
+   "payer": "employer",
+   "faculty_group": "benefits-eligible staff",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth, adoption, or foster placement of a child",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "State Formula Rate",
+   "time_window": "during the first 12 months after the child's birth, adoption, or placement",
+   "statute_source": "M.G.L. c. 175M s. 2(a)(1)(i), (c)(1)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "mit_c24",
+     "note": "the 20 days of MIT Paid Parental Leave count toward the 12 weeks; MIT's plan requires no waiting period"
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "R14",
+    "R21"
+   ],
+   "flags": [
+    "cross_reference_not_saved: MIT PFMLA Plan (MIT login required)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "MIT benefits-eligible staff are entitled to Bonding Leave regardless of the location of their work."
+    ],
+    "eligible_parent": [
+     "The reasons for taking Bonding Leave are the same as for MIT Paid Parental Leave – birth, adoption, or foster placement of a child."
+    ],
+    "entitlement": [
+     "MIT benefits-eligible staff are entitled to Bonding Leave regardless of the location of their work."
+    ],
+    "duration": [
+     "Bonding Leave may be taken for up to 12 weeks."
+    ],
+    "pay_fraction": [
+     "Bonding Leave is paid at the State Formula Rate consistent with the Massachusetts Paid Family and Medical Leave Act."
+    ],
+    "sequence": [
+     "MIT Paid Parental Leave and Bonding Leave run concurrently.",
+     "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_epm_4_4_family_leaves",
+    "2026_15_hr_faqs_employee_leaves"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "Bonding Leave is paid at the State Formula Rate consistent with the Massachusetts Paid Family and Medical Leave Act."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "employer",
+     "quote": "MIT has adopted a detailed plan setting out its legal obligations under the PFMLA"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "MIT benefits-eligible staff are entitled to Bonding Leave regardless of the location of their work."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with mit_c24, no start_offset_weeks",
+     "quote": "While the seven calendar day waiting period is part of the state provisions, MIT does not require a waiting period under its private benefit policies."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "benefits-eligible staff",
+     "quote": "MIT benefits-eligible staff are entitled to Bonding Leave regardless of the location of their work."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "MIT benefits-eligible staff are entitled to Bonding Leave regardless of the location of their work."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\", \"non_birth_parent\", \"adoptive\", \"foster\"]",
+     "quote": "The reasons for taking Bonding Leave are the same as for MIT Paid Parental Leave – birth, adoption, or foster placement of a child."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "12 week up_to",
+     "quote": "Bonding Leave may be taken for up to 12 weeks."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "State Formula Rate",
+     "quote": "Bonding Leave is paid at the State Formula Rate consistent with the Massachusetts Paid Family and Medical Leave Act."
+    }
+   ]
+  },
+  {
+   "component_id": "mit_c26",
+   "institution_label": "Sick Time for Benefits-Eligible Staff",
+   "description": "For staff: accrued Sick Time (20 days credited at hire, then one day a month after the first year, up to 132 days), paid at 100%, usable for pregnancy and childbirth.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "benefits-eligible staff",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "An employee may use their accrued Sick Time for their own injury or illness, serious or minor",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration_note": "20 days at hire; then one day a month after one year; maximum 132 days (192 for some support staff).",
+   "pay_fraction": "100%",
+   "rule_applied": [
+    "R1",
+    "V1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:"
+    ],
+    "eligible_parent": [
+     "An employee may use their accrued Sick Time for their own injury or illness, serious or minor"
+    ],
+    "entitlement": [
+     "Benefits-eligible employees may use their accrued Sick Time for pregnancy and childbirth leaves (including maternity leave), or may use SIRP."
+    ],
+    "pay_fraction": [
+     "Sick Time is paid at 100% of the employee's usual rate of pay or salary."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_epm_4_3_injury_illness_pfmla"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "After completing one year of service, they begin to accrue one day of Sick Time at the end of each subsequent month of service"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "All benefits-eligible employees are credited with 20 days of Sick Time on their date of hire"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Benefits-eligible employees may use their accrued Sick Time for pregnancy and childbirth leaves (including maternity leave), or may use SIRP."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "benefits-eligible staff",
+     "quote": "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employee may use their accrued Sick Time for their own injury or illness, serious or minor"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "An employee may use their accrued Sick Time for their own injury or illness, serious or minor"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100%",
+     "quote": "Sick Time is paid at 100% of the employee's usual rate of pay or salary."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c27",
+   "institution_label": "Serious Illness Reduced Pay (SIRP)",
+   "description": "For staff: pay at 80% of normal pay for the employee's serious health condition, including pregnancy and childbirth, for up to 26 weeks in a benefit year.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "faculty_group": "benefits-eligible staff",
+   "faculty_group_note": "'all benefits-eligible employees'; EPM 4.3 covers non-faculty staff, and faculty sick leave is set by Policies & Procedures 7.5",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "an employee's Serious Health Condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "80% of an employee's normal pay",
+   "pay_fraction_pct": 80,
+   "rule_applied": [
+    "V1",
+    "V6",
+    "R1"
+   ],
+   "evidence": {
+    "mechanism": [
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ],
+    "faculty_group": [
+     "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:",
+     "Benefits-eligible MIT employees are eligible for SIRP upon hire."
+    ],
+    "eligible_parent": [
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ],
+    "entitlement": [
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ],
+    "duration": [
+     "The maximum time for a leave due to a Serious Health condition, whether paid by Sick or SIRP (or both), is 26 weeks in a Benefit Year."
+    ],
+    "pay_fraction": [
+     "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    ]
+   },
+   "doc_ids": [
+    "2026_05_epm_4_3_injury_illness_pfmla"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "benefits-eligible staff",
+     "quote": "A summary of the Institute's paid sick leaves for non-faculty staff, effective January 1, 2021, is as follows:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"birth_parent\"]",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "26 week up_to",
+     "quote": "The maximum time for a leave due to a Serious Health condition, whether paid by Sick or SIRP (or both), is 26 weeks in a Benefit Year."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "80% of an employee's normal pay",
+     "quote": "MIT's Serious Illness Reduced Pay policy (SIRP) provides a source of income for all benefits-eligible employees in addition to accrued Sick Time, paid at a reduced rate (80% of an employee's normal pay), for an employee's Serious Health Condition."
+    }
+   ],
+   "flags": []
+  },
+  {
+   "component_id": "mit_c28",
+   "institution_label": "Leave of Absence Without Pay",
+   "description": "For staff: voluntary unpaid leave of absence of up to one year, normally for educational or public service reasons, with approval.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "academic, research, and administrative staff",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "academic, research, and administrative staff",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Leaves of absence without pay may be granted to academic, research, and administrative staff for a specified period of time, normally for educational or public service reasons"
+    ],
+    "eligible_parent": [
+     "Leaves of absence without pay may be granted to academic, research, and administrative staff for a specified period of time, normally for educational or public service reasons"
+    ],
+    "entitlement": [
+     "Voluntary leaves of absence without pay may be granted for a specified period of time, normally for educational or public service reasons and because the Institute wishes to maintain an association with the individual."
+    ],
+    "duration": [
+     "Unpaid leaves of absence may not exceed one year"
+    ]
+   },
+   "doc_ids": [
+    "2026_11_4_8_unpaid_leaves",
+    "2026_01_pp_7_5_leaves_teaching_relief"
+   ],
+   "decision_log": [
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Voluntary leaves of absence without pay may be granted for a specified period of time, normally for educational or public service reasons and because the Institute wishes to maintain an association with the individual."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Voluntary leaves of absence without pay may be granted for a specified period of time, normally for educational or public service reasons and because the Institute wishes to maintain an association with the individual."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Voluntary leaves of absence without pay may be granted for a specified period of time, normally for educational or public service reasons and because the Institute wishes to maintain an association with the individual."
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Voluntary leaves of absence without pay may be granted for a specified period of time, normally for educational or public service reasons and because the Institute wishes to maintain an association with the individual."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "academic, research, and administrative staff",
+     "quote": "Leaves of absence without pay may be granted to academic, research, and administrative staff for a specified period of time, normally for educational or public service reasons"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "[\"any_parent\"]",
+     "quote": "Leaves of absence without pay may be granted to academic, research, and administrative staff for a specified period of time, normally for educational or public service reasons"
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 year up_to",
+     "quote": "Unpaid leaves of absence may not exceed one year"
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "mit_c1",
+    "mit_c5",
+    "mit_c6",
+    "mit_c7",
+    "mit_c23",
+    "mit_c24",
+    "mit_c25"
+   ]
+  },
+  "C2": {
+   "components": [
+    "mit_c3",
+    "mit_c4"
+   ]
+  },
+  "C3": {
+   "components": [
+    "mit_c2",
+    "mit_c22",
+    "mit_c26",
+    "mit_c27"
+   ]
+  },
+  "C4": {
+   "components": [
+    "mit_c7",
+    "mit_c8",
+    "mit_c9",
+    "mit_c10",
+    "mit_c11",
+    "mit_c12"
+   ],
+   "not_components": [
+    {
+     "statute": "Massachusetts Paid Family and Medical Leave Act: family leave for qualifying exigencies and care of a covered servicemember (c. 175M s. 2(a)(1)(ii)-(iii))",
+     "reason": "military-family leaves; not available because of a birth or adoption (U4)"
+    },
+    {
+     "statute": "FMLA qualifying exigency and covered servicemember leave (29 U.S.C. 2612(a)(1)(E), (a)(3))",
+     "reason": "military-family leaves; not related to becoming a parent (U4)"
+    },
+    {
+     "statute": "Massachusetts Earned Sick Time law (M.G.L. c. 149 s. 148C)",
+     "reason": "40 hours a year of sick time for any illness, relied on for staff without MIT benefits; for faculty it is met by the faculty sick-leave provision (mit_c2); no parental leave of its own (U4)"
+    },
+    {
+     "statute": "Small Necessities Leave Act; Massachusetts Domestic Violence Leave Act",
+     "reason": "named only as leaves that earned sick time runs concurrently with; not related to becoming a parent (U4)"
+    },
+    {
+     "statute": "Workers' compensation; Social Security disability; veterans' disability benefits",
+     "reason": "named only as offsets to long-term disability or PFML benefits; not parental (U4)"
+    },
+    {
+     "statute": "Fair Labor Standards Act; Title IX; Section 504",
+     "reason": "named in the update history only; not leave, pay or job protection for parents (U4)"
+    },
+    {
+     "statute": "Federal and state laws requiring reasonable accommodation of religious needs",
+     "reason": "religious observance; not parental (U4)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "mit_c13"
+   ]
+  },
+  "C6": {
+   "components": [
+    "mit_c19",
+    "mit_c28"
+   ]
+  },
+  "C7": {
+   "components": [
+    "mit_c14",
+    "mit_c15",
+    "mit_c16",
+    "mit_c17",
+    "mit_c18"
+   ]
+  },
+  "C8": {
+   "components": [
+    "mit_c20"
+   ]
+  },
+  "C9": {
+   "components": [
+    "mit_c21"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_pp_7_5_leaves_teaching_relief",
+     "2026_05_epm_4_3_injury_illness_pfmla",
+     "2026_11_4_8_unpaid_leaves",
+     "2026_13_hr_faculty_leaves"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "first five"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "mit_c6",
+    "mit_c24"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "mit_c1",
+    "mit_c23"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "mit_c2",
+    "mit_c9",
+    "mit_c22",
+    "mit_c27"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "mit_c26"
+   ]
+  },
+  "donated_leave": {
+   "absent": "searched all usable sources for 'donat', 'bank', 'pool', 'shared leave': none"
+  },
+  "government_benefit": {
+   "components": [
+    "mit_c7",
+    "mit_c25"
+   ]
+  },
+  "employer_topup": {
+   "absent": "searched all usable sources for 'top off', 'top-up', 'supplement': staff may top off SIRP or State Formula Rate pay with their own accrued time (not for Bonding Leave); no employer top-up of a government benefit"
+  },
+  "modified_duties": {
+   "components": [
+    "mit_c3",
+    "mit_c4"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "mit_c5",
+    "mit_c8",
+    "mit_c10",
+    "mit_c11",
+    "mit_c12",
+    "mit_c13",
+    "mit_c19",
+    "mit_c28"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "mit_c14",
+    "mit_c15",
+    "mit_c16",
+    "mit_c17",
+    "mit_c18"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "mit_c20"
+   ]
+  },
+  "other": {
+   "components": [
+    "mit_c21"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "mit_c11"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "covers federal civilian employees only"
+  },
+  "Paid Family and Medical Leave (PFML)": {
+   "components": [
+    "mit_c7",
+    "mit_c8",
+    "mit_c9",
+    "mit_c10"
+   ]
+  },
+  "Massachusetts Parental Leave Act": {
+   "components": [
+    "mit_c12"
+   ]
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_pp_7_5_leaves_teaching_relief#001": {
+   "not_relevant": "page header and sabbatical leave; sabbatical suspension for PFMLA/FMLA leave noted in notes"
+  },
+  "2026_01_pp_7_5_leaves_teaching_relief#002": {
+   "not_relevant": "sabbatical and Junior Faculty Research Leave: research leaves, not usable for a birth"
+  },
+  "2026_01_pp_7_5_leaves_teaching_relief#003": {
+   "used_in": [
+    "mit_c1",
+    "mit_c2",
+    "mit_c3",
+    "mit_c4",
+    "mit_c5",
+    "mit_c6",
+    "mit_c7",
+    "mit_c8",
+    "mit_c9",
+    "mit_c10",
+    "mit_c13"
+   ]
+  },
+  "2026_01_pp_7_5_leaves_teaching_relief#004": {
+   "used_in": [
+    "mit_c18",
+    "mit_c19",
+    "mit_c24",
+    "mit_c28"
+   ]
+  },
+  "2026_02_hr_faculty_leaves#001": {
+   "not_relevant": "earlier capture of the faculty HR page; its leave terms are identical to 2026_13, which is cited"
+  },
+  "2026_02_hr_faculty_leaves#002": {
+   "not_relevant": "earlier capture of the faculty HR page; its leave terms are identical to 2026_13, which is cited"
+  },
+  "2026_02_hr_faculty_leaves#003": {
+   "not_relevant": "earlier capture of the faculty HR page; its leave terms are identical to 2026_13, which is cited"
+  },
+  "2026_03_epm_4_4_family_leaves#001": {
+   "used_in": [
+    "mit_c12",
+    "mit_c24",
+    "mit_c25"
+   ]
+  },
+  "2026_03_epm_4_4_family_leaves#002": {
+   "not_relevant": "military-family leaves; not related to a birth or adoption"
+  },
+  "2026_03_epm_4_4_family_leaves#003": {
+   "not_relevant": "military-family leave use and PFMLA payment offsets for staff family leaves; no parental provision"
+  },
+  "2026_04_pp_3_2_tenure_process#001": {
+   "used_in": [
+    "mit_c14",
+    "mit_c15",
+    "mit_c16",
+    "mit_c17",
+    "mit_c18",
+    "mit_c20"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#001": {
+   "used_in": [
+    "mit_c26",
+    "mit_c27"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#002": {
+   "used_in": [
+    "mit_c26"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#003": {
+   "used_in": [
+    "mit_c27"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#004": {
+   "used_in": [
+    "mit_c27"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#005": {
+   "not_relevant": "staff notification and recording procedures for sick leave"
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#006": {
+   "not_relevant": "staff medical documentation and sick-time tracking procedures"
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#007": {
+   "not_relevant": "staff sick-time administration (variable schedules, holidays, balances)"
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#008": {
+   "used_in": [
+    "mit_c8",
+    "mit_c9",
+    "mit_c23",
+    "mit_c27"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#009": {
+   "used_in": [
+    "mit_c8",
+    "mit_c9"
+   ]
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#010": {
+   "not_relevant": "PFMLA appeal procedure and Massachusetts Earned Sick Time for staff; no parental provision"
+  },
+  "2026_05_epm_4_3_injury_illness_pfmla#011": {
+   "not_relevant": "earned sick time documentation and out-of-state staff"
+  },
+  "2026_11_4_8_unpaid_leaves#001": {
+   "used_in": [
+    "mit_c28",
+    "mit_c11"
+   ]
+  },
+  "2026_11_4_8_unpaid_leaves#002": {
+   "not_relevant": "furlough and religious observance leave"
+  },
+  "2026_11_4_8_unpaid_leaves#003": {
+   "used_in": [
+    "mit_c11",
+    "mit_c21"
+   ]
+  },
+  "2026_12_7_4_benefits_for_faculty_and_staff#001": {
+   "not_relevant": "benefits eligibility and enrollment; no leave terms (state sick-time and staff leaves are cross-references)"
+  },
+  "2026_13_hr_faculty_leaves#001": {
+   "used_in": [
+    "mit_c1",
+    "mit_c2",
+    "mit_c13"
+   ]
+  },
+  "2026_13_hr_faculty_leaves#002": {
+   "used_in": [
+    "mit_c1",
+    "mit_c3",
+    "mit_c4",
+    "mit_c5",
+    "mit_c6",
+    "mit_c7",
+    "mit_c14",
+    "mit_c15"
+   ]
+  },
+  "2026_13_hr_faculty_leaves#003": {
+   "not_relevant": "definitions of health care provider and site footer"
+  },
+  "2026_14_hr_overview_employee_leaves_nonfaculty#001": {
+   "used_in": [
+    "mit_c24"
+   ]
+  },
+  "2026_14_hr_overview_employee_leaves_nonfaculty#002": {
+   "used_in": [
+    "mit_c24",
+    "mit_c25",
+    "mit_c23"
+   ]
+  },
+  "2026_14_hr_overview_employee_leaves_nonfaculty#003": {
+   "not_relevant": "definitions of serious health condition and State Formula Rate (staff page)"
+  },
+  "2026_14_hr_overview_employee_leaves_nonfaculty#004": {
+   "not_relevant": "pay deductions and definitions of family member and health care provider"
+  },
+  "2026_14_hr_overview_employee_leaves_nonfaculty#005": {
+   "not_relevant": "health care provider definitions and footer"
+  },
+  "2026_15_hr_faqs_employee_leaves#001": {
+   "used_in": [
+    "mit_c7",
+    "mit_c9",
+    "mit_c25"
+   ]
+  },
+  "2026_15_hr_faqs_employee_leaves#002": {
+   "used_in": [
+    "mit_c7",
+    "mit_c9",
+    "mit_c24",
+    "mit_c25"
+   ]
+  },
+  "2026_16_hr_long_term_disability_plan#001": {
+   "used_in": [
+    "mit_c22"
+   ]
+  },
+  "2026_16_hr_long_term_disability_plan#002": {
+   "used_in": [
+    "mit_c22"
+   ]
+  },
+  "2026_17_pp_update_history#001": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  },
+  "2026_17_pp_update_history#002": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  },
+  "2026_17_pp_update_history#003": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  },
+  "2026_17_pp_update_history#004": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  },
+  "2026_17_pp_update_history#005": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  },
+  "2026_17_pp_update_history#006": {
+   "not_relevant": "policy update log; used only to confirm the versions of P&P 3.2 and 7.5 (notes)"
+  }
+ },
+ "notes": [
+  "Governing documents for faculty: Policies & Procedures 7.5 (Leaves of Absence and Faculty Teaching Relief, last updated September 2, 2025) and 3.2 (Tenure Process, including 3.2.1 tenure-clock extensions and 3.2.2 part-time appointments, last updated October 10, 2023). The update history shows no later change to either section before the reference date. The HR 'Faculty Leaves' page (live, undated; applies only to faculty) summarizes them and supplies the childbirth period (eight weeks), the pay of Administrative Teaching Relief and its duties.",
+  "The Employment Policy Manual (4.3 own illness and PFMLA; 4.4 family leaves; 4.8 unpaid leaves and FMLA) governs staff; its FMLA, PFMLA and Massachusetts Parental Leave Act provisions apply to all employees, faculty included. Faculty are excluded from MIT Paid Parental Leave (P&P 7.5.6, EPM 4.4.1.1); the HR Overview and FAQ pages say their parental-leave information applies to faculty too, which conflicts with those governing texts; the governing texts decide.",
+  "Faculty parental leave: a faculty parent chooses one semester of Teaching Relief (full pay, research and thesis advising continue) or up to 12 weeks of Continuous Bonding Leave (four weeks at full pay, then up to eight weeks at the State Formula Rate, paid under MIT's PFMLA plan), not both. For a birth parent, parental leave follows the childbirth leave (eight weeks generally assumed, at regular salary) and any Administrative Teaching Relief, which the dean's office may grant for the rest of the semester when at least six weeks of the medical leave fall in a teaching semester.",
+  "Childbirth leave is coded as a childbirth benefit (V1b): the HR page states the childbirth period (eight weeks) and the governing faculty medical-leave provision states the pay (regular salary). The general medical-leave pay (up to, but not normally more than, six months) is coded as a generic plan. No short-term disability plan for faculty is described; the long-term disability plan starts after six months.",
+  "Total paid sick and family leave, and all PFMLA leave, is limited to 26 weeks in a benefit year (leave_limits).",
+  "Massachusetts PFML: the weekly benefit has a 7-day unpaid wait (c. 175M s. 3(a)), waived for family leave immediately following a childbirth medical leave (s. 2(c)(1)); MIT states it requires no waiting period under its private plan, and its faculty bonding pay starts with four weeks at full pay, so no waiting offset is coded.",
+  "Summer: faculty medical and family leaves are generally not available in summer months; exceptions case by case for faculty who would have earned summer salary.",
+  "Other faculty provisions not coded as components: sabbatical and Junior Faculty Research Leave (research leaves; a PFMLA/FMLA leave may suspend a sabbatical), professional leave (professional development), domestic violence leave, military-family leaves, and school-level 'release arrangements' for personal needs (named in P&P 7.5.4; not described or saved). P&P 7.4 (benefits eligibility) holds no leave terms. The update history page holds no policy; it was used only to confirm versions.",
+  "Cited but not saved: MIT's PFMLA Plan (MIT login required); EPM 4.7 (Massachusetts PFMLA); the Massachusetts Parental Leave Act (M.G.L. c. 149 s. 105D) and Earned Sick Time law; the Long-Term Disability Summary Plan Description; the faculty leave application; P&P 9.4 and 9.5 (nondiscrimination, harassment); the schools' release arrangements. EPM 4.3.1 still points to P&P 7.5.4 for faculty sick leave, which is now in 7.5.2.",
+  "Chain, birth parent: childbirth leave 8 (within Administrative Teaching Relief for the rest of the semester, discretionary) -> Teaching Relief one semester, or Continuous Bonding Leave 12 (4 weeks full pay -> 8 weeks State Formula Rate); PFML medical leave 20 -> PFML family leave 12, with FMLA and the Massachusetts Parental Leave Act alongside; 26 weeks in all.",
+  "Chain, non-birth parent: Teaching Relief one semester, or Continuous Bonding Leave 12 (4 weeks full pay -> 8 weeks State Formula Rate); PFML family leave, FMLA and the Massachusetts Parental Leave Act alongside."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 26.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv",
+  "fmla_weeks_birth": 12.0,
+  "fmla_weeks_nonbirth": 12.0,
+  "state_floor": [
+   {
+    "jurisdiction": "MA",
+    "statutes": "MA PFML (c.175M): medical leave up to 20 + family leave 12, 26 in the aggregate",
+    "source_docs": "2026_95_ma_gl_175m_s2_leave; 2026_101_ma_gl_151a_s1_definitions",
+    "weeks_birth": 26.0,
+    "weeks_nonbirth": 12.0,
+    "note": "The medical leave counts at its cap; the Commonwealth's institutions of higher education are included.",
+    "table": "state_floor.csv"
+   }
+  ]
+ }
+}

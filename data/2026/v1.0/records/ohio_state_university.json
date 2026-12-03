@@ -1,0 +1,2933 @@
+{
+ "institution": "Ohio State University",
+ "slug": "ohio_state_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.27",
+ "schema_version": "1.27",
+ "reference_date": "2026-11-15",
+ "calendar": {
+  "kind": "semester",
+  "note": "The university-wide baseline for autumn and spring semesters is that one three-credit course equates to 0.25 FTE for that semester."
+ },
+ "documents": [
+  {
+   "doc_id": "2026_01_paid_time_off_policy_6_27",
+   "url": "https://hr.osu.edu/wp-content/uploads/policy627.pdf",
+   "title": "Paid Time Off, 6.27 (University Policy)",
+   "version_or_effective_date": "Revised 01/29/2025 (minor revision)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_02_family_medical_leave_policy_6_05",
+   "url": "https://hr.osu.edu/wp-content/uploads/policy605.pdf",
+   "title": "Family and Medical Leave, 6.05 (University Policy)",
+   "version_or_effective_date": "Revised 05/09/2025 (minor revision)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_03_unpaid_leave_policy_6_45",
+   "url": "https://hr.osu.edu/wp-content/uploads/policy645.pdf",
+   "title": "Unpaid Leave, 6.45 (University Policy)",
+   "version_or_effective_date": "Revised 08/18/2025 (minor revision)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_04_parental_care_guidebook_rev2023",
+   "url": "https://hr.osu.edu/wp-content/uploads/parental-care-guidebook.pdf",
+   "title": "Parental Care Guidebook (Office of Human Resources)",
+   "version_or_effective_date": "Revised 12/8/23",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_05_paid_time_off_policy_6_27_faq",
+   "url": "https://hr.osu.edu/wp-content/uploads/policy627-faq.pdf",
+   "title": "Paid Time Off, Policy 6.27 Frequently Asked Questions",
+   "version_or_effective_date": "Revised 04/2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_06_disability_plan_details_std_ltd_2025",
+   "url": "https://hr.osu.edu/wp-content/uploads/disability-spd.pdf",
+   "title": "Disability Program Specific Plan Details (LTD and STD)",
+   "version_or_effective_date": "Effective 1/1/2025",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_07_hr_short_term_disability_page",
+   "url": "https://hr.osu.edu/benefits/short-term-disability/",
+   "title": "Short-Term Disability (Human Resources web page)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_08_faculty_rule_3335_6_03_probationary_service",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3335-6-03",
+   "title": "Faculty Rule 3335-6-03, Probationary service, and duration of appointments for tenure-track faculty",
+   "version_or_effective_date": "Effective October 16, 2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_09_faculty_rule_3335_5_08_absence_from_duty",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3335-5-08",
+   "title": "Faculty Rule 3335-5-08, Absence from duty",
+   "version_or_effective_date": "Effective October 11, 2023",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_10_oaa_procedures_guidelines_handbook",
+   "url": "https://faculty.osu.edu/book/export/html/450",
+   "title": "OAA Procedures and Guidelines Handbook",
+   "version_or_effective_date": "",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_11_faculty_appointments_interim_policy_2025",
+   "url": "https://policies.osu.edu/sites/default/files/documents/2025/12/faculty-appointments-policy.pdf",
+   "title": "Faculty Appointments, Faculty Workload, Tenure, and Retrenchment (Interim University Policy)",
+   "version_or_effective_date": "Revised 12/19/2025 (interim revision)",
+   "retrieved": "2026-11-17"
+  },
+  {
+   "doc_id": "2026_12_asc_pattern_of_administration_2026",
+   "url": "https://oaa.osu.edu/sites/default/files/documents/ASC-POA.pdf",
+   "title": "Pattern of Administration, College of Arts and Sciences",
+   "version_or_effective_date": "Revision approved by the Office of Academic Affairs September 29, 2026",
+   "retrieved": "2026-11-17"
+  }
+ ],
+ "missing": false,
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "ohio_state_university_c1",
+    "ohio_state_university_c2"
+   ]
+  },
+  "C2": {
+   "components": [
+    "ohio_state_university_c16",
+    "ohio_state_university_c17"
+   ]
+  },
+  "C3": {
+   "components": [
+    "ohio_state_university_c3",
+    "ohio_state_university_c4",
+    "ohio_state_university_c5",
+    "ohio_state_university_c6",
+    "ohio_state_university_c8",
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "C4": {
+   "components": [
+    "ohio_state_university_c7"
+   ],
+   "not_components": [
+    {
+     "statute": "FMLA military family leave (29 U.S.C. 2612(a)(1)(E), (a)(3); 26 workweeks)",
+     "reason": "servicemember care and qualifying exigency; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Americans with Disabilities Act (ADA)",
+     "reason": "disability-accommodation statute; not a component (U4)"
+    },
+    {
+     "statute": "Uniformed Services Employment and Reemployment Rights Act (USERRA)",
+     "reason": "military service credit for FML eligibility; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Genetic Information Non-Discrimination Act (GINA)",
+     "reason": "listed as guidance only; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Ohio Revised Code 3345.45 and 3345.454 (faculty workload; tenure and retrenchment)",
+     "reason": "workload and retrenchment requirements; unrelated to becoming a parent (U4)"
+    },
+    {
+     "statute": "Social Security, OPERS and STRS disability benefits; workers' compensation",
+     "reason": "named as offsets to disability benefits; not parental provisions (U4)"
+    },
+    {
+     "statute": "Federal law on accommodations for pregnant workers (not named)",
+     "reason": "the institution's accommodation is component c18; the statute itself is an accommodation statute, not named, and not a component (U4)"
+    },
+    {
+     "statute": "Ohio Ethics Law, Ohio Public Records Act, FERPA",
+     "reason": "named in the handbook for unrelated matters (U4)"
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "ohio_state_university_c3",
+    "ohio_state_university_c6"
+   ]
+  },
+  "C6": {
+   "components": [
+    "ohio_state_university_c9"
+   ]
+  },
+  "C7": {
+   "components": [
+    "ohio_state_university_c12",
+    "ohio_state_university_c13",
+    "ohio_state_university_c14"
+   ]
+  },
+  "C8": {
+   "components": [
+    "ohio_state_university_c15"
+   ]
+  },
+  "C9": {
+   "components": [
+    "ohio_state_university_c17",
+    "ohio_state_university_c18"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2026_01_paid_time_off_policy_6_27",
+     "2026_02_family_medical_leave_policy_6_05",
+     "2026_03_unpaid_leave_policy_6_45",
+     "2026_04_parental_care_guidebook_rev2023",
+     "2026_05_paid_time_off_policy_6_27_faq"
+    ],
+    "terms": [
+     "FMLA-qualifying absence",
+     "first days",
+     "first five",
+     "regular work time",
+     "paid as regular"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2026_01_paid_time_off_policy_6_27#001": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#002": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#003": {
+   "used_in": [
+    "ohio_state_university_c2",
+    "ohio_state_university_c3"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#004": {
+   "used_in": [
+    "ohio_state_university_c2",
+    "ohio_state_university_c4"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#005": {
+   "used_in": [
+    "ohio_state_university_c3",
+    "ohio_state_university_c4"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#006": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#007": {
+   "not_relevant": "organ donation time off; not usable for a birth or adoption"
+  },
+  "2026_01_paid_time_off_policy_6_27#008": {
+   "used_in": [
+    "ohio_state_university_c6"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#009": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#010": {
+   "used_in": [
+    "ohio_state_university_c1",
+    "ohio_state_university_c12"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#011": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_01_paid_time_off_policy_6_27#012": {
+   "not_relevant": "lists of forms, governance documents and revision history; documents cited but not saved are listed in notes"
+  },
+  "2026_02_family_medical_leave_policy_6_05#001": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#002": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#003": {
+   "not_relevant": "servicemember definitions; military family leave"
+  },
+  "2026_02_family_medical_leave_policy_6_05#004": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#005": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#006": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#007": {
+   "not_relevant": "military family leave certification"
+  },
+  "2026_02_family_medical_leave_policy_6_05#008": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#009": {
+   "used_in": [
+    "ohio_state_university_c7",
+    "ohio_state_university_c17"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#010": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_02_family_medical_leave_policy_6_05#011": {
+   "not_relevant": "contact list"
+  },
+  "2026_03_unpaid_leave_policy_6_45#001": {
+   "used_in": [
+    "ohio_state_university_c8",
+    "ohio_state_university_c9"
+   ]
+  },
+  "2026_03_unpaid_leave_policy_6_45#002": {
+   "used_in": [
+    "ohio_state_university_c8",
+    "ohio_state_university_c9"
+   ]
+  },
+  "2026_04_parental_care_guidebook_rev2023#001": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_04_parental_care_guidebook_rev2023#002": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_04_parental_care_guidebook_rev2023#003": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_04_parental_care_guidebook_rev2023#004": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_04_parental_care_guidebook_rev2023#005": {
+   "used_in": [
+    "ohio_state_university_c1",
+    "ohio_state_university_c2",
+    "ohio_state_university_c7",
+    "ohio_state_university_c8",
+    "ohio_state_university_c9",
+    "ohio_state_university_c17",
+    "ohio_state_university_c18"
+   ]
+  },
+  "2026_04_parental_care_guidebook_rev2023#006": {
+   "not_relevant": "health plan coverage for birth; not leave"
+  },
+  "2026_04_parental_care_guidebook_rev2023#007": {
+   "used_in": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "2026_04_parental_care_guidebook_rev2023#008": {
+   "not_relevant": "flexible spending accounts; not leave"
+  },
+  "2026_04_parental_care_guidebook_rev2023#009": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_04_parental_care_guidebook_rev2023#010": {
+   "used_in": [
+    "ohio_state_university_c12",
+    "ohio_state_university_c13",
+    "ohio_state_university_c15",
+    "ohio_state_university_c17"
+   ]
+  },
+  "2026_04_parental_care_guidebook_rev2023#011": {
+   "used_in": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "2026_05_paid_time_off_policy_6_27_faq#001": {
+   "used_in": [
+    "ohio_state_university_c1",
+    "ohio_state_university_c2",
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_05_paid_time_off_policy_6_27_faq#002": {
+   "used_in": [
+    "ohio_state_university_c6"
+   ]
+  },
+  "2026_05_paid_time_off_policy_6_27_faq#003": {
+   "used_in": [
+    "ohio_state_university_c3"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#001": {
+   "used_in": [
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#002": {
+   "not_relevant": "contact list"
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#003": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#004": {
+   "used_in": [
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#005": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#006": {
+   "used_in": [
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#007": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#008": {
+   "used_in": [
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#009": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#010": {
+   "not_relevant": "claim appeals and coordination contacts"
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#011": {
+   "used_in": [
+    "ohio_state_university_c10",
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#012": {
+   "used_in": [
+    "ohio_state_university_c11"
+   ]
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#013": {
+   "not_relevant": "rehabilitation and return-to-work program"
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#014": {
+   "not_relevant": "disability workplace modifications; not a pregnancy provision"
+  },
+  "2026_06_disability_plan_details_std_ltd_2025#015": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_07_hr_short_term_disability_page#001": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_07_hr_short_term_disability_page#002": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_07_hr_short_term_disability_page#003": {
+   "used_in": [
+    "ohio_state_university_c10"
+   ]
+  },
+  "2026_08_faculty_rule_3335_6_03_probationary_service#001": {
+   "used_in": [
+    "ohio_state_university_c12"
+   ]
+  },
+  "2026_08_faculty_rule_3335_6_03_probationary_service#002": {
+   "not_relevant": "length of probationary periods (context for the tenure-clock components)"
+  },
+  "2026_08_faculty_rule_3335_6_03_probationary_service#003": {
+   "not_relevant": "annual review of probationary faculty"
+  },
+  "2026_08_faculty_rule_3335_6_03_probationary_service#004": {
+   "used_in": [
+    "ohio_state_university_c12",
+    "ohio_state_university_c13",
+    "ohio_state_university_c14"
+   ]
+  },
+  "2026_09_faculty_rule_3335_5_08_absence_from_duty#001": {
+   "used_in": [
+    "ohio_state_university_c3",
+    "ohio_state_university_c9"
+   ]
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#001": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#002": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#003": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#004": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#005": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#006": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#007": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#008": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#009": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#010": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#013": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#014": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#015": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#016": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#017": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#018": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#019": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#020": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#021": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#022": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#023": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#024": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#025": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#026": {
+   "not_relevant": "handbook procedures on governance, reviews, appeals or administration; no leave provision"
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#011": {
+   "used_in": [
+    "ohio_state_university_c12"
+   ]
+  },
+  "2026_10_oaa_procedures_guidelines_handbook#012": {
+   "used_in": [
+    "ohio_state_university_c12",
+    "ohio_state_university_c13",
+    "ohio_state_university_c14"
+   ]
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#001": {
+   "not_relevant": "nine-month duty period; an appointment period, not a term length"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#002": {
+   "not_relevant": "joint appointments"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#003": {
+   "used_in": [
+    "ohio_state_university_c15",
+    "ohio_state_university_c14"
+   ]
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#004": {
+   "not_relevant": "appointments, workload or emeritus procedures; no leave provision"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#005": {
+   "not_relevant": "appointments, workload or emeritus procedures; no leave provision"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#006": {
+   "not_relevant": "appointments, workload or emeritus procedures; no leave provision"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#007": {
+   "not_relevant": "appointments, workload or emeritus procedures; no leave provision"
+  },
+  "2026_11_faculty_appointments_interim_policy_2025#008": {
+   "not_relevant": "appointments, workload or emeritus procedures; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#001": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_12_asc_pattern_of_administration_2026#002": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_12_asc_pattern_of_administration_2026#003": {
+   "not_relevant": "table of contents or cover page"
+  },
+  "2026_12_asc_pattern_of_administration_2026#004": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#005": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#006": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#007": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#008": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#009": {
+   "not_relevant": "college administration; no leave provision"
+  },
+  "2026_12_asc_pattern_of_administration_2026#010": {
+   "used_in": [
+    "ohio_state_university_c16"
+   ]
+  },
+  "2026_12_asc_pattern_of_administration_2026#011": {
+   "not_relevant": "college leaves section deferring to university leave policies; no provision of its own"
+  },
+  "2026_12_asc_pattern_of_administration_2026#012": {
+   "not_relevant": "college medical-absence notice deferring to policy 6.27; no provision of its own"
+  },
+  "2026_12_asc_pattern_of_administration_2026#013": {
+   "not_relevant": "professional leave and a parental-leave paragraph deferring to university policies; no provision of its own"
+  },
+  "2026_12_asc_pattern_of_administration_2026#014": {
+   "used_in": [
+    "ohio_state_university_c16"
+   ]
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "ohio_state_university_c1"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "ohio_state_university_c2",
+    "ohio_state_university_c10"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "ohio_state_university_c11"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "ohio_state_university_c3",
+    "ohio_state_university_c4",
+    "ohio_state_university_c5"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "ohio_state_university_c6"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No state or federal paid benefit for parents is named. Searched all twelve documents for 'paid family leave', 'state program', 'disability insurance', 'benefit' and 'Ohio'; only Social Security/OPERS/STRS disability offsets appear."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit. Searched all twelve documents for 'top-up', 'supplement', 'integrated'; the only supplement is vacation used with employee-paid STD."
+  },
+  "modified_duties": {
+   "components": [
+    "ohio_state_university_c16"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "ohio_state_university_c7",
+    "ohio_state_university_c8",
+    "ohio_state_university_c9"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "ohio_state_university_c12",
+    "ohio_state_university_c13",
+    "ohio_state_university_c14"
+   ]
+  },
+  "part_time_option": {
+   "components": [
+    "ohio_state_university_c15"
+   ]
+  },
+  "other": {
+   "components": [
+    "ohio_state_university_c17",
+    "ohio_state_university_c18"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "ohio_state_university_c7"
+   ]
+  },
+  "Federal Employee Paid Leave Act (paid parental leave for federal civilian employees)": {
+   "not_applicable": "applies to federal civilian employees; no saved document mentions it"
+  }
+ },
+ "leave_limits": [],
+ "paid_caps": [
+  {
+   "weeks": 12,
+   "components": [
+    "ohio_state_university_c1",
+    "ohio_state_university_c2",
+    "ohio_state_university_c10"
+   ],
+   "roles": [
+    "birth"
+   ],
+   "note": "Sick time after a birth is limited to the FML weeks available less parental time and short-term disability weeks (12 FML workweeks in all); parental time off is still granted where FML is insufficient.",
+   "evidence": [
+    "The maximum number of weeks of sick time available following the birth of a child is calculated by subtracting the weeks of parental time and the weeks of short-term disability payment from the weeks of Family Medical Leave (FML) available."
+   ]
+  }
+ ],
+ "components": [
+  {
+   "component_id": "ohio_state_university_c1",
+   "institution_label": "Parental time off",
+   "description": "Paid parental time off of up to 240 hours (six work weeks at 100% FTE) at full regular pay, for birth parents and other parents (including adoptive parents and parents using a surrogate) after a birth or adoption; runs concurrently with FML and is granted even without FML eligibility.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty or staff who hold at least 75% FTE and are in a regular, term, seasonal, or associated faculty position at the time they become a parent.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "surrogacy"
+   ],
+   "eligible_parent_wording": "birth parent and parent; adoptive parent; employee using a surrogate/gestational carrier",
+   "caregiver_condition": "none",
+   "service_requirement": "at least 75% FTE; available immediately upon hire",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The policy makes eligible faculty eligible for the benefit ('can take up to 240 hours'; 'will still be granted' without FML); requests are submitted with documentation and approval covers timing and arrangements (V2).",
+   "duration": {
+    "value": 240,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "240 hours = six work weeks at 100% FTE, pro-rated by FTE. Stillbirth requiring delivery: up to six weeks for the birth parent and two weeks for the other parent; otherwise two weeks each. May start before the birth when medically necessary. One benefit per birth or adoptive event regardless of the number of children. A non-birth or adoptive parent not eligible for parental time off (under 75% FTE) may instead use up to 10 working days of own sick time (policy II.G table); recorded here, not as a component (U8).",
+   "pay_fraction": "100% of the employee's regular pay (based upon FTE)",
+   "pay_fraction_pct": 100,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Paid time off from work; no duty is stated to continue.",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "ohio_state_university_c16",
+     "note": "College of Arts and Sciences only: leave plus modified duties together may not exceed one academic semester (R3b); the link applies only where the college provision applies."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "time_window": "commences following the birth or adoption; after the birth parent's return, or for the non-birth parent, intermittent use within one year of the birth or adoptive event with departmental approval",
+   "notice": "written notice to the unit as far in advance as possible",
+   "dual_employee_rule": "each may take (both parents employed at the university each receive the benefit)",
+   "rule_applied": [
+    "V2",
+    "R9",
+    "R5",
+    "U8",
+    "R3b",
+    "S1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty or staff who hold at least 75% FTE and are in a regular, term (including post-doctoral scholars), seasonal, or associated faculty position at the time they become a parent are eligible for parental time off."
+    ],
+    "eligible_parent": [
+     "All eligible faculty and staff (birth parent and parent) can take up to 240 hours (six work weeks, based on an appointment of 100% FTE) of parental time off to care for and bond with a newborn or newly adopted child immediately following a birth or adoptive event.",
+     "Parent One who is not the birth parent, and who is legally responsible or can demonstrate that they have taken responsibility for child-rearing. Includes any one of the following: father, mother, spouse, adoptive parent, foster parent, domestic partner, or employee using a surrogate/gestational carrier.",
+     "No. Parental time off does not apply to foster care placement."
+    ],
+    "entitlement": [
+     "All eligible faculty and staff (birth parent and parent) can take up to 240 hours (six work weeks, based on an appointment of 100% FTE) of parental time off to care for and bond with a newborn or newly adopted child immediately following a birth or adoptive event.",
+     "If the employee is ineligible for FML or has an insufficient FML balance, parental time off will still be granted."
+    ],
+    "duration": [
+     "All eligible faculty and staff (birth parent and parent) can take up to 240 hours (six work weeks, based on an appointment of 100% FTE) of parental time off to care for and bond with a newborn or newly adopted child immediately following a birth or adoptive event."
+    ],
+    "pay_fraction": [
+     "Parental time off is paid at 100% of the employee’s regular pay (based upon FTE) for the specified number of hours outlined in this policy."
+    ],
+    "service_requirement": [
+     "Faculty or staff who hold at least 75% FTE and are in a regular, term (including post-doctoral scholars), seasonal, or associated faculty position at the time they become a parent are eligible for parental time off.",
+     "Eligible faculty and staff may receive parental time off immediately upon hire."
+    ],
+    "sequence": [
+     "If the modification of duties is combined with the university’s leave options, this period of leave and modified duties shall not exceed one academic semester."
+    ],
+    "time_window": [
+     "Parental time off will commence following the birth or adoption of a child",
+     "within one year from the birth of the child"
+    ],
+    "dual_employee_rule": [
+     "if both parents are eligible under the policy they will each receive the Parental time off benefit"
+    ],
+    "notice": [
+     "Give written notice to their unit as far in advance as possible when anticipating parental time off"
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_05_paid_time_off_policy_6_27_faq",
+    "2026_12_asc_pattern_of_administration_2026",
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Parental time off is paid at 100% of the employee’s regular pay (based upon FTE) for the specified number of hours outlined in this policy."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Parental time off is paid at 100% of the employee’s regular pay (based upon FTE) for the specified number of hours outlined in this policy."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty or staff who hold at least 75% FTE and are in a regular, term (including post-doctoral scholars), seasonal, or associated faculty position at the time they become a parent are eligible for parental time off."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, surrogacy; foster parents excluded",
+     "quote": "Parent One who is not the birth parent, and who is legally responsible or can demonstrate that they have taken responsibility for child-rearing. Includes any one of the following: father, mother, spouse, adoptive parent, foster parent, domestic partner, or employee using a surrogate/gestational carrier."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "If the employee is ineligible for FML or has an insufficient FML balance, parental time off will still be granted."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "240 hours, up_to",
+     "quote": "All eligible faculty and staff (birth parent and parent) can take up to 240 hours (six work weeks, based on an appointment of 100% FTE) of parental time off to care for and bond with a newborn or newly adopted child immediately following a birth or adoptive event."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100%",
+     "quote": "Parental time off is paid at 100% of the employee’s regular pay (based upon FTE) for the specified number of hours outlined in this policy."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "75% FTE; no service period",
+     "quote": "Eligible faculty and staff may receive parental time off immediately upon hire."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3b",
+     "answer": "within the College of Arts and Sciences modified-duties semester",
+     "quote": "If the modification of duties is combined with the university’s leave options, this period of leave and modified duties shall not exceed one academic semester."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "The purpose of parental time off is to provide a birth parent or parent with paid time off to recover from childbirth and/or to care for and bond with a newborn or newly adopted child."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c2",
+   "institution_label": "Sick time usage parameters for birth/adoptive events",
+   "description": "After exhausting parental time off, the birth parent may use her own accrued sick time for up to 30 working days (six weeks), limited by the FML time remaining.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "A childbirth-specific period with a stated length, paid from the employee's own accrued sick balance: the dedicated provision keeps its mechanism with payer own_balance and counts 0 paid weeks (R1b).",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff in regular, seasonal, temporary, and term positions are eligible for sick time.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Self (birth parent); the birth parent is eligible to take sick time",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (sick time accrues from hire; an adequate balance must be accrued)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'is eligible to take sick time' gives the use; approval covers the request and documentation (V2).",
+   "duration": {
+    "value": 30,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Not to exceed 30 working days/240 hours (six weeks), limited by available FML, pro-rated for FTE below 100%; the maximum equals FML weeks available less parental time and short-term disability weeks. A birth parent not eligible for parental time off may use sick time 'as approved per medical documentation'.",
+   "must_exhaust_first": [
+    "parental time off"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "Time off and/or leave request and appropriate medical documentation (policy II.G table); the FAQ adds that sick time used with FML for a birth does not require medical necessity.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "ohio_state_university_c1",
+     "note": "Parental time off must be exhausted before sick time is used for the birth."
+    }
+   ],
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "rule_applied": [
+    "R1b",
+    "R1",
+    "R9",
+    "R15",
+    "R13"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    ],
+    "faculty_group": [
+     "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    ],
+    "eligible_parent": [
+     "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    ],
+    "entitlement": [
+     "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    ],
+    "duration": [
+     "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off.",
+     "Limited by available FML, not to exceed",
+     "The maximum number of weeks of sick time available following the birth of a child is calculated by subtracting the weeks of parental time and the weeks of short-term disability payment from the weeks of Family Medical Leave (FML) available."
+    ],
+    "service_requirement": [
+     "An adequate sick balance must be accrued prior to usage."
+    ],
+    "sequence": [
+     "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    ],
+    "medical_certification": [
+     "Use of Sick time taken in conjunction with FML for the purpose of the birth of a child does not require medical necessity."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_05_paid_time_off_policy_6_27_faq"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1b",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "30 workdays, up_to",
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated; balance must be accrued",
+     "quote": "An adequate sick balance must be accrued prior to usage."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after c1",
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Pursuant to the sick time usage parameters, the birth parent is eligible to take sick time (not to exceed 30 working days/240 hours or six weeks) and must exhaust all parental time off prior to the use of sick time off."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c3",
+   "institution_label": "Sick Time",
+   "description": "Accrued sick time (4.6 hours per 80 hours of service, unlimited accumulation) usable for the employee's own illness or to care for an ill immediate or extended family member, as approved.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff in regular, seasonal, temporary, and term positions.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "Self, immediate; Parents (non-birth parents)",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated (accrues from hire)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The employee's own balance may be used for the stated purposes; use is 'as approved' with notice (faculty rule 3335-5-08: sick leave granted on approval when notification is given) (V2).",
+   "duration_note": "No fixed length: the balance accrued (unlimited accumulation); pro-rated for FTE below 100%. For a birth, non-birth parents may use it to care for a sick family member (policy IV.C.6.a).",
+   "rule_applied": [
+    "R1",
+    "U5",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    ],
+    "eligible_parent": [
+     "Sick time may be used for illness or injury to self or immediate family members or extended family members pursuant to the sick time usage table in Policy Details II.H.",
+     "Parents (non-birth parents) are ineligible to take sick time for birth and adoptive events unless necessary to care for a sick family member."
+    ],
+    "entitlement": [
+     "Sick leave is granted on approval of the appropriate administrative official when notification is given as soon as practicable, presumably on the first day of absence."
+    ],
+    "service_requirement": [
+     "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_09_faculty_rule_3335_5_08_absence_from_duty",
+    "2026_05_paid_time_off_policy_6_27_faq"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness), non_birth_parent (care of the ill birth parent)",
+     "quote": "Parents (non-birth parents) are ineligible to take sick time for birth and adoptive events unless necessary to care for a sick family member."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Sick leave is granted on approval of the appropriate administrative official when notification is given as soon as practicable, presumably on the first day of absence."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick time may be used for illness or injury to self or immediate family members or extended family members pursuant to the sick time usage table in Policy Details II.H."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c4",
+   "institution_label": "Foster care placement",
+   "description": "A foster parent may use up to 10 working days (80 hours) of own accrued sick time for a foster care placement.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff in regular, seasonal, temporary, and term positions.",
+   "eligible_parent": [
+    "foster"
+   ],
+   "eligible_parent_wording": "foster care placement by a foster parent",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Sick time 'may be taken' for the placement on request with proof of placement (V2).",
+   "duration": {
+    "value": 10,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "R1",
+    "R5",
+    "R9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    ],
+    "eligible_parent": [
+     "Sick time usage for birth, adoption, or foster care placement by a foster parent may be taken in accordance with the tables in Policy Details II.G and II.H"
+    ],
+    "entitlement": [
+     "Sick time usage for birth, adoption, or foster care placement by a foster parent may be taken in accordance with the tables in Policy Details II.G and II.H"
+    ],
+    "duration": [
+     "Up to 10 working days or 80 hours"
+    ],
+    "service_requirement": [
+     "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and staff in regular, seasonal, temporary, and term positions (including post-doctoral scholars) are eligible for sick time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "foster",
+     "quote": "Sick time usage for birth, adoption, or foster care placement by a foster parent may be taken in accordance with the tables in Policy Details II.G and II.H"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Sick time usage for birth, adoption, or foster care placement by a foster parent may be taken in accordance with the tables in Policy Details II.G and II.H"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "10 workdays, up_to",
+     "quote": "Up to 10 working days or 80 hours"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Eligible faculty and staff accrue sick time on a biweekly basis at the rate of 4.6 hours per 80 hours of service."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick time usage for birth, adoption, or foster care placement by a foster parent may be taken in accordance with the tables in Policy Details II.G and II.H"
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c5",
+   "institution_label": "Vacation Time",
+   "description": "Accrued vacation for faculty on 12-month appointments of at least 50%, usable for any purpose; nine-month faculty do not accrue vacation. For a birth or adoption, parental time off must be used first.",
+   "mechanism": "own_accrual",
+   "payer": "own_balance",
+   "faculty_group": "12-month faculty (positions of at least 50%)",
+   "faculty_group_note": "Faculty members serving in 12 month positions of at least 50%; faculty in nine-month positions are ineligible.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; accrual rate depends on years of service",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The employee's accrued balance; requests are arranged with the unit (V2).",
+   "must_exhaust_first": [
+    "parental time off"
+   ],
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty members (including post-doctoral scholars) serving in 12 month positions of at least 50% are eligible for vacation time.",
+     "Faculty serving in nine-month positions are ineligible for vacation time."
+    ],
+    "eligible_parent": [
+     "Parental time off must be exhausted prior to the use of vacation or compensatory time when such time off is requested for the purpose of a birth or adoptive event."
+    ],
+    "entitlement": [
+     "Vacation time may be used from the date of accrual."
+    ],
+    "service_requirement": [
+     "Vacation time must be accrued prior to use."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Vacation time must be accrued prior to use."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Vacation time must be accrued prior to use."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "12-month faculty (positions of at least 50%)",
+     "quote": "Faculty serving in nine-month positions are ineligible for vacation time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Parental time off must be exhausted prior to the use of vacation or compensatory time when such time off is requested for the purpose of a birth or adoptive event."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Vacation time may be used from the date of accrual."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Vacation time must be accrued prior to use."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Vacation time may be used from the date of accrual."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c6",
+   "institution_label": "Vacation Donation",
+   "description": "Vacation donated voluntarily by colleagues, converted to sick time, usable for a birth, adoption or foster placement or for serious health conditions, up to four weeks (160 hours), after the recipient's own balances are exhausted and an unpaid leave is approved.",
+   "mechanism": "donated_leave",
+   "payer": "own_balance",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Employees in a regular, seasonal, temporary, or term position eligible to accrue sick time.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "for the birth, adoption, or foster care placement of a child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; position must accrue sick time",
+   "entitlement": "discretionary",
+   "entitlement_note": "Depends on voluntary donations and on approval of each request by the absence management office (V2).",
+   "duration": {
+    "value": 160,
+    "units": "hour",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to four weeks (160 hours) pro-rated by FTE; exceptions to the maximum require unit and HR approval. The FAQ says it should be used within the physician's parameters and/or within 12 weeks of the event.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation",
+    "compensatory"
+   ],
+   "time_window": "only after unpaid leave is approved; the FAQ adds use within 12 weeks of the eligible event",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An employee must have a regular, seasonal, temporary, or term position that is eligible to accrue sick time off and must have exhausted all paid time off balances before using donated time off."
+    ],
+    "eligible_parent": [
+     "An employee may utilize donated time off to provide care for their own or an immediate family member’s serious health condition. Donated time off may also be used for the birth, adoption, or foster care placement of a child or for the death of an immediate family member."
+    ],
+    "entitlement": [
+     "IAMVS will review and approve requests for vacation donation based on the appropriate medical documentation.",
+     "Donations must be voluntary."
+    ],
+    "duration": [
+     "The recipient may use up to four weeks of donated time off time (up to 160 hours, pro-rated based on FTE)."
+    ],
+    "service_requirement": [
+     "An employee must have a regular, seasonal, temporary, or term position that is eligible to accrue sick time off and must have exhausted all paid time off balances before using donated time off."
+    ],
+    "time_window": [
+     "Donated time off can only be applied for after unpaid leave is approved."
+    ]
+   },
+   "doc_ids": [
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_05_paid_time_off_policy_6_27_faq"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "An employee may utilize donated time off to provide care for their own or an immediate family member’s serious health condition. Donated time off may also be used for the birth, adoption, or foster care placement of a child or for the death of an immediate family member."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Donations must be voluntary."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An employee must have a regular, seasonal, temporary, or term position that is eligible to accrue sick time off and must have exhausted all paid time off balances before using donated time off."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "An employee may utilize donated time off to provide care for their own or an immediate family member’s serious health condition. Donated time off may also be used for the birth, adoption, or foster care placement of a child or for the death of an immediate family member."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "IAMVS will review and approve requests for vacation donation based on the appropriate medical documentation."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "160 hours, up_to",
+     "quote": "The recipient may use up to four weeks of donated time off time (up to 160 hours, pro-rated based on FTE)."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "An employee must have a regular, seasonal, temporary, or term position that is eligible to accrue sick time off and must have exhausted all paid time off balances before using donated time off."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An employee may utilize donated time off to provide care for their own or an immediate family member’s serious health condition. Donated time off may also be used for the birth, adoption, or foster care placement of a child or for the death of an immediate family member."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c7",
+   "institution_label": "Family and Medical Leave",
+   "description": "Job-protected unpaid leave of up to 12 workweeks in a rolling 12-month period under the federal FMLA, for the birth of a child, placement for adoption or foster care, care of a child in the first year, the employee's own serious health condition (including pregnancy and childbirth) or care of an ill family member; paid time off runs concurrently.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Applies to: Faculty, staff, graduate associates, and student employees.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Birth of a child; Placement with the employee of a child for adoption or foster care; Care for a child during the first year following birth, adoption, or foster care placement",
+   "caregiver_condition": "none",
+   "service_requirement": "12 months and 1,250 hours",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to 12 workweeks (480 hours) in a rolling 12-month period measured backward; pro-rated for FTE below 100%. After the first 12 workweeks of a birth, adoption or placement event, intermittent or reduced-schedule leave needs unit approval. Sick and vacation balances are used concurrently.",
+   "dual_employee_rule": "the statute allows an employer to limit spouses employed by the same employer to 12 combined workweeks for birth or placement; the university policy states no such limit",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "ohio_state_university_c1",
+     "note": "Statutory leave alongside the paid parental time off (S1); the unpaid remainder follows parental time off within the 12 workweeks."
+    }
+   ],
+   "time_window": "care of a child within the first year following birth, adoption, or foster care placement",
+   "notice": "notice as far in advance as possible, written documentation 30 calendar days before a foreseeable leave",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A)-(B); 2611(2)",
+   "statute_verified": true,
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "U7",
+    "R13"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Applies to: Faculty, staff, graduate associates, and student employees"
+    ],
+    "eligible_parent": [
+     "Birth of a child;",
+     "Placement with the employee of a child for adoption or foster care;",
+     "Care for a child during the first year following birth, adoption, or foster care placement;"
+    ],
+    "entitlement": [
+     "Eligible employees have job protected time off and/or leave for up to 12 workweeks for the following qualifying events:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "duration": [
+     "Eligible employees have job protected time off and/or leave for up to 12 workweeks for the following qualifying events:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    ],
+    "service_requirement": [
+     "Employed by the university for at least 12 months.",
+     "Worked 1,250 hours for the 12 month period immediately preceding the commencement of leave",
+     "at least 1,250 hours of service with such employer during the previous 12-month period"
+    ],
+    "sequence": [
+     "Parental time off will run concurrently with available FML."
+    ],
+    "dual_employee_rule": [
+     "the aggregate number of workweeks of leave to which both may be entitled may be limited to 12 workweeks during any 12-month period"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_family_medical_leave_policy_6_05",
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_04_parental_care_guidebook_rev2023",
+    "2026_00_us_fmla_29usc2612",
+    "2026_01_us_fmla_29usc2611_definitions"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "Eligible employees have job protected time off and/or leave for up to 12 workweeks for the following qualifying events:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "FML is an unpaid job protection benefit that is a federal entitlement program under the Family and Medical Leave Act (FMLA) and is available to eligible employees."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Applies to: Faculty, staff, graduate associates, and student employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U2",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Because of the birth of a son or daughter of the employee and in order to care for such son or daughter"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "12 workweeks, up_to (policy wording 'up to')",
+     "quote": "Eligible employees have job protected time off and/or leave for up to 12 workweeks for the following qualifying events:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U2",
+     "answer": "12 months and 1,250 hours",
+     "quote": "Worked 1,250 hours for the 12 month period immediately preceding the commencement of leave"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c1",
+     "quote": "Parental time off will run concurrently with available FML."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Eligible employees have job protected time off and/or leave for up to 12 workweeks for the following qualifying events:"
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c8",
+   "institution_label": "Medical Leave",
+   "description": "Unpaid medical leave for the employee's own medical condition, including pregnancy and recovery from childbirth, granted at the university's discretion on medical documentation; designated as FML where applicable and may extend beyond it; faculty unpaid leave generally limited to one year.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Applies to: Faculty and staff.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "employee’s medical condition; including pregnancy",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "'Generally limited to one year' (Q1: up_to); may be extended beyond one year in extenuating circumstances with provost approval. The guidebook says a birth parent not eligible for FML may take unpaid medical leave for recovery, typically 6-8 weeks as a physician deems appropriate.",
+   "must_exhaust_first": [
+    "sick",
+    "vacation"
+   ],
+   "medical_certification": true,
+   "medical_certification_note": "Medical documentation; documentation of a projected return date and fitness to return may be required.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "ohio_state_university_c7",
+     "note": "Designated as FML and counted toward the 12 weeks where applicable; leave beyond the FML balance needs further approval."
+    }
+   ],
+   "rule_applied": [
+    "V2",
+    "U5",
+    "Q1",
+    "R9",
+    "U3"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and staff may request an unpaid leave for personal, professional, or medical reasons, including pregnancy."
+    ],
+    "eligible_parent": [
+     "Approved intermittent or continuous absence from work for an employee’s medical condition.",
+     "Faculty and staff may request an unpaid leave for personal, professional, or medical reasons, including pregnancy."
+    ],
+    "entitlement": [
+     "Faculty and staff may be granted medical leave in accordance with medical documentation they have submitted, their anticipated return to work plan, the operational needs of the unit, and any legal or regulatory requirements.",
+     "Requests for leave are subject to approval by the appropriate administrative official and are approved at the discretion of the university and in accordance with applicable legal and regulatory requirements."
+    ],
+    "duration": [
+     "Faculty unpaid leave is generally limited to one year in length."
+    ],
+    "service_requirement": [
+     "Faculty and staff may be granted medical leave in accordance with medical documentation they have submitted, their anticipated return to work plan, the operational needs of the unit, and any legal or regulatory requirements."
+    ],
+    "sequence": [
+     "Medical leave must be designated as family and medical leave (FML) and counted toward the 12 weeks of FML, when applicable."
+    ],
+    "must_exhaust_first": [
+     "available vacation and sick time must be exhausted prior to utilizing unpaid time off"
+    ]
+   },
+   "doc_ids": [
+    "2026_03_unpaid_leave_policy_6_45",
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Approved intermittent or continuous absence from work for an employee’s medical condition."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "available vacation and sick time must be exhausted prior to utilizing unpaid time off"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Applies to: Faculty and staff"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own medical condition); flag own_illness_leave",
+     "quote": "Approved intermittent or continuous absence from work for an employee’s medical condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Requests for leave are subject to approval by the appropriate administrative official and are approved at the discretion of the university and in accordance with applicable legal and regulatory requirements."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year, up_to",
+     "quote": "Faculty unpaid leave is generally limited to one year in length."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Faculty and staff may be granted medical leave in accordance with medical documentation they have submitted, their anticipated return to work plan, the operational needs of the unit, and any legal or regulatory requirements."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with c7 (designated as FML)",
+     "quote": "Medical leave must be designated as family and medical leave (FML) and counted toward the 12 weeks of FML, when applicable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Approved intermittent or continuous absence from work for an employee’s medical condition."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c9",
+   "institution_label": "Personal Leave",
+   "description": "Unpaid personal leave for non-medical reasons or to care for an ill family member, approved at the university's discretion (for faculty by the dean, chair and provost), generally limited to one year; usable to stay home with a newborn beyond FML.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Applies to: Faculty and staff; faculty-specific requirements in section XI.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Faculty unpaid leave is generally limited to one year; extension beyond one year in extenuating circumstances with provost approval. Normally granted on the understanding that the faculty member will return.",
+   "must_exhaust_first": [
+    "vacation"
+   ],
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "Q1",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty requests for unpaid leave for non-medical reasons are subject to approval by the dean."
+    ],
+    "eligible_parent": [
+     "Approved continuous absence from work for non-medical reasons and/or to care for an immediate family member with a medical condition.",
+     "Accrued vacation or comp time"
+    ],
+    "entitlement": [
+     "Requests for leave are subject to approval by the appropriate administrative official and are approved at the discretion of the university and in accordance with applicable legal and regulatory requirements.",
+     "Faculty requests for unpaid leave for non-medical reasons are subject to approval by the dean.",
+     "Unpaid personal leave will be considered based on academic or business needs of the unit."
+    ],
+    "duration": [
+     "Faculty unpaid leave is generally limited to one year in length."
+    ],
+    "service_requirement": [
+     "Faculty requests for unpaid leave for non-medical reasons are subject to approval by the dean."
+    ]
+   },
+   "doc_ids": [
+    "2026_03_unpaid_leave_policy_6_45",
+    "2026_04_parental_care_guidebook_rev2023",
+    "2026_09_faculty_rule_3335_5_08_absence_from_duty"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Approved continuous absence from work for non-medical reasons and/or to care for an immediate family member with a medical condition."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Approved continuous absence from work for non-medical reasons and/or to care for an immediate family member with a medical condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty requests for unpaid leave for non-medical reasons are subject to approval by the dean."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Approved continuous absence from work for non-medical reasons and/or to care for an immediate family member with a medical condition."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Requests for leave are subject to approval by the appropriate administrative official and are approved at the discretion of the university and in accordance with applicable legal and regulatory requirements."
+    },
+    {
+     "field": "duration",
+     "rule": "Q1",
+     "answer": "1 year, up_to",
+     "quote": "Faculty unpaid leave is generally limited to one year in length."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Faculty requests for unpaid leave for non-medical reasons are subject to approval by the dean."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Use of paid or unpaid leave is generally necessary to be on leave with no assigned duties."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Approved continuous absence from work for non-medical reasons and/or to care for an immediate family member with a medical condition."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c10",
+   "institution_label": "Short-Term Disability (STD)",
+   "description": "Optional short-term disability insurance the employee buys (after-tax premiums), paying 60% of earnings after a 30-calendar-day elimination period for up to 60 further days; childbirth is covered for the medically documented period.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "Disability insurance that treats childbirth like any disability; the documents state that the covered maternity period 'could be' six or eight weeks. Insurance the employee buys is employee_paid and counts in no paid figure (R1d).",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff with an eligible appointment of at least 50% FTE.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Birth mothers",
+   "caregiver_condition": "none",
+   "service_requirement": "eligible appointment of at least 50% FTE; enrollment (pregnancy is a pre-existing condition unless enrolled as a new hire within 30 days of employment)",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'You may elect STD coverage': access to the plan is the employee's election (V2, R1d).",
+   "duration": {
+    "value": 2,
+    "units": "week",
+    "qualifier": "at_least"
+   },
+   "duration_note": "The payable part of the maternity disability, after the 30-calendar-day elimination period: generally 2 weeks (vaginal delivery) or 4 (cesarean), R13b. Plan maximum: benefits from the 31st to the 90th calendar day of disability. Maternity: the medically documented portion, which could be six weeks (normal delivery) or eight weeks (cesarean) of disability; for a normal delivery benefits are payable from day 31 to day 42 (the guidebook: generally 2 weeks for a vaginal delivery and 4 weeks for a cesarean). Sick time and paid parental time off offset the benefit; vacation may supplement it.",
+   "pay_fraction": "60% of eligible earnings",
+   "pay_fraction_pct": 60,
+   "pay_cap": "$1,154 per week (the HR page also states a $5,000 maximum)",
+   "time_window": "after a 30-calendar-day elimination period",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "ohio_state_university_c1",
+     "start_offset_weeks": 4.29,
+     "note": "Benefits start after the 30-calendar-day elimination period (30/7 weeks), during which parental time off is used."
+    }
+   ],
+   "rule_applied": [
+    "R1d",
+    "V1",
+    "V6",
+    "R11b",
+    "R13"
+   ],
+   "evidence": {
+    "mechanism": [
+     "With respect to maternity, disability benefits will only cover the portion of the maternity leave that is medically documented, which could be six weeks for a normal delivery and eight weeks for a cesarean delivery."
+    ],
+    "faculty_group": [
+     "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    ],
+    "eligible_parent": [
+     "Birth mothers who are eligible for STD benefits and paid parental time should coordinate these benefits appropriately."
+    ],
+    "entitlement": [
+     "You may elect STD coverage if you are eligible for LTD coverage."
+    ],
+    "duration": [
+     "STD benefits can continue for up to 60 calendar days (after meeting the 30-day elimination period), after which you may be eligible for LTD benefits.",
+     "If the birthing parent elected Short Term Disability (STD), they must use parental time off during the STD elimination period (30 calendar days) and may receive STD benefits for the duration of the eligible STD period (e.g. generally 2 weeks for a vaginal delivery and 4 weeks for a cesarean section)."
+    ],
+    "pay_fraction": [
+     "60% of your eligible earnings",
+     "The maximum benefit under the STD policy is $1,154 per week."
+    ],
+    "service_requirement": [
+     "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE).",
+     "For STD coverage, pregnancy is only excluded as a pre-existing condition if you are a new hire and apply for coverage no later than 30 calendar days following your original date of active employment."
+    ],
+    "sequence": [
+     "In general, paid parental time is used during the 30 calendar day elimination period and immediately following the end of the approved disability benefit."
+    ],
+    "payer": [
+     "Enrollment is voluntary and the employee pays all premiums on an after-tax basis."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_disability_plan_details_std_ltd_2025",
+    "2026_07_hr_short_term_disability_page",
+    "2026_04_parental_care_guidebook_rev2023",
+    "2026_05_paid_time_off_policy_6_27_faq"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Group Policy No. 121156 001 (STD)",
+    "ambiguous: restriction: pregnancy is a pre-existing condition unless STD is elected within 30 days of hire"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "With respect to maternity, disability benefits will only cover the portion of the maternity leave that is medically documented, which could be six weeks for a normal delivery and eight weeks for a cesarean delivery."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "Enrollment is voluntary and the employee pays all premiums on an after-tax basis."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "Birth mothers who are eligible for STD benefits and paid parental time should coordinate these benefits appropriately."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed_on_request",
+     "quote": "You may elect STD coverage if you are eligible for LTD coverage."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60%",
+     "quote": "60% of your eligible earnings"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "50% FTE; enrollment",
+     "quote": "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with c1, start_offset_weeks 4.29",
+     "quote": "In general, paid parental time is used during the 30 calendar day elimination period and immediately following the end of the approved disability benefit."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "STD benefits can continue for up to 60 calendar days (after meeting the 30-day elimination period), after which you may be eligible for LTD benefits."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "2 at_least, max 4 (the payable STD period after the elimination period); plan maximum 60 days in the note",
+     "quote": "If the birthing parent elected Short Term Disability (STD), they must use parental time off during the STD elimination period (30 calendar days) and may receive STD benefits for the duration of the eligible STD period (e.g. generally 2 weeks for a vaginal delivery and 4 weeks for a cesarean section)."
+    }
+   ],
+   "duration_max": {
+    "value": 4,
+    "units": "week"
+   }
+  },
+  {
+   "component_id": "ohio_state_university_c11",
+   "institution_label": "Long-Term Disability (LTD)",
+   "description": "University-paid long-term disability insurance replacing 60% of earnings (to $5,000 a month) after a 90-calendar-day elimination period.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: income replacement after the short-term period; recorded without a length (schema §2).",
+   "payer": "insurance_plan",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff with an eligible appointment of at least 50% FTE.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "eligible appointment of at least 50% FTE; coverage from the first day of an eligible appointment",
+   "entitlement": "guaranteed",
+   "pay_fraction": "60% of eligible earnings",
+   "pay_fraction_pct": 60,
+   "pay_cap": "$5,000 per month",
+   "time_window": "after a 90-calendar-day elimination period",
+   "rule_applied": [
+    "U5",
+    "M1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    ],
+    "eligible_parent": [
+     "LTD is a benefit provided by the university to eligible faculty and staff. It is designed to provide income replacement when an extended injury or illness has occurred and prevents you from working."
+    ],
+    "entitlement": [
+     "LTD is a benefit provided by the university to eligible faculty and staff. It is designed to provide income replacement when an extended injury or illness has occurred and prevents you from working.",
+     "Eligible faculty and staff are automatically enrolled in LTD coverage."
+    ],
+    "pay_fraction": [
+     "60% of your eligible earnings",
+     "The maximum benefit under the LTD policy is $5,000 per month."
+    ],
+    "service_requirement": [
+     "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    ],
+    "time_window": [
+     "You may be eligible for LTD benefits after you have been disabled for 90 calendar days."
+    ]
+   },
+   "doc_ids": [
+    "2026_06_disability_plan_details_std_ltd_2025"
+   ],
+   "flags": [
+    "cross_reference_not_saved: Group Policy No. 121156 002 (LTD)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "LTD is a benefit provided by the university to eligible faculty and staff. It is designed to provide income replacement when an extended injury or illness has occurred and prevents you from working."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "STD and LTD coverage provide for income replacement paid directly to you by Unum if you have an approved disability claim."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "LTD is a benefit provided by the university to eligible faculty and staff. It is designed to provide income replacement when an extended injury or illness has occurred and prevents you from working."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "The university pays the premium costs; no enrollment is necessary."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60%",
+     "quote": "60% of your eligible earnings"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "50% FTE",
+     "quote": "Faculty and staff must hold an eligible appointment of at least 50% full-time equivalent (FTE)."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "LTD is a benefit provided by the university to eligible faculty and staff. It is designed to provide income replacement when an extended injury or illness has occurred and prevents you from working."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c12",
+   "institution_label": "Exclusion of time from probationary periods",
+   "description": "A probationary tenure-track faculty member has one year excluded from the probationary period for each birth or adoption, guaranteed on written notice to the TIU head within one year; may be declined.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Probationary tenure-track faculty members.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "for the birth or the adoption of a child; has given birth to, whose partner has given birth to, or has adopted a child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "One year per birth or adoption. Total exclusions under (D)(1)(a) and (b) are capped at three years save in extraordinary circumstances (four to six years for part-time appointments). The faculty member may decline the exclusion before April 1 of the original mandatory review year; all requests must be made before April 1 of the mandatory review year. The handbook's Form 111 is automatically approved.",
+   "notice": "written notice to the TIU head within one year of the birth or adoption, and before April 1 of the mandatory review year",
+   "rule_applied": [
+    "U9",
+    "V3d",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    ],
+    "eligible_parent": [
+     "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child.",
+     "has given birth to, whose partner has given birth to, or has adopted a child"
+    ],
+    "entitlement": [
+     "This exclusion is guaranteed provided the faculty member informs the TIU head in writing within one year of the birth or adoption unless the exclusion is prohibited in paragraph (D)(3) of this rule.",
+     "This request will be automatically approved by their TIU head, dean, and OAA."
+    ],
+    "duration": [
+     "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    ],
+    "service_requirement": [
+     "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    ],
+    "duration_note": [
+     "Except in extraordinary circumstances, a maximum of three years can be excluded from the probationary period for tenure track faculty for any reason or combination of reasons covered in the provisions in paragraphs (D)(1)(a) and (D)(1)(b) of this rule."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_faculty_rule_3335_6_03_probationary_service",
+    "2026_10_oaa_procedures_guidelines_handbook",
+    "2026_01_paid_time_off_policy_6_27",
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [
+    "ambiguous: restriction: total exclusions of time capped at three years (rule 3335-6-03(D)(3))",
+    "conflicting_sources: 2026_01_paid_time_off_policy_6_27, 2026_04_parental_care_guidebook_rev2023 (child under six; guidebook deadline before the start of the mandatory review year) vs 2026_08_faculty_rule_3335_6_03_probationary_service"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "has given birth to, whose partner has given birth to, or has adopted a child"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "This exclusion is guaranteed provided the faculty member informs the TIU head in writing within one year of the birth or adoption unless the exclusion is prohibited in paragraph (D)(3) of this rule."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    },
+    {
+     "field": "duration_note",
+     "rule": "U9",
+     "answer": "three-year cap on total exclusions recorded in duration_note with a flag",
+     "quote": "Except in extraordinary circumstances, a maximum of three years can be excluded from the probationary period for tenure track faculty for any reason or combination of reasons covered in the provisions in paragraphs (D)(1)(a) and (D)(1)(b) of this rule."
+    },
+    {
+     "field": "flags",
+     "rule": "V3d",
+     "answer": "the faculty rule governs; the policy procedure and guidebook restate it with 'child under six' and an earlier deadline",
+     "quote": "The tenure clock will be stopped for faculty for one year for responsibilities related to the birth or adoption of a child under six years old in accordance with Faculty Rule 3335-6-03."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A probationary tenure-track faculty member will have one year excluded from the probationary period for the birth or the adoption of a child."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c13",
+   "institution_label": "Exclusion of time from probationary periods",
+   "description": "A probationary tenure-track faculty member may apply to exclude time in one-year increments for personal illness, care of a seriously ill person, an unpaid leave of absence or factors beyond their control; requires approval.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Probationary tenure-track faculty members.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "duration_note": "In increments of one year; subject to the three-year cap on total exclusions (D)(3).",
+   "notice": "written request within one year of the unpaid leave or extenuating factors; before April 1 of the mandatory review year",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    ],
+    "eligible_parent": [
+     "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    ],
+    "entitlement": [
+     "All requests require approval by the TIU head dean, and executive vice president and provost."
+    ],
+    "duration": [
+     "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    ],
+    "service_requirement": [
+     "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    ]
+   },
+   "doc_ids": [
+    "2026_08_faculty_rule_3335_6_03_probationary_service",
+    "2026_10_oaa_procedures_guidelines_handbook"
+   ],
+   "flags": [
+    "general_purpose",
+    "ambiguous: restriction: total exclusions of time capped at three years (rule 3335-6-03(D)(3))"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "All requests require approval by the TIU head dean, and executive vice president and provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year increments",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "A probationary tenure-track faculty member may apply to exclude time from the probationary period in increments of one year because of personal illness, care of a seriously ill or injured person, an unpaid leave of absence, or factors beyond the faculty member's control that hinder the performance of the duties associated with being a successful faculty member"
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c14",
+   "institution_label": "",
+   "description": "Probationary tenure-track faculty on reduced (at least 50%) appointments may request an exclusion of time in whole years, up to three years for an assistant professor; requires approval.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Probationary tenure-track faculty on less than full-time service.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "less than full-time service (at least 50% FTE)",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 3,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Assistant professor maximum 3 years; instructor 1; associate professor or professor 2. OAA approves an exclusion during the second year of a reduced appointment (e.g., one year for two years at 50% FTE).",
+   "rule_applied": [
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    ],
+    "eligible_parent": [
+     "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    ],
+    "entitlement": [
+     "Such requests require approval of the TIU head, dean, and executive vice president and provost."
+    ],
+    "duration": [
+     "The maximum exclusion of a probationary period for less than full-time service is one year for a probationary instructor, three years for a probationary assistant professor and two years for a probationary associate professor or professor."
+    ],
+    "service_requirement": [
+     "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    ]
+   },
+   "doc_ids": [
+    "2026_08_faculty_rule_3335_6_03_probationary_service",
+    "2026_10_oaa_procedures_guidelines_handbook",
+    "2026_11_faculty_appointments_interim_policy_2025"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Such requests require approval of the TIU head, dean, and executive vice president and provost."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "3 years up_to (assistant professor)",
+     "quote": "The maximum exclusion of a probationary period for less than full-time service is one year for a probationary instructor, three years for a probationary assistant professor and two years for a probationary associate professor or professor."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "less than full-time service",
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Probationary tenure-track faculty members on less than full-time service for part or all of their probationary period may request an exclusion of time."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c15",
+   "institution_label": "Reduction in FTE",
+   "description": "A tenure-track faculty member may request a temporary or permanent reduction in FTE (remaining tenure-track at 50% or more), granted at the TIU head's and dean's discretion.",
+   "mechanism": "part_time_option",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Tenure-track faculty (appointment of 50% FTE or greater).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "service_requirement": "none stated; tenure-track status requires 50% FTE or more",
+   "entitlement": "discretionary",
+   "pay_fraction": "not stated (appointment reduced in FTE)",
+   "rule_applied": [
+    "R3",
+    "U1",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "a tenure-track faculty member who desires a temporary FTE reduction or a permanent FTE reduction must consult with the TIU head."
+    ],
+    "eligible_parent": [
+     "a tenure-track faculty member who desires a temporary FTE reduction or a permanent FTE reduction must consult with the TIU head."
+    ],
+    "entitlement": [
+     "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    ],
+    "service_requirement": [
+     "Tenure-track faculty are defined in Faculty Rule 3335-5-19(A) as holding an appointment of 50% FTE or greater."
+    ],
+    "pay_fraction": [
+     "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    ]
+   },
+   "doc_ids": [
+    "2026_11_faculty_appointments_interim_policy_2025",
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [
+    "general_purpose",
+    "cross_reference_not_saved: Faculty Rule 3335-5-19"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R3",
+     "answer": "part_time_option",
+     "quote": "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "a tenure-track faculty member who desires a temporary FTE reduction or a permanent FTE reduction must consult with the TIU head."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "a tenure-track faculty member who desires a temporary FTE reduction or a permanent FTE reduction must consult with the TIU head."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "50% FTE or more",
+     "quote": "Tenure-track faculty are defined in Faculty Rule 3335-5-19(A) as holding an appointment of 50% FTE or greater."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "not stated; reduced appointment",
+     "quote": "Upon the faculty member's request, the TIU head, with the approval of the dean in colleges with TIUs, has the authority to grant a reduction in FTE."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "a tenure-track faculty member who desires a temporary FTE reduction or a permanent FTE reduction must consult with the TIU head."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c16",
+   "institution_label": "Guidelines on Modification of Duties",
+   "description": "College of Arts and Sciences only: tenured and tenure-eligible faculty may take up to one academic semester of modified duties (no teaching, agreed service only, scholarship continues) within 12 months of a birth, adoption or foster placement; any leave taken with it counts within the one semester.",
+   "mechanism": "modified_duties",
+   "faculty_group": "College of Arts and Sciences tenured or tenure-eligible faculty",
+   "faculty_group_note": "all tenured or tenure-eligible faculty members of the College of Arts and Sciences",
+   "faculty_scope": "College of Arts and Sciences only",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth, adoptive, or foster-care mothers, fathers, and domestic partners",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'Will be available' and 'will be allowed to take': the benefit is given; the MOU approved by the dean sets the arrangements (V2).",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Leave and modified duties combined may not exceed one academic semester. Also available to care for an immediate family member with a serious health condition and for a military qualifying exigency. Modified duties spanning two consecutive semesters require an agreement with the unit.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "partially_relieved",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "No teaching duties; only service duties agreed with the chair; scholarship continues; advising and clinical duties not named.",
+   "time_window": "within 12 months following birth of a child, adoption, or foster care placement",
+   "rule_applied": [
+    "V3b",
+    "V3c",
+    "R3",
+    "R3b",
+    "R4",
+    "R4b",
+    "V2",
+    "U1"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    ],
+    "eligible_parent": [
+     "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    ],
+    "entitlement": [
+     "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement.",
+     "Eligible faculty will be allowed to take up to one academic semester with modified duties in conjunction with the university’s family leave options, which include paid parental, sick, and unpaid leave.",
+     "Expectations must be spelled out in an MOU that is approved by the dean."
+    ],
+    "duration": [
+     "Eligible faculty will be allowed to take up to one academic semester with modified duties in conjunction with the university’s family leave options, which include paid parental, sick, and unpaid leave.",
+     "If the modification of duties is combined with the university’s leave options, this period of leave and modified duties shall not exceed one academic semester."
+    ],
+    "relief": [
+     "During the period of modified duties, the faculty member will have no teaching duties (essentially reducing the teaching responsibilities of the faculty member to 50% for the year) and only those service duties mutually agreed to by the department chair and faculty member and documented in an MOU created by the college office.",
+     "It is expected that during the period of modified duties, the faculty member will continue to be engaged in activities related to his or her scholarship."
+    ],
+    "service_requirement": [
+     "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    ],
+    "time_window": [
+     "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    ]
+   },
+   "doc_ids": [
+    "2026_12_asc_pattern_of_administration_2026"
+   ],
+   "flags": [
+    "ambiguous: pay level not stated; full pay inferred (R3)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Modification of duties requires a full-time work assignment that simply alters the usual mix of a faculty member’s work away from less flexible duties towards more flexible ones."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "V3b",
+     "answer": "College of Arts and Sciences tenured or tenure-eligible faculty",
+     "quote": "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Eligible faculty will be allowed to take up to one academic semester with modified duties in conjunction with the university’s family leave options, which include paid parental, sick, and unpaid leave."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, up_to",
+     "quote": "Eligible faculty will be allowed to take up to one academic semester with modified duties in conjunction with the university’s family leave options, which include paid parental, sick, and unpaid leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching relieved, service partially relieved, research continues",
+     "quote": "During the period of modified duties, the faculty member will have no teaching duties (essentially reducing the teaching responsibilities of the faculty member to 50% for the year) and only those service duties mutually agreed to by the department chair and faculty member and documented in an MOU created by the college office."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "advising and clinical continue (unnamed)",
+     "quote": "During the period of modified duties, the faculty member will have no teaching duties (essentially reducing the teaching responsibilities of the faculty member to 50% for the year) and only those service duties mutually agreed to by the department chair and faculty member and documented in an MOU created by the college office."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "R3",
+     "answer": "pay not stated; full pay inferred, flagged",
+     "quote": "Modification of duties requires a full-time work assignment that simply alters the usual mix of a faculty member’s work away from less flexible duties towards more flexible ones."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Modified duty will be available from the College of Arts and Sciences to all tenured or tenure-eligible faculty members (i.e., birth, adoptive, or foster-care mothers, fathers, and domestic partners) within 12 months following birth of a child, adoption, or foster care placement."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c17",
+   "institution_label": "Modifying Your Schedule",
+   "description": "A unit may arrange an alternative work schedule for caregiving needs; for faculty, the TIU head may approve a rearrangement of academic duties around a birth or placement (e.g., shifting teaching to another semester) that leaves total workload about the same.",
+   "mechanism": "other",
+   "mechanism_note": "A rearrangement that moves duties without reducing them is not relief (R16).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty (Issues Specific to Faculty); policy 6.05 applies to faculty and staff.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "birth or placement of your child",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "discretionary",
+   "time_window": "during the semester before or after the birth or placement",
+   "rule_applied": [
+    "R16",
+    "V2"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Reducing to some degree your structured teaching assignment and increasing research or service responsibilities, thereby leaving your total workload about the same"
+    ],
+    "faculty_group": [
+     "Applies to: Faculty, staff, graduate associates, and student employees"
+    ],
+    "eligible_parent": [
+     "During the semester before or after the birth or placement of your child, possibilities for schedule modification include but are not limited to:"
+    ],
+    "entitlement": [
+     "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit.",
+     "Any request to modify your schedule must be discussed with and approved by the head (e.g. unit chair, school director or dean) of your tenure-initiating unit (TIU). Requests are reviewed on a case-by-case basis."
+    ],
+    "service_requirement": [
+     "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit."
+    ],
+    "time_window": [
+     "During the semester before or after the birth or placement of your child"
+    ]
+   },
+   "doc_ids": [
+    "2026_02_family_medical_leave_policy_6_05",
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "Reducing to some degree your structured teaching assignment and increasing research or service responsibilities, thereby leaving your total workload about the same"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Applies to: Faculty, staff, graduate associates, and student employees"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "During the semester before or after the birth or placement of your child, possibilities for schedule modification include but are not limited to:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A unit may arrange an alternative work schedule to accommodate an individual’s caregiving needs if the schedule satisfactorily meets the operational needs, function, and mission of the unit."
+    }
+   ]
+  },
+  {
+   "component_id": "ohio_state_university_c18",
+   "institution_label": "Accommodations for Pregnant Workers",
+   "description": "Reasonable accommodations for pregnant workers with limitations related to pregnancy, childbirth or related conditions, on request through a workplace accommodations request.",
+   "mechanism": "other",
+   "mechanism_note": "A pregnancy accommodation without relief from teaching or service (R16).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and staff (guidebook for faculty and staff).",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "pregnant workers",
+   "caregiver_condition": "none",
+   "service_requirement": "none stated",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The university commits to providing accommodations on request (V2).",
+   "rule_applied": [
+    "R16",
+    "V2",
+    "U4"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "designed to help faculty and staff better understand university policies, procedures and philosophy"
+    ],
+    "eligible_parent": [
+     "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    ],
+    "entitlement": [
+     "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions.",
+     "If you require an accommodation due to pregnancy, please submit a Workplace Accommodations Request via HR Connection."
+    ],
+    "service_requirement": [
+     "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    ]
+   },
+   "doc_ids": [
+    "2026_04_parental_care_guidebook_rev2023"
+   ],
+   "flags": [
+    "summary_only: 2026_04_parental_care_guidebook_rev2023",
+    "statutory_detail_not_in_sources: federal pregnancy accommodation law (not named)"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "designed to help faculty and staff better understand university policies, procedures and philosophy"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "In accordance with federal law, Ohio State University is committed to providing reasonable accommodations to pregnant workers with limitations related to pregnancy, childbirth, or related medical conditions."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Governing documents: university policies Paid Time Off 6.27 (paid parental time off, sick time, vacation, vacation donation), Family and Medical Leave 6.05, Unpaid Leave 6.45; faculty rules 3335-6-03 (tenure clock) and 3335-5-08 (absence); the interim Faculty Appointments, Faculty Workload, Tenure, and Retrenchment policy (FTE reduction); the College of Arts and Sciences Pattern of Administration (college-level modified duties). Tenure-stream faculty are not covered by a collective agreement; the policies apply to them directly.",
+  "Summaries: the Parental Care Guidebook (it states it is explanatory and does not replace policy), the Policy 6.27 FAQ, the Disability Program Specific Plan Details (a summary of Unum Group Policies 121156 001 and 002, which govern and are not saved) and the Short-Term Disability web page. The OAA handbook implements the faculty rules.",
+  "Version: every document is a live copy retrieved 2026-11-17 and read as in force on 2026-11-15. The Arts and Sciences Pattern of Administration revision was approved on September 29, 2026, before the reference date. The interim faculty appointments policy is the posted interim revision of 12/19/2025.",
+  "Paid parental time off is six work weeks at full pay for faculty at 75% FTE or more, available from hire, for birth parents, other parents (including domestic partners), adoptive parents and parents using a surrogate; foster parents are excluded. The birth parent may then use up to six weeks of her own sick balance (0 paid weeks, R1b). Nine-month faculty accrue no vacation.",
+  "The Arts and Sciences modified-duties semester covers one college only (no engineering), so it is recorded but not counted (V3b); no university-wide modified-duties or teaching-relief policy is among the saved documents.",
+  "Tenure clock: the faculty rule in force (effective October 16, 2023) grants one year for 'the birth or the adoption of a child' with requests before April 1 of the mandatory review year. Policy 6.27's procedure and the guidebook still describe 'a child under six' and the guidebook an earlier deadline; the rule governs and the difference is flagged on c12.",
+  "Short-term disability is optional insurance the employee buys (R1d) and counts in no paid figure; long-term disability is university-paid and recorded without a length.",
+  "Adoption assistance (reimbursement of adoption costs), lactation sites and the health plan benefits described in the guidebook are not leave, pay during leave, relief or protection, and are not components. Faculty Professional Leave (sabbatical for tenured faculty) is a professional-development leave and not a component.",
+  "Documents cited but not saved: Unum Group Policy No. 121156 001 (STD) and 002 (LTD); Faculty Rule 3335-5-19; Faculty Professional Leave policy; Flexible Work Policy 6.12; Holidays 6.20; Policy 6.05 FAQ; Unpaid Leave FAQ; Benefits Continuation During Approved FML or Military Leave of Absence; University Rules for Classified Civil Service, Chapter 73; Faculty Workload Standards and Guidelines; Transitional Work Policy; Faculty Rule 3335-5-19 (part-time tenure track); the FAQ on semester appointments.",
+  "Calendar: the documents name semesters (autumn and spring) but state no term length in weeks; the nine-month duty period (August 15 to May 15) is an appointment period, not a term length (R8).",
+  "Birth parent chain: parental time off 6 weeks (c1) -> own sick time up to 6 weeks (c2), with FMLA 12 workweeks alongside from the start (c7); discretionary unpaid medical leave concurrent with FMLA up to one year (c8); employee-paid STD from day 31 (c10).",
+  "Non-birth parent chain: parental time off 6 weeks (c1), with FMLA 12 workweeks alongside from the start (c7); the remaining FML weeks unpaid unless vacation is used."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2026",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2026_00_us_fmla_29usc2612",
+  "table": "statutory_baseline.csv"
+ }
+}

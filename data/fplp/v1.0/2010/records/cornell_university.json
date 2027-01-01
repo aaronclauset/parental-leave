@@ -1,0 +1,3055 @@
+{
+ "institution": "Cornell University",
+ "slug": "cornell_university",
+ "country": "US",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.29",
+ "schema_version": "1.29",
+ "reference_date": "2010-01-01",
+ "calendar": {
+  "kind": "semester",
+  "note": "The start and end dates of a semester are defined by the Dean of Faculty and pertain even for those whose duties are not on a semester basis."
+ },
+ "documents": [
+  {
+   "doc_id": "2010_00_policy_6_2_1_leaves_professors_academic_staff",
+   "url": "http://www.dfa.cornell.edu/dfa/cms/treasurer/policyoffice/policies/volumes/humanresources/upload/vol6_2_1.pdf",
+   "title": "University Policy 6.2.1, Leaves for Professors and Academic Staff",
+   "version_or_effective_date": "Last Updated: November 20, 2009",
+   "retrieved": "2026-12-08T22:02:23+00:00",
+   "wayback_timestamp": "20100609225047"
+  },
+  {
+   "doc_id": "2010_01_faculty_handbook_main_page",
+   "url": "http://www.theuniversityfaculty.cornell.edu/handbook/handbook_main.html",
+   "title": "Faculty Handbook 2002 (seventh edition), front page and preface",
+   "version_or_effective_date": "October 2002",
+   "retrieved": "2026-12-08T22:02:33+00:00",
+   "wayback_timestamp": "20100101043752"
+  },
+  {
+   "doc_id": "2010_02_faculty_handbook_toc",
+   "url": "http://www.theuniversityfaculty.cornell.edu/handbook/toc.html",
+   "title": "Faculty Handbook 2002, Table of Contents",
+   "version_or_effective_date": "",
+   "retrieved": "2026-12-08T22:03:19+00:00",
+   "wayback_timestamp": "20091227020902"
+  },
+  {
+   "doc_id": "2010_03_policy_6_2_1_web_page",
+   "url": "http://www.dfa.cornell.edu/dfa/treasurer/policyoffice/policies/volumes/humanresources/leaves.cfm",
+   "title": "University Policy Office web page for Policy 6.2.1, Leaves for Professors and Academic Staff",
+   "version_or_effective_date": "Last Updated: November 20, 2009",
+   "retrieved": "2026-12-08T22:06:59+00:00",
+   "wayback_timestamp": "20100120093345"
+  },
+  {
+   "doc_id": "2010_04_policy_6_9_time_away_from_work",
+   "url": "http://www.dfa.cornell.edu/dfa/cms/treasurer/policyoffice/policies/volumes/humanresources/upload/vol6_9.pdf",
+   "title": "University Policy 6.9, Time Away from Work (Excluding Academic and Bargaining Unit Staff)",
+   "version_or_effective_date": "Last Updated: February 9, 2010",
+   "retrieved": "2026-12-08T22:07:07+00:00",
+   "wayback_timestamp": "20100524155411"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "cornell_university_c1",
+   "institution_label": "Short-term Medical Leave",
+   "description": "Academic leave of absence for the academic's own verified medical condition, including a pregnancy-related condition, for the period the health care provider sets, up to six months; its salary continuation is recorded separately.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The policy calls Short-term Medical Leave \"a form of academic leave\" and grants the absence, so the leave is coded as a leave (U6) and its pay separately: the general salary continuation (c2) and the childbirth period the policy states (c3), both within this leave. unpaid_leave names the leave itself, not a claim that it is unpaid.",
+   "rule_applied": [
+    "U6",
+    "U5",
+    "V2",
+    "R9",
+    "R13",
+    "S1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All salaried academic employees; the policy covers all units of the university, the separate Weill Cornell Medical College apart.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a pregnancy-related medical condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Academics \"are eligible for\" the leave, and the policy removes leaves supported by medical professional statements from discretionary approval; the university keeps the right to further medical review (V2).",
+   "medical_certification": true,
+   "medical_certification_note": "The health care provider sets the duration and provides an absence slip; return requires a written release; the university may obtain medical confirmation up through a third opinion.",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to six months or the end of the appointment, whichever is shorter. Access renews only with a different medical situation; aggregated leave may not exceed six months within any twelve-month period. For nine-month appointments the summer is not counted in the six months. Applies only when the condition prevents performance of duties for more than one month.",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "A formal leave whose relief is not stated for the leave as a whole; the childbirth use is described as \"with no Cornell duties\".",
+   "payer": "none",
+   "runs_concurrently_with": [
+    "FMLA"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "ambiguous: restriction: available only when the medical condition prevents performance of the academic position for more than one month"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    ],
+    "faculty_group": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "eligible_parent": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "entitlement": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month.",
+     "Approval of academic leaves is discretionary, except",
+     "in leaves supported by appropriate medical professional statements; and"
+    ],
+    "duration": [
+     "The duration of the leave is determined by the health care provider and may extend for a period up to six months or the end of the appointment, whichever is the shorter period.",
+     "However, in cases of multiple qualifying medical situations, aggregated Short-term Medical Leave may not exceed six months within any twelve-month period."
+    ],
+    "relief": [
+     "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    ],
+    "medical_certification": [
+     "Return to active status from Short-term Medical Leave requires a written release from the health care provider specifying the date of authorized return to work."
+    ],
+    "job_protection": [
+     "Typically, an approved academic leave obliges the unit to return the academic to the same academic position (assuming the appointment remains in effect).",
+     "Short-term Medical Leave does not affect the protected appointment status of an individual elected to tenure by the Board of Trustees."
+    ],
+    "runs_concurrently_with": [
+     "Use of this form of leave also counts toward fulfillment of the federally regulated entitlement for Family and Medical Leave (FMLFML)."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U6",
+     "answer": "unpaid_leave",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "payer",
+     "rule": "U6",
+     "answer": "none",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Cornell provides this policy to continue salary in circumstances of absence due to one’s own verified medical condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness, including a pregnancy-related condition)",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "in leaves supported by appropriate medical professional statements; and"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "6 months, up_to",
+     "quote": "The duration of the leave is determined by the health care provider and may extend for a period up to six months or the end of the appointment, whichever is the shorter period."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c2",
+   "institution_label": "Short-term Medical Leave",
+   "description": "Cornell salary continuation, at the regular percent of salary, during Short-term Medical Leave for any verified own medical condition, up to six months.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Salary continuation for any own medical condition, replacing the staff short-term disability plan; childbirth is handled as one such condition. The childbirth-specific period the policy states is coded as a childbirth benefit (c3, V1); this component records the plan's short-term entitlement (V6).",
+   "rule_applied": [
+    "V1",
+    "R2",
+    "V6",
+    "U6",
+    "V2",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All salaried academic employees.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a pregnancy-related medical condition",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Academics \"are eligible for\" salary continuation on medical certification (V2).",
+   "medical_certification": true,
+   "medical_certification_note": "Duration determined by the health care provider.",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to six months or the end of the appointment, whichever is shorter; for part-time appointments, six months at the pre-leave FTE.",
+   "pay_fraction": "no change in the percent of salary paid",
+   "pay_fraction_pct": 100,
+   "payer": "employer",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "cornell_university_c1",
+     "note": "The salary continuation is paid during the Short-term Medical Leave (U6)."
+    }
+   ],
+   "flags": [
+    "ambiguous: restriction: available only when the medical condition prevents performance of the academic position for more than one month"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Cornell provides this policy to continue salary in circumstances of absence due to one’s own verified medical condition."
+    ],
+    "faculty_group": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "eligible_parent": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "entitlement": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "duration": [
+     "The duration of the leave is determined by the health care provider and may extend for a period up to six months or the end of the appointment, whichever is the shorter period."
+    ],
+    "pay_fraction": [
+     "There is no change in the percent of salary paid or in the source of funds for salary continuation under Short-term Medical Leave."
+    ],
+    "sequence": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R2",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Cornell provides this policy to continue salary in circumstances of absence due to one’s own verified medical condition."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "There is no change in the percent of salary paid or in the source of funds for salary continuation under Short-term Medical Leave."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Cornell provides this policy to continue salary in circumstances of absence due to one’s own verified medical condition."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "6 months, up_to (the plan's short-term entitlement)",
+     "quote": "The duration of the leave is determined by the health care provider and may extend for a period up to six months or the end of the appointment, whichever is the shorter period."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "no change in the percent of salary paid (100)",
+     "quote": "There is no change in the percent of salary paid or in the source of funds for salary continuation under Short-term Medical Leave."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within cornell_university_c1",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c3",
+   "institution_label": "Short-term Medical Leave",
+   "description": "The childbirth use of Short-term Medical Leave that the policy states for the birth parent: typically about eight weeks, just before and about six weeks after the birth, at full salary with no duties.",
+   "mechanism": "employer_childbirth_benefit",
+   "mechanism_note": "V1: the policy states (i) a childbirth-specific period (\"just before and for six or so weeks after childbirth\"), (ii) its typical length (approximately eight weeks) and (iii) the pay level (full salary).",
+   "rule_applied": [
+    "V1",
+    "U6",
+    "V2",
+    "R13",
+    "R15"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All salaried academic employees; listed under \"Birth parent\" in the leave options.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "Birth parent",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "Short-term Medical Leave is a benefit academics \"are eligible for\" on medical certification; approval is not discretionary for leaves supported by medical professional statements (V2).",
+   "medical_certification": true,
+   "medical_certification_note": "Absence slip from the health care provider; written release to return.",
+   "duration": {
+    "value": 8,
+    "units": "week",
+    "qualifier": "normally"
+   },
+   "duration_note": "\"typically ... approximately eight weeks\", beginning just before the birth; the leave may last up to six months where the health care provider certifies it (c1, c2).",
+   "pay_fraction": "full salary",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_note": "\"with no Cornell duties\"",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "cornell_university_c1",
+     "note": "The childbirth period is a use of Short-term Medical Leave (U6)."
+    }
+   ],
+   "flags": [],
+   "evidence": {
+    "mechanism": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ],
+    "faculty_group": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "eligible_parent": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ],
+    "entitlement": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month.",
+     "in leaves supported by appropriate medical professional statements; and"
+    ],
+    "duration": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ],
+    "pay_fraction": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ],
+    "relief": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ],
+    "sequence": [
+     "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "employer_childbirth_benefit",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Cornell provides this policy to continue salary in circumstances of absence due to one’s own verified medical condition."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "in leaves supported by appropriate medical professional statements; and"
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "8 weeks, normally (\"typically ... approximately\")",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "relief",
+     "rule": "schema",
+     "answer": "all duties relieved (\"with no Cornell duties\")",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    },
+    {
+     "field": "sequence",
+     "rule": "U6",
+     "answer": "within cornell_university_c1",
+     "quote": "Short-term Medical Leave typically is used for approximately eight weeks (just before and for six or so weeks after childbirth), at full salary, with no Cornell duties."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c4",
+   "institution_label": "bridging leave",
+   "description": "Leave without salary (or, at the dean's discretion, with salary) for an academic whose Short-term Medical Leave is exhausted before Long-term Disability is approved.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Leave without salary unless the dean decides to pay it; no length stated.",
+   "rule_applied": [
+    "V2",
+    "U5",
+    "R9",
+    "R15"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Academics on Short-term Medical Leave.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a pregnancy-related medical condition",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "\"may be placed\"; \"may approve\" (V2).",
+   "duration_note": "No length stated: until the Long-term Disability benefit is decided.",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "cornell_university_c1"
+    }
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    ],
+    "eligible_parent": [
+     "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)",
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "entitlement": [
+     "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)",
+     "The dean or other executive may approve bridging leave if there is a gap between Short-term Medical Leave and Long-term Disability."
+    ],
+    "sequence": [
+     "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "The dean or other executive may approve bridging leave if there is a gap between Short-term Medical Leave and Long-term Disability."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after cornell_university_c1",
+     "quote": "If Short-term Medical Leave is exhausted before approval for the pending Long-term Disability benefit, the academic may be placed on leave without salary (or, at the dean’s discretion, leave with salary)"
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c5",
+   "institution_label": "Long-term Disability",
+   "description": "Insured long-term disability benefit providing partial salary after qualification, typically reached during six months of total disability on Short-term Medical Leave.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A long-term disability plan (schema §2): recorded without a duration.",
+   "rule_applied": [
+    "M1",
+    "V6"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Academics; the leave policy describes the transition from Short-term Medical Leave.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "serious medical disability",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "An insured plan benefit that \"provides for partial salary\" once the plan's conditions are met.",
+   "time_window": "qualification typically achieved during the six months of total disability on Short-term Medical Leave",
+   "pay_fraction": "partial salary",
+   "payer": "insurance_plan",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "qualification for the Long-term Disability benefit typically is achieved during the six months of total disability while on Short- term Medical Leave."
+    ],
+    "eligible_parent": [
+     "In straightforward cases of serious medical disability, qualification for the Long-term Disability benefit typically is achieved"
+    ],
+    "entitlement": [
+     "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    ],
+    "pay_fraction": [
+     "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    ],
+    "time_window": [
+     "qualification for the Long-term Disability benefit typically is achieved during the six months of total disability while on Short- term Medical Leave."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "qualification for the Long-term Disability benefit typically is achieved during the six months of total disability while on Short- term Medical Leave."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "qualification for the Long-term Disability benefit typically is achieved during the six months of total disability while on Short- term Medical Leave."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "partial salary (level not stated)",
+     "quote": "Whereas Short-term Medical Leave is a form of academic leave, Long-term Disability is an insured, “plan-administered” benefit that provides for partial salary under specified legal circumstances."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c6",
+   "institution_label": "Cornell Academic Parental Leave",
+   "description": "Up to one semester of partial relief from duties at full pay for a primary or coequal care-giving parent, in the semester of the birth or placement or a contiguous semester; for professors it is designed to give teaching relief while research and advising continue.",
+   "mechanism": "modified_duties",
+   "mechanism_note": "Partial relief on active service at full pay, not a leave from all duties.",
+   "rule_applied": [
+    "R12",
+    "V2",
+    "R4",
+    "R4b",
+    "R5",
+    "R6",
+    "R3d",
+    "R15",
+    "R15b",
+    "R8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Faculty and academic staff; for professors the relief is teaching relief. Covers all units of the university, the separate Weill Cornell Medical College apart.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Birth parent; Other parent; a child is born; an adopted or foster child joins the household",
+   "caregiver_condition": "equal_or_more_than_partner",
+   "caregiver_condition_wording": "primary or coequal care-giving parent; one who has significant responsibility for the care of a child, and those responsibilities interfere substantially with academic responsibilities.",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "The policy removes the leave from discretionary approval and offers up to one semester at full salary; the relief arrangements are 'as agreed to' (R12: where the text gives the benefit and its arrangements are what is agreed, guaranteed_on_request). negotiated is kept in the ambiguous flag.",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Up to one semester, during the semester of the birth or placement or a contiguous semester; the Dean of Faculty defines semester dates.",
+   "time_window": "during the semester when a child is born or an adopted or foster child joins the household, or during a contiguous semester; adopted or foster child younger than five years old",
+   "pay_fraction": "full pay",
+   "payer": "employer",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "continues",
+    "research": "continues",
+    "advising_supervision": "continues",
+    "clinical": "continues"
+   },
+   "relief_inferred": "unnamed duties continue (R4b)",
+   "relief_note": "For professors with teaching and research duties the policy is designed to provide teaching relief; research and advising are expected to continue after any medically required leave. The exact relief is set by each dean's guidelines and agreed case by case. Service and clinical duties are not named and are coded as continuing (R4b).",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "cornell_university_c3",
+     "roles": [
+      "birth"
+     ],
+     "note": "For the birth parent the leave options list Short-term Medical Leave and then Cornell Academic Parental Leave \"during the same or contiguous semester\"; research and advising continue \"after any period of medically required leave\". The contiguous-semester option follows the medical leave (R3d), which gives the longer relief period than the same-semester option, which would contain it (R3b; R15b)."
+    }
+   ],
+   "notice": "Need for the leave to be discussed with the dean, department chair or other academic manager well in advance, when possible in time for alternative teaching arrangements.",
+   "flags": [
+    "cross_reference_not_saved: college, school and unit guidelines for relief and eligibility under Cornell Academic Parental Leave",
+    "ambiguous: entitlement: up to one semester of relief 'as agreed to' under each dean's guidelines, eligibility 'under local guidelines', 'The decision of the executive is final' could be read as negotiated (R12) rather than guaranteed_on_request"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent.",
+     "For professors with a mix of teaching and research duties, the policy is designed to provide teaching relief."
+    ],
+    "eligible_parent": [
+     "This relief may pertain during the semester when a child is born or an adopted or foster child joins the household or during a contiguous semester.",
+     "Cornell Academic Parental Leave (if the academic is a primary or coequal caregiving parent and eligible under local guidelines) during the same or contiguous semester offers up to one semester at full salary with partial relief from duties as agreed to with the dean, department chair, or other academic manager.",
+     "If the academic is a primary or coequal care-giving parent for a newborn and is eligible under local guidelines, Cornell Academic Parental Leave during the same or contiguous semester offers up to one semester at full salary"
+    ],
+    "caregiver_condition": [
+     "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent.",
+     "one who has significant responsibility for the care of a child, and those responsibilities interfere substantially with academic responsibilities.",
+     "If the child is adopted or placed for foster care, the child must be younger than five years old for the parent to qualify as a primary or coequal care-giving parent."
+    ],
+    "entitlement": [
+     "Approval of academic leaves is discretionary, except",
+     "as described in leave taken under Cornell Academic Parental Leave;",
+     "Cornell Academic Parental Leave (if the academic is a primary or coequal caregiving parent and eligible under local guidelines) during the same or contiguous semester offers up to one semester at full salary with partial relief from duties as agreed to with the dean, department chair, or other academic manager.",
+     "it is the prerogative of each dean, the university librarian, the vice provost for research (for research centers reporting to the vice provost), and other executives of academic units to establish guidelines for relief under this policy.",
+     "The decision of the executive is final in terms of guidelines as well as individual arrangements."
+    ],
+    "duration": [
+     "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    ],
+    "pay_fraction": [
+     "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    ],
+    "relief": [
+     "For professors with a mix of teaching and research duties, the policy is designed to provide teaching relief.",
+     "For a professor, when research and advising are part of the duties, it is normally expected that these activities will continue after any period of medically required leave."
+    ],
+    "sequence": [
+     "Cornell Academic Parental Leave (if the academic is a primary or coequal caregiving parent and eligible under local guidelines) during the same or contiguous semester offers up to one semester at full salary with partial relief from duties as agreed to with the dean, department chair, or other academic manager.",
+     "For a professor, when research and advising are part of the duties, it is normally expected that these activities will continue after any period of medically required leave."
+    ],
+    "time_window": [
+     "This relief may pertain during the semester when a child is born or an adopted or foster child joins the household or during a contiguous semester.",
+     "If the child is adopted or placed for foster care, the child must be younger than five years old for the parent to qualify as a primary or coequal care-giving parent."
+    ],
+    "notice": [
+     "Need for Cornell Academic Parental Leave will be discussed with the dean or department chair or other academic manager well in advance of the leave"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "modified_duties",
+     "quote": "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "This relief may pertain during the semester when a child is born or an adopted or foster child joins the household or during a contiguous semester."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For professors with a mix of teaching and research duties, the policy is designed to provide teaching relief."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "This relief may pertain during the semester when a child is born or an adopted or foster child joins the household or during a contiguous semester."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "equal_or_more_than_partner",
+     "quote": "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 semester, up_to",
+     "quote": "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full pay",
+     "quote": "Cornell Academic Parental Leave provides up to one semester of partial relief with full pay for a primary or coequal care-giving parent."
+    },
+    {
+     "field": "relief",
+     "rule": "R4",
+     "answer": "teaching relieved; research and advising continue",
+     "quote": "For a professor, when research and advising are part of the duties, it is normally expected that these activities will continue after any period of medically required leave."
+    },
+    {
+     "field": "relief",
+     "rule": "R4b",
+     "answer": "service and clinical not named: continue",
+     "quote": "For professors with a mix of teaching and research duties, the policy is designed to provide teaching relief."
+    },
+    {
+     "field": "sequence",
+     "rule": "R3d",
+     "answer": "consecutive_after cornell_university_c3 for the birth parent",
+     "quote": "Cornell Academic Parental Leave (if the academic is a primary or coequal caregiving parent and eligible under local guidelines) during the same or contiguous semester offers up to one semester at full salary with partial relief from duties as agreed to with the dean, department chair, or other academic manager."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R12",
+     "answer": "guaranteed_on_request",
+     "quote": "Approval of academic leaves is discretionary, except"
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c7",
+   "institution_label": "Family and Medical Leave (FML)",
+   "description": "Federal Family and Medical Leave Act leave as implemented in the academic leave policy: up to twelve workweeks of unpaid (or substituted paid) leave per fiscal year, including care of one's own child within the year after birth and of a child newly placed for adoption or foster care.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The policy implements the FMLA without adding length (twelve workweeks), so it is coded as the statute (schema, statute_source). It eases eligibility (twelve cumulative months; no hours test stated).",
+   "rule_applied": [
+    "U2",
+    "U4",
+    "S1",
+    "R9",
+    "R13",
+    "U8"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Care of one’s own child within the year following birth; Care of an adoptive or foster child",
+   "caregiver_condition": "none",
+   "service_requirement": "at least twelve cumulative (not necessarily consecutive) months of employment",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 12,
+    "units": "workweek",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Per fiscal year (July 1 to June 30); Short-term Medical Leave, Long-term Disability Leave and Cornell Academic Parental Leave count against it. May be taken intermittently, part-time or by reducing FTE.",
+   "time_window": "within the year following birth or placement",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "statute_source": "29 U.S.C. 2612(a)(1)(A), (C), (D)",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "cornell_university_c1",
+     "note": "Short-term Medical Leave counts toward the FMLA entitlement (S1); unpaid FML remains only for any part of the twelve weeks not used."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "cornell_university_c6",
+     "note": "Relief under Cornell Academic Parental Leave counts as part of the FMLA entitlement (S1)."
+    }
+   ],
+   "flags": [
+    "cross_reference_not_saved: family and medical leave administrative procedures and forms for exempt employees, incorporated by reference, as in force on 1 January 2010 (the saved February 2010 staff policy no longer contains them)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    ],
+    "eligible_parent": [
+     "Care of one’s own child within the year following birth",
+     "Care of an adoptive or foster child in one’s home in anticipation of or in the year following placement"
+    ],
+    "entitlement": [
+     "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:",
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:"
+    ],
+    "duration": [
+     "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    ],
+    "service_requirement": [
+     "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    ],
+    "relief": [
+     "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    ],
+    "sequence": [
+     "Use of this form of leave also counts toward fulfillment of the federally regulated entitlement for Family and Medical Leave (FMLFML).",
+     "Relief under Cornell Academic Parental Leave counts as part of the federal FMLA entitlement",
+     "Family and Medical Leave (unpaid) may be invoked if any of the annual twelve-week entitlement remains after Short-term Medical Leave and Parental Leave, until the child's first birthday."
+    ],
+    "statute_source": [
+     "an eligible employee shall be entitled to a total of 12 workweeks of leave during any 12-month period for one or more of the following:",
+     "(A) Because of the birth of a son or daughter of the employee and in order to care for such son or daughter."
+    ],
+    "job_protection": [
+     "Approved Family and Medical Leave anticipates that the faculty or staff member will return to the academic position, and the position is held for the employee if the academic appointment’s termination date has not been reached."
+    ],
+    "time_window": [
+     "Care of one’s own child within the year following birth"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff",
+    "2010_02_us_fmla_29usc2612"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "U4",
+     "answer": "unpaid_leave",
+     "quote": "This form of leave also implements and supplements federal regulations under the Family and Medical Leave Act (FMLA)."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Care of one’s own child within the year following birth"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "Care of one’s own child within the year following birth"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "12 workweeks, up_to",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "twelve cumulative months (within two years)",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "All full and part-time salaried academic employees appointed through the Ithaca and Geneva campuses who have been employed by the university for at least twelve cumulative (not necessarily consecutive) months are entitled to this policy’s provisions of up to twelve workweeks’ unpaid leave or substituted paid leave per fiscal year (July 1- June 30) for the following verified reasons:"
+    },
+    {
+     "field": "sequence",
+     "rule": "S1",
+     "answer": "concurrent_with cornell_university_c1 and cornell_university_c6",
+     "quote": "Relief under Cornell Academic Parental Leave counts as part of the federal FMLA entitlement"
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c8",
+   "institution_label": "Tenure Clock",
+   "description": "Automatic two-semester extension of the tenure clock, on notification, for a tenure-track primary or coequal care-giving parent of a newborn or of a child in its first year after adoption or foster placement.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "U1",
+    "R5",
+    "R6",
+    "V2"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty members",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "a parent of a newborn; an adopted or foster child",
+   "caregiver_condition": "equal_or_more_than_partner",
+   "caregiver_condition_wording": "primary or coequal care-giving parent; one who has significant responsibility for the care of a child, and those responsibilities interfere substantially with academic responsibilities.",
+   "entitlement": "guaranteed",
+   "entitlement_note": "\"Cornell will provide, on notification an automatic extension\"; the leave-options summary for the other parent says \"upon request\", which does not change the grant.",
+   "duration": {
+    "value": 2,
+    "units": "semester",
+    "qualifier": "exact"
+   },
+   "time_window": "parent of a newborn, or during an adopted or foster child's first year in the household",
+   "payer": "none",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    ],
+    "eligible_parent": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    ],
+    "caregiver_condition": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters.",
+     "one who has significant responsibility for the care of a child, and those responsibilities interfere substantially with academic responsibilities."
+    ],
+    "entitlement": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters.",
+     "Tenure clock extension for two semesters will be approved upon notification for a primary or coequal care-giving parent of a newborn."
+    ],
+    "duration": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "caregiver_condition",
+     "rule": "R6",
+     "answer": "equal_or_more_than_partner",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "2 semesters, exact",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c9",
+   "institution_label": "",
+   "description": "Tenure-clock extensions requested through the dean with the provost's approval: further extensions for a primary or coequal care-giving parent, and extensions for other parents whose parenting duties interfere substantially with the academic program.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "V2",
+    "U1",
+    "R5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "tenure-track faculty members",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "parenting duties",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "\"may be requested\", with the provost's approval (V2).",
+   "duration_note": "No length stated.",
+   "payer": "none",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    ],
+    "eligible_parent": [
+     "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    ],
+    "entitlement": [
+     "Additional extensions may be requested through the dean; the provost’s approval is coordinated through the Academic Personnel Policy Office.",
+     "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "For a parent of a newborn or during an adopted or foster child's first year in the household, when duties as primary or coequal care-giving parent call tenure-track faculty members away from their work, Cornell will provide, on notification an automatic extension of the tenure clock for two semesters."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent",
+     "quote": "Similarly, in situations beyond those of primary or coequal care-giving parent where parenting duties interfere substantially with progress in the academic program, tenure-clock extensions may be requested through the dean, with the provost’s approval coordinated through the Academic Personnel Policy Office."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Additional extensions may be requested through the dean; the provost’s approval is coordinated through the Academic Personnel Policy Office."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c10",
+   "institution_label": "Effect on Tenure Clock",
+   "description": "A probationary professor whose programs are seriously compromised by Short-term Medical Leave may request a revision of the tenure timetable by a semester or a year, approved by the chair, dean and provost.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "V2",
+    "R13b",
+    "U5",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "professors in probationary tenure status",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "a pregnancy-related medical condition",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "semester",
+    "qualifier": "at_least"
+   },
+   "duration_max": {
+    "value": 1,
+    "units": "year"
+   },
+   "duration_variants": "a semester or a year",
+   "duration_note": "Either-or: a semester or a year (R13b).",
+   "payer": "none",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    ],
+    "eligible_parent": [
+     "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    ],
+    "entitlement": [
+     "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    ],
+    "duration": [
+     "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own medical leave)",
+     "quote": "All salaried academic employees are eligible for Short-term Medical Leave for Cornell salary continuation when non–work-related injury or illness or a pregnancy-related medical condition prevents performance of normal responsibilities of the academic position for more than one month."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    },
+    {
+     "field": "duration",
+     "rule": "R13b",
+     "answer": "1 semester at_least, duration_max 1 year",
+     "quote": "professors in probationary tenure status whose research and teaching programs have been seriously compromised may request in writing that the tenure timetable be revised by a semester or a year."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c11",
+   "institution_label": "Family and Medical Leave and the Clocks for Tenure, Sabbatical Leave, and Study Leave",
+   "description": "A probationary faculty member whose programs are seriously compromised by Family and Medical Leave may request a revision of the tenure review timetable.",
+   "mechanism": "tenure_clock",
+   "rule_applied": [
+    "V2",
+    "U1"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "faculty member in probationary tenure status",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive",
+    "foster"
+   ],
+   "eligible_parent_wording": "Care of one’s own child within the year following birth; Care of an adoptive or foster child",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated.",
+   "payer": "none",
+   "flags": [],
+   "evidence": {
+    "faculty_group": [
+     "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    ],
+    "eligible_parent": [
+     "Care of one’s own child within the year following birth",
+     "Care of an adoptive or foster child in one’s home in anticipation of or in the year following placement"
+    ],
+    "entitlement": [
+     "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent, adoptive, foster (FML reasons)",
+     "quote": "Care of one’s own child within the year following birth"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A faculty member in probationary tenure status who takes Family and Medical Leave and whose research and teaching programs have been seriously compromised may request and the department chair may recommend to the dean and provost that the tenure review timetable be revised."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c12",
+   "institution_label": "Vacation",
+   "description": "Vacation accrued by academics on twelve-month appointments (two days a month, up to twenty-two days a year, balance up to thirty days), usable to pay during unpaid Family and Medical Leave or next to other leaves; nine-month academic-year appointees accrue none.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "R11b",
+    "R5"
+   ],
+   "faculty_group": "academic employees with twelve-month appointments of one year or longer at 50% effort or more",
+   "faculty_group_note": "Nine-month academic-year appointees, the standard faculty appointment, do not accrue vacation (schema §2b).",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Use of accrued vacation is at the chair's or academic manager's discretion (V2).",
+   "duration": {
+    "value": 22,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Accrual of up to twenty-two days per employment year; maximum balance thirty days (forty-four in unusual circumstances with the dean's approval).",
+   "payer": "own_balance",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Academic employees, including visiting academics but excluding those in postdoctoral titles, who hold twelve-month appointments for one year or longer and whose total university effort is designated at 50% or more earn vacation at the rate of two days per month, up to a total of twenty-two days per employment year.",
+     "Professors and academic staff whose primary appointments are “nine- month,” academic-year appointments — even when their salaries are spread over the twelve-month fiscal year — do not accrue vacation"
+    ],
+    "eligible_parent": [
+     "Vacation, for those in appointments that accrue it, may be used to receive pay supplementing unpaid FML, or adjacent to other forms of leave, with the usual approval required for vacation."
+    ],
+    "entitlement": [
+     "Approval to use vacation accrual is at the discretion of the department chair or other academic manager"
+    ],
+    "duration": [
+     "Academic employees, including visiting academics but excluding those in postdoctoral titles, who hold twelve-month appointments for one year or longer and whose total university effort is designated at 50% or more earn vacation at the rate of two days per month, up to a total of twenty-two days per employment year."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Academic employees, including visiting academics but excluding those in postdoctoral titles, who hold twelve-month appointments for one year or longer and whose total university effort is designated at 50% or more earn vacation at the rate of two days per month, up to a total of twenty-two days per employment year."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Academic employees, including visiting academics but excluding those in postdoctoral titles, who hold twelve-month appointments for one year or longer and whose total university effort is designated at 50% or more earn vacation at the rate of two days per month, up to a total of twenty-two days per employment year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Vacation, for those in appointments that accrue it, may be used to receive pay supplementing unpaid FML, or adjacent to other forms of leave, with the usual approval required for vacation."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "academic employees with twelve-month appointments of one year or longer at 50% effort or more",
+     "quote": "Professors and academic staff whose primary appointments are “nine- month,” academic-year appointments — even when their salaries are spread over the twelve-month fiscal year — do not accrue vacation"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent",
+     "quote": "Vacation, for those in appointments that accrue it, may be used to receive pay supplementing unpaid FML, or adjacent to other forms of leave, with the usual approval required for vacation."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Approval to use vacation accrual is at the discretion of the department chair or other academic manager"
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "22 days per year, up_to",
+     "quote": "Academic employees, including visiting academics but excluding those in postdoctoral titles, who hold twelve-month appointments for one year or longer and whose total university effort is designated at 50% or more earn vacation at the rate of two days per month, up to a total of twenty-two days per employment year."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c13",
+   "institution_label": "Lactation Time Away from Work",
+   "description": "Faculty may request time away from work to express breast milk for up to three years after a birth, with reasonable efforts to provide a private room; pay is not stated.",
+   "mechanism": "other",
+   "mechanism_note": "A pregnancy-related accommodation of the work, without relief from teaching or service (R16).",
+   "rule_applied": [
+    "R16",
+    "V2",
+    "R5"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "All faculty and academic staff",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "express breast milk",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "\"may request\" with no grant language (V2).",
+   "time_window": "for up to three years following the birth of a child",
+   "payer": "none",
+   "flags": [
+    "cross_reference_not_saved: Lactation Time Away from Work (separate University Policy Office document)"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    ],
+    "eligible_parent": [
+     "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    ],
+    "entitlement": [
+     "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child.",
+     "For this accommodation, Cornell will make reasonable efforts to provide a private room or other location in close proximity to the work area."
+    ],
+    "time_window": [
+     "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R16",
+     "answer": "other",
+     "quote": "For this accommodation, Cornell will make reasonable efforts to provide a private room or other location in close proximity to the work area."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "All faculty and academic staff may request time away from work to express breast milk for up to three years following the birth of a child."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c14",
+   "institution_label": "Other Academic Leaves of Absence, Including Administrative Leave and Imposed Leave",
+   "description": "Leave with or without salary that the chair and dean may approve for situations outside the other categories, up to one year with the dean's approval and longer with the provost's.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Leave \"with salary or without salary\" at the approvers' discretion; coded as the leave, with salary a discretionary option.",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9",
+    "R13"
+   ],
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "persons with continuing academic appointment in regular, salaried titles",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Deans may approve up to one year; longer leaves or leave combinations require the provost's approval.",
+   "payer": "none",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "flags": [
+    "general_purpose"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Typically, eligibility for “Other Leaves” is restricted to persons with continuing academic appointment in regular, salaried titles."
+    ],
+    "eligible_parent": [
+     "Leaves from those obligations may be approved to serve academic, career, personal, family, governmental, community, legal/regulatory, or administrative purposes."
+    ],
+    "entitlement": [
+     "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    ],
+    "duration": [
+     "Deans or other executives may approve Other Leaves of one year or less."
+    ],
+    "relief": [
+     "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Typically, eligibility for “Other Leaves” is restricted to persons with continuing academic appointment in regular, salaried titles."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Leaves from those obligations may be approved to serve academic, career, personal, family, governmental, community, legal/regulatory, or administrative purposes."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, up_to",
+     "quote": "Deans or other executives may approve Other Leaves of one year or less."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Academic leave situations may not fall within the categories defined elsewhere in this policy. The department chair and dean (or equivalent) may deem it appropriate to approve a leave with salary or without salary."
+    }
+   ]
+  },
+  {
+   "component_id": "cornell_university_c15",
+   "institution_label": "Vacation",
+   "description": "Vacation accrued by nonacademic staff (fifteen days a year for exempt staff with under ten years of service), usable after six months of service at a time agreed with the supervisor.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "U8"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "payer": "own_balance",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "general_purpose"
+   ],
+   "evidence": {
+    "entitlement": [
+     "Staff members may use accrued vacation after six months of continuous service with the supervisor's approval.",
+     "All vacation time must be requested and scheduled in advance at a time agreeable to both the staff member and the supervisor."
+    ],
+    "service_requirement": [
+     "Staff members may use accrued vacation after six months of continuous service with the supervisor's approval."
+    ],
+    "eligible_parent": [
+     "All vacation time must be requested and scheduled in advance at a time agreeable to both the staff member and the supervisor."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "are eligible to accrue vacation time."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "are eligible to accrue vacation time."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "All vacation time must be requested and scheduled in advance at a time agreeable to both the staff member and the supervisor."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent",
+     "quote": "All vacation time must be requested and scheduled in advance at a time agreeable to both the staff member and the supervisor."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "All vacation time must be requested and scheduled in advance at a time agreeable to both the staff member and the supervisor."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "six months of continuous service",
+     "quote": "Staff members may use accrued vacation after six months of continuous service with the supervisor's approval."
+    }
+   ],
+   "service_requirement": "six months of continuous service",
+   "duration_note": "Accrual rates and maximum balances by credited service; not quoted as a length."
+  },
+  {
+   "component_id": "cornell_university_c16",
+   "institution_label": "Sick Leave",
+   "description": "Sick leave accrued by nonacademic staff (one day a month for exempt staff, up to ninety working days), for the staff member's own illness.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "U5",
+    "R11b"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "payer": "own_balance",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "own_illness_leave"
+   ],
+   "evidence": {
+    "entitlement": [
+     "Prior approval is not required for sick leave taken for illness and medical emergency"
+    ],
+    "duration": [
+     "Endowed nonexempt and exempt staff members are permitted to accrue a maximum of 702.0 hours (90 working days) of sick leave."
+    ],
+    "eligible_parent": [
+     "Sick leave is available for illness or medical emergencies that prevent the incapacitated staff member from reporting to work"
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Exempt full-time staff members accrue 1.0 days of sick leave a month."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Exempt full-time staff members accrue 1.0 days of sick leave a month."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Sick leave is available for illness or medical emergencies that prevent the incapacitated staff member from reporting to work"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "Sick leave is available for illness or medical emergencies that prevent the incapacitated staff member from reporting to work"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Prior approval is not required for sick leave taken for illness and medical emergency"
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "90 working days, up_to (maximum accrual)",
+     "quote": "Endowed nonexempt and exempt staff members are permitted to accrue a maximum of 702.0 hours (90 working days) of sick leave."
+    }
+   ],
+   "duration": {
+    "value": 90,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Maximum accrual; contract college staff may also bank up to 110 further days.",
+   "eligible_parent_wording": "illness or medical emergencies"
+  },
+  {
+   "component_id": "cornell_university_c17",
+   "institution_label": "Health Care Leave",
+   "description": "Up to three working days a fiscal year of paid time, charged against the staff member's sick leave, to care for a member of the immediate family, a dependent or a household member.",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "R11b",
+    "U5"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "payer": "own_balance",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "family_illness_leave"
+   ],
+   "evidence": {
+    "entitlement": [
+     "Regular full-time employees may take up to three working days of health care leave in a fiscal year (July 1 to June 30)."
+    ],
+    "duration": [
+     "Regular full-time employees may take up to three working days of health care leave in a fiscal year (July 1 to June 30)."
+    ],
+    "eligible_parent": [
+     "Health care leave allows employees time away from work with pay when their full attention is needed to care for a member of their immediate family, a dependent, or a member of their immediate household."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Health care leave is charged against sick leave and may only be taken if an equal amount of sick leave has accrued."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Health care leave is charged against sick leave and may only be taken if an equal amount of sick leave has accrued."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Health care leave allows employees time away from work with pay when their full attention is needed to care for a member of their immediate family, a dependent, or a member of their immediate household."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Regular full-time employees may take up to three working days of health care leave in a fiscal year (July 1 to June 30)."
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "3 working days, up_to",
+     "quote": "Regular full-time employees may take up to three working days of health care leave in a fiscal year (July 1 to June 30)."
+    },
+    {
+     "field": "flags",
+     "rule": "U5",
+     "answer": "family_illness_leave: the non-birth parent's use is care of an ill family member (checklist eligible_parent row; U5)",
+     "quote": "Health care leave allows employees time away from work with pay when their full attention is needed to care for a member of their immediate family, a dependent, or a member of their immediate household."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of a family member only)",
+     "quote": "Health care leave allows employees time away from work with pay when their full attention is needed to care for a member of their immediate family, a dependent, or a member of their immediate household."
+    }
+   ],
+   "duration": {
+    "value": 3,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "eligible_parent_wording": "a member of their immediate family"
+  },
+  {
+   "component_id": "cornell_university_c18",
+   "institution_label": "Personal Leave",
+   "description": "Up to three working days a fiscal year of paid time for personal reasons and emergencies, charged against the staff member's sick leave (five days after twenty years of service).",
+   "mechanism": "own_accrual",
+   "rule_applied": [
+    "R1",
+    "U1",
+    "V2",
+    "U8",
+    "R11b"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "payer": "own_balance",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "general_purpose"
+   ],
+   "evidence": {
+    "entitlement": [
+     "Regular employees may take up to three working days of personal leave in a fiscal year (July 1 to June 30)."
+    ],
+    "duration": [
+     "Regular employees may take up to three working days of personal leave in a fiscal year (July 1 to June 30).",
+     "Regular employees with 20 or more years of continuous service may take up to five working days of personal leave in a fiscal year"
+    ],
+    "eligible_parent": [
+     "Personal leave allows employees time away from work with pay for personal reasons and emergencies."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "own_accrual",
+     "quote": "Personal leave is charged against sick leave and may only be taken if an equal amount of sick leave has accrued."
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "own_balance",
+     "quote": "Personal leave is charged against sick leave and may only be taken if an equal amount of sick leave has accrued."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Personal leave allows employees time away from work with pay for personal reasons and emergencies."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "Personal leave allows employees time away from work with pay for personal reasons and emergencies."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Regular employees may take up to three working days of personal leave in a fiscal year (July 1 to June 30)."
+    },
+    {
+     "field": "duration",
+     "rule": "U8",
+     "answer": "3 working days for a two-year member; 5 after twenty years in duration_max",
+     "quote": "Regular employees with 20 or more years of continuous service may take up to five working days of personal leave in a fiscal year"
+    }
+   ],
+   "duration": {
+    "value": 3,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "duration_max": {
+    "value": 5,
+    "units": "workday"
+   },
+   "duration_note": "Five working days a year for regular employees with twenty or more years of continuous service (U8)."
+  },
+  {
+   "component_id": "cornell_university_c19",
+   "institution_label": "Catastrophic Leave Donation",
+   "description": "Unit programs through which staff donate vacation or sick leave to a colleague who has exhausted paid leave because of a catastrophic own or family illness or injury.",
+   "mechanism": "donated_leave",
+   "rule_applied": [
+    "R1",
+    "R1d",
+    "U1",
+    "U5",
+    "V2",
+    "U8"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "payer": "own_balance",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "own_illness_leave",
+    "family_illness_leave"
+   ],
+   "evidence": {
+    "entitlement": [
+     "This program is not an additional leave entitlement or benefit, but rather a means of allowing staff in Cornell University colleges/units to assist colleagues in need.",
+     "If the decision of the designated college/unit representative(s) is to deny the request for catastrophic leave donation, the decision may be appealed to the Dean or Vice President of the college/unit"
+    ],
+    "eligible_parent": [
+     "These events are one’s own terminal, life threatening, other grave illness/injury, or a family member’s terminal, life threatening, or other grave illness/injury."
+    ],
+    "service_requirement": [
+     "A staff member must have been employed by the university for at least one year in a regular full-time or part-time nonacademic position."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "donated_leave",
+     "quote": "Catastrophic Leave Donation programs allow regular staff who have completed one year of service to voluntarily donate accrued leave to another regular staff member within their college/unit."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "own_balance",
+     "quote": "Catastrophic Leave Donation programs allow regular staff who have completed one year of service to voluntarily donate accrued leave to another regular staff member within their college/unit."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "These events are one’s own terminal, life threatening, other grave illness/injury, or a family member’s terminal, life threatening, or other grave illness/injury."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own grave illness), non_birth_parent (family member's grave illness)",
+     "quote": "These events are one’s own terminal, life threatening, other grave illness/injury, or a family member’s terminal, life threatening, or other grave illness/injury."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "This program is not an additional leave entitlement or benefit, but rather a means of allowing staff in Cornell University colleges/units to assist colleagues in need."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year",
+     "quote": "A staff member must have been employed by the university for at least one year in a regular full-time or part-time nonacademic position."
+    }
+   ],
+   "service_requirement": "one year in a regular nonacademic position",
+   "must_exhaust_first": [
+    "vacation",
+    "sick",
+    "compensatory"
+   ],
+   "eligible_parent_wording": "one’s own terminal, life threatening, other grave illness/injury; a family member’s terminal, life threatening, or other grave illness/injury"
+  },
+  {
+   "component_id": "cornell_university_c20",
+   "institution_label": "Personal Leave of Absence",
+   "description": "Unpaid leave for personal reasons that the supervisor may grant, up to 26 weeks in a fiscal year, with the position held.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R13"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "payer": "none",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "general_purpose"
+   ],
+   "evidence": {
+    "entitlement": [
+     "A leave for personal reasons is an unpaid leave that may be granted, at the",
+     "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30)."
+    ],
+    "duration": [
+     "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30)."
+    ],
+    "eligible_parent": [
+     "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30).",
+     "Other reasons deemed appropriate by the university"
+    ],
+    "job_protection": [
+     "During the leave period, employees' positions are held for their return."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A leave for personal reasons is an unpaid leave that may be granted, at the"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A leave for personal reasons is an unpaid leave that may be granted, at the"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Other reasons deemed appropriate by the university"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30)."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30)."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "26 weeks, up_to",
+     "quote": "reasonable discretion of the supervisor, for up to a total of 26 weeks during the fiscal year (July 1 - June 30)."
+    }
+   ],
+   "duration": {
+    "value": 26,
+    "units": "week",
+    "qualifier": "up_to"
+   }
+  },
+  {
+   "component_id": "cornell_university_c21",
+   "institution_label": "University Leave of Absence",
+   "description": "A one-year leave that a supervisor may grant to a staff member who resigns, for personal circumstances, education, extended vacation, government service or other reasons; the position is not held.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U3",
+    "U8",
+    "R13"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "payer": "none",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "general_purpose"
+   ],
+   "evidence": {
+    "entitlement": [
+     "A university leave of absence may be granted for one year."
+    ],
+    "duration": [
+     "A university leave of absence may be granted for one year."
+    ],
+    "eligible_parent": [
+     "Other reasons deemed appropriate by the university"
+    ],
+    "service_requirement": [
+     "All regular full-time and regular part-time nonacademic employees with at least one year of continual service prior to the starting date of the leave."
+    ],
+    "job_protected_weeks": [
+     "During the leave period, the position is not held for the employee's return."
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A university leave of absence may be granted for one year."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A university leave of absence may be granted for one year."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Extenuating personal circumstances"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U1",
+     "answer": "any_parent",
+     "quote": "A university leave of absence may be granted for one year."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "A university leave of absence may be granted for one year."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "1 year, exact",
+     "quote": "A university leave of absence may be granted for one year."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "one year of continual service",
+     "quote": "All regular full-time and regular part-time nonacademic employees with at least one year of continual service prior to the starting date of the leave."
+    },
+    {
+     "field": "job_protected_weeks",
+     "rule": "U3",
+     "answer": "0 (position not held)",
+     "quote": "During the leave period, the position is not held for the employee's return."
+    }
+   ],
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "exact"
+   },
+   "job_protected_weeks": 0,
+   "service_requirement": "at least one year of continual service"
+  },
+  {
+   "component_id": "cornell_university_c22",
+   "institution_label": "Family Leaves for Staff (Includes Parental Leave and Family Health Leave)",
+   "description": "Unpaid parental and family health leave for nonacademic staff, named as a type of leave of absence without pay; its terms are in a separate policy that is not saved.",
+   "mechanism": "unpaid_leave",
+   "rule_applied": [
+    "U4",
+    "R5",
+    "V2"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "payer": "none",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "cross_reference_not_saved: Family Leaves for Staff (Includes Parental Leave and Family Health Leave)",
+    "ambiguous: entitlement and length not stated in the saved documents"
+   ],
+   "evidence": {
+    "entitlement": [
+     "The following are types of leave of absence without pay:",
+     "Family Leaves for Staff (Includes Parental Leave and Family Health Leave)",
+     "(formerly referred to as “ Family Medical Leave” (FML))"
+    ],
+    "eligible_parent": [
+     "Family Leaves for Staff (Includes Parental Leave and Family Health Leave)"
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "The following are types of leave of absence without pay:"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The following are types of leave of absence without pay:"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "Family Leaves for Staff (Includes Parental Leave and Family Health Leave)"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "any_parent",
+     "quote": "Family Leaves for Staff (Includes Parental Leave and Family Health Leave)"
+    },
+    {
+     "field": "entitlement",
+     "rule": "U4",
+     "answer": "guaranteed",
+     "quote": "(formerly referred to as “ Family Medical Leave” (FML))"
+    }
+   ],
+   "eligible_parent_wording": "Parental Leave",
+   "entitlement_note": "The saved documents name the leave but not its terms; it replaced the staff guidelines for Family and Medical Leave, which implement the federal entitlement.",
+   "duration_note": "Length not stated in the saved documents."
+  },
+  {
+   "component_id": "cornell_university_c23",
+   "institution_label": "Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave)",
+   "description": "Short-term disability and personal medical leave for nonacademic staff, named in the staff policy; its terms are in a separate policy that is not saved. Academics are not eligible under the staff short-term disability plan.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "rule_applied": [
+    "R2",
+    "M1",
+    "U5",
+    "V3d"
+   ],
+   "faculty_group": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+   "faculty_group_note": "Policy 6.9 states that it does not cover academic staff; academics are referred to Policy 6.2.1.",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "payer": "insurance_plan",
+   "flags": [
+    "version_uncertain",
+    "excludes_main_faculty",
+    "cross_reference_not_saved: Medical Leaves for Staff (Includes Short-term Disability, Workers' Compensation and Personal Medical Leave)",
+    "ambiguous: entitlement and length not stated in the saved documents"
+   ],
+   "evidence": {
+    "mechanism": [
+     "Sick leave is also used to supplement short-term disability",
+     "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”"
+    ],
+    "entitlement": [
+     "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”",
+     "Sick leave is also used to supplement short-term disability"
+    ],
+    "eligible_parent": [
+     "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”"
+    ],
+    "faculty_group": [
+     "This policy is not intended to cover academic and bargaining unit staff",
+     "Because faculty and academic staff are not eligible under the short-term disability plan that covers non-academic staff and are not eligible to take sick leave"
+    ]
+   },
+   "doc_ids": [
+    "2010_04_policy_6_9_time_away_from_work",
+    "2010_00_policy_6_2_1_leaves_professors_academic_staff"
+   ],
+   "decision_log": [
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "nonacademic staff (Policy 6.9 excludes academic and bargaining unit staff)",
+     "quote": "This policy is not intended to cover academic and bargaining unit staff"
+    },
+    {
+     "field": "mechanism",
+     "rule": "R2",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Sick leave is also used to supplement short-term disability"
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "insurance_plan",
+     "quote": "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "This section has been replaced by “Medical leaves for Staff (Includes Short-term Disability, Workers’ Compensation and Personal Medical Leave).”"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "Sick leave is also used to supplement short-term disability"
+    }
+   ],
+   "eligible_parent_wording": "Short-term Disability",
+   "mechanism_note": "Short-term disability for staff; the staff policy lists the New York State Disability Benefits Law among its related documents. How the plan is funded is not stated (M1: insurance_plan, with this note).",
+   "duration_note": "Length not stated in the saved documents."
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "cornell_university_c3",
+    "cornell_university_c22"
+   ]
+  },
+  "C2": {
+   "components": [
+    "cornell_university_c6"
+   ]
+  },
+  "C3": {
+   "components": [
+    "cornell_university_c1",
+    "cornell_university_c2",
+    "cornell_university_c4",
+    "cornell_university_c5",
+    "cornell_university_c12",
+    "cornell_university_c15",
+    "cornell_university_c16",
+    "cornell_university_c19",
+    "cornell_university_c23"
+   ]
+  },
+  "C4": {
+   "components": [
+    "cornell_university_c7"
+   ],
+   "not_components": [
+    {
+     "statute": "Intergovernmental Personnel Act (1970)",
+     "reason": "Leave to accept a temporary governmental position; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "Fair Labor Standards Act of 1938",
+     "reason": "Wage and overtime law, named for exempt status; no leave (U4)."
+    },
+    {
+     "statute": "Consolidated Omnibus Budget Reconciliation Act of 1985 (COBRA)",
+     "reason": "Health-plan continuation; no leave, pay or job protection for a birth (U4)."
+    },
+    {
+     "statute": "National Defense Authorization Act (2008/2009 FMLA amendments: Military Caregiver Leave, Military Exigency Leave)",
+     "reason": "Military family leave sections of the FMLA; not birth or bonding leave (U4)."
+    },
+    {
+     "statute": "Uniformed Services Employment and Re-employment Rights Act (USERRA) of 1994",
+     "reason": "Military service leave and reemployment; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "New York State Labor Law Article 7, Section 202-i",
+     "reason": "Leave for spouses of armed forces members on leave during military conflict; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "New York State law on jury service wage continuation",
+     "reason": "Jury duty; unrelated to becoming a parent (U4)."
+    },
+    {
+     "statute": "New York State Disability Benefits Law",
+     "reason": "Named only in the related-documents list of the staff policy (Policy 6.9), which does not cover academics; the faculty policy states academics are not eligible under the staff short-term disability plan and relies on no state disability program. The staff plan is recorded as cornell_university_c23; no component is created for the Act itself."
+    },
+    {
+     "statute": "Workers' Compensation",
+     "reason": "Benefits for work-related injury or illness; not a provision for becoming a parent (U4)."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "cornell_university_c17"
+   ]
+  },
+  "C6": {
+   "components": [
+    "cornell_university_c14",
+    "cornell_university_c18",
+    "cornell_university_c20",
+    "cornell_university_c21"
+   ]
+  },
+  "C7": {
+   "components": [
+    "cornell_university_c8",
+    "cornell_university_c9",
+    "cornell_university_c10",
+    "cornell_university_c11"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2010_00_policy_6_2_1_leaves_professors_academic_staff",
+     "2010_02_faculty_handbook_toc",
+     "2010_04_policy_6_9_time_away_from_work"
+    ],
+    "terms": [
+     "part-time",
+     "reduced",
+     "FTE",
+     "phased",
+     "Part-Time Appointment Policy",
+     "governing document not saved: Faculty Handbook (2002), Chapter 2, \"Part-Time Appointment Policy\""
+    ]
+   }
+  },
+  "C9": {
+   "components": [
+    "cornell_university_c13"
+   ]
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2010_00_policy_6_2_1_leaves_professors_academic_staff",
+     "2010_04_policy_6_9_time_away_from_work"
+    ],
+    "terms": [
+     "first days",
+     "FMLA-qualifying",
+     "regular work time",
+     "paid as",
+     "Family and Medical Leave",
+     "with pay"
+    ]
+   }
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "absent": "No employer-paid leave for a birth or adoption in Policy 6.2.1 or 6.9 (searched: \"paid leave\", \"with salary\", \"with pay\", \"parental leave\", \"maternity\"); Cornell Academic Parental Leave is partial relief on active status at full pay (modified_duties, cornell_university_c6); salary during \"Other Leaves\" is at the approvers' discretion (cornell_university_c14)."
+  },
+  "employer_childbirth_benefit": {
+   "components": [
+    "cornell_university_c3"
+   ]
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "cornell_university_c2",
+    "cornell_university_c5",
+    "cornell_university_c23"
+   ]
+  },
+  "own_accrual": {
+   "components": [
+    "cornell_university_c12",
+    "cornell_university_c15",
+    "cornell_university_c16",
+    "cornell_university_c17",
+    "cornell_university_c18"
+   ]
+  },
+  "donated_leave": {
+   "components": [
+    "cornell_university_c19"
+   ]
+  },
+  "government_benefit": {
+   "absent": "No government benefit program is relied on for academics (searched: \"Disability Benefits\", \"paid family\", \"state\", \"insurance\"); the New York State Disability Benefits Law is named only among the staff policy's related documents."
+  },
+  "employer_topup": {
+   "absent": "No top-up of a government benefit in Policy 6.2.1 or 6.9 (searched: \"top-up\", \"supplement\", \"difference\")."
+  },
+  "modified_duties": {
+   "components": [
+    "cornell_university_c6"
+   ]
+  },
+  "unpaid_leave": {
+   "components": [
+    "cornell_university_c1",
+    "cornell_university_c4",
+    "cornell_university_c7",
+    "cornell_university_c14",
+    "cornell_university_c20",
+    "cornell_university_c21",
+    "cornell_university_c22"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "cornell_university_c8",
+    "cornell_university_c9",
+    "cornell_university_c10",
+    "cornell_university_c11"
+   ]
+  },
+  "part_time_option": {
+   "absent": "No reduced or part-time appointment option for parents in the saved documents (searched: \"part-time\", \"reduced\", \"FTE\", \"phased\"); Family and Medical Leave and Short-term Medical Leave may be taken part-time, which is recorded on those leaves. Governing document not saved: Faculty Handbook (2002), Chapter 2, \"Part-Time Appointment Policy\"."
+  },
+  "other": {
+   "components": [
+    "cornell_university_c13"
+   ]
+  }
+ },
+ "baseline_accounting": {
+  "Family and Medical Leave Act (FMLA)": {
+   "components": [
+    "cornell_university_c7"
+   ]
+  }
+ },
+ "passage_dispositions": {
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#001": {
+   "used_in": [
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#002": {
+   "not_relevant": "Table of contents."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#003": {
+   "not_relevant": "Table of contents and page header."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#004": {
+   "not_relevant": "Related-documents list and contacts; the statutes named are accounted for under C4."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#005": {
+   "not_relevant": "Contacts table."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#006": {
+   "not_relevant": "Definitions of terms, including the military forms of Family and Medical Leave, which are not birth-related (C4)."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#007": {
+   "used_in": [
+    "cornell_university_c6",
+    "cornell_university_c8"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#008": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c2",
+    "cornell_university_c23"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#009": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c6",
+    "cornell_university_c7",
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#010": {
+   "used_in": [
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#011": {
+   "not_relevant": "Frequency of leaves, dual-career scheduling and leave dates; no provision for a birth beyond those coded."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#012": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#013": {
+   "not_relevant": "Benefits continuation while on leave."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#014": {
+   "not_relevant": "Travel, brief absences, blood donation; academics accrue no sick leave and brief absences are not recorded as leave (noted in the record)."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#015": {
+   "used_in": [
+    "cornell_university_c13",
+    "cornell_university_c1",
+    "cornell_university_c12"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#016": {
+   "not_relevant": "Sabbatical leave; an academic leave for scholarship, not usable for a birth."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#017": {
+   "not_relevant": "Study leave; not usable for a birth."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#018": {
+   "not_relevant": "Prestigious fellowship leave; not usable for a birth."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#019": {
+   "not_relevant": "Prestigious fellowship eligibility and approval."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#020": {
+   "not_relevant": "Intergovernmental Personnel Act leave."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#021": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c2"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#022": {
+   "used_in": [
+    "cornell_university_c1"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#023": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c5"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#024": {
+   "used_in": [
+    "cornell_university_c1",
+    "cornell_university_c2",
+    "cornell_university_c4",
+    "cornell_university_c5",
+    "cornell_university_c6",
+    "cornell_university_c7",
+    "cornell_university_c8",
+    "cornell_university_c9",
+    "cornell_university_c10"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#025": {
+   "used_in": [
+    "cornell_university_c3",
+    "cornell_university_c6",
+    "cornell_university_c7",
+    "cornell_university_c8",
+    "cornell_university_c12"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#026": {
+   "used_in": [
+    "cornell_university_c7",
+    "cornell_university_c11"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#027": {
+   "used_in": [
+    "cornell_university_c7"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#028": {
+   "used_in": [
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#029": {
+   "used_in": [
+    "cornell_university_c14"
+   ]
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#030": {
+   "not_relevant": "Index."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#031": {
+   "not_relevant": "Index."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#032": {
+   "not_relevant": "Index."
+  },
+  "2010_00_policy_6_2_1_leaves_professors_academic_staff#033": {
+   "not_relevant": "Index."
+  },
+  "2010_02_faculty_handbook_toc#001": {
+   "not_relevant": "Handbook table of contents; the handbook chapters on leaves are not saved and the handbook disclaims setting terms of employment (noted in the record)."
+  },
+  "2010_04_policy_6_9_time_away_from_work#001": {
+   "used_in": [
+    "cornell_university_c15",
+    "cornell_university_c16",
+    "cornell_university_c17",
+    "cornell_university_c18",
+    "cornell_university_c19",
+    "cornell_university_c20",
+    "cornell_university_c21",
+    "cornell_university_c22",
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#002": {
+   "not_relevant": "Table of contents."
+  },
+  "2010_04_policy_6_9_time_away_from_work#003": {
+   "not_relevant": "Table of contents."
+  },
+  "2010_04_policy_6_9_time_away_from_work#004": {
+   "used_in": [
+    "cornell_university_c22",
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#005": {
+   "used_in": [
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#006": {
+   "used_in": [
+    "cornell_university_c19",
+    "cornell_university_c21"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#007": {
+   "not_relevant": "Timekeeping for nonexempt staff."
+  },
+  "2010_04_policy_6_9_time_away_from_work#008": {
+   "used_in": [
+    "cornell_university_c15",
+    "cornell_university_c16",
+    "cornell_university_c17",
+    "cornell_university_c18",
+    "cornell_university_c19",
+    "cornell_university_c20",
+    "cornell_university_c21",
+    "cornell_university_c22",
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#009": {
+   "used_in": [
+    "cornell_university_c15"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#010": {
+   "not_relevant": "Holiday pay."
+  },
+  "2010_04_policy_6_9_time_away_from_work#011": {
+   "used_in": [
+    "cornell_university_c16",
+    "cornell_university_c17",
+    "cornell_university_c18"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#012": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#013": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#014": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#015": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#016": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#017": {
+   "used_in": [
+    "cornell_university_c19"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#018": {
+   "not_relevant": "Funeral leave; a parent cannot use it for a birth."
+  },
+  "2010_04_policy_6_9_time_away_from_work#019": {
+   "not_relevant": "Jury duty and court appearance."
+  },
+  "2010_04_policy_6_9_time_away_from_work#020": {
+   "not_relevant": "Military leave."
+  },
+  "2010_04_policy_6_9_time_away_from_work#021": {
+   "not_relevant": "Military leave."
+  },
+  "2010_04_policy_6_9_time_away_from_work#022": {
+   "not_relevant": "Military leave."
+  },
+  "2010_04_policy_6_9_time_away_from_work#023": {
+   "not_relevant": "Military leave."
+  },
+  "2010_04_policy_6_9_time_away_from_work#024": {
+   "not_relevant": "Military spouse and military family leave; not birth-related (statutes under C4)."
+  },
+  "2010_04_policy_6_9_time_away_from_work#025": {
+   "used_in": [
+    "cornell_university_c20",
+    "cornell_university_c22"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#026": {
+   "used_in": [
+    "cornell_university_c20"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#027": {
+   "used_in": [
+    "cornell_university_c20",
+    "cornell_university_c21"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#028": {
+   "used_in": [
+    "cornell_university_c21"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#029": {
+   "used_in": [
+    "cornell_university_c21"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#030": {
+   "used_in": [
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#031": {
+   "not_relevant": "Break in service."
+  },
+  "2010_04_policy_6_9_time_away_from_work#032": {
+   "used_in": [
+    "cornell_university_c22",
+    "cornell_university_c23"
+   ]
+  },
+  "2010_04_policy_6_9_time_away_from_work#033": {
+   "not_relevant": "Index."
+  },
+  "2010_04_policy_6_9_time_away_from_work#034": {
+   "not_relevant": "Index."
+  },
+  "2010_04_policy_6_9_time_away_from_work#035": {
+   "not_relevant": "Index."
+  },
+  "2010_04_policy_6_9_time_away_from_work#036": {
+   "not_relevant": "Index."
+  }
+ },
+ "notes": [
+  "Governing document: University Policy 6.2.1, Leaves for Professors and Academic Staff (Last Updated November 20, 2009), which covers professors and academic staff in all units except the Weill Cornell Medical College. The Policy Office page captured on 20 January 2010 shows the same update date and calls the PDF \"the official version of this policy\", so the saved PDF (captured 9 June 2010) is the version in force on 1 January 2010.",
+  "The 2002 Faculty Handbook front page (captured 1 January 2010) states that the handbook is \"not intended to create a contract ... or to set forth terms or conditions of employment\" and directs readers to the Policy Office for current policies. Its chapter 3 (benefits and leaves, including Cornell Academic Parental Leave and Family & Medical Leave) and chapter 2 (including the Part-Time Appointment Policy) are listed in the saved table of contents but are not saved.",
+  "University Policy 6.9, Time Away from Work, excludes academic and bargaining unit staff. The saved copy states \"Last Updated: February 9, 2010\", after the reference date, and no earlier version is saved; every component resting on it (cornell_university_c15, cornell_university_c16, cornell_university_c17, cornell_university_c18, cornell_university_c19, cornell_university_c20, cornell_university_c21, cornell_university_c22, cornell_university_c23) is flagged version_uncertain. Policy 6.2.1 refers academics to Policy 6.9 for lactation time, blood donation, military leave, health insurance during Family and Medical Leave and FMLA procedures, and incorporates its FMLA procedures by reference; in the saved copy the family and medical leave sections are replaced by separate staff policies (\"Family Leaves for Staff\", \"Medical Leaves for Staff\") and the lactation section by a separate document, none of which are saved.",
+  "Cited but not saved: Faculty Handbook (2002) chapters 2 and 3; college, school and unit guidelines for relief and eligibility under Cornell Academic Parental Leave; University Policy 6.9 as in force on 1 January 2010 (its FMLA procedures and the \"Lactation Time Away from Work\" section); \"Family Leaves for Staff (Includes Parental Leave and Family Health Leave)\"; \"Medical Leaves for Staff (Includes Short-term Disability, Workers' Compensation and Personal Medical Leave)\"; University Policy 1.6 (graduate and professional student parental accommodation); the \"Academic Titles and Appointments\", Conflicts and Consulting policies; Cornell University Bylaws.",
+  "Academics do not accrue sick leave and are not covered by the staff short-term disability plan; brief, infrequent absences for illness or family demands are reported to the unit but not recorded as leave, with no stated length or pay, so they are not coded. Sabbatical, study, prestigious fellowship, Intergovernmental Personnel Act, military, jury and funeral absences are not usable for a birth and are not coded.",
+  "Policy 6.2.1 expects academic leaves not to exceed one year except medically based leave and Family and Medical Leave; longer leave needs the provost's approval. No limit on combined leave time for a birth is stated, so no leave_limits entry is recorded.",
+  "Cornell Academic Parental Leave is coded guaranteed_on_request: the policy exempts it from discretionary approval and gives up to one semester of partial relief at full pay. The relief is \"as agreed to\" under each dean's guidelines, eligibility is \"under local guidelines\", and the executive's decision is final. The other reading (negotiated) is kept in the component's ambiguous flag.",
+  "Birth parent chain: Short-term Medical Leave childbirth period, about 8 weeks at full salary with no duties (within Short-term Medical Leave, up to 6 months for the certified condition) → Cornell Academic Parental Leave, up to one semester of teaching relief at full pay in the contiguous semester; FMLA (12 workweeks) alongside from the start of the medical leave.",
+  "Non-birth parent chain: Cornell Academic Parental Leave, up to one semester of teaching relief at full pay (primary or coequal care-giving parent), with FMLA (12 workweeks) alongside; then unpaid FMLA leave for any of the twelve weeks remaining, until the child's first birthday.",
+  "Faculty Handbook front page and table of contents and the Policy Office web page hold no policy terms of their own; they establish which documents govern and their dates."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "US",
+  "year": "2010",
+  "weeks_birth": 12.0,
+  "weeks_nonbirth": 12.0,
+  "statute": "Family and Medical Leave Act (FMLA) (29 U.S.C. 2611-2612)",
+  "source_doc": "2010_02_us_fmla_29usc2612; 2010_01_us_fmla_29usc2611",
+  "table": "statutory_baseline.csv"
+ }
+}

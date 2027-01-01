@@ -1,0 +1,2986 @@
+{
+ "institution": "University of Calgary",
+ "slug": "university_of_calgary",
+ "country": "Canada",
+ "model": "claude-opus-5-5",
+ "codebook_version": "1.29",
+ "schema_version": "1.29",
+ "reference_date": "2010-01-01",
+ "calendar": {
+  "term_weeks": 13,
+  "kind": "term",
+  "note": "Letter of Understanding, Musicians One-on-One Instruction: 'one term (13 weeks)'. Article 21.9.4 also speaks of 'one academic term (four (4) months)'. No component is measured in terms."
+ },
+ "documents": [
+  {
+   "doc_id": "2010_00_tucfa_collective_agreement_2007_2010",
+   "url": "https://negotech.service.canada.ca/eng/agreements/11/1175906a.pdf",
+   "title": "Collective Agreement between The Faculty Association of the University of Calgary and The Governors of the University of Calgary, 2007-2010",
+   "version_or_effective_date": "Effective July 1, 2007, expiring June 30, 2010 (Art. 27.1); ratified September 28, 2007",
+   "retrieved": "2026-12-08T14:40:14+00:00"
+  },
+  {
+   "doc_id": "2010_01_tucfa_2010_ratified_extension_terms",
+   "url": "https://negotech.service.canada.ca/eng/agreements/11/1175907a.pdf",
+   "title": "Terms of the Ratified Agreement (2010 round: extension of the Collective Agreement to June 30, 2011)",
+   "version_or_effective_date": "",
+   "retrieved": "2026-12-08T14:40:16+00:00"
+  }
+ ],
+ "missing": false,
+ "leave_limits": [],
+ "paid_caps": [],
+ "components": [
+  {
+   "component_id": "university_of_calgary_c1",
+   "institution_label": "Maternity Leave",
+   "description": "Maternity leave of up to 18 consecutive weeks around the birth for a female member; week 18 also counts as parental leave.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The leave itself; its pay (100% of salary inclusive of EI) is the top-up component within it (worked example 1).",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time (bargaining unit includes Professors, Associate Professors, Assistant Professors)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "eligible female staff member; birth of her baby",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'shall be granted'; parental leave is an entitlement leave, to which the Provost-approval clauses 18.1.4 and 18.1.5 do not apply.",
+   "duration": {
+    "value": 18,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Week 18 is counted as parental leave and as one of the 35 weeks of parental leave (18.8.1.2). The leave must continue at least 30 days after delivery; the rest may be taken in broken periods within 12 months of delivery at the Dean's discretion.",
+   "time_window": "commence not later than the date of the staff member's confinement and must continue for a period of at least thirty (30) days following the date of delivery",
+   "notice": "a minimum of ten (10) days' written notice of the date on which the maternity leave is expected to commence",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "rule_applied": [
+    "R9",
+    "R13",
+    "V2",
+    "R5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time.",
+     "(a) Professors, Associate Professors, Assistant Professors, Senior Instructors, Instructors, Lecturers, and Sessional Instructors"
+    ],
+    "eligible_parent": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    ],
+    "entitlement": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby",
+     "These general provisions, apart from Articles 18.1.4 and 18.1.5, apply to entitlement leaves."
+    ],
+    "duration": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby",
+     "(week 18 is considered parental leave and is considered as one of the 35 weeks in Clause 18.8.1.2)"
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "relief": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    ],
+    "time_window": [
+     "Maternity leave shall commence not later than the date of the staff member's confinement and must continue for a period of at least thirty (30) days following the date of delivery."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "These general provisions, apart from Articles 18.1.4 and 18.1.5, apply to entitlement leaves."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "18 weeks, up_to",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c2",
+   "institution_label": "",
+   "description": "Assistance during maternity leave at 100% of salary, inclusive of EI maternity and parental benefits, for the 18 weeks of the leave.",
+   "mechanism": "employer_topup",
+   "mechanism_note": "Pay that brings EI benefits up to 100% of salary; a stated envelope over the whole leave (V4), so it starts with the leave, including the EI waiting weeks.",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "eligible female staff member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 18,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Paid for the length of the maternity leave. Where the member does not apply or does not qualify for EI maternity benefits, the University pays only the difference between the normal EI maternity benefit and 100%.",
+   "pay_fraction": "100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_calgary_c1",
+     "note": "Assistance is paid during the maternity leave, for its whole length, inclusive of EI; no wait is stated for the University's assistance."
+    }
+   ],
+   "rule_applied": [
+    "R7",
+    "V4",
+    "R15",
+    "R21"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    ],
+    "entitlement": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    ],
+    "duration": [
+     "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    ],
+    "pay_fraction": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    ],
+    "sequence": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_topup",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "If the staff member does not apply or applies and does not qualify for Employment Insurance maternity benefits, the University will only provide the difference between the normal Employment Insurance maternity benefit and the 100% rate."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "duration",
+     "rule": "V4",
+     "answer": "18 weeks, the length of the leave, as one envelope at 100% inclusive of EI",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the maternity leave, no offset: the 100% rate is stated for the leave, EI included",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "An eligible female staff member shall be granted maternity leave for a consecutive period up to eighteen (18) weeks around the birth of her baby"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c3",
+   "institution_label": "Parental Leaves",
+   "description": "Unpaid parental leave of up to 35 weeks for a biological parent, shared between the partners to a combined 35 weeks, completed within 52 weeks of the birth.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "biological parent; one parent or shared between the two partners",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "'shall be granted'; an entitlement leave. Clause 18.1.7 requires the Provost's approval to combine leaves, but 18.8 itself joins maternity and parental leave (week 18 of maternity leave is a parental-leave week), so the specific provision governs that combination (source precedence).",
+   "duration": {
+    "value": 35,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "For the birth parent, week 18 of maternity leave is one of the 35 weeks, so the parental leave runs from week 17 to week 52.",
+   "dual_employee_rule": "can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks",
+   "time_window": "completed within fifty-two (52) weeks of the child's birth date",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_calgary_c1",
+     "start_offset_weeks": 17,
+     "roles": [
+      "birth"
+     ],
+     "note": "Week 18 of maternity leave 'is considered parental leave and is considered as one of the 35 weeks', so for the birth parent the parental leave starts in week 18 (offset 17) and ends at week 52."
+    }
+   ],
+   "rule_applied": [
+    "R5",
+    "R9",
+    "R13",
+    "R15",
+    "V2",
+    "U2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks.",
+     "A parental leave can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks."
+    ],
+    "entitlement": [
+     "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks.",
+     "These general provisions, apart from Articles 18.1.4 and 18.1.5, apply to entitlement leaves."
+    ],
+    "duration": [
+     "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    ],
+    "relief": [
+     "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    ],
+    "sequence": [
+     "(week 18 is considered parental leave and is considered as one of the 35 weeks in Clause 18.8.1.2)"
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "time_window": [
+     "The leave period must be completed within fifty-two (52) weeks of the child's birth date."
+    ],
+    "dual_employee_rule": [
+     "A parental leave can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "birth_parent, non_birth_parent (any biological parent)",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "entitlement",
+     "rule": "source_precedence",
+     "answer": "guaranteed",
+     "quote": "No leave shall be combined with any other paid or unpaid leave, research and scholarship leave or professional fellowship leave (including annual vacation and/or periods of leave / research and scholarship leave interrupted by annual vacation) except with the approval of the Provost and Vice-president (Academic)."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "35 weeks, up_to",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "birth parent: concurrent_with maternity leave, offset 17 (week 18 is shared)",
+     "quote": "(week 18 is considered parental leave and is considered as one of the 35 weeks in Clause 18.8.1.2)"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who is a biological parent shall be granted parental leave without pay for a period up to a maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "dual_employee_rule",
+     "rule": "U2",
+     "answer": "shared by the partners to a combined 35 weeks; the figures count the full 35 for each role",
+     "quote": "A parental leave can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c4",
+   "institution_label": "Partner Leave",
+   "description": "Paid leave of up to 20 days for the spouse or domestic partner of a woman on maternity leave: up to 10 days around the birth, the balance during the spouse's parental leave, scheduled with the Dean's approval.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "spouse or domestic partner of a woman on maternity leave",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "entitlement_note": "'is entitled'; the Dean approves only the scheduling of the balance of the 20 days (arrangements), so V2's guaranteed_on_request.",
+   "duration": {
+    "value": 20,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "20 days of leave (working days, R11b): up to 10 around the birth, the balance during the spouse's parental leave. 'Spouse' includes a domestic partner (Schedule A 2.1.1).",
+   "pay_fraction": "with pay",
+   "pay_fraction_pct": 100,
+   "time_window": "up to ten (10) days around the date the child is born; commence not later than five (5) days after the date the child is born; balance during the parental leave of the spouse",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Leave of absence; no relief stated (R9).",
+   "rule_applied": [
+    "R5",
+    "R9",
+    "R11b",
+    "R13",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    ],
+    "entitlement": [
+     "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days.",
+     "Scheduling of the balance of the twenty (20) days must be taken during the parental leave of the spouse and subject to the approval of the Dean."
+    ],
+    "duration": [
+     "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days.",
+     "The academic staff member is entitled to take up to ten (IO) days around the date the child is born."
+    ],
+    "pay_fraction": [
+     "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    ],
+    "relief": [
+     "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "time_window": [
+     "The academic staff member is entitled to take up to ten (IO) days around the date the child is born.",
+     "Partner leave shall commence not later than five (5) days after the date the child is born.",
+     "Scheduling of the balance of the twenty (20) days must be taken during the parental leave of the spouse and subject to the approval of the Dean."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "non_birth_parent",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "Scheduling of the balance of the twenty (20) days must be taken during the parental leave of the spouse and subject to the approval of the Dean."
+    },
+    {
+     "field": "duration",
+     "rule": "R11b",
+     "answer": "20 days of leave taken by the member: working days (4 weeks), up_to ('maximum')",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (leave of absence)",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "with pay",
+     "quote": "An academic staff member who is the spouse or domestic partner of a woman on maternity leave is entitled to a leave of absence with pay for a maximum period of twenty (20) days."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c5",
+   "institution_label": "",
+   "description": "Employment Insurance maternity benefits, up to 15 weeks, after the two-week waiting period; the agreement requires the member to apply and integrates them into the 100% assistance.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "EI maternity benefits (programs table: government_benefit).",
+   "payer": "government",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments (insured employees)",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "eligible female staff member; major attachment claimant who proves her pregnancy",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 15,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "EI Act s. 12(3)(a): maximum 15 weeks because of pregnancy; s. 13: two-week unpaid waiting period.",
+   "pay_fraction": "55% of their weekly insurable earnings",
+   "pay_fraction_pct": 55,
+   "service_requirement": "major attachment claimant (EI Act s. 22(1))",
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, ss. 12(3)(a), 13, 14(1), 22",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_calgary_c1",
+     "start_offset_weeks": 2,
+     "note": "Two-week unpaid waiting period (EI Act s. 13; programs table: 2 weeks in 2010), counted from the start of the leave."
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "U2",
+    "R21",
+    "R7",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "benefits are payable to a major attachment claimant who proves her pregnancy."
+    ],
+    "entitlement": [
+     "benefits are payable to a major attachment claimant who proves her pregnancy."
+    ],
+    "duration": [
+     "(a) because of pregnancy is 15;",
+     "The maximum number of weeks for which benefits may be paid in a benefit period"
+    ],
+    "pay_fraction": [
+     "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    ],
+    "sequence": [
+     "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable.",
+     "The staff member shall apply for benefits from such programs and report payments received to the University."
+    ],
+    "service_requirement": [
+     "benefits are payable to a major attachment claimant who proves her pregnancy."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010",
+    "2010_05_ca_ei_act_pit_2010-01-01"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "government",
+     "quote": "benefits are payable to a major attachment claimant who proves her pregnancy."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "benefits are payable to a major attachment claimant who proves her pregnancy."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "15 weeks, up_to (statute)",
+     "quote": "(a) because of pregnancy is 15;"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "55% (statute)",
+     "quote": "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with the maternity leave, start_offset_weeks 2",
+     "quote": "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "benefits are payable to a major attachment claimant who proves her pregnancy."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent",
+     "quote": "benefits are payable to a major attachment claimant who proves her pregnancy."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "major attachment claimant (EI Act s. 22(1))",
+     "quote": "benefits are payable to a major attachment claimant who proves her pregnancy."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c6",
+   "institution_label": "",
+   "description": "Employment Insurance parental benefits, up to 35 weeks, divisible between the parents; follow EI maternity benefits for the birth parent and start after the two-week waiting period for the other parent.",
+   "mechanism": "government_benefit",
+   "mechanism_note": "EI parental benefits (programs table: government_benefit).",
+   "payer": "government",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments (insured employees)",
+   "eligible_parent": [
+    "birth_parent",
+    "non_birth_parent",
+    "adoptive"
+   ],
+   "eligible_parent_wording": "new-born children of the claimant; children placed with the claimant for the purpose of adoption",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 35,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "EI Act s. 12(3)(b): maximum 35 weeks; s. 23(4): the 35 weeks may be divided between two claimants. Counted in full for each role (U2). The agreement names EI parental benefits in the maternity and adoption assistance clauses.",
+   "dual_employee_rule": "up to a maximum of 35 weeks, may be divided between them",
+   "pay_fraction": "55% of their weekly insurable earnings",
+   "pay_fraction_pct": 55,
+   "service_requirement": "major attachment claimant (EI Act s. 23(1))",
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, ss. 12(3)(b), 13, 14(1), 23",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_calgary_c5",
+     "roles": [
+      "birth"
+     ],
+     "note": "Birth parent: parental benefits follow maternity benefits; the waiting period is served once."
+    },
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_calgary_c3",
+     "start_offset_weeks": 2,
+     "roles": [
+      "nonbirth"
+     ],
+     "note": "Non-birth parent: own two-week waiting period from the start of the parental leave (EI Act s. 13); deferral possible where the other parent has served it (s. 23(5))."
+    }
+   ],
+   "rule_applied": [
+    "M1",
+    "U2",
+    "R21",
+    "R7",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    ],
+    "entitlement": [
+     "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    ],
+    "duration": [
+     "(b) because the claimant is caring for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption is 35;",
+     "The maximum number of weeks for which benefits may be paid in a benefit period"
+    ],
+    "pay_fraction": [
+     "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    ],
+    "sequence": [
+     "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable.",
+     "A major attachment claimant who makes a claim for benefits under this section may have his or her waiting period deferred until he or she makes another claim for benefits in the same benefit period, otherwise than under section 22 or this section, if"
+    ],
+    "service_requirement": [
+     "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    ],
+    "dual_employee_rule": [
+     "weeks of benefits payable under this section, under section 152.05 or under both those sections, up to a maximum of 35 weeks, may be divided between them."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010",
+    "2010_05_ca_ei_act_pit_2010-01-01"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "government",
+     "quote": "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "35 weeks, up_to (statute), counted in full for each role",
+     "quote": "(b) because the claimant is caring for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption is 35;"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "U2",
+     "answer": "55% (statute)",
+     "quote": "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "birth: consecutive_after EI maternity (no second wait); non-birth: concurrent_with the parental leave, start_offset_weeks 2",
+     "quote": "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "birth_parent, non_birth_parent, adoptive",
+     "quote": "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "major attachment claimant (EI Act s. 23(1))",
+     "quote": "benefits are payable to a major attachment claimant to care for one or more new-born children of the claimant or one or more children placed with the claimant for the purpose of adoption under the laws governing adoption in the province in which the claimant resides."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c7",
+   "institution_label": "Adoption Leave",
+   "description": "Adoption leave of up to 18 consecutive weeks around the placement of a child under six; recorded, not counted in either role (R5).",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "The leave; its 100% assistance inclusive of EI is the top-up within it.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "adoptive"
+   ],
+   "eligible_parent_wording": "academic staff member who has adopted a child younger than six (6) years of age",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 18,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Where both parents are academic staff, the adoption leave may be divided between them as acceptable to the parents and the Provost.",
+   "dual_employee_rule": "may be divided between the parents in a manner which is acceptable to the parents and to the Provost and Vice-president (Academic)",
+   "time_window": "around the date the staff member receives the child for adoption; commence not later than the date the child is received",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "rule_applied": [
+    "R5",
+    "R9",
+    "R13",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "entitlement": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "duration": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "relief": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "dual_employee_rule": [
+     "Where both parents are members of the academic staff, a period of adoption leave in accordance with 18.8.4.1 may be divided between the parents in a manner which is acceptable to the parents and to the Provost and Vice-president (Academic)."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "adoptive",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "18 weeks, up_to",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c8",
+   "institution_label": "",
+   "description": "Assistance during adoption leave at 100% of salary, inclusive of EI parental benefits; recorded, not counted in either role.",
+   "mechanism": "employer_topup",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "adoptive"
+   ],
+   "eligible_parent_wording": "academic staff member who has adopted a child younger than six (6) years of age",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 18,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "sequence": [
+    {
+     "relation": "within",
+     "component_id": "university_of_calgary_c7"
+    }
+   ],
+   "rule_applied": [
+    "R5",
+    "R7",
+    "V4",
+    "R15"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "entitlement": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    ],
+    "duration": [
+     "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    ],
+    "pay_fraction": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    ],
+    "sequence": [
+     "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_topup",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "within the adoption leave",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "adoptive",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance",
+     "quote": "Assistance shall be at the rate of 100% salary, inclusive of payments received by the staff member pursuant to the maternity and parental leave provisions of Employment Insurance and other applicable regulations. If the staff member does not apply or applies and does not qualify for Employment Insurance parental benefits"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "18 week, up_to",
+     "quote": "An academic staff member who has adopted a child younger than six (6) years of age shall be granted adoption leave for a consecutive period up to eighteen (18) weeks around the date the staff member receives the child for adoption."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c9",
+   "institution_label": "",
+   "description": "Unpaid parental leave for an adoptive parent which, with the adoption leave, does not exceed 35 weeks, completed within 52 weeks of the placement; recorded, not counted in either role.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time",
+   "eligible_parent": [
+    "adoptive"
+   ],
+   "eligible_parent_wording": "adoptive parent",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 35,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "35 weeks in combination with the adoption leave; coded as 35 weeks starting with the adoption leave, so the two together cover at most 35 weeks.",
+   "dual_employee_rule": "can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks",
+   "time_window": "completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_calgary_c7",
+     "note": "The parental leave 'in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks'."
+    }
+   ],
+   "rule_applied": [
+    "R5",
+    "R9",
+    "R13",
+    "R15",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "eligible_parent": [
+     "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    ],
+    "entitlement": [
+     "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    ],
+    "duration": [
+     "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    ],
+    "relief": [
+     "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    ],
+    "sequence": [
+     "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    ],
+    "service_requirement": [
+     "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    ],
+    "dual_employee_rule": [
+     "Parental benefits can be claimed by one parent or shared between the two partners but shall not exceed a combined maximum of thirty-five (35) weeks."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "R5",
+     "answer": "adoptive",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "duration",
+     "rule": "R13",
+     "answer": "35 weeks combined with the adoption leave, up_to",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "concurrent_with the adoption leave, so the combined period is 35 weeks",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who is the adoptive parent shall be granted parental leave without pay which in combination with any weeks taken under Article 18.8.4.1 does not exceed thirty-five (35) weeks provided the leave period is completed within fifty-two (52) weeks of the date the adopted child is placed with the adoptive parent."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "These provisions apply to members of the academic staff holding Continuing, Contingent Term, or Limited Term appointments, whether full-time or part-time."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c10",
+   "institution_label": "Leave for Compassionate Reasons",
+   "description": "Unpaid leave for the period approved for EI compassionate care benefits (care of a family member with a serious medical condition and a significant risk of death).",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff member (Article 18 leaves; an entitlement leave)",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "qualifies for Compassionate Care Benefits; a spouse or common-law partner of the individual",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "duration_note": "The period approved by EI: compassionate care benefits are payable for at most six weeks within a 26-week period (EI Act s. 12(3)(d), 12(4.1)). May be combined with leave for urgent personal reasons.",
+   "medical_certification": true,
+   "medical_certification_note": "a medical doctor has issued a certificate stating that a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks (EI Act s. 23.1(2))",
+   "service_requirement": "qualifies for EI compassionate care benefits (major attachment claimant)",
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, ss. 12(3)(d), 12(4.1), 23.1",
+   "statute_verified": true,
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Leave without pay; no relief stated (R9).",
+   "rule_applied": [
+    "U5",
+    "U2",
+    "R9",
+    "V2"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "eligible_parent": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance.",
+     "(a) a spouse or common-law partner of the individual;"
+    ],
+    "entitlement": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "duration": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance.",
+     "(d) because the claimant is providing care or support to one or more family members described in subsection 23.1(2), is six.",
+     "The maximum number of weeks for which benefits may be paid in a benefit period"
+    ],
+    "relief": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "service_requirement": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "medical_certification": [
+     "a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010",
+    "2010_05_ca_ei_act_pit_2010-01-01"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of a seriously ill family member), flag family_illness_leave",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "six weeks, the EI maximum for compassionate care benefits",
+     "quote": "(d) because the claimant is providing care or support to one or more family members described in subsection 23.1(2), is six."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "qualifies for EI compassionate care benefits (major attachment claimant)",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c11",
+   "institution_label": "Leave for Urgent Personal Reasons",
+   "description": "Paid leave of up to 10 days for urgent personal reasons, granted on application.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff member (Article 18 leaves)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "academic staff member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed_on_request",
+   "duration": {
+    "value": 10,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Total for urgent personal reasons not to exceed 20 days; length based on the closeness of the family relationship, travel time and other circumstances.",
+   "pay_fraction": "without loss of salary and benefits",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Leave of absence from regular duties.",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R11b",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "eligible_parent": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "entitlement": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "duration": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "pay_fraction": [
+     "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    ],
+    "relief": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "service_requirement": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "guaranteed_on_request",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The length of the leave shall be based on a consideration of the closeness of the family relationship, travel time required, and other relevant circumstances but shall not exceed twenty (20) days in total."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (leave of absence)",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without loss of salary and benefits",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "10 day, up_to",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    }
+   ],
+   "entitlement_note": "'on application, shall be granted'; an entitlement leave (first 10 days)."
+  },
+  {
+   "component_id": "university_of_calgary_c12",
+   "institution_label": "Leave for Urgent Personal Reasons",
+   "description": "A further discretionary 10 days of paid leave for urgent personal reasons where the first 10 days are not adequate.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff member (Article 18 leaves)",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "academic staff member",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration": {
+    "value": 10,
+    "units": "day",
+    "qualifier": "up_to"
+   },
+   "duration_note": "Total for urgent personal reasons not to exceed 20 days; length based on the closeness of the family relationship, travel time and other circumstances.",
+   "pay_fraction": "without loss of salary and benefits",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Leave of absence from regular duties.",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R11b",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "eligible_parent": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "entitlement": [
+     "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days.",
+     "Leave for Urgent Personal Reasons (discretionary 10 days following the first 10 days)"
+    ],
+    "duration": [
+     "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days."
+    ],
+    "pay_fraction": [
+     "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    ],
+    "relief": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "service_requirement": [
+     "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    ],
+    "sequence": [
+     "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The length of the leave shall be based on a consideration of the closeness of the family relationship, travel time required, and other relevant circumstances but shall not exceed twenty (20) days in total."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (leave of absence)",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "sequence",
+     "rule": "R15",
+     "answer": "consecutive_after the first 10 days",
+     "quote": "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "without loss of salary and benefits",
+     "quote": "Leaves for urgent personal reasons shall be without loss of salary and benefits."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "An academic staff member, on application, shall be granted leave of absence from regular duties and responsibilities for urgent personal reasons for up to ten (10) days."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "10 day, up_to",
+     "quote": "If ten (10) days is not adequate, the academic staff member may be granted additional leave for up to another ten (10) days."
+    }
+   ],
+   "entitlement_note": "'may be granted'; listed among the discretionary leaves.",
+   "sequence": [
+    {
+     "relation": "consecutive_after",
+     "component_id": "university_of_calgary_c11"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c13",
+   "institution_label": "Special Leaves",
+   "description": "Discretionary special leave, with full, partial or no pay as the Provost decides, for prescribed periods and purposes, child care and elder care among them.",
+   "mechanism": "unpaid_leave",
+   "mechanism_note": "Pay, if any, is set by the Provost case by case; no pay is assured, so the leave is coded without pay.",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Academic staff members",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Academic staff members",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated ('prescribed periods').",
+   "pay_fraction": "with full pay, with partial pay or without pay",
+   "service_requirement": "none stated",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    ],
+    "eligible_parent": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    ],
+    "entitlement": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes.",
+     "Special leave may be granted for the purpose of child care or elder care."
+    ],
+    "pay_fraction": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes.",
+     "The amount of remuneration or assistance, if any, which a staff member may receive from the University during any period of special leave will be determined by the Provost and Vice-president (Academic) in each case."
+    ],
+    "relief": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    ],
+    "service_requirement": [
+     "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "general_purpose"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "The amount of remuneration or assistance, if any, which a staff member may receive from the University during any period of special leave will be determined by the Provost and Vice-president (Academic) in each case."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "The amount of remuneration or assistance, if any, which a staff member may receive from the University during any period of special leave will be determined by the Provost and Vice-president (Academic) in each case."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "with full pay, with partial pay or without pay",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Academic staff members may be granted special leave with full pay, with partial pay or without pay for prescribed periods and purposes."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c14",
+   "institution_label": "Self-Funded Leaves",
+   "description": "Leave of absence without pay of at least one year, funded by the member's own salary deferrals begun at least three years earlier; for any purpose.",
+   "mechanism": "unpaid_leave",
+   "payer": "none",
+   "mechanism_note": "A leave without pay; the member's own deferred salary funds it.",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Continuing, Contingent Term, or Limited Term academic staff member",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "Continuing, Contingent Term, or Limited Term academic staff member",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "entitlement_note": "Subject to the Article 18 general provisions, under which leaves are subject to approval; the agreement speaks of 'an approved application'.",
+   "duration": {
+    "value": 1,
+    "units": "year",
+    "qualifier": "at_least"
+   },
+   "service_requirement": "deferral must commence not less than three (3) years prior to the leave",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "Formal leave; no relief stated (R9).",
+   "rule_applied": [
+    "U1",
+    "U8",
+    "R10",
+    "V2",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "The Governors agree to establish a self-funded leave plan for the purpose of permitting a Continuing, Contingent Term, or Limited Term academic staff member to fund a leave of absence without pay through salary deferrals."
+    ],
+    "eligible_parent": [
+     "The Governors agree to establish a self-funded leave plan for the purpose of permitting a Continuing, Contingent Term, or Limited Term academic staff member to fund a leave of absence without pay through salary deferrals."
+    ],
+    "entitlement": [
+     "An approved application for a self-funded leave of absence shall be binding on both the Governors and the staff member;",
+     "A self-funded leave shall be considered a leave of absence without pay and shall be subject to the applicable General Provisions contained in Article 18: Leaves;"
+    ],
+    "duration": [
+     "The leave of absence shall be for a period of not less than one year, and must commence immediately after a period of salary deferral, which does not exceed six years from the date on which the deferrals for the leave commenced;"
+    ],
+    "relief": [
+     "A self-funded leave shall be considered a leave of absence without pay and shall be subject to the applicable General Provisions contained in Article 18: Leaves;"
+    ],
+    "service_requirement": [
+     "The period of deferral must commence not less than three (3) years prior to the date on which the leave of absence is to begin;"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "general_purpose",
+    "service_over_two_years",
+    "cross_reference_not_saved: self-funded leave plan terms"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "unpaid_leave",
+     "quote": "A self-funded leave shall be considered a leave of absence without pay and shall be subject to the applicable General Provisions contained in Article 18: Leaves;"
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "A self-funded leave shall be considered a leave of absence without pay and shall be subject to the applicable General Provisions contained in Article 18: Leaves;"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "The Governors agree to establish a self-funded leave plan for the purpose of permitting a Continuing, Contingent Term, or Limited Term academic staff member to fund a leave of absence without pay through salary deferrals."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "An approved application for a self-funded leave of absence shall be binding on both the Governors and the staff member;"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "The Governors agree to establish a self-funded leave plan for the purpose of permitting a Continuing, Contingent Term, or Limited Term academic staff member to fund a leave of absence without pay through salary deferrals."
+    },
+    {
+     "field": "duration",
+     "rule": "R10",
+     "answer": "1 year, at_least",
+     "quote": "The leave of absence shall be for a period of not less than one year, and must commence immediately after a period of salary deferral, which does not exceed six years from the date on which the deferrals for the leave commenced;"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "U8",
+     "answer": "deferral begins at least three years before the leave: more than two years required",
+     "quote": "The period of deferral must commence not less than three (3) years prior to the date on which the leave of absence is to begin;"
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (formal leave)",
+     "quote": "A self-funded leave shall be considered a leave of absence without pay and shall be subject to the applicable General Provisions contained in Article 18: Leaves;"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "The Governors agree to establish a self-funded leave plan for the purpose of permitting a Continuing, Contingent Term, or Limited Term academic staff member to fund a leave of absence without pay through salary deferrals."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c15",
+   "institution_label": "Sick Leave",
+   "description": "Employer sick pay for general illness: 60 work days at 100% then 60 at 70%, at most 120 consecutive work days or six months per period of illness, restored for each period; casual illness of five days or less at full salary. Childbirth is not named.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "A fixed allotment the employer restores for each period of illness (R1: employer plan); no childbirth period is stated (V1).",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Schedule A: academic staff members holding Continuing, Contingent Term, and Limited Term appointments",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "staff member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 120,
+    "units": "workday",
+    "qualifier": "up_to"
+   },
+   "duration_note": "120 consecutive work days or six months, whichever is shorter; the plan's short-term entitlement. Prolonged illness beyond 120 work days: application for long-term disability.",
+   "pay_fraction": "60 work days payable at 100% of normal salary; 60 work days payable at 70% of normal salary",
+   "pay_stages": [
+    {
+     "length": {
+      "value": 60,
+      "units": "workday"
+     },
+     "pay_pct": 100
+    },
+    {
+     "length": {
+      "value": 60,
+      "units": "workday"
+     },
+     "pay_pct": 70
+    }
+   ],
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "R1",
+    "V1",
+    "V6",
+    "U5",
+    "U6"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Continuing, Contingent Term, and Limited Term Appointments"
+    ],
+    "eligible_parent": [
+     "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    ],
+    "entitlement": [
+     "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    ],
+    "duration": [
+     "but in no case shall the benefit payable for any one period of general illness exceed 120 consecutive work days or six months, whichever is the shorter period."
+    ],
+    "pay_fraction": [
+     "a) 60 work days payable at 100% of normal salary; and",
+     "b) 60 work days payable at 70% of normal salary;"
+    ],
+    "pay_stages": [
+     "a) 60 work days payable at 100% of normal salary; and",
+     "b) 60 work days payable at 70% of normal salary;"
+    ],
+    "service_requirement": [
+     "Immediately upon return to work those days paid at 100% of salary shall be reinstated for future use at 70% of salary, and any days used at 70% of salary shall be reinstated at 70% of salary. A staff member shall always have 120 workdays available for any one period of general illness."
+    ],
+    "mechanism": [
+     "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "R1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "Immediately upon return to work those days paid at 100% of salary shall be reinstated for future use at 70% of salary, and any days used at 70% of salary shall be reinstated at 70% of salary. A staff member shall always have 120 workdays available for any one period of general illness."
+    },
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    },
+    {
+     "field": "payer",
+     "rule": "R1",
+     "answer": "employer",
+     "quote": "Immediately upon return to work those days paid at 100% of salary shall be reinstated for future use at 70% of salary, and any days used at 70% of salary shall be reinstated at 70% of salary. A staff member shall always have 120 workdays available for any one period of general illness."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    },
+    {
+     "field": "duration",
+     "rule": "V6",
+     "answer": "120 work days, up_to (the shorter of 120 work days or six months)",
+     "quote": "but in no case shall the benefit payable for any one period of general illness exceed 120 consecutive work days or six months, whichever is the shorter period."
+    },
+    {
+     "field": "pay_stages",
+     "rule": "schema",
+     "answer": "60 work days at 100%, then 60 at 70%",
+     "quote": "a) 60 work days payable at 100% of normal salary; and"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "During a period of general illness, a staff member will be entitled to benefits as follows:"
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "60 work days payable at 100% of normal salary; 60 work days payable at 70% of normal salary",
+     "quote": "a) 60 work days payable at 100% of normal salary; and"
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Immediately upon return to work those days paid at 100% of salary shall be reinstated for future use at 70% of salary, and any days used at 70% of salary shall be reinstated at 70% of salary. A staff member shall always have 120 workdays available for any one period of general illness."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c16",
+   "institution_label": "",
+   "description": "One paid day of casual illness entitlement to arrange care for an ill spouse or dependent child, up to three times a year.",
+   "mechanism": "employer_paid_leave",
+   "payer": "employer",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff member (Schedule A)",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "illness of hidher spouse or dependent children",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 1,
+    "units": "day",
+    "qualifier": "exact"
+   },
+   "pay_fraction": "full salary and benefits",
+   "pay_fraction_pct": 100,
+   "service_requirement": "none stated",
+   "use_limit": [
+    {
+     "times": 3,
+     "per": "window",
+     "window_years": 1,
+     "counts": "uses"
+    }
+   ],
+   "use_limit_note": "on not more than three (3) occasions in each year of employment",
+   "relief": {
+    "teaching": "relieved",
+    "service_admin": "relieved",
+    "research": "relieved",
+    "advising_supervision": "relieved",
+    "clinical": "relieved"
+   },
+   "relief_inferred": "formal leave",
+   "relief_note": "An absence from duty paid from casual illness entitlement.",
+   "rule_applied": [
+    "U5",
+    "U9",
+    "R9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "eligible_parent": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "entitlement": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "duration": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "pay_fraction": [
+     "During a period of casual illness, a staff member will be entitled to full salary and benefits."
+    ],
+    "relief": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "service_requirement": [
+     "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    ],
+    "use_limit": [
+     "This provision may be used on not more than three (3) occasions in each year of employment."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "employer_paid_leave",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "During a period of casual illness, a staff member will be entitled to full salary and benefits."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of an ill family member), flag family_illness_leave",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "use_limit",
+     "rule": "U9",
+     "answer": "3 uses per year",
+     "quote": "This provision may be used on not more than three (3) occasions in each year of employment."
+    },
+    {
+     "field": "relief",
+     "rule": "R9",
+     "answer": "all duties relieved (absence from duty)",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "full salary and benefits",
+     "quote": "During a period of casual illness, a staff member will be entitled to full salary and benefits."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "1 day, exact",
+     "quote": "An academic staff member who is not otherwise absent from duty, and who is prevented from performing hidher regular duties and responsibilities as a result of the illness of hidher spouse or dependent children, shall be permitted to utilize one (1) day of casual illness entitlement for the purpose of making arrangements for the care of the person who is ill."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c17",
+   "institution_label": "Long-Term Disability",
+   "description": "Group long-term disability plan (maximum $6,000 a month), premiums paid in full by the member, after 120 consecutive work days of illness.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "mechanism_note": "Long-term disability: recorded without a duration (schema §2).",
+   "payer": "employee_paid",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, 1984",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "staff member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "entitlement_note": "Participation is a condition of employment; access to the plan is guaranteed (R1d).",
+   "pay_cap": "$6,000 per month",
+   "time_window": "after illness exceeds 120 consecutive work days",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "R1d",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    ],
+    "eligible_parent": [
+     "If illness is prolonged (i.e. exceeds 120 consecutive work days), application should be made for long-term disability benefits."
+    ],
+    "entitlement": [
+     "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    ],
+    "service_requirement": [
+     "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    ],
+    "time_window": [
+     "If illness is prolonged (i.e. exceeds 120 consecutive work days), application should be made for long-term disability benefits."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "own_illness_leave",
+    "cross_reference_not_saved: University group long-term disability plan"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "The maximum monthly income benefit under the group long-term disability plan shall be $6,000 per month."
+    },
+    {
+     "field": "payer",
+     "rule": "R1d",
+     "answer": "employee_paid",
+     "quote": "The staff member shall pay the full premium cost."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own disability)",
+     "quote": "If illness is prolonged (i.e. exceeds 120 consecutive work days), application should be made for long-term disability benefits."
+    },
+    {
+     "field": "entitlement",
+     "rule": "R1d",
+     "answer": "guaranteed",
+     "quote": "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "If illness is prolonged (i.e. exceeds 120 consecutive work days), application should be made for long-term disability benefits."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "Participation in the following University benefit plans shall be a condition of employment for all academic staff whose Continuing, Contingent Term, or Limited Term appointment becomes effective on or after July 1, I 984"
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c18",
+   "institution_label": "Paid Sick Leave",
+   "description": "Sick pay for Term Certain appointees (more than six months, six or more half-course equivalents): $1,000 a month after five days of illness, up to six months.",
+   "mechanism": "generic_sick_or_disability_plan",
+   "payer": "employer",
+   "faculty_group": "Term Certain appointees (appointment over six months and six or more half-course equivalents)",
+   "faculty_scope": "Term Certain (sessional) appointments only",
+   "eligible_parent": [
+    "birth_parent"
+   ],
+   "eligible_parent_wording": "staff member",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "month",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "$1,000 per month",
+   "service_requirement": "appointment greater than six consecutive months and six or more half-course equivalents",
+   "rule_applied": [
+    "V1",
+    "U5"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "Where the total duration of an appointment is greater than six (6) consecutive months, and the extent of duties is six (6) half-course equivalents or more, the Governors shall provide paid sick leave as follows:"
+    ],
+    "eligible_parent": [
+     "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    ],
+    "entitlement": [
+     "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    ],
+    "duration": [
+     "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    ],
+    "pay_fraction": [
+     "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    ],
+    "service_requirement": [
+     "Where the total duration of an appointment is greater than six (6) consecutive months, and the extent of duties is six (6) half-course equivalents or more, the Governors shall provide paid sick leave as follows:"
+    ],
+    "mechanism": [
+     "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "own_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "V1",
+     "answer": "generic_sick_or_disability_plan",
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "employer",
+     "quote": "Where the total duration of an appointment is greater than six (6) consecutive months, and the extent of duties is six (6) half-course equivalents or more, the Governors shall provide paid sick leave as follows:"
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "Term Certain appointees (appointment over six months and six or more half-course equivalents)",
+     "quote": "Where the total duration of an appointment is greater than six (6) consecutive months, and the extent of duties is six (6) half-course equivalents or more, the Governors shall provide paid sick leave as follows:"
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "birth_parent (own illness)",
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "$1,000 per month",
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "appointment greater than six consecutive months and six or more half-course equivalents",
+     "quote": "Where the total duration of an appointment is greater than six (6) consecutive months, and the extent of duties is six (6) half-course equivalents or more, the Governors shall provide paid sick leave as follows:"
+    },
+    {
+     "field": "duration",
+     "rule": "schema",
+     "answer": "6 month, up_to",
+     "quote": "After five (5) consecutive days of casual illness, in lieu of regular salary, the staff member shall be entitled to receive sick pay at the rate of $1,000 per month for the duration of the illness, or for the duration of the appointment, or to a maximum of six (6) months, whichever first occurs."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c19",
+   "institution_label": "",
+   "description": "No leave other than sick leave automatically extends the term of appointment; in extenuating circumstances an Initial Term (probationary) appointment may be extended under the General Faculties Council's appointment, promotion and tenure procedures.",
+   "mechanism": "tenure_clock",
+   "payer": "none",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "Initial Term appointment",
+   "eligible_parent": [
+    "any_parent"
+   ],
+   "eligible_parent_wording": "staff member",
+   "caregiver_condition": "none",
+   "entitlement": "discretionary",
+   "duration_note": "No length stated; the procedures that govern the extension (the APT Manual) are not saved.",
+   "service_requirement": "none stated",
+   "rule_applied": [
+    "U1",
+    "V2",
+    "U9"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    ],
+    "eligible_parent": [
+     "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    ],
+    "entitlement": [
+     "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    ],
+    "service_requirement": [
+     "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010"
+   ],
+   "flags": [
+    "general_purpose",
+    "cross_reference_not_saved: Procedures Pertaining to Appointment, Promotion, and Tenure of Academic Staff (APT Manual)",
+    "ambiguous: the words '(other than sick leave)' may mean that sick leave extends the term automatically; the governing procedures are not saved"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "schema",
+     "answer": "tenure_clock",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "payer",
+     "rule": "schema",
+     "answer": "none",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "entitlement",
+     "rule": "V2",
+     "answer": "discretionary",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": true,
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "schema",
+     "answer": "any_parent",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "none stated",
+     "quote": "No leave (other than sick leave) shall automatically extend a staff member's term of appointment. However, in extenuating circumstances an Initial Term appointment may be extended in accordance with the procedures established by General Faculties Council in respect of appointment, promotion, and tenure."
+    }
+   ]
+  },
+  {
+   "component_id": "university_of_calgary_c20",
+   "institution_label": "Compassionate Care Benefits",
+   "description": "EI compassionate care benefits, up to six weeks within 26 weeks, for care of a family member with a serious medical condition and a significant risk of death; the condition of the compassionate leave.",
+   "mechanism": "government_benefit",
+   "payer": "government",
+   "faculty_group": "main_campus_tenure_stream",
+   "faculty_group_note": "academic staff member who qualifies for Compassionate Care Benefits",
+   "eligible_parent": [
+    "non_birth_parent"
+   ],
+   "eligible_parent_wording": "a spouse or common-law partner of the individual",
+   "caregiver_condition": "none",
+   "entitlement": "guaranteed",
+   "duration": {
+    "value": 6,
+    "units": "week",
+    "qualifier": "up_to"
+   },
+   "pay_fraction": "55% of their weekly insurable earnings",
+   "pay_fraction_pct": 55,
+   "medical_certification": true,
+   "medical_certification_note": "a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks",
+   "service_requirement": "major attachment claimant (EI Act s. 23.1(2))",
+   "statute_source": "Employment Insurance Act, S.C. 1996, c. 23, ss. 12(3)(d), 13, 14(1), 23.1",
+   "statute_verified": true,
+   "sequence": [
+    {
+     "relation": "concurrent_with",
+     "component_id": "university_of_calgary_c10",
+     "start_offset_weeks": 2,
+     "note": "Two-week waiting period (EI Act s. 13)."
+    }
+   ],
+   "rule_applied": [
+    "U4",
+    "U5",
+    "U2",
+    "M1",
+    "R21"
+   ],
+   "evidence": {
+    "faculty_group": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "eligible_parent": [
+     "(a) a spouse or common-law partner of the individual;",
+     "a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks"
+    ],
+    "entitlement": [
+     "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    ],
+    "duration": [
+     "(d) because the claimant is providing care or support to one or more family members described in subsection 23.1(2), is six.",
+     "The maximum number of weeks for which benefits may be paid in a benefit period"
+    ],
+    "pay_fraction": [
+     "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    ],
+    "service_requirement": [
+     "a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks"
+    ],
+    "sequence": [
+     "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable."
+    ]
+   },
+   "doc_ids": [
+    "2010_00_tucfa_collective_agreement_2007_2010",
+    "2010_05_ca_ei_act_pit_2010-01-01"
+   ],
+   "flags": [
+    "family_illness_leave"
+   ],
+   "decision_log": [
+    {
+     "field": "mechanism",
+     "rule": "M1",
+     "answer": "government_benefit",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "payer",
+     "rule": "M1",
+     "answer": "government",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "faculty_group",
+     "rule": "schema",
+     "answer": "main_campus_tenure_stream",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "eligible_parent",
+     "rule": "U5",
+     "answer": "non_birth_parent (care of a gravely ill family member), flag family_illness_leave",
+     "quote": "(a) a spouse or common-law partner of the individual;"
+    },
+    {
+     "field": "entitlement",
+     "rule": "schema",
+     "answer": "guaranteed",
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "duration",
+     "rule": "U2",
+     "answer": "six weeks (statute)",
+     "quote": "(d) because the claimant is providing care or support to one or more family members described in subsection 23.1(2), is six."
+    },
+    {
+     "field": "sequence",
+     "rule": "R21",
+     "answer": "concurrent_with the compassionate leave, start_offset_weeks 2",
+     "quote": "A claimant is not entitled to be paid benefits in a benefit period until, after the beginning of the benefit period, the claimant has served a two week waiting period that begins with a week of unemployment for which benefits would otherwise be payable."
+    },
+    {
+     "field": "general_purpose",
+     "rule": "U1",
+     "answer": false,
+     "quote": "An academic staff member who qualifies for Compassionate Care Benefits under the Employment Insurance Act program will be granted a leave without pay from the University for the period of time approved by Employment Insurance."
+    },
+    {
+     "field": "pay_fraction",
+     "rule": "schema",
+     "answer": "55% of their weekly insurable earnings",
+     "quote": "The rate of weekly benefits payable to a claimant is 55% of their weekly insurable earnings."
+    },
+    {
+     "field": "service_requirement",
+     "rule": "schema",
+     "answer": "major attachment claimant (EI Act s. 23.1(2))",
+     "quote": "a family member of the claimant has a serious medical condition with a significant risk of death within 26 weeks"
+    }
+   ]
+  }
+ ],
+ "scope_accounting": {
+  "C1": {
+   "components": [
+    "university_of_calgary_c1",
+    "university_of_calgary_c2",
+    "university_of_calgary_c3",
+    "university_of_calgary_c4",
+    "university_of_calgary_c7",
+    "university_of_calgary_c8",
+    "university_of_calgary_c9"
+   ]
+  },
+  "C2": {
+   "absent": {
+    "documents": [
+     "2010_00_tucfa_collective_agreement_2007_2010",
+     "2010_01_tucfa_2010_ratified_extension_terms"
+    ],
+    "terms": [
+     "modified duties",
+     "relief",
+     "release",
+     "reduction",
+     "teaching",
+     "assignment of duties",
+     "workload",
+     "parental"
+    ]
+   }
+  },
+  "C3": {
+   "components": [
+    "university_of_calgary_c15",
+    "university_of_calgary_c17",
+    "university_of_calgary_c18"
+   ]
+  },
+  "C4": {
+   "components": [
+    "university_of_calgary_c5",
+    "university_of_calgary_c6",
+    "university_of_calgary_c20"
+   ],
+   "not_components": [
+    {
+     "statute": "Post-Secondary Learning Act (Alberta)",
+     "reason": "Named for membership of the Association, bargaining authority, General Faculties Council and arbitration; gives no leave, pay or job protection to a new parent."
+    },
+    {
+     "statute": "Labour Relations Code (Alberta)",
+     "reason": "Named for the appointment and authority of arbitrators; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Arbitration Act (Alberta)",
+     "reason": "Named only to exclude it from grievance and interest arbitration; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Freedom of Information and Protection of Privacy Act (Alberta)",
+     "reason": "Named for disclosure of third-party agreements; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Workers' Compensation (Alberta)",
+     "reason": "Named to exclude work accidents from the sick-leave provisions and from the Stampede holiday; unrelated to becoming a parent."
+    },
+    {
+     "statute": "Income Tax and Pension Plan Regulations",
+     "reason": "Named as the rules the self-funded leave plan must follow; no parental provision."
+    },
+    {
+     "statute": "Employment Insurance Act: premium reduction for a registered wage-loss plan (Schedule A 2.9)",
+     "reason": "A refund of the employer's premium reduction to the Association; no benefit to a parent."
+    }
+   ]
+  },
+  "C5": {
+   "components": [
+    "university_of_calgary_c10",
+    "university_of_calgary_c16",
+    "university_of_calgary_c20"
+   ]
+  },
+  "C6": {
+   "components": [
+    "university_of_calgary_c11",
+    "university_of_calgary_c12",
+    "university_of_calgary_c13",
+    "university_of_calgary_c14"
+   ]
+  },
+  "C7": {
+   "components": [
+    "university_of_calgary_c19"
+   ]
+  },
+  "C8": {
+   "absent": {
+    "documents": [
+     "2010_00_tucfa_collective_agreement_2007_2010",
+     "2010_01_tucfa_2010_ratified_extension_terms"
+    ],
+    "terms": [
+     "part-time",
+     "reduced",
+     "phased",
+     "Return to Part-time During Parental Leave"
+    ]
+   }
+  },
+  "C9": {
+   "absent": {
+    "documents": [
+     "2010_00_tucfa_collective_agreement_2007_2010",
+     "2010_01_tucfa_2010_ratified_extension_terms"
+    ],
+    "terms": [
+     "pregnan",
+     "accommodat",
+     "hazard",
+     "transfer",
+     "discriminat"
+    ]
+   }
+  },
+  "C10": {
+   "absent": {
+    "documents": [
+     "2010_00_tucfa_collective_agreement_2007_2010",
+     "2010_01_tucfa_2010_ratified_extension_terms"
+    ],
+    "terms": [
+     "FMLA",
+     "first days",
+     "family medical leave"
+    ]
+   }
+  }
+ },
+ "passage_dispositions": {
+  "2010_00_tucfa_collective_agreement_2007_2010#001": {
+   "not_relevant": "Table of contents; the parental provisions it lists are read where they appear."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#002": {
+   "not_relevant": "Definitions of service and salary; no leave provision."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#003": {
+   "not_relevant": "Information the Governors report to the Association, including the cost of maternity and adoption leave; no benefit."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#004": {
+   "not_relevant": "Research and scholarship leave qualifying service; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#005": {
+   "not_relevant": "Research and scholarship leave terms; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#006": {
+   "not_relevant": "Research and scholarship leave for department heads; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#007": {
+   "not_relevant": "Ending a research and scholarship leave early to start a maternity or adoption leave; no benefit of its own."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#008": {
+   "not_relevant": "Professional fellowship leave; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#009": {
+   "not_relevant": "Professional fellowship leave terms; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#010": {
+   "not_relevant": "Ending a professional fellowship early to start a maternity or adoption leave; no benefit of its own."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#011": {
+   "used_in": [
+    "university_of_calgary_c1",
+    "university_of_calgary_c3",
+    "university_of_calgary_c4",
+    "university_of_calgary_c7",
+    "university_of_calgary_c9",
+    "university_of_calgary_c10",
+    "university_of_calgary_c11",
+    "university_of_calgary_c12",
+    "university_of_calgary_c19"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#012": {
+   "not_relevant": "Arrangements for graduate supervision and contract research during leave; vacation accrual; no leave length or pay."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#013": {
+   "not_relevant": "Benefit coverage during leave and appeals of leave decisions; no leave length or pay."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#014": {
+   "used_in": [
+    "university_of_calgary_c11",
+    "university_of_calgary_c12"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#015": {
+   "not_relevant": "Assisted study leave; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#016": {
+   "not_relevant": "Assisted study leave assistance; not usable for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#017": {
+   "used_in": [
+    "university_of_calgary_c1",
+    "university_of_calgary_c2",
+    "university_of_calgary_c3",
+    "university_of_calgary_c4",
+    "university_of_calgary_c7",
+    "university_of_calgary_c8",
+    "university_of_calgary_c9",
+    "university_of_calgary_c10",
+    "university_of_calgary_c13"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#018": {
+   "not_relevant": "Political, military, court and career stop-out leaves; none can be used for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#019": {
+   "not_relevant": "Letters of understanding, including an undertaking to review part-time appointments during parental leave; no provision granted."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#020": {
+   "used_in": [
+    "university_of_calgary_c4"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#021": {
+   "not_relevant": "Benefit plan enrollment and coverage rules; no leave or pay."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#022": {
+   "used_in": [
+    "university_of_calgary_c17"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#023": {
+   "not_relevant": "Benefit statements, EI premium refund to the Association, death benefit, expense reimbursement and tuition remission; no parental benefit."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#024": {
+   "used_in": [
+    "university_of_calgary_c15",
+    "university_of_calgary_c16"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#025": {
+   "used_in": [
+    "university_of_calgary_c15",
+    "university_of_calgary_c17"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#026": {
+   "not_relevant": "Stampede holiday and annual vacation; no parental provision."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#027": {
+   "used_in": [
+    "university_of_calgary_c14"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#028": {
+   "not_relevant": "Reduced duties leading to retirement; not available for a birth."
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#029": {
+   "used_in": [
+    "university_of_calgary_c18"
+   ]
+  },
+  "2010_00_tucfa_collective_agreement_2007_2010#030": {
+   "not_relevant": "Benefit coverage for Term Certain appointees; no leave or pay."
+  }
+ },
+ "mechanism_slots": {
+  "employer_paid_leave": {
+   "components": [
+    "university_of_calgary_c4",
+    "university_of_calgary_c11",
+    "university_of_calgary_c12",
+    "university_of_calgary_c16"
+   ]
+  },
+  "employer_childbirth_benefit": {
+   "absent": "No childbirth benefit through a sick or disability plan; maternity pay is the top-up c2. Searched the collective agreement for 'maternity', 'childbirth', 'pregnan', 'sick leave'."
+  },
+  "generic_sick_or_disability_plan": {
+   "components": [
+    "university_of_calgary_c15",
+    "university_of_calgary_c17",
+    "university_of_calgary_c18"
+   ]
+  },
+  "own_accrual": {
+   "absent": "Sick pay is an employer allotment restored for each illness (c15), not an accrual. Searched the collective agreement for 'sick leave', 'accumulat', 'bank', 'vacation'."
+  },
+  "donated_leave": {
+   "absent": "Searched the collective agreement for 'donat', 'shared', 'bank'."
+  },
+  "government_benefit": {
+   "components": [
+    "university_of_calgary_c5",
+    "university_of_calgary_c6",
+    "university_of_calgary_c20"
+   ]
+  },
+  "employer_topup": {
+   "components": [
+    "university_of_calgary_c2",
+    "university_of_calgary_c8"
+   ]
+  },
+  "modified_duties": {
+   "absent": "Searched the collective agreement for 'modified duties', 'relief', 'release', 'reduction', 'workload'."
+  },
+  "unpaid_leave": {
+   "components": [
+    "university_of_calgary_c1",
+    "university_of_calgary_c3",
+    "university_of_calgary_c7",
+    "university_of_calgary_c9",
+    "university_of_calgary_c10",
+    "university_of_calgary_c13",
+    "university_of_calgary_c14"
+   ]
+  },
+  "tenure_clock": {
+   "components": [
+    "university_of_calgary_c19"
+   ]
+  },
+  "part_time_option": {
+   "absent": "Only a letter of understanding to review part-time appointments during parental leave. Searched the collective agreement for 'part-time', 'reduced', 'phased'."
+  },
+  "other": {
+   "absent": "Searched the collective agreement for 'pregnan', 'accommodat', 'hazard', 'lump sum'."
+  }
+ },
+ "baseline_accounting": {
+  "Employment Standards Code: maternity and parental leave": {
+   "absent": "no saved document mentions it"
+  }
+ },
+ "notes": [
+  "Governing document: the 2007-2010 collective agreement between the Faculty Association and the Governors of the University of Calgary, whose bargaining unit includes professors, associate professors and assistant professors. Its stated term runs from July 1, 2007 to June 30, 2010 (Art. 27.1), it was ratified September 28, 2007, and the saved copy is the agreement as filed in the federal government's public database of collective agreements, with its signature page. It is read as in force on 1 January 2010.",
+  "The 2010 'Terms of the Ratified Agreement' extend the agreement to June 30, 2011 and 'continue the language as is'. They were ratified in 2010, after the reference date, so they do not govern on 1 January 2010; they change none of the leave provisions coded here.",
+  "Parental leave provisions (Art. 18.8): maternity leave of up to 18 weeks at 100% of salary inclusive of EI, of which week 18 also counts as parental leave; unpaid parental leave of up to 35 weeks for a biological parent, shared by the partners to a combined 35 weeks and completed within 52 weeks of the birth; paid partner leave of up to 20 days; adoption leave of up to 18 weeks at 100% inclusive of EI, with unpaid parental leave to a combined 35 weeks. Parental leave is an 'entitlement leave', to which the Provost-approval clauses 18.1.4 and 18.1.5 do not apply.",
+  "Where the member does not apply for or does not qualify for EI maternity (or parental) benefits, the University pays only the difference between the normal EI benefit and 100% of salary; the coded path is the member eligible for EI.",
+  "Sick pay (Schedule A 2.14) does not mention childbirth; it is recorded as a general employer plan. Long-term disability premiums are paid by the member.",
+  "Cited but not saved: the Procedures Pertaining to Appointment, Promotion, and Tenure of Academic Staff (APT Manual), which govern any extension of an Initial Term appointment; the group long-term disability plan; the terms of the self-funded leave plan.",
+  "Birth parent chain: maternity leave 18 weeks (top-up to 100% within it) -> parental leave without pay from week 18 to week 52 (week 18 counted in both); EI maternity from week 3 (two-week wait) for 15 weeks -> EI parental 35 weeks.",
+  "Non-birth parent chain: partner leave with pay, 20 days, starting within five days of the birth; parental leave without pay, up to 35 weeks within 52 weeks of the birth, with EI parental benefits from week 3 of that leave (own two-week wait). The agreement states no order between the partner leave and the parental leave, so they are not linked."
+ ],
+ "statutory_floor": {
+  "jurisdiction": "AB",
+  "year": "2010",
+  "weeks_birth": 52.0,
+  "weeks_nonbirth": 37.0,
+  "statute": "Employment Standards Code: maternity and parental leave (RSA 2000 c. E-9, s. 45-53)",
+  "source_doc": "2010_13_ab_esc_wb2011_current_2010-11-01",
+  "table": "statutory_baseline.csv"
+ }
+}

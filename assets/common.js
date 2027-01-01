@@ -7,21 +7,26 @@ const PL = (() => {
     "2018-v2.0": { label: "2018 v2.0", diffs: "v1_v2_differences.csv", viewer: null },
     "2018-v2.1": { label: "2018 v2.1", diffs: "v1_v2.1_differences.csv", viewer: "2018_v2.1" },
     "2026-v1.0": { label: "2026 v1.0", diffs: null, viewer: "2026_v1.0" },  // no differences file for 2026
+    // the combined release: one folder per year in data/fplp/v1.0/, with the shared files (manifest) in the version folder
+    "fplp-v1.0-2010": { label: "2010", year: "2010", diffs: null, viewer: "fplp_2010" },
+    "fplp-v1.0-2018": { label: "2018", year: "2018", diffs: "v1_differences_2018.csv", viewer: "fplp_2018" },
+    "fplp-v1.0-2026": { label: "2026", year: "2026", diffs: null, viewer: "fplp_2026" },
   };
   const RELEASE = document.currentScript.dataset.release;
   if (!RELEASES[RELEASE]) throw new Error(`common.js: unknown or missing data-release "${RELEASE}"`);
+  const YEAR = RELEASES[RELEASE].year;
   const [SAMPLE, VER] = RELEASE.split("-");
-  const VERSION = `data/${SAMPLE}/${VER}/`;  // this page's release folder
+  const VERSION = YEAR ? `data/${SAMPLE}/${VER}/${YEAR}/` : `data/${SAMPLE}/${VER}/`;  // this page's data folder
   const FILES = {
-    csv: VERSION + `parental_leave_${SAMPLE}_${VER}.csv`,
+    csv: VERSION + (YEAR ? `parental_leave_${YEAR}.csv` : `parental_leave_${SAMPLE}_${VER}.csv`),
     timelines: VERSION + "timelines.json",
     provenance: VERSION + "provenance/index.csv",
-    manifest: VERSION + "files.json",
+    manifest: (YEAR ? `data/${SAMPLE}/${VER}/` : VERSION) + "files.json",
     tiers: VERSION + "reference/component_tiers.csv",
   };
   if (RELEASES[RELEASE].diffs) FILES.diffs = VERSION + RELEASES[RELEASE].diffs;
   const RELEASE_LABEL = RELEASES[RELEASE].label, VIEWER_DATA = RELEASES[RELEASE].viewer;
-  const NUM = /(_weeks|_weeks_max|_equiv_weeks|_total|_plan_weeks|_protected_weeks_max|_floor_.*_weeks)(_disc)?$|^term_weeks$|^n_|^prestige_rank$|^aau_member_20(18|26)$/;
+  const NUM = /(_weeks|_weeks_max|_equiv_weeks|_total|_plan_weeks|_protected_weeks_max|_floor_.*_weeks)(_disc)?$|^term_weeks$|^n_|^prestige_rank$|^aau_member_20(10|18|26)$/;
   const num = v => (v === "" || v == null ? null : +v);
   const fmt = v => (v == null ? "–" : (Math.round(v * 10) / 10).toLocaleString("en-US", { maximumFractionDigits: 1 }));
   const median = a => { const b = a.filter(x => x != null).sort((x, y) => x - y); const n = b.length;
@@ -150,7 +155,7 @@ const PL = (() => {
   const fullName = d => d.institution_full || d.institution;
   const nameTip = d => `<b>${shortName(d)}</b>${fullName(d) !== shortName(d) ? `<br>${fullName(d)}` : ""}`;
   // AAU membership: each release names the column for its own year
-  const aau = d => d.aau_member_2026 ?? d.aau_member_2018;
+  const aau = d => d.aau_member_2026 ?? d.aau_member_2018 ?? d.aau_member_2010;
   const nameMatches = (d, q) => [d.institution_full, d.institution_short, d.institution].some(n => n && n.toLowerCase().includes(q));
   const regionOrder = ["Northeast", "Midwest", "South", "West", "Canada"];
   function sideNav() {

@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Faculty Parental Leave Project</title>
-<meta name="description" content="Measuring and tracking the parental-leave benefits universities provide to their faculty. Data for 205 U.S. and Canadian universities, 2026 and 2018.">
+<meta name="description" content="Measuring and tracking the parental-leave benefits universities provide to their faculty. Data for 205 U.S. and Canadian universities, 2010, 2018 and 2026.">
 <link rel="icon" href="assets/logo_green.png">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02f">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-28a">
 <script>if (location.hash === "#v2") location.replace("2018/#changes");  // the 2018 "what changed" section moved to the 2018 page</script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="assets/common.js?v=2026-12-02f" data-release="2026-v1.0"></script>
-<script src="assets/explorer.js?v=2026-12-02f"></script>
-<script src="assets/prestige.js?v=2026-12-02f"></script>
-<script src="assets/policy_viewer.js?v=2026-12-02f"></script>
+<script src="assets/common.js?v=2026-12-28a" data-release="fplp-v1.0-2026"></script>
+<script src="assets/explorer.js?v=2026-12-28a"></script>
+<script src="assets/prestige.js?v=2026-12-28a"></script>
+<script src="assets/policy_viewer.js?v=2026-12-28a"></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -37,7 +37,7 @@
   </nav>
   <div class="act">
     <a class="primary" href="#datasets">Data download</a>
-    <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/2026/v1.0/DATA_DICTIONARY.md">Data dictionary</a>
+    <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/fplp/v1.0/DATA_DICTIONARY.md">Data dictionary</a>
     <a href="#cite">Cite</a>
   </div>
   <p class="official">Official site: aaronclauset.github.io/parental-leave</p>
@@ -56,12 +56,12 @@
       use to better understand how parenthood impacts academic careers.</p>
     <p>This page describes several highlights of the project so far, and links to the data sets and their documentation for researchers who 
       want to use them.</p>
-    <p><b>New, December 2026:</b> a complete record of the 2026 parental-leave policies of <span data-n="institutions"></span> universities.</p>
+    <p><b>New, January 2027:</b> the Faculty Parental Leave Project data set, 2010–2026, a record of the parental-leave policies of <span data-n="institutions"></span> universities in 2010, 2018 and 2026.</p>
   </section>
 
   <section class="sec" id="highlights">
     <h2>Highlights from the 2026 data</h2>
-    <p>The page provides a brief overview of the 2026 data (v1.0), which covers the parental-leave policies of <span data-n="institutions"></span> major 
+    <p>The page provides a brief overview of the 2026 data in the Faculty Parental Leave Project data set (v1.0), which covers the parental-leave policies of <span data-n="institutions"></span> major 
       universities in the United States and Canada, for tenured and tenure-track faculty.</p>
     <ol class="mini-toc">
       <li><a href="#measured">What we measure</a>: defining leave and relief benefits</li>
@@ -138,13 +138,18 @@
 
   <section class="sec" id="datasets">
     <h2><span class="num">5</span>Parental leave data</h2>
-    <p>Each parental leave data set covers a sample of Ph.D.-granting institutions of higher education in the U.S. and Canada.</p>
+    <p>Each parental leave data set covers a sample of Ph.D.-granting institutions of higher education in the U.S. and Canada. The Faculty Parental Leave Project data set, 2010–2026 (v1.0), records the parental-leave policies of the same institutions in three years, with the same columns and definitions in each. All files are described in the <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/fplp/v1.0/DATA_DICTIONARY.md">data dictionary</a> and the <a href="release-notes/fplp-v1.0.html">release notes</a>.</p>
     <table class="plain">
-      <caption class="visually-hidden">Data sets hosted by the project</caption>
-      <tr><th scope="col">Data set</th><th scope="col">Released</th><th scope="col">Institutions</th><th scope="col">Data</th></tr>
-      <tr><td><b>2026</b>, v1.0</td><td>December 2026</td><td><span data-n="institutions"></span></td><td><a href="data/2026/v1.0/parental_leave_2026_v1.0.csv">CSV</a> · <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/2026/v1.0/DATA_DICTIONARY.md">data dictionary</a> · <a href="release-notes/2026-v1.0.html">release notes</a></td></tr>
-      <tr><td><b>2018</b>, v2.1</td><td>December 2026</td><td><span data-n="institutions_2018"></span></td><td><a href="data/2018/v2.1/parental_leave_2018_v2.1.csv">CSV</a> · <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/2018/v2.1/DATA_DICTIONARY.md">data dictionary</a> · <a href="release-notes/2018-v2.1.html">release notes</a> · <a href="2018/">2018 data page</a></td></tr>
+      <caption class="visually-hidden">The years in the Faculty Parental Leave Project data set</caption>
+      <tr><th scope="col">Data set</th><th scope="col">Policies in force</th><th scope="col">Institutions</th><th scope="col">Data</th></tr>
+      <tr><td><b>2026</b></td><td>15 November 2026</td><td><span data-n="institutions"></span></td><td><a href="2026/">2026 data page</a></td></tr>
+      <tr><td><b>2018</b></td><td>January–June 2018</td><td><span data-n="institutions_2018"></span></td><td><a href="2018/">2018 data page</a></td></tr>
+      <tr><td><b>2010</b></td><td>1 January 2010</td><td><span data-n="institutions_2010"></span></td><td><a href="2010/">2010 data page</a></td></tr>
     </table>
+    <details class="older">
+      <summary>Archived versions</summary>
+      <p>Archived versions. Use these only to check or reproduce past work. New work should use the Faculty Parental Leave Project data set, 2010–2026 (v1.0). The earlier releases of the 2018 data (v2.1, v2.0 and the original v1.0) and of the 2026 data (v1.0) are listed on the <a href="2018/">2018</a> and <a href="2026/">2026</a> data pages.</p>
+    </details>
   </section>
 
   <section class="sec" id="protocol">
@@ -156,9 +161,9 @@
       <div><b>Read.</b> One model reads every usable document of an institution in full and encodes the policy as a set of structured components, under a fixed coding guide. Each coded field is paired with a verbatim quote from the source documents that supports it.</div>
       <div><b>Check.</b> Code verifies every quote against the saved documents, and every code, field and link in the encoding. Questions the guide did not settle were decided by the research team, written into the guide, and applied as recorded corrections.</div>
       <div><b>Compute.</b> Code derives numerical values from the encodings. The released code rebuilds the data set from the released encodings exactly.</div>
-      <div><b>Archive.</b> The source documents were submitted to the Internet Archive, so that each can be read later as it stood: <span data-n="captured"></span> of the <span data-n="documents"></span> documents have a capture.</div>
+      <div><b>Archive.</b> Source documents that could be archived were submitted to the Internet Archive, so that each can be read later as it stood: <span data-n="captured"></span> of the <span data-n="documents"></span> documents have a capture.</div>
     </div>
-    <p>Two independent audits by a model from a different family each re-read 20 randomly drawn institutions; 97.9% of their 1,200 values were correct, including all 80 guaranteed primary values, and every confirmed error was corrected. The whole collection processed about 250 million tokens, not counting cache re-reads, and cost about $3,000 at API list prices as of December 2026.</p>
+    <p>Independent audits by models from a different family re-read randomly drawn institutions, and all confirmed errors were corrected. Collecting and checking the 2010 data cost about $3,100, the 2018 data about $2,000, and the 2026 data about $3,300, at API list prices as of December 2026.</p>
     <h3>Limitations</h3>
     <ul>
       <li>A document's version in force on the reference date could not always be confirmed. Such components were flagged (<code>n_version_uncertain</code> in the data).</li>
@@ -170,17 +175,17 @@
 
   <section class="sec" id="files">
     <h2><span class="num">7</span>Files, licenses and citation</h2>
-    <p>The files of the 2026 v1.0 release are in <code>data/2026/v1.0/</code>:</p>
+    <p>The files of the Faculty Parental Leave Project data set, 2010–2026 (v1.0), are in <code>data/fplp/v1.0/</code>, with one folder for each year:</p>
     <ul class="files">
-      <li><a href="data/2026/v1.0/parental_leave_2026_v1.0.csv">parental_leave_2026_v1.0.csv</a>: the 2026 v1.0 data set, one row per institution; columns are described in the <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/2026/v1.0/DATA_DICTIONARY.md">data dictionary</a></li>
-      <li><code>records/</code>: the structured encoding of each institution's policy, with the verbatim quote supporting every coded field</li>
-      <li><code>guidance/</code>: the coding rules, schema, checklist, field meanings, and reader instructions</li>
-      <li><a href="data/2026/v1.0/provenance/index.csv">provenance/index.csv</a>: list of source documents, each with its URL where one is public, and a web-archive capture where one exists</li>
-      <li><code>reference/</code>: institution metadata, statutory baselines, programs, calendar term lengths, component tiers, collective agreements and source gaps</li>
+      <li><code>&lt;year&gt;/parental_leave_&lt;year&gt;.csv</code>: the data for one year, one row per institution; columns are described in the <a href="https://github.com/aaronclauset/parental-leave/blob/master/data/fplp/v1.0/DATA_DICTIONARY.md">data dictionary</a></li>
+      <li><code>&lt;year&gt;/records/</code>: the structured encoding of each institution's policy, with the verbatim quote supporting each coded field</li>
+      <li><code>&lt;year&gt;/provenance/index.csv</code>: list of source documents, each with its URL where one is public, and a web-archive capture where one exists</li>
+      <li><code>&lt;year&gt;/reference/</code>: institution metadata, statutory baselines, programs, calendar term lengths, component tiers, collective agreements and source gaps</li>
+      <li><code>guidance/</code>: the coding rules, schema, checklist, field meanings, and reader instructions, shared by the three years</li>
       <li><code>code/</code>: Python code that rebuilds the data files from the encodings (see <code>code/REPRODUCE.md</code>)</li>
     </ul>
-    <p>The 2018 files are described on the <a href="2018/">2018 data page</a>. All files are in the GitHub repository <a href="https://github.com/aaronclauset/parental-leave">aaronclauset/parental-leave</a>. The data, encodings, guidance and reference tables are released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>, and the code that rebuilds the data under the BSD 3-Clause license. The website itself, including its visualizations, is not licensed for reuse; please link to it instead. The verbatim quotes in the encodings are short excerpts of documents whose copyright remains with their owners.</p>
-    <div class="cite" id="cite"><b>2026 data, version 1.0:</b> A. Clauset, "Faculty parental-leave policies at U.S. and Canadian universities, 2026 v1.0" (2026). https://github.com/aaronclauset/parental-leave</div>
+    <p>Each year's files are described on its data page. All files are in the GitHub repository <a href="https://github.com/aaronclauset/parental-leave">aaronclauset/parental-leave</a>. The data, encodings, guidance and reference tables are released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>, and the code that rebuilds the data under the BSD 3-Clause license. The website itself, including its visualizations, is not licensed for reuse; please link to it instead. The verbatim quotes in the encodings are short excerpts of documents whose copyright remains with their owners.</p>
+    <div class="cite" id="cite"><b>The data set:</b> A. Clauset, "The Faculty Parental Leave Project data set, 2010–2026, v1.0" (2027). https://github.com/aaronclauset/parental-leave</div>
   </section>
 
   <section class="sec" id="about">
@@ -205,6 +210,7 @@
   <section class="sec" id="log">
     <h2>Change log</h2>
     <ul class="log">
+      <li><span class="d">January 2027</span><span>The Faculty Parental Leave Project data set, 2010–2026 (v1.0): the 2010 data, on the same 205 institutions, and minor corrections to the 2018 and 2026 data, as a combined data set. Each year has its own data page.</span></li>
       <li><span class="d">December 2026</span><span>The 2026 data (v1.0), and version 2.1 of the 2018 data, which corrects v2.0. The 2018 data moved to their own page.</span></li>
       <li><span class="d">November 2026</span><span>Version 2.0 of the 2018 data: the policies re-collected from the governing documents, with encodings, guidance, provenance and code. Site rebuilt as the project's home.</span></li>
       <li><span class="d">2019-01-28</span><span>v1.0 corrections: Virginia institutions updated after the governor's mandate; George Mason and Old Dominion.</span></li>
@@ -248,7 +254,8 @@
   set("components", d3.sum(csv, d => d.n_components).toLocaleString("en-US"));
   set("medianComponents", PL.fmt(PL.median(csv.map(d => d.n_components))));
   // the 2018 sample's row count, from its own file
-  d3.csv(PL.BASE + "data/2018/v2.1/parental_leave_2018_v2.1.csv").then(r => set("institutions_2018", r.length)).catch(() => {});
+  for (const y of ["2010", "2018"])  // the other years' row counts, from their own files
+    d3.csv(PL.BASE + `data/fplp/v1.0/${y}/parental_leave_${y}.csv`).then(r => set(`institutions_${y}`, r.length)).catch(() => {});
   // findings, as sentences computed from the CSV
   const zero = c => PL.pct(avail.filter(d => d[c] === 0).length, avail.length);
   const rises = PL.pct(avail.filter(d => d.birth_weeks_disc > d.birth_weeks).length, avail.length);
